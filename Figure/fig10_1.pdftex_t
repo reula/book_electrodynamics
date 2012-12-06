@@ -1,0 +1,21 @@
+\begin{picture}(0,0)%
+\includegraphics{Figure/fig10_1.pdf}%
+\end{picture}%
+\setlength{\unitlength}{2622sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(5198,5227)(-9,-4380)
+\put(4409,-1178){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}$\hat{n}$}%
+}}}}
+\put(5174,-1808){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.82,0}$S$}%
+}}}}
+\put(2259,-3915){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.56,0,.56}$\vek$}%
+}}}}
+\put(1899,435){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}$\hat{k}$}%
+}}}}
+\end{picture}%

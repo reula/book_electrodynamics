@@ -1,0 +1,164 @@
+%!PS-Adobe-3.0 EPSF-3.0
+%%Title: fig_27_theta2.fig
+%%Creator: fig2dev Version 3.2 Patchlevel 5d
+%%CreationDate: Thu Nov  1 10:09:53 2012
+%%BoundingBox: 0 0 155 155
+%Magnification: 0.6000
+%%EndComments
+%%BeginProlog
+/$F2psDict 200 dict def
+$F2psDict begin
+$F2psDict /mtrx matrix put
+/col-1 {0 setgray} bind def
+/col0 {0.000 0.000 0.000 srgb} bind def
+/col1 {0.000 0.000 1.000 srgb} bind def
+/col2 {0.000 1.000 0.000 srgb} bind def
+/col3 {0.000 1.000 1.000 srgb} bind def
+/col4 {1.000 0.000 0.000 srgb} bind def
+/col5 {1.000 0.000 1.000 srgb} bind def
+/col6 {1.000 1.000 0.000 srgb} bind def
+/col7 {1.000 1.000 1.000 srgb} bind def
+/col8 {0.000 0.000 0.560 srgb} bind def
+/col9 {0.000 0.000 0.690 srgb} bind def
+/col10 {0.000 0.000 0.820 srgb} bind def
+/col11 {0.530 0.810 1.000 srgb} bind def
+/col12 {0.000 0.560 0.000 srgb} bind def
+/col13 {0.000 0.690 0.000 srgb} bind def
+/col14 {0.000 0.820 0.000 srgb} bind def
+/col15 {0.000 0.560 0.560 srgb} bind def
+/col16 {0.000 0.690 0.690 srgb} bind def
+/col17 {0.000 0.820 0.820 srgb} bind def
+/col18 {0.560 0.000 0.000 srgb} bind def
+/col19 {0.690 0.000 0.000 srgb} bind def
+/col20 {0.820 0.000 0.000 srgb} bind def
+/col21 {0.560 0.000 0.560 srgb} bind def
+/col22 {0.690 0.000 0.690 srgb} bind def
+/col23 {0.820 0.000 0.820 srgb} bind def
+/col24 {0.500 0.190 0.000 srgb} bind def
+/col25 {0.630 0.250 0.000 srgb} bind def
+/col26 {0.750 0.380 0.000 srgb} bind def
+/col27 {1.000 0.500 0.500 srgb} bind def
+/col28 {1.000 0.630 0.630 srgb} bind def
+/col29 {1.000 0.750 0.750 srgb} bind def
+/col30 {1.000 0.880 0.880 srgb} bind def
+/col31 {1.000 0.840 0.000 srgb} bind def
+
+end
+
+/cp {closepath} bind def
+/ef {eofill} bind def
+/gr {grestore} bind def
+/gs {gsave} bind def
+/sa {save} bind def
+/rs {restore} bind def
+/l {lineto} bind def
+/m {moveto} bind def
+/rm {rmoveto} bind def
+/n {newpath} bind def
+/s {stroke} bind def
+/sh {show} bind def
+/slc {setlinecap} bind def
+/slj {setlinejoin} bind def
+/slw {setlinewidth} bind def
+/srgb {setrgbcolor} bind def
+/rot {rotate} bind def
+/sc {scale} bind def
+/sd {setdash} bind def
+/ff {findfont} bind def
+/sf {setfont} bind def
+/scf {scalefont} bind def
+/sw {stringwidth} bind def
+/tr {translate} bind def
+/tnt {dup dup currentrgbcolor
+  4 -2 roll dup 1 exch sub 3 -1 roll mul add
+  4 -2 roll dup 1 exch sub 3 -1 roll mul add
+  4 -2 roll dup 1 exch sub 3 -1 roll mul add srgb}
+  bind def
+/shd {dup dup currentrgbcolor 4 -2 roll mul 4 -2 roll mul
+  4 -2 roll mul srgb} bind def
+/$F2psBegin {$F2psDict begin /$F2psEnteredState save def} def
+/$F2psEnd {$F2psEnteredState restore end} def
+
+/pageheader {
+save
+newpath 0 155 moveto 0 0 lineto 155 0 lineto 155 155 lineto closepath clip newpath
+0.8 153.9 translate
+1 -1 scale
+$F2psBegin
+10 setmiterlimit
+0 slj 0 slc
+ 0.03780 0.03780 sc
+} bind def
+/pagefooter {
+$F2psEnd
+restore
+} bind def
+%%EndProlog
+pageheader
+%
+% Fig objects follow
+%
+% 
+% here starts figure with depth 50
+% Arc
+15.000 slw
+0 slc
+gs  clippath
+1863 2874 m 2038 2880 l 2041 2790 l 1866 2784 l 1866 2784 l 2000 2834 l 1863 2874 l cp
+eoclip
+n 1971.0 1991.0 846.1 -179.2551 86.3391 arcn
+gs col15 s gr
+ gr
+
+% arrowhead
+0 slj
+n 1863 2874 m 2000 2834 l 1866 2784 l 1863 2874 l  cp gs col15 1.00 shd ef gr  col15 s
+% Arc
+gs  clippath
+2186 1085 m 2011 1079 l 2008 1169 l 2183 1175 l 2183 1175 l 2050 1126 l 2186 1085 l cp
+eoclip
+n 2078.4 1970.0 846.7 0.6788 -93.6164 arcn
+gs col15 s gr
+ gr
+
+% arrowhead
+n 2186 1085 m 2050 1126 l 2183 1175 l 2186 1085 l  cp gs col15 1.00 shd ef gr  col15 s
+% Polyline
+gs  clippath
+3890 2025 m 4065 2025 l 4065 1935 l 3890 1935 l 3890 1935 l 4025 1980 l 3890 2025 l cp
+eoclip
+n 0 1980 m
+ 4050 1980 l gs col1 s gr gr
+
+% arrowhead
+n 3890 2025 m 4025 1980 l 3890 1935 l 3890 2025 l  cp gs col1 1.00 shd ef gr  col1 s
+% Polyline
+gs  clippath
+2070 160 m 2070 -15 l 1980 -15 l 1980 160 l 1980 160 l 2025 25 l 2070 160 l cp
+eoclip
+n 2025 4050 m
+ 2025 0 l gs col1 s gr gr
+
+% arrowhead
+n 2070 160 m 2025 25 l 1980 160 l 2070 160 l  cp gs col1 1.00 shd ef gr  col1 s
+% here ends figure;
+% 
+% here starts figure with depth 47
+% Arc
+15.000 slw
+0 slc
+gs  clippath
+1576 1813 m 1527 1981 l 1614 2006 l 1662 1838 l 1662 1838 l 1582 1956 l 1576 1813 l cp
+eoclip
+n 2025.0 2027.5 452.5 -6.0256 -173.9744 arcn
+gs col21 s gr
+ gr
+
+% arrowhead
+0 slj
+n 1576 1813 m 1582 1956 l 1662 1838 l 1576 1813 l  cp gs col21 1.00 shd ef gr  col21 s
+% here ends figure;
+pagefooter
+showpage
+%%Trailer
+%EOF

@@ -1,0 +1,25 @@
+\begin{picture}(0,0)%
+\includegraphics{fig_25_null_plane_pspdftex}%
+\end{picture}%
+\setlength{\unitlength}{2901sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(5701,8226)(-963,-6520)
+\put(586,-736){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,.69}$t$}%
+}}}}
+\put(3511,-2941){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,.69}$x$}%
+}}}}
+\put(-764,-6451){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,.56}$s=0$}%
+}}}}
+\put(-764,-5281){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,.56}$s=1$}%
+}}}}
+\put(-809,-4111){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,.56}$s=2$}%
+}}}}
+\put(2161,-466){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.53,.81,1}$\fve{k}$}%
+}}}}
+\end{picture}%

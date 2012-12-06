@@ -1,0 +1,23 @@
+\begin{picture}(0,0)%
+\includegraphics{fig_25_reflexion_pspdftex}%
+\end{picture}%
+\setlength{\unitlength}{2901sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(3994,4704)(-1001,-3853)
+\put(-494, 29){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.53,.81,1}$\ve{k}^{in}$}%
+}}}}
+\put(136,-2176){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{1,0,0}$\fve{u}^{in}$}%
+}}}}
+\put(1396,-1546){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{1,0,0}$\fve{u}^{out}$}%
+}}}}
+\put(2206, 29){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.53,.81,1}$\ve{k}^{out}$}%
+}}}}
+\put(2116,-1726){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,0}$\fve{n}$}%
+}}}}
+\end{picture}%

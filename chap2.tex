@@ -1,0 +1,346 @@
+%\documentstyle{book} \input{extdef} \input{format} \begin{document}
+
+\chapter{Energy and Momentum of the Electromagnetic Field.}
+
+\section{The Electromagnetic Field Energy}
+
+Energy and Momentum are very important concepts in physics, for their
+conservation~\footnote{Some times they are not conserved, but even in many
+those cases they are useful for their variation can be computed without
+difficult calculations.} implies a limitation on the regions of phase space
+the system can visit along its evolution. For instance if we initially have
+a particle at $\vex_{o} = 0$, with velocity $\vev_{o},$ and we know the
+forces acting upon it  
+do not increase its kinetic energy, then we know that for all times we shall
+have \(\mid \vev_{t}\mid \leq \mid \vev_{o}\mid\) and so \(\mid \vex(t) \mid
+\leq \mid \vev_{o} \mid t\). That is, without doing any calculation we have
+obtained very usefull information about the system. Arguments of this
+sort become more important the more complicated a dynamical system gets,
+that is, the more difficult to solve it becomes, for these arguments do
+not  make use of the explicit knowledge of solutions.
+
+We already have used these arguments in electromagnetism when we show the
+uniqueness of solutions as characterized by their initial data. 
+In that proof we used an expression which, we claim, is the energy stored
+in the electromagnetic configuration. To see this we now study the
+increase in energy caused by work done from outside the system. 
+
+We assume that this work is done by moving a charge differential, \(\delta
+\rho\), a displacement \(\delta \vex\) in the presence of an
+electromagnetic field. The force done to the field by the charge density, by the action-reaction 
+principle will be the opposite than the force done the field on the charges.
+
+Using the Lorentz force expression we have,
+
+
+\[
+\delta W = \veF \cdot \delta \vex = - \delta \rho (\veE + \frac{\vev}{c}
+\wedge \veB) \cdot \delta \vex,
+\]
+
+where $\vev$ is the velocity of the charge differential. 
+So the power input is 
+
+\[
+\delta P = \frac{\delta W}{\delta t} = - \delta \rho (\veE + 
+\frac{\vev}{c} \wedge \veB) \cdot \frac{\delta \vex}{\delta t}
+\]
+
+But \(\vev = \frac{\delta \vex}{\delta t}\) and $ \delta \rho \vev = \delta  \veJ $. Since \((\frac{\vev}{c}
+\wedge \veB) \cdot \vev = 0\) we have, 
+
+\[
+\delta P = - \delta \rho \veE \cdot \vev = - \delta  \veJ \cdot \veE
+\]
+%
+Which includes the well known fact that the magnetic field does not exert
+work upon charges.
+
+The total power input will  then be the integral of the above expression
+over the whole space. 
+
+\[
+\label{total_power_input}
+P = - \int_{V} \veJ \cdot \veE d^{3} \vex
+\]
+% 
+where se have used that $\delta \veJ = \veJ d^3\vex$.
+This should be equal to the time derivative of the total energy. Using now
+Maxwell's evolution equation for $\veE$,
+
+\[
+\frac{\partial \veE}{\partial t} = c \grad \wedge \veB - 4 \pi \veJ,
+\]
+
+\noindent
+to replace the $\veJ$ in the expression above we get, 
+
+\[
+P = \frac{1}{4 \pi} \int_{V} (\frac{\partial \veE}{\partial t} - c \grad
+\wedge \veB) \cdot \veE \;\; d^3 \vex 
+= 
+\frac{1}{8 \pi} \int_{V} \{ \frac{\partial }{\partial t}( \veE \cdot
+\veE) - 2 c (\grad \wedge \veB) \cdot \veE \} d^3 \vex 
+\]
+
+\noindent to handle the second term we use the identity, 
+\((\grad \wedge \veW) \cdot \veV - (\grad \wedge \veV) \cdot \veW = -\grad \cdot (\veV \wedge
+\veW)\), 
+%
+and obtain, 
+
+\[
+P = \frac{1}{8 \pi} \int_{v} \{  \frac{\partial}{\partial t}(\veE \cdot \veE) - 2 c 
+((\grad \wedge \veE) \cdot \veB - \grad \cdot
+(\veE \wedge \veB))\} d^3 \vex 
+\]
+
+We now use the evolution equation for 
+\(\veB, \frac{\partial}{\partial t}\veB = - c \grad \wedge \veE\), 
+and get, 
+
+\[
+P = \frac{1}{8 \pi} \int_{V} \{\frac{\partial}{\partial t} (\veE \cdot \veE +
+\veB \cdot \veB) + 2 c \grad \cdot (\veE \wedge \veB)\} d^3 \vex.
+\]
+
+Finally we integrate by parts the last term using Gauss theorem and take
+out of the integral sign the time derivative to obtain:
+
+\begin{eqnarray*}
+\frac{d}{d t} {\cal E}(t) & = & \frac{d}{d t} \frac{1}{8 \pi} \int_{V}
+\{\veE \cdot \veE + \veB \cdot \veB\} d^3 \vex 
+= 
+P - \int_{\partial V} \veS
+\cdot \ven d^2 \ves.\\
+& = & - \int_{V} \veJ \cdot \veE d^3 \vex - \int_{\partial V} \veS \cdot
+ d^2 \ves 
+\end{eqnarray*} 
+
+\noindent
+where, we have introduced again the Poynting Vector, \(\veS = \frac{c}{4
+\pi} (\veE \wedge \veB)\), and $\partial V$ denote the boundary of the space
+region, $V$. 
+
+There are several remarks about the above formula: 
+
+\remark{
+$\bullet$ Lorentz formula appeared only to assert that the density of work
+done by unit of time was, 
+\[
+\frac{\delta W}{\delta t} = - \int_{V} \veJ \cdot \veE d^3 \vex.
+\]
+
+In essence it is used to ``glue" the electromagnetic energy to other
+energies, like the mech\-a\-ni\-cal one, through the interaction of the
+systems. In particular this gives us the constant \(\frac{1}{8 \pi}\) in
+front of the definition. Once we have this expression for the energy we can even apply
+to the case where no sources are present, as we did in the previous chapter. 
+
+$\bullet$ The existence of surface term, the integral of the scalar product of
+the Poynting vector, $\veS$, with the unit normal to the boundary of the
+region, shows that in moving charges -or fields- around we also produce
+electromagnetic radiation which leaves the region. That is, after the
+redistribution of the fields in general there will be less or more energy
+stored in the region than the one remaining after taking into account the
+work strictly needed for doing the job.
+
+$\bullet$ Care has to be exercised in interpreting Poynting's vector as a
+radiation flux. This is not a very precise interpretation, for instance
+the Maxwell solution,
+
+ \(\veE = (0, E, 0), E = cte, \veB = (0, 0, B), B =
+cte. \) in Cartesian coordinates has a non-zero Poynting vector, 
+\(\veS = (\frac{c}{4 \pi} E B, 0, 0)\), 
+but, since the solution is static there is
+no energy  exchange and therefor no energy flux.
+
+It is only the integral of the Poynting vector the one which makes
+physical sense. In the example above, 
+\(\int_{\partial V} \veS \cdot d^2 \ves = 0\).
+
+$\bullet$ In the presence of a material obeying Ohm's law, \(\veJ = \sigma \veE\),
+we see that the presence of any electric field in the region of that
+material would cause Joule dissipation, 
+\[
+\frac{d {\cal E}}{d t} = \int_{\re3} - \veJ \cdot \veE \; d\vex = -
+\int_{\re3} \sigma \veE \cdot \veE \;  d^3 \vex < 0.
+\]
+
+\noindent 
+where we have integrated over the whole of $\re3$, (although the only
+regions which contribute to the integral are the ones where $\sigma \neq
+0$), and assumed that the Poynting vector vanishes near infinity. 
+
+The above argument tell us that in the presence of finite resistivity
+materials the stationary solutions have zero electric field in the
+regions occupied by the material. 
+
+$\bullet$ We have only use the evolution equations. We shall see latter what
+is the role of the constraint equations. }
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{The Electromagnetic Field Momentum}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+To find out what is the expression for the total momentum carried by
+the electromagnetic fields we shall use the same strategy as with the
+energy.  
+We shall look for an analogon to the equation of motion of mechanics, 
+\(\frac{d \vep}{d t} = \veF\).
+
+On the right hand side we shall write Lorentz force, which when written
+for densities is,
+\[
+\veF_{V} = -\int_{V} (\rho \veE + \veJ/c \wedge \veB) \; d^3\vex.
+\]
+%
+The minus sign is because is the force caused by the charge density upon the field.
+
+Thus, we want to find a $\veP_{V}$ such that, when contracted with any
+constant vector $\vek$, we get, 
+
+\[
+\frac{d (\veP_{V} \cdot \vek)}{d t} = 
+-\int_{V} (\rho \veE + \veJ/c \wedge \veB) \cdot \vek \;\; d^3 \vex 
+- \int_{\partial V} \veT_{\vek} \cdot \hat{n} \;\; d^2 S, 
+\]
+where \(\veT_{\vek}\) is a vector which depends linearly on $\vek$.
+
+The last term in the above equation, the surface term, will be needed, for
+radiation will not only take energy away, but also momentum. 
+Let us see that 
+\(\veP =  \frac{1}{c^2} \veS\)
+satisfies our desired equation:
+
+% \begin{eqnarray*}
+% \frac{\partial \veP}{\partial t} & = & 
+% 	                               \frac{1}{4 \pi c}\{(\frac{\partial \veE}{\partial t} \wedge \veB) 
+% 	                             + (\veE \wedge \frac{\partial \veB}{\partial t}) \} \\
+%                                  & = & \frac{1}{4 \pi c} \{[c \grad \wedge \veB - 4 \pi \veJ] \wedge \veB
+%                                      + ( \hat{E} \wedge [ - c \grad \wedge \veE])\}\\
+%                                  & = & \frac{-1}{4 \pi} \{ \veB \wedge (\grad \wedge \veB) 
+%                                      + \frac{4 \pi}{c} \veJ \wedge \veB 
+%                                      + \veE \wedge (\grad \wedge \veE)\}\\
+%                                  & = & \frac{-1}{4 \pi} \{\frac{1}{2} \grad (\veB \cdot \veB) 
+%                                      - (\veB \cdot \grad) \veB + \frac{1}{2} \grad (\veE \cdot \veE) 
+%                                      - (\veE \cdot \grad) \veE\} - \veJ/c \wedge \veB,
+% \end{eqnarray*}
+
+\begin{eqnarray*}
+\frac{\partial \veP \cdot \vek}{\partial t} & = & 
+	                               \frac{1}{4 \pi c}\{(\frac{\partial \veE}{\partial t} \wedge \veB) 
+	                             + (\veE \wedge \frac{\partial \veB}{\partial t}) \} \cdot \vek \\
+                                 & = & \frac{1}{4 \pi c} \{[c \grad \wedge \veB - 4 \pi \veJ] \wedge \veB
+                                     + ( \hat{E} \wedge [ - c \grad \wedge \veE])\} \cdot \vek \\
+                                 & = & \frac{-1}{4 \pi} \{ \veB \wedge (\grad \wedge \veB) 
+                                     + \frac{4 \pi}{c} \veJ \wedge \veB 
+                                     + \veE \wedge (\grad \wedge \veE)\} \cdot \vek \\
+                                 & = & \frac{-1}{4 \pi} \{
+                                       (\vek \cdot  \grad) (\veB) \cdot \veB - (\veB \cdot \grad)(\veB) \cdot \vek 
+                                     + (\vek \cdot  \grad) (\veE) \cdot \veE - (\veE \cdot \grad)(\veE) \cdot \vek
+                                                        \} 
+                                     - (\veJ/c \wedge \veB) \cdot \vek, \\
+                                 & = & \frac{-1}{4 \pi} \{
+                                       \frac{1}{2} (\vek \cdot  \grad )(\veB \cdot \veB) - (\veB \cdot \grad) (\veB \cdot \vek)
+                                     + \frac{1}{2} (\vek \cdot  \grad )(\veE \cdot \veE) - (\veE \cdot \grad) (\veE \cdot \vek)
+                                                        \} 
+                                     - (\veJ/c \wedge \veB)\cdot \vek,
+\end{eqnarray*}
+where we have used the identity \(\veU \wedge (\veV \wedge \veW) = \veV (\veU \cdot \veW) - \veW (\veU \cdot \veV)\),
+but keeing in mind that $\grad$ is a derivative and so must only on the terms where it is suposed to. 
+Using now the constrain equations to add to the above expression terms
+with the divergences  of $\veE$ and $\veB$ we get, 
+
+% \begin{eqnarray*}
+% \frac{\partial \veP}{\partial t} 
+%              & = & \frac{-1}{4 \pi} \{   \frac{1}{2}    \grad (\veB \cdot \veB) - (\veB \cdot \grad) \veB - \veB (\grad \cdot \veB) + \\
+%               &  & \frac{1}{2}  \grad (\veE \cdot \veE) - (\veE \cdot \grad) \veE - \veE (\grad \cdot \veE) + 4 \pi \rho \veE \} - \veJ/c \wedge \veB.
+% \end{eqnarray*}
+
+\begin{eqnarray*}
+\frac{\partial \veP \cdot \vek}{\partial t} 
+             & = & \frac{-1}{4 \pi} \{   \frac{1}{2}   (\vek \cdot \grad) (\veB \cdot \veB) - (\veB \cdot \grad) (\veB \cdot \vek) - (\veB \cdot \vek) (\grad \cdot \veB) + \\
+             &   & \frac{1}{2} (\vek \cdot \grad) (\veE \cdot \veE) - (\veE \cdot \grad) (\veE \cdot \vek) - (\veE \cdot \vek)(\grad \cdot \veE) 
+               + 4 \pi \rho (\veE \cdot \vek)\} - (\veJ/c \wedge \veB)\cdot \vek).
+\end{eqnarray*}
+%
+regrouping term we get,
+
+\begin{eqnarray*}
+\frac{\partial \veP \cdot \vek}{\partial t} 
+             & = & \frac{-1}{8 \pi}  \grad \cdot \{ \vek [(\veE \cdot \veE) + (\veB \cdot \veB)] - 2 [\veE (\veE \cdot \vek) + \veB (\veB \cdot \vek)] \}
+               - (\rho - \veJ/c \wedge \veB) \veE \cdot \vek).
+\end{eqnarray*}
+
+% We can use components, to clarify the structure of the terms, 
+% \[
+% \frac{\partial \veP^{i}}{\partial t} = \frac{-1}{4 \pi} \{ \frac{1}{2}
+% \grad_{j} (\delta^{ji} (\veE \cdot \veE + \veB \cdot \veB)) - \grad_{j}
+% (E^{i} E^{j} + B^{i} B^{j})\} - \rho E^{i} - (\veJ/c \wedge \veB)^{i},
+% \]
+% that is 
+% \[
+% \frac{\partial \veP^{i}}{\partial t} = \grad_{j} (\frac{1}{4 \pi}
+% [E^{i} E^{j} + B^{i} B^{j}  - \frac{1}{2}\delta^{ij} (\veE \cdot \veE + \veB \cdot \veB) ]) - \rho E^{i} - (\veJ/c \wedge \veB)^{i}
+% \]
+% contracting with a constant vector $\vek$, integrating over a volume $V$
+% and 
+
+Integrating over a volume $V$ and using Gauss theorem, we get
+
+\begin{eqnarray*}
+\frac{d (\veP_{V} \cdot k)}{d t} & = & 
+                 \int_{V} \{ \grad \cdot (\frac{1}{8 \pi} \{
+                 2 [\veE (\veE \cdot \vek) + \veB (\veB \cdot \vek)]   -  \vek (\veE \cdot \veE + \veB \cdot \veB) \}\\
+                 & & - \; (\rho \veE + \veJ/c \wedge \veB) \cdot \vek \} \; d^3 \vex \\
+                 & = & - \; \int_{V} (\rho \veE + \veJ/c \wedge B) \cdot \vek \; d^3 \vex \\
+& & + \; \int_{\partial V} \frac{1}{8 \pi} [2\veE (\veE \cdot \vek) + 2\veB (\veB \cdot \vek) -  \vek (\veE \cdot \veE +
+\veB \cdot \veB) ] \cdot
+\ven \; d^2 S.
+\end{eqnarray*}
+
+Thus we see that \(\veP =  \veS/c^{2}\) is the correct expression with 
+\[
+\veT_{\vek} = \frac{1}{8 \pi}[\vek (\veE \cdot \veE + \veB \cdot \veB) - 2\veE (\veE \cdot \vek) - 2\veB (\veB \cdot \vek)].
+\]
+%
+Using again indices we see that 
+
+\[
+\label{eqn:Max_Stress_T}
+(\veT_{\vek})^{i} = \frac{1}{8 \pi} [\delta ^{ij} (\veE \cdot \veE + \veB \cdot \veB) - 2 \veE^{i} \veE^{j} - 2 \veB^{i} \veB^{j}] k_{j} :=  T^{ij} k_{j}
+\]
+%
+The object \(T^{ij}\), whose contraction with a vector gives another
+vector, is called a 2-tensor, and it is a genuine geometrical, (i.e. physical),
+quantity.
+
+In an equilibrium situation, i.e. when there is no change in the momentum,
+we have, 
+
+\[
+\veF_{V} \cdot \vek 
+=
+\int_{V} \{\rho \veE + \veJ/c \wedge \veB \} \cdot
+\vek \; d^3 \vex 
+= 
+-\int_{\partial V} \vek \cdot \veT \cdot \ven \; d^2 S.
+\]
+That is, in this case, the net Lorentz force acting on a material inside a
+volume $V$ can be expressed as a surface integral which only involves the
+electromagnetic fields and not the sources. That is $\veT$ can be computed
+just from the knowledge of the fields at $\partial V$, it does not matter
+what is inside! The 2-tensor $\veT$ is called \underline{Maxwell's Stress
+tensor}. 
+
+Question: In a static situation, what is the value of the above expression when there are no sources around?
+Imagine a static situation in which one would still like to use the above expression.
+Is there any momentum transfer along a surface in between two parallel capacitor plates?
+
+
+
+%\end{document}
+

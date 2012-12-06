@@ -1,0 +1,461 @@
+%\documentstyle{book} \input{extdef} \input{format} \begin{document}
+%\setcounter{chapter}{10}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\chapter{The Energy of the Magnetostatic Field}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+As we have seen, the energy stored in a magnetic field in a volume $V$
+is given by,
+
+\begin{equation}
+  \label{eq:mag_energy}
+  {\cal{E}} = \frac{1}{8 \pi} \int_V \veB \cdot \veB \;d^3\vex.
+\end{equation}
+%
+In the case of a stationary field this quantity can be expressed in
+terms of the currents which generate the fields. 
+To do that we first use that since $\grad \cdot \veB = 0$, there exists a vector potential,
+$\veA$ such that $\veB = \grad \wedge \veA$. Second we substitute it
+for one of the $\veB$'s above and use the identity,
+$\veV \cdot (\grad \wedge \veW) - \veW \cdot (\grad \wedge \veV) =
+\grad \cdot (\veW \wedge \veV)$.
+Integrating by parts we obtain,
+
+\begin{equation}
+  \label{eq:mag_energy_interm}
+  {\cal{E}} = \frac{1}{8 \pi} \int_V (\veA \cdot \grad \wedge \veB)\;
+              d^3\vex
+              + \frac{1}{8 \pi}  \oint_{\pa V} \hat{n} \cdot (\veA \wedge \veB)\; d^2S.
+\end{equation}
+%
+Finally we use now one of Maxwell's stationary equations, 
+$\grad \wedge \veB = \frac{4 \pi}{c} \veJ$,
+to obtain,
+\begin{equation}
+  \label{eq:mag_energy_final}
+  {\cal{E}} = \frac{1}{2c} \int_V \veA \cdot \veJ \; d^3\vex
+              + \oint_{\pa V} \hat{n} \cdot (\veA \wedge \veB)\; d^2S.
+\end{equation}
+%
+\ejer{Check that the above expression, as the original one, does not
+  depend upon any particular gauge chosen for $\veA$. That is, check
+  that the expression remains the same if we use 
+$\veA' = \veA + \grad \lambda$,
+for any arbitrary smooth function $\lambda$.
+a.-) Consider only the case $V=\re3$ and assume the fields decay
+  sufficiently fast at infinity so that no surface integral
+  contributes.
+b.-) Consider the case of arbitrary region $V$.}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\ejem{Energy change due to the introduction of a superconducting
+  sphere into a constant magnetic field.}{
+There are two contributions to this energy difference. One is the 
+contribution due to the lost of the constant magnetic field inside the volume.
+The other is the one due to the magnetic field produced by the induced
+  surface current $\vek$.
+
+The first is given by,
+
+\begin{equation}
+  \label{eq:first_energy_change}
+  \Delta {\cal{E}}_1 = \frac{-1}{8 \pi} \int_{r \leq a} |\veB_0|^2 \; d^3\vex 
+                     = \frac{-1}{8 \pi} \frac{4 \pi a^3}{3} B_0^2
+                     = \frac{-a^3}{6} B_0^2
+\end{equation}
+%
+
+
+The second term is the energy difference in the region $V$ outside the sphere.
+That is,
+
+\[
+   \label{eq:second_energy_change}
+  \Delta {\cal{E}}_2 = \frac{1}{8 \pi} \int_{V} (\veB_0 + \veB_I)^2 \; d^3\vex -  \frac{1}{8 \pi} \int_{V} \veB_0^2 \; d^3\vex
+		     = \frac{1}{8 \pi} \int_{V} (\veB_I + 2\veB_0)\cdot \veB_I   \; d^3\vex
+\]
+%
+where $\veB_0$ is the constant field and $\veB_I$ the induced one due to the presence of the sphere.
+We now proceed as in the general case and use that $\veB_I + 2\veB_0 = \grad \wedge (\veA_I + 2\veA_0)$ to get, after integration by parts,
+
+\begin{eqnarray}
+  \label{eq:second_energy_change_interm1}
+  \Delta {\cal{E}}_2 &=& \frac{1}{8 \pi} \int_{V} \grad \wedge (\veA_I + 2\veA_0)\cdot \veB_I   \; d^3\vex \nonumber \\
+                     &=& \frac{1}{8 \pi} \int_{V} \grad \cdot ((\veA_I + 2\veA_0) \wedge \veB_I) - (\grad \wedge\veB_I)\cdot(\veA_I + 2\veA_0))  \; d^3\vex \nonumber \\
+                     &=& \frac{-1}{8\pi} \int_S   ((\veA_I + 2\veA_0) \wedge \veB_I) \cdot   \hat{n})\; d^2 S \nonumber \\
+                     &=& \frac{-1}{8\pi} \int_S   (\veA_0 \wedge \veB_I) \cdot   \hat{n}) \; d^2 S
+\end{eqnarray}
+%
+where we are using the normal outgoing from the sphere surface, that is incoming into $V$. 
+In the third equality we used that the current is zero in $V$ and in the fourth that at the surface of the sphere the total
+potential, $\veA_I + \veA_0$ vanishes. 
+%
+From the previous chapter computation we know that 
+
+\[
+\veA_0 (\vex) = \frac{B_{0}}{2} (\hat{k} \wedge \vex) 
+\]
+and
+\[
+\veB_I (\vex) = \frac{-B_{0} a^3}{2r^3} ( 3 (\hat{n} \cdot
+\hat{k}) \hat{n} - \hat{k}).
+\]
+%
+So, 
+\begin{eqnarray}
+  \label{eq:second_energy_change_interm2}
+  \Delta {\cal{E}}_2 &=& \frac{-1}{8\pi} \int_S   (\veA_0 \wedge \veB_I) \cdot   \hat{n}) \; d^2 S \nonumber \\
+                     &=& \frac{B_0^2 a}{32\pi} \int_S ((\hat{k} \wedge \hat{n})\wedge( 3 (\hat{n} \cdot \hat{k}) \hat{n} - \hat{k})) \cdot   \hat{n}) \; d^2 S \nonumber \\
+                     &=& \frac{B_0^2 a}{32\pi} \int_S (\hat{k} \wedge \hat{n}) \cdot (( 3 (\hat{n} \cdot \hat{k}) \hat{n} - \hat{k}) \wedge \hat{n} )\; d^2 S \nonumber \\
+                     &=& \frac{B_0^2 a}{32\pi} \int_S (\hat{k} \wedge \hat{n}) \cdot (( - \hat{k}) \wedge \hat{n} )\; d^2 S \nonumber \\
+                     &=& \frac{B_0^2 a}{32\pi} \int_S (\hat{k} \wedge \hat{n})^2 \; d^2 S \nonumber \\
+                     &=& \frac{B_0^2 a^3}{32\pi} \int_{S^2}  \sin(\theta)^3 \; d^2 \Omega \nonumber \\
+                     &=& \frac{B_0^2 a^3}{32\pi}\frac{8\pi}{3}  \nonumber \\
+                     &=& \frac{B_0^2 a^3}{12}  \nonumber \\
+\end{eqnarray}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% The computation of the second term requires some care, for since the
+% current is a superficial distribution the magnetic field it generates
+% would not be smooth enough for a straightforward application of Gauss
+% theorem. In this case we can only apply it to the regions on both
+% sides of the surface where the current has its support. 
+% Thus, using eqn. \ref{eq:mag_energy_final} on both sides of the
+% surface of the sphere we get,
+% 
+% \begin{equation}
+%   \label{eq:second_energy_change_interm1}
+%   \Delta {\cal{E}}_2 = \frac{1}{8 \pi} \int_S [\veA \wedge \veB]_{12}
+%                        \cdot \hat{n} d^2S 
+%                      = \frac{1}{8\pi} \int_S [\veA \cdot (\veB \wedge
+%                        \hat{n})]_{12} d^2 S,
+% \end{equation}
+% %
+% where $[f]_{12} = f_1 - f_2$, 
+% (see figure), 
+% and we are using the normal incoming to the volume.
+% 
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig10_1.pstex_t}
+    \caption{Piece of surface with superficial current distribution.}
+    \label{fig:10_1}
+  \end{center}
+\end{figure}
+
+
+
+
+
+
+%\fig{5cm}{Piece of surface with superficial current distribution.}
+
+% But, $\vek = -\frac{c}{4 \pi} [\veB]_{12} \wedge \hat{n}$ and so we can
+% write the energy change as,
+% 
+% \begin{eqnarray}
+%   \label{eq:second_energy_change_interm2}
+%   \Delta {\cal{E}}_2 & = & 
+%                           \frac{1}{8\pi} \int_S [\veA]_{12}\cdot (\veB_1 \wedge \hat{n}) 
+%                           - \veA_2 \cdot ([\veB]_{12} \wedge \hat{n}) \;d^2S \\
+%                      & = & \frac{1}{2c} \int_S \veA_2 \cdot \vek \;d^2 S,
+% \end{eqnarray}
+% %
+% where for the second equality we have used that the magnetic field
+% inside the conductor vanishes. Recalling that for the superconducting
+% sphere we had found the induced potential,
+% \begin{equation}
+%   \label{eq:induced_vector_potential_superc.sfere}
+%   \veA_2(\vex) = -(\hat{k} \wedge \vex) \frac{B_0 a^3}{2r^3}, 
+%                  \;\;\;\;\;\;\;\;
+%                \veA_1(\vex) = 0,
+% \end{equation}
+% %
+% and that $\vek = \frac{3c}{8\pi} B_0 \hat{k} \wedge \hat{n}$, we get,
+
+
+
+%{\bf There is a sign change here one has to look more carefully!!!}
+
+
+% 
+% \begin{equation}
+%   \veA_2 \cdot \vek |_{r=a} = \frac{ca}{4\pi}B_0^2 |\hat{k} \wedge \hat{n}|^2
+% \end{equation}
+% %
+% and so,
+% 
+% \begin{eqnarray}
+%   \label{eq:second_energy_change}
+%   \Delta {\cal{E}}_2 & = & 
+%                           \frac{B_0^2 a^3}{8\pi} 
+%                           \oint |\hat{k} \wedge \hat{n}|^2 d\Omega \\
+%                      & = & \frac{B_0^2 a^3}{6}. 
+% \end{eqnarray}
+% %
+Thus, 
+$\Delta {\cal{E}} = \Delta {\cal{E}}_1 + \Delta {\cal{E}}_2 =-\frac{a^3B_0^2}{12}$.
+
+
+} %ejem
+
+
+
+
+
+
+
+
+%\fig{5cm}{Piece of surface with superficial current distribution.}
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{The Energy of Current Line Distributions.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+In the case of line currents the formula simplifies considerably if we
+use the expression for the potential vector in terms of the currents,
+
+\begin{eqnarray}
+  \label{eq:energy_line_currents}
+  {\cal{E}} & = & \frac{1}{2c^2} \int_V \int_V 
+              \frac{\veJ(\vex) \cdot \veJ(\vey)}{|\vex - \vey|} 
+              \; d^3\vex \; d^3 \vey, \\
+            & = & \frac{1}{2c^2} \sum_{i,j} I^i I^j 
+            \oint_{\gamma_i} \oint_{\gamma_j} 
+            \frac{d\vel_i \cdot d\vel_j}{|\vex_i -\vex_j|},
+\end{eqnarray}
+%
+where $\gamma_i$ and $I^i$ are respectively the path and current of
+the i-th current line.
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig10_2.pstex_t}
+    \caption{A wire distribution}
+    \label{fig:10_2}
+  \end{center}
+\end{figure}
+
+
+
+This quantity is ill defined, for each of the integrals with $i=j$
+diverges. 
+As in the case of point charges in electrostatics we redefine the
+energy by dropping all self-energies, and get the interaction energy
+\index{interaction energy},
+
+\begin{equation}
+  \label{eq:interaction_energy}
+  {\cal{E}}_I = \sum_{i<j} {\cal{E}}_{ij},
+\end{equation}
+%
+where, 
+
+\begin{equation}
+  \label{eq:interaction_energy_ij}
+  {\cal{E}}_{ij}  =  \frac{I^i I^j}{c^2} 
+                     \oint_{\gamma_i} \oint_{\gamma_j} 
+                     \frac{d\vel_i \cdot d\vel_j}{|\vex_i -\vex_j|}.
+\end{equation}
+%
+
+It is instructive to obtain another expression for these interaction
+energies. Since
+
+\begin{equation}
+  \label{eq:int_ener_interm}
+  {\cal{E}}_{ij} = \frac{1}{c} \int_V \veJ_i \cdot \veA_j \; d^3\vex,
+\end{equation}
+%
+where $\veJ_i$ is the i-th current line distribution and $\veA_j$ is
+the potential due to the j-th current, we get,
+
+\begin{eqnarray}
+  \label{eq:int_energy_with_flux}
+  {\cal{E}}_{ij} & = & \frac{I^i}{c} \oint_{\gamma_i} \veA_j \cdot
+                       d\vel_i \\
+                 & = & \frac{I^i}{c} \int_{S_i} \veB_j \cdot
+                       \hat{n}_i \; d^2 S_i \\
+                 & = & \frac{I^i}{c} \Phi_{ij}      
+\end{eqnarray}
+%
+where in the first step we have used the explicit formula for the i-th
+current distribution, in the second Stokes theorem to transform a line
+integral into a surface integral, where $S_i$ is any surface such that
+its boundary, $\pa S_i = \gamma_i$, and in the last step we have
+defined $\Phi_{ij}$ as the magnetic flux due to the j-th current
+across the i-th current loop.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Inductances and Magnetic Fluxes.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The formula found in the preceding section for the interaction energy
+between line currents shows that this energy depends on the product of
+the currents present times a purely geometrical factor,
+
+\begin{equation}
+  \label{eq:current_line_inductances}
+  L_{ij} = \oint_{\gamma_i} \oint_{\gamma_j} 
+           \frac{d\vel_i \cdot d \vel_j}{|\vex_i - \vex_j|},
+\end{equation}
+%
+called the \index{inductance} \textbf{inductance} of the i-th circuit with respect to the
+j-th circuit. It is clear that $L_{ij} = L_{ji}$ and that,
+
+\begin{equation}
+  \label{eq:int_energy_induct}
+  {\cal{E}}_I = \frac{1}{c^2} \sum_{i<j} L_{ij} I^i I^j.
+\end{equation}
+%
+Comparing with the expression for ${\cal{E}}_{ij}$ in terms of the
+magnetic flux we see that the total flux across the i-th loop due to the magnetic fields
+generated by the other loops is,
+
+\begin{equation}
+  \label{eq:tot_flux_loops}
+  \Phi_i \equiv \frac{1}{c} \sum_{j \neq i} L_{ij} I^j.  
+\end{equation}
+
+Notice that there is a close analogy between the triplets
+$(I^i, \Phi_i, L_{ij})$ and $(Q_i,V^i,C_{ij})$ of electrostatics of
+perfect conductors. Can this analogy be extended to more realistic
+circuits? The answer is yes, but one has to include the more
+general case the self inductances of circuits, for now they are no
+longer divergent and so play a role in the energetics and fluxes.
+We treat now superconducting circuits, for there the idealization
+allows for a strong argument.
+We start with an example:
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\ejem{The Self-Induction of a Superconducting Ring.}{
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+We consider a circular superconducting ring. We have,
+
+\begin{equation}
+  \label{eq:magnetic_energy_ring_1}
+  {\cal{E}} = \frac{1}{8 \pi} \int_V |\veB|^2 \; d^3\vex,
+\end{equation}
+%
+where $V$ is the volume outside the ring. 
+Since outside 
+$\grad \wedge \veB = 0$, and
+$\veB = - \grad \phi_m$,
+with the remark that $\phi_m$ has a jump somewhere, we get,
+
+\begin{eqnarray}
+  \label{eq:mag_energy_ring_2}
+  {\cal{E}} & = & \frac{-1}{8 \pi} \int_V \veB \cdot \grad \phi_m \; d^3\vex \\
+            & = & \frac{1}{8 \pi} \int_V \phi_m \grad \cdot \veB  \; d^3\vex
+              -   \frac{1}{8 \pi} \oint_{\pa V} \phi_m \veB \cdot \hat{n} \; d^2 S, 
+\end{eqnarray}
+%
+where we have used Gauss theorem and taken as the boundary for $V$ the
+surface shown in the figure,
+for $\phi_m$ is taken to be discontinuous on the inner ring plane.
+The contribution from the part of $\pa V$ at the surface of the ring
+vanishes, for there $\veB \cdot \hat{n} = 0$, but the part in the
+plane gives,
+
+
+
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig10_3.pstex_t}
+    \caption{Boundary for $V$}
+    \label{fig:10_3}
+  \end{center}
+\end{figure}
+
+%
+%
+%
+%
+%
+%
+%
+%\fig{5cm}{Boundary for $V$.}
+
+
+
+
+\begin{eqnarray}
+  \label{eq:mag_energy_flux_3}
+  {\cal{E}} & = & \frac{1}{8 \pi} \int_{\pa V} (\phi_m^+ - \phi_m^-)
+                  \veB \cdot \hat{n} \; d^2 S \\
+            & = & \frac{\phi_m^+ - \phi_m^-}{8 \pi}\int_{\pa V}  \veB \cdot \hat{n}  \; d^2 S \\
+            & = & \frac{I}{2c} \Phi,
+\end{eqnarray}
+%
+where we have used that $\phi_m^+ - \phi_m^- = \frac{4 \pi}{c} I$, and
+defined,
+
+\begin{equation}
+  \Phi = \int_{\pa V} \veB \cdot \hat{n}  \; d^2 S,
+\end{equation}
+%
+that is, the self-flux across the ring. But on the other hand, by
+definition, 
+
+\begin{equation}
+  \Phi = \frac{LI}{c}.
+\end{equation}
+%
+so we see that 
+
+\begin{equation}
+  {\cal{E}} = \frac{1}{2c^2} L I^2,
+\end{equation}
+%
+
+For a superconducting ring of radius $a$ and section radius $b$ one
+can compute $L$ and find,
+
+\begin{equation}
+  L = 4 \pi a [ln(\frac{8a}{b}) - 2].
+\end{equation}
+
+In the line current limit, $(a \to 0)$, $L \to \infty$, and
+correspondingly $\Phi$, but in such a way that their ratio, which is
+$\frac{c}{I}$, stays constant.
+
+Notice that,
+
+\begin{eqnarray}
+  \Phi & = & \int_S \veB \cdot \hat{n}  \; d^2 S \\
+       & = & \int_S (\grad \wedge \veA)\cdot \hat{n}  \; d^2 S \\
+       & = & \oint_{\gamma} \veA \cdot d\vel,
+\end{eqnarray}
+%
+where $S$ is any surface with boundary a loop $\gamma$ at the surface
+of the ring, and we have used in the last equality Stokes theorem.
+Thus, since $L$ is a geometrical factor, a non-zero current results 
+then in a non-zero flux and so, in this case, $\veA$ must have a non-zero component
+along the boundary of the ring.
+
+}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

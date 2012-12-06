@@ -1,0 +1,1178 @@
+
+\chapter{Electromagnetic Radiation produced by charge currents.}
+\label{chap:Radiation}
+
+\section{Introduction}
+
+We want to address now the problem of determining the electromagnetic field \textsl{produced} by  a system of moving charges.
+The question in its complete generality does not have a simple satisfactory solution since:
+
+\begin{itemize}
+ \item The charges are affected by the radiation they themselves produce. In taking into consideration this fact one is lead into considering also the evolution equations for the sources. The resulting system is non-linear and so it is extremely difficult to split fields into \textsl{internal} and \textsl{carge generated} ones.
+To overcome this problem we shall assume the charge motion is given beforehand and so not affected by the radiation they themselves produce.
+This is to be understood as a first step in solving a very complex phenomena. Once this step is taken one can consider the deviation of the source motion this radiation produces and in some cases improve this first approximation. In other cases this assumption is not justified and other methods/approximations must be used to get anywhere
+\item Given a fixed charge distribution in space-time there are many, in fact infinitely many, Maxwell's solutions having them as sources, one for each initial data condition we can give satisfying the constraint equations.
+Of course their \textsl{radiation content} is different, so the question is: Which one to choose? The problems is only enhanced if we allow the charges to self interact in a non-linear fashion as discussed above. If we fix the charge motion, then we can also overcome this problem by requiring in the past the charges to be stationary.
+In that case we can take initial data at those earlier times which are also stationary. This condition fixes uniquely the initial data and we have a problem we can solve for.
+Notice that there is a catch on this: If we assume evolution equations also for the sources, and the whole evolution systems has unique solutions for given data, then the stationary data gives a stationary solution and no radiation!
+
+\end{itemize}
+
+To avoid many of the problems referred above we shall pretend now we have a given, fixed, charge distribution in space-time, $(\rho(t,\vex), \veJ(t,\vex))$ satisfying the continuity equation, 
+such that for $t<t_{0}$ , 
+
+\[
+\rho(t,\vex) = \rho_{0}(\vex), \;\;\;\; \veJ(t,\vex) = \veJ_{0}(\vex).
+\]
+%
+Notice that necessarily,
+\[
+\grad \cdot \veJ_{0}(\vex) = 0.
+\]
+
+We shall solve Maxwell's equations in terms of the potentials, $(\phi,\veA)$, in the Lorentz gauge, 
+
+\[
+\label{eqn:29:LG}
+\partial_{t}\phi + c \grad \cdot \veA = 0.
+\]
+
+The equations to solve are then,
+
+\beqarr
+\bo \phi &=& 4\pi \rho \nonumber \\
+\bo \veA &=& \frac{4\pi}{c} \veJ. \nonumber
+\eeqarr
+
+Notice that the gauge condition imposed allows to know $\phi(t,\vex)$ once we know $\veA(t,\vex)$ and have initial data values for $\phi$.
+Indeed, integrating in time (at fixed $\vex$) equation \ref{eqn:29:LG} we have,
+
+\[
+\phi(t,\vex) = \phi_{0}(\vex) - c\int_{{t_{0}}}^{t} \grad \cdot \veA(\tilde{t},\vex) \; d\tilde{t}
+\]
+
+Since at $t=t_{0}$ the sources, and the electromagnetic field, are summed to be stationary we must have, 
+
+\[
+\Delta \phi_{0}(\vex) = 4\pi \rho_{0}(\vex),
+\]
+%
+and so, with appropriate boundary conditions, $\phi_{0}(\vex)$ is uniquely determined, as is $\phi(t,\vex)$ once $\veA(t,\vex)$ is obtained. 
+Thus we can concentrate on the second equation, 
+
+\[
+\bo \veA = \frac{4\pi}{c} \veJ. 
+\]
+
+\noindent \textbf{Assertion: Retarded Green Function}
+
+\beq
+\label{eqn:retarded-Green}
+\veA(t,\vex) = \frac{1}{c} \int_{\re3} \frac{\veJ(t - \frac{|\vex - \vex'|}{c},\vex')}{|\vex - \vex'|} \; d^{3}\vex,
+\eeq
+%
+with the components of $\veJ$ expressed in Cartesian coordinates.
+
+\proof
+
+We have seen that the solution to the wave equation,
+
+\[
+\bo \psi(t,\vex) = 4\pi f(t,\vex),
+\]
+%
+with initial data,
+
+\[
+\psi(t_{0},\vex) = \psi_{0}(\vex), \;\;\;\;\; \partial_{t}\psi(t,\vex)|_{t=t_{0}} = \psi_{1}(\vex),
+\]
+%
+was, 
+
+\beqarr
+\psi(t,\vex) &=& \frac{\partial}{\partial t}[ (t-t_{0})M_{c(t-t_{0})}(\psi_{0}(\vex))] + (t-t_{0})M_{c(t-t_{0})}(\psi_{1}(\vex)) \nonumber \\
+                 &+& 4\pi \int_{0}^{t-t_{0}} \tilde{t} M_{c\tilde{t}}(f(t-\tilde{t},\vex)\; d\tilde{t},   \nonumber
+\eeqarr
+%
+with 
+
+\[
+M_{ct}(g(\vex)) = \frac{c}{4\pi} \int_{S^{2}} g(\vex + ct \hat{n}) \; d\Omega^{2},
+\]
+%
+and $\hat{n}$ the vectors covering a unit sphere, $S^{2}$.
+
+Since the general solution given above consists of two parts, a inhomogeneous one and  a homogeneous due to the initial data, we can consider first the 
+inhomogeneous one, namely consider the case $\veJ_{0}(\vex)=\veA_{0}(\vex)=0$.
+In this case only the integral term remains, $(\psi_{0}(\vex) = \psi_{1}(\vex)=0)$, and so applying the above formula to each component of $\veA$ we get,
+
+
+\[
+\veA(t,\vex) = 4\pi \int_{0}^{t-t_{0}} \tilde{t} M_{c\tilde{t}}(\veJ(t-\tilde{t}),\vex)\; d\tilde{t}.
+\]
+%
+Since we are considering the case $\veJ_{0}=0$ we can extend the integral to $t_{0}=-\infty$ without adding anything. Changing variables to $\vex' = \vex + c\tilde{t}\hat{n}$, 
+we have, $\tilde{t} = \frac{|\vex - \vex'|}{c}$, $(c\tilde{t})^2 d(c\tilde{t})d\Omega^2 = d^3\vex'$, and the integral becomes, 
+
+\beqarr
+\veA(t,\vex) &=& \int_{0}^{\infty}c\tilde{t} \int_{S^{2}} \veJ(t-\tilde{t},\vex + c\tilde{t} \hat{n}) \; d\tilde{t} \; d\Omega^{2} \nonumber \\
+                  &=& \frac{1}{c} \int_{0}^{\infty} \frac{1}{c\tilde{t}} \int_{S^{2}} \veJ(t-\tilde{t},\vex') \; (c\tilde{t})^{2}\; d(c\tilde{t}) \; d\Omega^{2} \nonumber \\
+                  &=& \frac{1}{c} \int_{\re3} \frac{\veJ(t-\frac{|\vex - \vex'|}{c},\vex')}{|\vex - \vex'|} \;  d^{3}\vex,    \nonumber 
+\eeqarr
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_29_cone_cutted.pstex_t}
+    \caption{The Current Integral.}
+    \label{fig:29_1}
+  \end{center}
+\end{figure}
+
+
+We consider now the general case, $\veJ(t,\vex) = \veJ_{0}(\vex);\;\;\; t<t_{0}$.
+We first notice that the above expression is a solution to the wave equation for all values of $t$, if we define now $\veJ(t,\vex) = \veJ_{0}(\vex);\;\;\; t<t_{0}$.
+Second we notice that if $t<t_{0}$ then $t-\frac{|\vex - \vex'|}{c} < t_{0}$ and so,
+
+\[
+\veA(t,\vex) = \frac{1}{c} \int_{\re3} \frac{\veJ_{0}(\vex')}{|\vex - \vex'|} \;  d^{3}\vex, \;\;\;\;\; t < t_{0},
+\]
+%
+so it is time independent and a solution to 
+
+\[
+\Delta \veA(\vex) = \frac{4\pi}{c} \veJ_{0}(\vex).
+\]
+%
+The stationary equation for the vector potential, 
+so in fact this is the solution we wanted for the general case!
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Asymptotic behavior of the fields}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+We are interested in describing the behavior of the radiation field of a source of compact support, so we consider $|\vex'| \leq R$ where $R$ is length  scale of the source.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{Large Space Directions}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+At large spatial distances, $(t=const.)$, $|\vex| >> R$, we have that $t -  \frac{|\vex - \vex'|}{c} < t_{0}$ and we are back to the static situation.
+In this case, since $\veA_{0}(\vex)$ satisfies Poisson's equation and $\grad \cdot \veA_{0}=0$, 
+\[
+|\veA(t,\vex)| \approx \mathcal{O}(\frac{1}{|\vex|^{2}}).
+\]
+%
+So, far away along spatial directions we see the electrostatic/magnetostatic fields of the far in the past stationary distribution: A Coulombic electric field and a magnetostatic field,
+each one with its own multipole distribution, obtained by expanding $|\vex -\vex'|$ in the denominator of Poisson's formula.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{  Large Null Directions}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+If we move away from the sources along a null direction, $t - \frac{|\vex|}{c} = \tau = const.$, then the dependence on $t$ and $\vex$ of the time dependence of $\veJ$ in the integral 
+can not be ignored.
+In order to keep only leading terms, we only approximate $|\vex - \vex'|$ by $|\vex|$ in the denominator, (other terms would give fields decaying faster than $\frac{1}{|\vex|}$), and
+expand $\veJ(t-\frac{|\vex - \vex'|}{c},\vex')$ as,
+
+\[
+\veJ(t-\frac{|\vex - \vex'|}{c},\vex') = \veJ(\tau, \vex') + \partial_{t}\veJ(\tau, \vex') [\frac{\hat{n}\cdot \vex'}{c}] + \mathcal{O}(|\vex|^{2})
+\]
+%
+where $\hat{n} = \frac{\vex}{|\vex|}$.
+The second term will be important only if the first vanishes, or $\frac{R}{Tc} \approx 1$, where $T$ is the characteristic time on which $\veJ$ varies, 
+$(\partial_{t} \veJ \approx \frac{\veJ}{T})$. Correspondingly $Tc$ would be the wave length $\lambda$ of the emitted radiation, for it should oscillate at the same characteristic frequency as the source does. Thus we see that the higher up terms are only important when the wave length of the emitted radiation is of the order of the size of the source.
+
+For longer wave length then, 
+
+\beqarr
+\veA(t,\vex) &\approx& \frac{1}{c|\vex|} \int_{\re3} \veJ(t - \frac{|\vex|}{c}, \vex') \; d^{3}\vex' \nonumber \\
+                   &\approx& \frac{-1}{c|\vex|} \int_{\re3} \vex' \grad' \cdot \veJ(t - \frac{|\vex|}{c}, \vex') \; d^{3}\vex' \nonumber \\
+                   &\approx& \frac{1}{c|\vex|} \int_{\re3} \vex' \partial_{t} \rho(t - \frac{|\vex|}{c}, \vex') \; d^{3}\vex' \nonumber \\
+                   &\approx& \frac{1}{c|\vex|} \partial_{t} \vec{p}(t - \frac{|\vex|}{c}) \nonumber 
+\eeqarr
+%
+where $\vec{p}(t)$ is the total dipole momentum of the source at time $t$.
+
+The corresponding magnetic field is, 
+
+\beqarr
+\veB(t,\vex) &=& \grad \wedge \veA(t,\vex) \nonumber \\
+                   &\approx& \frac{-1}{c^{2}|\vex|} \hat{n} \wedge \partial_{t}^{2}\vec{p}(t - \frac{|\vex|}{c})
+\eeqarr
+
+Since 
+
+\[
+\veE(t,\vex) = \frac{-1}{c}\partial_{t} \veA(t,\vex) - \grad \phi(t,\vex),
+\]
+%
+we must first compute $\grad \phi(t,\vex)$. To do that we use that it is also a solution to the wave equation and so satisfies Poisson's equation, but in this case we must keep terms up to
+second order, 
+
+\[
+\phi(t,\vex) \approx \frac{1}{|\vex|} \int_{\re3}[\rho(t- \frac{|\vex|}{c},\vex') + \partial_{t}\rho(t- \frac{|\vex|}{c},\vex')\frac{\hat{n}\cdot\vex'}{c}] \; d^{3}\vex'
+\]
+%
+the first term is a constant, indeed it is just the charge at time $\tau=t - \frac{|\vex|}{c}$, charge conservation then implies that it does not depend on $\tau$ and therefore it does not depend on  $\vex$, nor on $t$. Thus, it contributes to $\grad \phi$ only to order $\mathcal{O}(\frac{1}{|\vex|^{2}})$
+so we do not take it into account. The second term gives a $\mathcal{O}(\frac{1}{|\vex|})$ contribution, 
+
+\[
+\phi(t,\vex) \approx \frac{1}{c|\vex|} \hat{n} \cdot \partial_{t} \vec{p}(t- \frac{|\vex|}{c}).
+\]
+%
+Thus, 
+
+\[
+ \veE(t,\vex) \approx \frac{-1}{c^2|\vex|}[\partial_t^2 \vec{p}(t- \frac{|\vex|}{c}) - \hat{n} (\hat{n} \cdot \partial_t^2 \vec{p}(t- \frac{|\vex|}{c}))] = \frac{-1}{c^2|\vex|}(\delta^i{}_j - \hat{n}^i\hat{n}_j)\partial_t^2 p^j(t- \frac{|\vex|}{c})
+\]
+%
+Notice that $\hat{n}\cdot \veE(t,\vex) = \mathcal{O}(\frac{1}{|\vex|^{2}})$, and so to first order $\veE$ and $\veB$ are perpendicular to each other and to the direction from which we are looking at the source, and are equal in magnitude. Thus we each a very important conclusion:
+
+\textsl{Electromagnetic radiation produced by  a compactly supported source, when seeing from far away looks like a plane wave traveling from the source to the observer, the magnitude being proportional to the second time derivative of the total dipole moment as computed at the retarded time.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{The nature of the approximation}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+From the figure above we see that the first approximation $t - \frac{|\vex - \vex'|}{c} \approx t - \frac{|\vex|}{c}$ changes the cone integral into a constant time surface integral, $t'=  t - \frac{|\vex|}{c}=const.$ The second approximation, $t - \frac{|\vex - \vex'|}{c} \approx t - \frac{|\vex|}{c} + \frac{\hat{n}\cdot \vex'}{c}$, makes the integration region into a null plane tangent to the cone that crosses the coordinate origin (assumed to lie inside the source's support), at $t'=  t - \frac{|\vex|}{c}$.
+As we recede farther and farther away from the source, the cone near the source becomes flatter and flatter and so the approximation better and better.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_29_approx.pstex_t}
+    \caption{First approximation, the integration region is at the surface $t=t-\frac{|\vex|}{c}$.}
+    \label{fig:29_3}
+  \end{center}
+\end{figure}
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_29_approx_2.pstex_t}
+    \caption{Second approximation, the integration region is now along a null plane tangent to the cone.}
+    \label{fig:29_4}
+  \end{center}
+\end{figure}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{The power output}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The Poynting vector of the radiation to the approximation considered is given by, 
+
+\[
+ |\veS| = \frac{c}{4\pi}|\veE \wedge \veB| = \frac{1}{4\pi c^3} \frac{1}{|\vex|^2}|\hat{n}\wedge \ddot{\vec{p}}(t- \frac{|\vex|}{c})|^2 = \frac{1}{4\pi c^3} \frac{1}{|\vex|^2}|\ddot{\vec{p}}(t- \frac{|\vex|}{c})|^2\sin^2(\theta), 
+\]
+%
+where $\theta$ is the angle between the sight direction and the second time derivative of the dipole vector.
+The energy flux by solid angle is obtained multiplying the norm of the Poynting vector (which is in the $\hat{n}$ direction) by the surface element, $|\vex|^2\;d\Omega^2$,
+so 
+
+\[
+ dP = \frac{|\ddot{\vec{p}}(t- \frac{|\vex|}{c})|^2}{4\pi c^3}\sin^2(\theta) \; d\Omega^2
+\]
+%
+Since 
+\beqarr
+\int_{S^2} \sin^2(\theta)\; d\Omega^2 &=& \int_0^{2\pi} \int_0^{\pi} \sin^3(\theta)\;d\phi\; d\theta \nonumber \\
+                                      &=& -2\pi\int_0^{\pi} \sin^2(\theta)\;d(\cos(\theta)) \nonumber \\
+                                      &=& -2\pi\int_{1}^{-1} (1-x^2)dx  \nonumber \\
+                                      &=& 2\pi\int_{-1}^{1} (1-x^2)dx  \nonumber \\
+                                      &=& 2\pi (x-\frac{1}{3}x^3)|_{-1}^{1}  \nonumber \\
+                                      &=& \frac{8\pi}{3}. \nonumber
+\eeqarr
+%
+Thus, the total power output is 
+
+\beq
+\label{eqn:dipolar-radiated-power}
+ P(t) = \frac{2|\ddot{\vec{p}}(t- \frac{|\vex|}{c})|^2}{3c^3}
+\eeq
+%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{Quadrupole, and Magnetic Moment contributions}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+If the second order time derivative of the momentum vanishes then we must look at higher orders. In the next order we have, 
+
+\beqarr
+\veA(t,\vex) &\approx& \frac{1}{c^2|\vex|} \int_{\re3} \partial_t \veJ( t- \frac{|\vex|}{c}),\vex') \hat{n}\cdot \vex' \;d^3\vex\nonumber \\
+             &\approx& \frac{1}{c^2|\vex|} \int_{\re3} [\frac{-1}{2}\partial_t(\grad \cdot \veJ) \vex'(\hat{n}\cdot \vex') - \frac{1}{2} \hat{n} \wedge (\vex' \wedge \partial_t \veJ)] \; d^3\vex'  \nonumber \\
+             &\approx& \frac{1}{c^2|\vex|} [\frac{(\ddot{Q}( t- \frac{|\vex|}{c}),\vex')\cdot \hat{n}}{6} - c \hat{n} \wedge \dot{\vem}( t- \frac{|\vex|}{c}),\vex')] \nonumber 
+\eeqarr
+
+
+
+
+\ejer{Compute $\veB$ and $\veE$ for this case and then the total power output. First make a guess of the result (up to constant numbers) based on the previous result and on dimensional analysis.}
+
+\ejer{A rugby player kicks the ball trying to make a conversion. The ball acquires a net charge due to air friction. The kick in not very good and the ball spins along the three main momentum axis. Estimate how much power gives away as radiation.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{The intermediate radiation zone}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+If $R << \lambda$ and $R << |\vex|$, but $|\vex| \approx \lambda$, we have to be a bit more careful than in the presiding calculation, for now terms of the form $\frac{\lambda}{|\vex|^2}$ can be as important terms of the form $\frac{1}{|\vex|}$.
+
+One can check that to arrive to the approximation,
+
+\[
+ \veA(t,\vex) \approx \frac{1}{c|\vex|} \dot{\vec{p}}(t-\frac{|\vex|}{c}),
+\]
+%
+we have only used $R<<|\vex|$, to approximate $|\vex - \vex'| \approx |\vex|$ in the denominator, and $R << \lambda$ to discard the next order,
+
+\[
+ \frac{1}{|\vex|} \int_{\re3}\partial_{t}\veJ(\tau, \vex') [\frac{\hat{n}\cdot \vex'}{c}] \; d^3\vex'.
+\]
+%
+So these approximations are still valid, but we must now be careful in not dropping factors higher than $\mathcal{O}(|\vex|)$ in our calculations for $\veE$ and $\veB$.
+Thus, 
+
+\beqarr
+ \veB(t,\vex) &=& \frac{1}{c} \grad \wedge (\frac{1}{|\vex|}\dot{\vec{p}}(t-\frac{|\vex|}{c})) \nonumber \\
+              &=&  \frac{-1}{c|\vex|^2}(\hat{n} \wedge \dot{\vec{p}}(t-\frac{|\vex|}{c})) - \frac{1}{c^2|\vex|}(\hat{n} \wedge \ddot{\vec{p}}(t-\frac{|\vex|}{c}))\nonumber \\
+              &=&  \frac{-1}{c^2|\vex|}\hat{n} \wedge[ \ddot{\vec{p}}(t-\frac{|\vex|}{c}) + \frac{c}{|\vex|} \dot{\vec{p}}(t-\frac{|\vex|}{c})]\nonumber 
+\eeqarr
+
+To compute the electric field we need the scalar potential, this time we shall compute it using the gauge condition. Since we are in the Lorentz gauge we have,
+
+\[
+ \partial_t \phi = -c \grad \cdot \veA.
+\]
+%
+Therefore,
+
+\[
+ \phi(t,\vex) = \phi_0(\vex) + \grad \cdot [\frac{1}{|\vex|} {\vec{p}}(t_0)] - \grad \cdot [\frac{1}{|\vex|} {\vec{p}}(t-\frac{|\vex|}{c})],
+\]
+%
+where we have chosen the integration initial time so that all fields are static at that earlier times. Thus we have,
+
+\beqarr
+ \veE(t,\vex) &=& - \grad \phi(t,\vex) - c\partial_t \veA(t,\vex) \nonumber \\
+              &=& - \grad (\phi_0(\vex) + \grad \cdot [\frac{1}{|\vex|} {\vec{p}}(t_0-\frac{|\vex|}{c})]) + \grad(\grad \cdot [\frac{1}{|\vex|} {\vec{p}}(t-\frac{|\vex|}{c})]) - \frac{1}{c^2|\vex|}\ddot{\vec{p}}(t-\frac{|\vex|}{c}).\nonumber
+\eeqarr
+%
+Using now that $\frac{1}{c|\vex|} {\vec{p}}(t-\frac{|\vex|}{c})$ satisfies the wave equation we get,
+
+\beqarr
+ \veE(t,\vex) &=& - \grad [\phi_0(\vex) + \grad \cdot (\frac{1}{|\vex|} {\vec{p}}_0)] + \grad(\grad \cdot [\frac{1}{|\vex|} {\vec{p}}(t-\frac{|\vex|}{c})]) - \Delta (\frac{1}{|\vex|}{\vec{p}}(t-\frac{|\vex|}{c})) \nonumber \\
+              &=& - \grad [\phi_0(\vex) + \grad \cdot \frac{1}{|\vex|} \vec{p}_0] + \grad \wedge (\grad \wedge (\frac{1}{|\vex|}{\vec{p}}(t-\frac{|\vex|}{c})) \nonumber
+\eeqarr
+%
+
+\ejer{Check the above assertion about $\frac{1}{|\vex|} {\vec{p}}(t-\frac{|\vex|}{c})$ satisfying the wave equation when $|\vex| > R > 0$.}
+
+Performing all the derivatives of the above expression one gets,
+
+\beqarr
+ \veE(t,\vex) &=& - \grad (\phi_0(\vex) + \grad \cdot [\frac{1}{c|\vex|} {\vec{p}}_0]) \nonumber \\
+              &+&  \frac{1}{|\vex|^3}[-\vec{p} + 3\hat{n}(\hat{n}\cdot \vec{p})] + \frac{1}{c|\vex|^2}[-\dot{\vec{p}} + 3\hat{n}(\hat{n}\cdot \dot{\vec{p}})] - \frac{1}{c^2|\vex|}[-\ddot{\vec{p}} + \hat{n}(\hat{n}\cdot \ddot{\vec{p}})]    \nonumber
+\eeqarr
+%
+where all dipoles are computed at retarded time $ t-\frac{|\vex|}{c}$.
+
+\ejer{Check that when $\lambda \approx |\vex|$ all terms above are of the same magnitude.}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Spectral decomposition}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+If one considers harmonic time dependences for the sources, $\veJ(t,\vex) = \veJ_{\omega}(\vex) e^{-i\omega t}$, then
+
+\beqarr
+\veA(t,\vex) &=& \frac{1}{c} \int_{\re3} \frac{\veJ_{\omega}(\vex')e^{-i\omega(t-\frac{|\vex-\vex'|}{c})}}{\vex - \vex'|}d^3\vex', \nonumber \\
+             &=& \frac{e^{-i\omega t}}{c} \int_{\re3} \frac{\veJ_{\omega}(\vex')e^{i\frac{\omega}{c}|\vex-\vex'|}}{|\vex - \vex'|}d^3\vex', \nonumber \\
+             &=& \veA_{\omega}(\vex) e^{-i\omega t}\nonumber
+\eeqarr
+%
+
+Far from the sources, 
+
+\[
+ |\vex - \vex'| = \sqrt{|\vex|^2 + |\vex'|^2 - 2 \vex \cdot \vex'} \approx |\vex|\sqrt{1-\frac{2 \vex \cdot \vex'}{|\vex|^2}} \approx |\vex| - \hat{n}\cdot \vex',
+\]
+%
+and so, 
+
+\[
+ \veA_{\omega}(\vex) \approx \frac{e^{-i\frac{\omega}{c}|\vex|}}{c|\vex|} \int_{\re3} \veJ_{\omega}(\vex')e^{-i\frac{\omega}{c}(\hat{n}\cdot \vex')} \;d^3\vex'
+\]
+
+If $\frac{\omega}{c} R = \frac{R}{cT} = \frac{R}{2\pi \lambda} << 1$, then 
+
+\[
+ e^{-i\frac{\omega}{c}(\hat{n}\cdot \vex')} = \sum_{l=0}^{\infty} \frac{(-i\frac{\omega}{c} \hat{n}\cdot \vex')^l}{l!}
+\]
+ %
+and only the first term will be important, it gives, 
+
+
+\[
+ \veA_{\omega}(\vex) \approx \frac{e^{-i\frac{\omega}{c}|\vex|}}{c|\vex|} \int_{\re3} \veJ_{\omega}(\vex') \;d^3\vex' = \frac{-i\omega}{c|\vex|} e^{-i\frac{\omega}{c}|\vex|} \vec{p}_{\omega},
+\]
+%
+where we have used that $\grad \cdot \veJ_{\omega} = i\omega \rho_{\omega}$.
+From this expression we can compute the rest of the fields and other multipoles as needed. 
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\ejem{Linear antena}{
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+We shall assume a linear antenna as in figure \ref{fig:antenna}. We shall assume a current distribution as follows, 
+
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_29_antena.pstex_t}
+    \caption{Dipolar antenna configuration.}
+    \label{fig:antenna}
+  \end{center}
+\end{figure}
+
+
+\[
+ \veJ(t,\vex) = I(z)\hat{z}e^{-i\omega t} \;\;\;\;\; I(z) = I_0(1-\frac{|z|}{d})
+\]
+%
+We then get for the charge density, 
+
+\[
+ \rho_{\omega}(z) = \frac{\pm iI_0}{\omega d}.
+\]
+%
+Thus, the momentum will point in the $\hat{z}$ direction and will have magnitude, 
+
+\[
+ p_{\omega} = \int_{-d}^d z \rho_{\omega}(z)\; dz = \frac{iI_0 d}{\omega},
+\]
+%
+
+The radiated power will be, 
+
+\[
+ \frac{dP_{\omega}}{d\Omega} = \frac{I_0^2 d^2\omega^2}{8\pi c^3} \sin^2(\theta),
+\]
+%
+and the total power, 
+
+\[
+ P_{\omega} = \frac{I_0^2}{3c}(\frac{\omega d}{c})^2 \;\;\;\; \mbox{valid when } \;\;\; \lambda := \frac{2\pi c}{\omega} >> d.
+\]
+
+
+
+}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=0.4\textwidth]{Figure/Dipolar_radiation.eps}
+    \caption{Dipole radiation. Power radiated by solid angle.}
+    \label{fig:Dipole-radiation}
+  \end{center}
+\end{figure}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=0.4\textwidth]{Figure/PowRadQ11.eps}
+    \caption{Quadrupolar Radiation, case $a=1,b=1$. Power radiated by solid angle.}
+    \label{fig:Q20-radiation}
+  \end{center}
+\end{figure}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=0.4\textwidth]{Figure/PowRadQm11.eps}
+    \caption{Quadrupolar Radiation, case $a=1,b=-1$. Power radiated by solid angle.}
+    \label{fig:Q21-radiation}
+  \end{center}
+\end{figure}
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\section{Lienard--Wiechert potentials.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+We want now to consider point like charges moving along an arbitrary world line and find the electromagnetic fields they produce.
+This is a complicated limiting process: The charge distribution in this case is a four--dimensional distribution, having support only on a world line, $y^{\mu}(\tau)$,
+and the formula we have for computing the potential is also a four--dimensional distribution, having support only in the past light--cone of the 
+observation point.
+
+The simplest way of doing this computation is as follows, we look into the past of our observation point along null directions, those directions form 
+the past like cone of this point. A particle world line would intersect the cone in just a single point, since its velocity is smaller than the velocity of
+light and is coming from the infinite past. So the contribution to the potential integral would come only from that point, $(c\tilde{t}(\tau),\vey(\tau))$. 
+We can now go to a frame for which the particle at that past point is at rest, so at that point, $(c\tilde{t}(\tau),\vey(\tau))$, its four--velocity will be, 
+$u^{\mu}=(1,0)$, and the corresponding current vector $j^{\mu} = eu^{\mu}=(e,0)$. 
+At this point the proper time of the particle coincides with its coordinate time, $c\tilde{t}(\tau) = \tau$, and therefore at that instance, $\frac{d\tilde{x}^0}{d\tau}=1$.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_29_lienard.pstex_t}
+    \caption{Lienard--Wiechert setting.}
+    \label{fig:29_lienard}
+  \end{center}
+\end{figure}
+
+In this frame the integral can be done easily and the four--potential is given by,
+
+\[
+ \phi(t,\vex) = \frac{e}{c|\vex - \vey|}, \;\;\;\; \veA(t,\vex) = 0
+\]
+%
+so the field corresponds to the static field of the particle as if it continue at rest at the position $\vey$ it had at the past at time $\tilde{t}=t-\frac{|\vex - \vey|}{c}$.
+Since the potential is a four-vector, all we have to do now is to write this expression on a covariant way and then it would be valid in any other frame.
+At our disposal we only have the four-velocity vector, $u^{\mu}$, which in this frame is $u^{\mu}=(1,0,0,0)$, the corresponding current $j^{\mu} = eu^{\mu}$ and the four-vector connecting the observation point
+with the position of the charge along the light cone, $l^{\mu} = x^{\mu} - y^{\mu} = (c(t-\tilde{t}), \vex - \vey)$. This last one is a null vector, thus
+
+\[
+ c^2(t-\tilde{t})^2 - |\vex - \vey|^2 = 0, \;\;\;\; \mbox{or} \;\;\;\; |\vex - \vey| = c(t-\tilde{t}),
+\]
+ %
+since $y^{\mu}$ lies into the past of $x^{\mu}$ (otherwise we should have taken the other root). But $ c(t-\tilde{t}) = - u^{\mu}l_{\mu}$, so 
+
+\[
+ A^{\mu} = - \frac{j^{\mu}}{u^{\nu}l_{\nu}},
+\]
+%
+is the required expression, valid now on any frame we please. For a generic frame, $t^{\mu}$, $u^{\mu}=\gamma(1,\vec{\beta})$, in terms of three--dimensional quantities we have associated to it,
+namely using coordinates where $t^{\mu} = (1,0,0,0)$,
+\beq
+\label{eqn:L--W-Potentials}
+\phi(t,\vex) = \frac{e}{(|\vex - \vey| - \vec{\beta} \cdot (\vex - \vey))} \;\;\;\;\;\; \veA(t,\vex) = \frac{e\vev}{c(|\vex - \vey| - \vec{\beta} \cdot (\vex - \vey))}
+\eeq
+%
+where $\vev$ is the three velocity of the particle at point $\vey$ and time $\tilde{t} = t - \frac{|\vex - \vey|}{c}$. 
+
+We can now build the Maxwell tensor, $F_{\mu\nu} := 2\partial_{[\mu} A_{\nu]}$. In taking time derivatives of the potential we will have normal ones, on the dependence of the vector $l^{\mu}$ connecting 
+the emission point and the observer, and on the dependence of $l^{\mu}$ and $u^{\mu}$ on $\tau$. So first we compute the space time derivatives of $\tau$.
+
+Differentiating  the relation, $c(t - \tau) = |\vex - \vey|$ one gets, $c(1 - \frac{\partial \tau}{\partial t}) = -\frac{(\vex-\vey)\cdot \vev}{|\vex - \vey|}\frac{\partial \tau}{\partial t}$.
+       So, 
+\[
+ \frac{\partial \tau}{\partial t} = \frac{1}{1-\frac{(\vex-\vey)\cdot \vev}{|\vex - \vey| c}}.
+\]
+
+Differentiating with respect to the space coordinates, the same relation, we get, 
+\[
+ \partial^i \tau = - \frac{n^i}{c}\frac{1}{1-\frac{(\vex-\vey)\cdot \vev}{|\vex - \vey| c}}.
+\]
+%
+We thus have, 
+
+\beq
+\label{eqn:tau-deriv}
+ \partial_{\mu}\tau = \frac{1}{c}\frac{l_{\mu}}{(u^{\sigma}l_{\sigma})},
+\eeq
+%
+Something which it is simplest to see in the frame co-moving with the particle. 
+Consequently,
+\[
+\partial_{\mu}u^{\nu} = \dot{u}^{\nu}\partial_{\mu}\tau = a^{\nu}\frac{l_{\mu}}{(u^{\sigma}l_{\sigma})}
+\]
+%
+and,
+\[
+ \partial_{\mu}l^{\sigma} = \delta_{\mu}{}^{\sigma} - c u^{\sigma}\partial_{\mu}\tau = \delta_{\mu}{}^{\sigma} - \frac{u^{\sigma}l_{\mu}}{u^{\rho}l_{\rho}},
+\]
+%
+it follows that 
+
+
+\beqarr
+ F^{\mu\nu} &=& 2\partial^{[\mu} A^{\nu]} \nonumber \\
+            &=& -2e[\frac{\dot{u}^{[\nu} \partial^{\mu]}\tau}{u^{\sigma}l_{\sigma}} - \frac{\dot{u}^{\sigma}l_{\sigma} u^{[\nu}\partial^{\mu]}\tau}{(u^{\sigma}l_{\sigma})^2} - \frac{u^{[\nu} u_{\sigma}\partial^{\mu]}l^{\sigma}}{(u^{\sigma}l_{\sigma})^2}]  \nonumber \\
+            &=& \frac{-2e}{(u^{\sigma}l_{\sigma})^2}l^{[\mu}[(a^{\nu]} - \frac{a_{\rho}l^{\rho}}{u^{\sigma}l_{\sigma}}u^{\nu]}) -S \frac{1}{u^{\sigma}l_{\sigma}}u^{\nu]}]  \nonumber \\
+            &=:&\frac{-2e}{(u^{\sigma}l_{\sigma})^2}l^{[\mu}[s^{\nu]} - \frac{1}{u^{\sigma}l_{\sigma}}u^{\nu]}],  \nonumber
+\eeqarr 
+%
+where, $s^{\nu} := a^{\nu} - \frac{a_{\rho}l^{\rho}}{u^{\sigma}l_{\sigma}}u^{\nu}$.
+
+We easily see that,
+\beq
+\label{eqn:FSF-LW}
+F^{\mu\nu}{}^{\star}F_{\mu\nu}=0.
+\eeq 
+%
+So the magnetic and electric fields are always perpendicular to each other.
+
+Notice that the Maxwell field is composed of two parts, one that depends on the vector $u^{\mu}$ and the other on the acceleration vector $a^{\mu}$.
+The term  which depends only on the velocity vector corresponds to the Coulombic field of the particle as if it were following a straight line with the velocity
+given by the value it hat at time $\tilde{t}$. Indeed in the frame where the particle is momentarily at rest, namely the one defined by, $u^{\mu}$, the electric field will correspond to that field,
+
+\[
+ F^{\mu\nu}u_{\nu} = \frac{e}{(u^{\rho}l_{\rho})^3}(l^{\mu} - (u^{\rho}l_{\rho})u^{\mu}) = \frac{e}{|\vex - \vey|^2}(0,\frac{\vex - \vey}{|\vex - \vey|}),
+\]
+%
+while the corresponding magnetic field would vanish. Notice that for that part of the field, 
+
+\[
+ F^{\mu\nu}F_{\mu\nu} = \frac{-2e^2}{(l^{\sigma}u_{\sigma})^4} < 0,
+\]
+%
+and so, since \ref{eqn:FSF-LW} also holds, there is a frame for which the field has only an electric part, namely the one referred above.
+
+We now analyze the term which depends on the acceleration is a pure electromagnetic wave, indeed, note that 
+
+\[
+s^{\nu}l_{\nu} = (a^{\nu} - \frac{a_{\rho}l^{\rho}}{u^{\sigma}l_{\sigma}}u^{\nu})l_{\nu} = 0,
+\]
+%
+and so, since $l^{\mu}$ is a null vector, we have 
+
+\[
+ F^{\mu\nu}F_{\mu\nu} = 0.
+\]
+%
+Thus both scalar invariants vanish and we have a wave traveling along the vector $l^{\mu}$.
+Since the vectors $\fve{l}$ and $\fve{s}$ appears in $\fve{F}$, as the vectors $\fve{k}$ and $\fve{v}$ for plane waves, it is important to see them in geometrical terms. 
+The null vector $l^{\mu}$ is such that $l_{\mu} = \frac{-1}{u^{\rho}l_{\rho}}\partial_{\mu}u$, where $u=c(t_{tip}-t)-|\vex_{tip}-\vex|$ is the function whose zero level set is the past cone of the point $(t_{tip},\vex_{tip})$. 
+So as $k_{\mu}$ was normal to the plane $u=k_{\mu}x^{\mu}$, here $l_{\mu}$ is normal to the light cone.
+Since $s^{\rho}l_{\rho}=0$ we see that $\fve{s}$ is the unique linear combination of the acceleration $\fve{a}$ and the velocity $\fve{u}$ which is in the tangent plane of the cone. Since we can add to $\fve{s}$ any vector in the direction of $\fve{l}$ without changing the value of $\fve{F}$, and therefore of $\fve{T}$, $\fve{s}$ represents an equivalent class of tangent vectors at the cone. We can choose a particular one only when we choose a particular time direction. These are the different electric fields.
+
+
+As an example we compute now the radiation term of the electric field corresponding to an arbitrary observer $t^{\mu}$.
+For this observer the four--velocity is given by, $u^{\mu} = \gamma(t^{\mu} + \beta^{\mu})$ and the corresponding acceleration by,
+\[
+ a^{\mu} = \frac{1}{c^2}\frac{du^{\mu}}{d\tau} = \frac{\gamma^2}{c^2}(\tilde{a}^{\mu} + \gamma (\beta^{\sigma} \tilde{a}_{\sigma}) u^{\mu})
+\]
+%
+where $\tilde{a}^{\mu}$ is the coordinate acceleration with null time-like component ($\tilde{a}_{\mu}t^{\mu}=0$).~\footnote{
+This comes about because $\frac{d}{d\tau}(\gamma(t^{\mu}+ \beta^{\mu})) = \frac{1}{c}(\gamma^2 \beta^{\rho}\tilde{a}_{\rho} u^{\mu} + \gamma \tilde{a}^{\rho})$. 
+The vector $\tilde{a}^{\mu}$ is not the time component of the acceleration vector $a^{\mu}$.} 
+The $\gamma$ factors appear from the difference between proper time and coordinate time, each derivative contributing with one power.
+
+The null vector $l^{\mu}$ in the new frame has the same form, (since it is a null vector it remains so) 
+
+\[
+l^{\mu}=\tilde{R}(t^{\mu} + n^{\mu}),
+\]
+%
+ where now $n^{\mu}$ is a unit vector 
+in the simultaneity surface perpendicular to $t^{\mu}$ pointing in the direction from the observer to the particle in the retarded position, and 
+$\tilde{R}=-l^{\mu}t_{\mu}$ 
+the distance between observer and particle in that simultaneity surface, as it was $R=-l^{\mu}u_{\mu}$ in the particle rest frame.
+Contracting it with $u_{\mu}$ we have, 
+
+\[
+ u_{\mu}l^{\mu}=-R=-\tilde{R}(1-n^{\mu}\beta_{\mu})\gamma
+\]
+
+Contracting it with $a_{\mu}$ we get,
+\[
+ a_{\mu}l^{\mu} = \frac{\gamma^2}{c^2} \tilde{R} n^{\mu}\tilde{a}_{\mu} + \frac{\gamma^3}{c^2} u^{\rho}l_{\rho} \beta^{\mu}\tilde{a}_{\mu}.
+\]
+%
+The vector $s^{\mu}:= a^{\mu} - \frac{a_{\rho}l^{\rho}}{u^{\sigma}l_{\sigma}}u^{\mu}$ becomes then, 
+
+\[
+ s^{\mu}= \frac{\gamma^2}{c^2}(\tilde{a}^{\mu} + \frac{n^{\sigma}\tilde{a}_{\sigma}}{\gamma(1-n^{\rho}\beta_{\rho})}u^{\mu}).
+\]
+%
+Finally using that $s_{\mu}t^{\mu}=-\frac{\gamma^2}{c^2}\frac{n^{\sigma}\tilde{a}_{\sigma}}{1-n^{\rho}\beta_{\rho}}$, and $l^{\mu}t_{\mu}=-\tilde{R}$, we have,
+
+\beqarr
+E_{\mu}&:=&F_{\mu\nu}t^{\nu} \nonumber \\ 
+       &=& \frac{-e}{(u^{\sigma}l_{\sigma})^2}[l_{\mu}s_{\nu}t^{\nu} - s_{\mu}l^{\nu}t_{\nu}] \nonumber \\
+       &=& \frac{-e\tilde{R}\gamma^2}{c^2(u^{\sigma}l_{\sigma})^2}[-(t_{\mu}+n_{\mu})\frac{n^{\sigma}\tilde{a}_{\sigma}}{1-n^{\rho}\beta_{\rho}} + (\tilde{a}_{\mu} + \frac{n^{\sigma}\tilde{a}_{\sigma}}{\gamma(1-n^{\rho}\beta_{\rho})}u_{\mu})] \nonumber \\
+       &=& \frac{-e\tilde{R}\gamma^2}{c^2(u^{\sigma}l_{\sigma})^2}[-(t_{\mu}+n_{\mu})\frac{n^{\sigma}\tilde{a}_{\sigma}}{1-n^{\rho}\beta_{\rho}} + (\tilde{a}_{\mu} + \frac{n^{\sigma}\tilde{a}_{\sigma}}{1-n^{\rho}\beta_{\rho}}(t_{\mu}+\beta_{\mu})] \nonumber \\
+       &=& \frac{-e}{c^2\tilde{R}(1-n^{\rho}\beta_{\rho})^3}[-n_{\mu} n^{\sigma}\tilde{a}_{\sigma} +  \tilde{a}_{\mu} (1-n^{\rho}\beta_{\rho}) + n^{\sigma}\tilde{a}_{\sigma} \beta_{\mu}] \nonumber \\
+       &=& \frac{-e}{c^2\tilde{R}(1-n^{\rho}\beta_{\rho})^3}[(-n_{\mu} n^{\sigma}\tilde{a}_{\sigma} +  \tilde{a}_{\mu}) - (\tilde{a}_{\mu}n^{\rho}\beta_{\rho} - n^{\sigma}\tilde{a}_{\sigma} \beta_{\mu})] \nonumber \\
+       &=& \frac{e}{c^2\tilde{R}(1-n^{\rho}\beta_{\rho})^3}[(n_{\mu}-\beta_{\mu}) n^{\sigma}\tilde{a}_{\sigma} -  \tilde{a}_{\mu}(1 - n^{\rho}\beta_{\rho})] \nonumber \\
+\eeqarr
+%
+which is the usual expression. Note that it is perpendicular to $n^{\mu}$. The magnetic field is perpendicular to it and to $n^{\mu}$.
+So both fields can be written in a more compact vector calculus expression, in which we have also added the Coulombic part.
+
+
+\beqarr
+\veE(t,\vex) &=& \frac{e}{(|\vex - \vey| - \frac{\vev \cdot (\vex - \vey)}{c})^3}[(1-\frac{v^2}{c^2})(\vex - \vey - \frac{|\vex - \vey|}{c} \vev) \nonumber \\
+             &+&  \frac{1}{c^2} (\vex - \vey) \wedge ((\vex - \vey - \frac{|\vex - \vey|}{c}\vev) \wedge \dot{\vev})] \label{eqn:radiation-electric-field} \\
+\veB(t,\vex) &=& \hat{n} \wedge \veE(t,\vex), \label{eqn:radiation-magnetic-field}
+\eeqarr
+%
+where we have used that $(\hat{n} \cdot \vea)(\hat{n} - \vec{\beta}) - (1- \hat{n} \cdot \vec{\beta})\vea = \hat{n} \wedge ((\hat{n} - \vec{\beta}) \wedge \vea) $.
+We see that the magnetic and electric fields are always perpendicular, that is $F^{\mu\nu}{}^{\star}F_{\mu\nu}=0$.
+
+The first term on the electric field decays at large distances (null or space--like) as $\mathcal{O}(\frac{1}{|\vex|^2})$ and depends only on the particle velocity.
+This is in fact a Coulomb field corresponding to the particle as if it would be moving at constant speed from the past to the point where it should be now. 
+The second term decays as $\mathcal{O}(\frac{1}{|\vex|})$, and represents radiation coming out of the particle due to its acceleration in the past.
+
+\ejer{Check that the first term corresponds to the Coulomb field of a charged particle moving at constant speed in the corresponding frame.
+Hint: realize that $\vex - \vey - \frac{|\vex - \vey|}{c} \vev = \vex - \vey - (t-\tau) \vev = \vex - (\vey + (t-\tau) \vev) $, is the vector connecting the observation point with the point
+where the particle would be were it moving at constant velocity ($\vev$). }
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{Alternative deduction for the potential}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The way we obtained the potential vector is neat and economical but not satisfactory. In principle the vector potential could depend also on the acceleration of the particle,
+or in details on how the limit to point particles is taken. Here we shall give another derivation based in the use of distributions and the retarded Green function.
+This alternative derivation is also not rigorous, for involves the product of two distributions, the one defining the particle times the Green function which, when expressed as
+an integral over space-time is also a distribution. I do not know of any rigorous derivation so the ultimate justification for the above expressions is the fact that they
+are reproduced in many experiments with extreme precision.
+
+We start with the four-dimensional definition of a distributional current, 
+
+\beq 
+j^{\mu}(x^{\sigma}) = e\int_{-\infty}^{\infty}\frac{dy^{\mu}}{ds} \delta(x^{\sigma}-y^{\sigma}(s)) \; ds,
+\eeq
+%
+where $y^{\mu}(s)$ is the particle trajectory and $s$ is any parameter used for expressing it. As always for vectorial integrals it is only valid when expressed in Cartesian coordinates.
+
+\ejer{Check that this definition is independent on the choice of parameter $s$. Check that it satisfies, $\partial_{\mu}j^{\mu} = 0$ in the distributional sense.}
+
+Since this is a four-dimensional distribution which needs to be inserted in Green's formula, \ref{eqn:retarded-Green}, it is convenient to write it as a four-dimensional integral,
+
+\beq
+\frac{1}{c} \int_{\re3} \frac{j^{\mu}(t - \frac{|\vex - \vex'|}{c},\vex')}{|\vex - \vex'|} \; d^{3}\vex 
+= \frac{1}{c} \int_{\refour} \frac{j^{\mu}(t',\vex')}{|\vex - \vex'|}\delta(t'-t +  \frac{|\vex - \vex'|}{c})\; d^{3}\vex\; dt.
+\eeq    
+
+Inserting in the above expression the distributional form for the particle trajectory we get, 
+
+\beqarr
+\label{eqn:L--W-1form}
+A^{\mu}(x^{\sigma}) &=& \frac{e}{c} \int_{\refour} \int_{-\infty}^{\infty}\frac{\frac{dy^{\mu}}{ds}}{|\vex - \vex'|}\delta(x'^{\sigma}-y^{\sigma}(s))\delta(t'-t +  \frac{|\vex - \vex'|}{c})\; d^{3}\vex\; dt\; ds \nonumber \\
+&=& \frac{e}{c} \int_{-\infty}^{\infty}\frac{\frac{dy^{\mu}}{ds}}{|\vex - \vey(s)|}\delta(\tau(s)-t +  \frac{|\vex - \vey(s)|}{c})\; ds \nonumber \\
+\eeqarr
+%
+where $\tau(s)=y^0(s)$, and in the second equality we have performed the four dimensional integral.
+
+In order to perform the last integral we need to use, that 
+
+
+\[
+ \int_{-\infty}^{\infty} g(x) \delta(f(x)) \; dx = \sum_{i} \frac{g(x_i)}{|f'(x_i)|}, \;\; \forall \;\; \{x_i| f(x_i)=0\}
+\]
+%
+but
+
+\[
+ \frac{d}{ds}(\tau(s)-t +  \frac{|\vex - \vey(s)|}{c}) = \frac{d\tau}{ds} - \frac{1}{c}\frac{d\vey(s)}{ds} \cdot \hat{n} = \frac{d\tau}{ds}(1-\frac{1}{c}\frac{d\vey(s)}{d\tau} \cdot \hat{n})
+\]
+%
+where as usual, $\hat{n}= \frac{\vex - \vey(s)}{|\vex - \vey(s)|}$.
+
+Thus, 
+
+\beqarr
+A^{\mu}(x^{\sigma}) &=&  \frac{e}{c} \int_{-\infty}^{\infty}\frac{\frac{dy^{\mu}}{ds}}{|\vex - \vey(s)|}\delta(\tau(s)-t +  \frac{|\vex - \vey(s)|}{c})\; ds \nonumber \\
+                    &=& \frac{e}{c} \frac{\frac{dy^{\mu}}{ds}}{|\vex - \vey(s)|} \frac{(\frac{d\tau}{ds})^{-1}}{(1-\frac{1}{c}\frac{d\vey(s)}{d\tau} \cdot \hat{n})} \nonumber \\
+                    &=& \frac{e}{c} \frac{\frac{dy^{\mu}}{d\tau}}{|\vex - \vey(s)|(1-\frac{1}{c}\frac{d\vey(s)}{d\tau} \cdot \hat{n})} \nonumber
+\eeqarr
+%
+which is the four-dimensional form of \ref{eqn:L--W-Potentials}.
+
+\ejer{Find $F^{\mu\nu}$ by first performing the derivatives in \ref{eqn:L--W-1form} and then performing the space-time derivatives.}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\subsection{Energy Momentum Tensor}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The energy-momentum tensor for the radiation field is
+
+\[
+ T^{\mu\nu} = \frac{1}{8\pi}F^{\mu\sigma}F^{\nu}{}_{\sigma} = \frac{e^2}{4\pi (l^{\sigma}u_{\sigma})^4}l^{\mu}l^{\nu}s^{\rho}s_{\rho}
+\]
+%
+where, 
+$ s^{\nu} = (a^{\nu} - \frac{a_{\rho}l^{\rho}}{u^{\sigma}l_{\sigma}}u^{\nu})$,
+and therefore, since 
+$s^{\rho}s_{\rho} = a^{\rho}a_{\rho} - (\frac{a^{\sigma}l_{\sigma}}{u^{\rho}l_{\rho}})^2 \geq 0$ a space-like vector.~\footnote{To see this write the metric as $\eta^{\mu\nu} = -2l^{(\mu}k^{\nu} + q^{\mu\nu}$, where 
+$k^{\mu} = \frac{1}{\tilde{R}}(t^{\mu} - n^{\mu})$ and notice (by explicitly writing it in Cartesian coordinates, taking, say $n^{\mu}=(0,1,0,0)$) that $q^{\mu\nu}$ is the identity matrix when restricted to the $y,z$ coordinates. Since $s^{\mu}l_{\mu}=0$, $s^{\mu}s_{\mu}$ is just the square of the acceleration components in the direction perpendicular to $n^{mu}$.}
+
+Using this formula we can compute Poynting's vector and from it deduce the radiation power as a function of emission angle and then the total power radiated away.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{Power radiated}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+In the frame where the particle is at rest it is easy to compute the power radiated by solid angle, 
+
+\[
+ \frac{dP}{d\Omega} := R^2 \veS\cdot \hat{n}
+\]
+%
+where $R$ is the distance to the surface where Poynting's vector ($-T_{\mu\nu}u^{\mu}=(e,\veS/c)$) is integrated, (actually $R^2$ is just part of the surface element, and $\hat{n}$ the unit normal to it).
+Contracting the energy momentum tensor with $u^{\mu}$ and $\hat{n}$ we get, (we are assuming $l^{\mu} = -u^{\sigma}l_{\sigma}(u^{\mu} + n^{\mu})$, $-u^{\sigma}l_{\sigma}=R=|\vex - \vex|$).
+
+\[
+ \frac{dP}{d\Omega} = \frac{e^2c}{4\pi} s^{\rho}s_{\rho} = \frac{e^2c}{4\pi}(a^{\rho}a_{\rho} - (\frac{a_{\rho}l^{\rho}}{l_{\sigma}u^{\sigma}})^2) = \frac{e^2}{4\pi c^3}(\vea \cdot \vea - (\vea \cdot \hat{n})^2) = \frac{e^2}{4\pi c^3}|\vea|^2\sin(\theta)^2
+\]
+%
+where $\theta$ is the angle between $\vea$ and $\hat{n}$. Using now that 
+
+\[
+ \int_{S^2} \sin(\theta)^2 \; d\Omega = \frac{8\pi}{3} 
+\]
+%
+we can compute the total power output radiated by the particle, 
+
+
+\[
+ P = \frac{2e^2}{3c^3}|\vea|^2.
+\]
+%
+Where we have expressed it in terms of time units (not in terms of $x^0=ct$), to show that it coincides with the dipole formula \ref{eqn:dipolar-radiated-power} if we consider the dipole to be a particle moving with the given acceleration.
+
+This is the power output the particle will see in its  own frame. But this quantity is independent of the frame chosen to describe it. This is clear from its definition, 
+but it is instructive to see the following argument:
+From the figure \ref{fig:29_cuts} we see what would be this integral for two different observers. Using energy--momentum conservation we shall see that this integral is the 
+same for both surfaces. 
+First note that due to the particular form of the energy--momentum tensor, $-T_{\mu\nu}u^{\mu}n^{\nu} =  \frac{-1}{4}T_{\mu\nu}k^{\mu}k^{\nu}$, where $k^{\mu}:=u^{\mu} - n^{\mu}$,
+is a unique null vector,  $k^{\mu}k_{\mu}=0$, normal to the null surface ruled by $l^{\mu}$, and to the two dimensional surface, and normalized such that $k^{\mu}l_{\mu} = -2$.
+Thus, 
+
+\[
+ -T_{\mu\nu}u^{\mu}n^{\nu} =  \frac{-1}{4}T_{\mu\nu}k^{\mu}k^{\nu} = \frac{-1}{4} \frac{e^2c^2 }{4\pi (l^{\sigma}u_{\sigma})^4}l^{\mu}l^{\nu}s^{\rho}s_{\rho}.
+\]
+So this is the quantity to be integrated at a \textsl{cut}, $\mathcal{C}$, on the outgoing light cone of the particle at a given moment, obtained by intersecting any plane perpendicular to $u^{\mu}$.
+
+\[
+P(\tau) = \oint_{\mathcal{C}}  -T_{\mu}{}^{\nu}u^{\mu}n_{\nu} dS = \oint_{cut}  j^{\nu} n_{\nu} dS 
+\]
+%
+where we have defined the current $j^{\nu} = -T_{\mu}{}^{\nu}u^{\mu}$. Notice that $j^{\mu}l_{\mu} = 0$, so this is indeed a vector tangent to the light cone of the particle and so we can use 
+Gauss theorem to transform the integral into a volume integral, between two different cuts, $\mathcal{C}$ and $\tilde{\mathcal{C}}$.
+
+Thus, 
+
+\[
+ P(\tau) = \oint_{\mathcal{C}}  j^{\nu} n_{\nu} dS  = \int_S \partial_{\mu} (j^{\mu} \sqrt{s}) \; d\Omega \; dr + \oint_{\tilde{\mathcal{C}}}  j^{\nu} n_{\nu} dS 
+\]
+%
+
+But,
+
+\[
+ \partial_{\mu} (j^{\mu} \sqrt{s}) = -\partial_{\mu} (T_{\mu}{}^{\nu}u^{\mu}\sqrt{s}) = -\partial_{\mu} (T_{\mu}{}^{\nu})u^{\mu}\sqrt{s} - T_{\mu}{}^{\nu}\partial_{\mu} (u^{\mu})\sqrt{s} + j^{\mu}\partial_{\mu} \sqrt{s} = 0
+\]
+where the first term vanishes because of Maxwell's equations (energy conservation), the second because we have extended the 4-velocity vector of the particle at time $\tau$ into a global frame, and the final one because the $T^{\mu\nu}$ has only components in the $l^{\mu}$ direction, and along that direction the determinant of the cone metric is constant.
+Thus, we see that the power output can be obtained by performing an integration on any 2-surface at the future light cone of the particle which includes the tip of it in its interior.
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_29_cuts.pstex_t}
+    \caption{Different cuts where the flux integration can be carried out.}
+    \label{fig:29_cuts}
+  \end{center}
+\end{figure}
+
+
+%\textbf{Argument incomplete, to be finished.}
+
+It is instructive for applications to write the above form in different forms.
+Since 
+
+\[
+0 = a_{\mu}u^{\mu}=  \frac{\gamma^2}{c^2}(\tilde{a}_{\mu}u^{\mu} - \gamma (\beta^{\sigma} \tilde{a}_{\sigma})),
+\]
+%
+we have,
+\[
+ a^{\mu}a_{\mu} =  \frac{\gamma^4}{c^4}(\tilde{a}_{\mu}\tilde{a}^{\mu} - \gamma^2(\beta^{\sigma} \tilde{a}_{\sigma})^2 + 2\gamma(\beta^{\sigma} \tilde{a}_{\sigma})\tilde{a}_{\mu}u^{\mu})
+                =  \frac{\gamma^4}{c^4}(\tilde{a}_{\mu}\tilde{a}^{\mu} + \gamma^2(\beta^{\sigma} \tilde{a}_{\sigma})^2),
+\]
+%
+and therefore,
+
+\beqarr
+P &=& \frac{2e^{2}\gamma^4}{3c^{3}} a^{\rho}a_{\rho} \nonumber \\
+  &=& \frac{2e^{2}\gamma^4}{3c^{3}} [\vea \cdot \vea + \gamma^2(\vec{\beta}\cdot \vea)^2] \nonumber \\
+  &=& \frac{2e^{2}\gamma^{6}}{3c^{3}} [|\vea|^{2}(1-\beta^2) + (\vec{\beta}\cdot \vea)^2] \nonumber \\
+  &=& \frac{2e^{2}\gamma^{6}}{3c^{3}} [|\vea|^{2} - |\vev \wedge \vea|^{2}],
+\eeqarr
+%
+in terms of 3-velocities and 3-accelerations, or when the particles have a constant rest mass,
+
+\[
+P= \frac{2e^{2}}{3c^{3}m^{2}}\frac{dp^{\mu}}{d\tau}\frac{dp_{\mu}}{d\tau} 
+= \frac{2e^{2}}{3c^{3}m^{2}}[|\frac{d\vep}{d\tau}|^{2} - \frac{1}{c^{2}}(\frac{dE}{d\tau})^{2}] 
+= \frac{2e^{2}}{3c^{3}m^{2}}[|\frac{d\vep}{d\tau}|^{2} - \beta^{2}(\frac{dp}{d\tau})^{2}]
+\]
+%
+that is in terms of the applied external force to the particle.
+
+\ejer{Check the above formula. Hint: from $p^{\mu}p_{\mu} = - \frac{E^2}{c^2} + p^2 =-m^2 c^2$, when measuring the momentum in time units,
+we get $E^2 = (p^2 + m^2 c^2)c^2 = m^2\gamma^2c^4$. Thus, $\frac{dE}{d\tau} = \frac{pc^2}{E}\frac{dp}{d\tau} = \beta \frac{dp}{d\tau}$.
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{Co--linear acceleration}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+In the case the acceleration is along the velocity, as is the case in linear particle accelerators, 
+
+\[
+P=\frac{2e^{2}}{3c^{3}m^{2}}(1-\beta^{2})(\frac{dp}{d\tau})^{2} = \frac{2e^{2}}{3c^{3}m^{2}}(\frac{dp}{dt})^{2} =  \frac{2e^{2}}{3c^{3}m^{2}}(\frac{dE}{dx})^{2} ,
+\]
+%
+where in the last equality we have expressed the force as the change of energy per unit length. 
+Thus, the rate of power radiated to power supplied in the acceleration is,
+
+\[
+\frac{P}{\frac{dE}{dt}} =  \frac{2e^{2}}{3c^{3}m^{2}v}\frac{dE}{dx} \approx \frac{2}{3}\frac{\frac{e^{2}}{mc^{2}}}{mc^{2}} \frac{dE}{dx}
+\]
+%
+where in the last line we have made the approximation $v \approx c$, for this is the generic case in accelerators where particles reach near light speeds very quickly.
+For electrons the numbers are, 
+
+\[
+\frac{P}{\frac{dE}{dt}} =  0.5\times 10^{-14}[\frac{m}{MeV}]\frac{dE}{dx}
+\]
+%
+while the typical energy delivered per meter in present machines is of the order of tens of MeVs. 
+Thus radiation losses in these accelerators is negligible and the main limitation they have is their length and the amount of energy delivered per unit length.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{Centripetal acceleration}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+For circular accelerators the energy delivered per unit length is not a limitation since particles can circle it several millions times, gradually increasing their energy.
+In these accelerators the main change in momentum is in its direction, and we have,
+
+\[
+|\frac{d\vep}{d\tau}| \approx \gamma \omega |\vep|
+\]
+%
+where $\omega = \frac{v}{R}$ is the orbital frequency, and $R$ is the orbit radius.
+In this case we have, 
+
+\[
+P = \frac{2}{3}\frac{e^{2}c\beta^{4}\gamma^{4}}{R^{2}}
+\]
+%
+In this case the relevant quantity is the energy lost per revolution compared with the energy gain during the same trajectory. 
+The first quantity is,
+
+\[
+\delta E = \frac{2\pi R}{v}P = \frac{4\pi}{3}\frac{e^{2} \beta^{3}\gamma^{4}}{R} = 8.85\times 10^{-2} (\frac{m_{e}}{m})^{4} \frac{[E(GeV)]^{4}}{R(m)}
+\]
+%
+with $v \approx c$. 
+
+For the LEP (Large Electron--Positron collider), $R=4300m$ and the beam reached energies of $60$ GeV, the energy losses per revolution are,
+
+\[
+\delta E \approx 300MeV.
+\]
+%
+For the LHC (Large Hadronic Collider), $R=4300m$, and the proton beam reached energies of $7$ TeV. The energy loss per revolution in this case is, of about $10$KeV.
+We see from the form the energy loss scales with particle mass that it is more convenient to accelerate heavy particles in a circular accelerator while it is more convenient to accelerate light particles in linear accelerators. To have an idea of the total energy loss, one has to have into account that the particles circle the ring about $11245$ times per second, while the number of protons at any given moment in the ring is about $3\times 10^{{14}}$.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Angular distribution of radiation}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+To compute the total power radiated per solid angle we must compute Poynting's vector contracted with the normal to a surface and multiply it by the surface element of solid angle. 
+Thus we shall obtain an integral of the form, 
+
+\[
+ \mathcal{E}(t_2,t_1) = \int_{t_1}^{t_2} \veS \cdot \hat{n} R^2 d\Omega dt.
+\]
+%
+Since the all quantities in this expression depend on the retarded time, $\tau=t-|\vex-\vex'(\tau)|/c$ it is necessary to express it in terms of that time, since $\frac{dt}{d\tau}=(1-\vev \cdot \hat{n})$ the integral becomes,  
+
+\[
+ \mathcal{E}(\tau_2,\tau_1) = \int_{\tau_1}^{\tau_2} \veS \cdot \hat{n} R^2 (1-\vev \cdot \hat{n}) d\Omega d\tau,
+\]
+%
+and it is clear that the relevant quantity to look for is
+\[
+ \frac{dP(\tau)}{d\Omega} = \veS \cdot \hat{n} R^2 (1-\vev \cdot \hat{n})
+\]
+which is the power radiated per unit solid angle and unit retarded time.
+
+Using the expressions above \ref{eqn:radiation-electric-field}, for the electric field, and noticing that the corresponding magnetic field has the same magnitude and is perpendicular to it, we have, 
+
+\[
+ \frac{dP(\tau)}{d\Omega} = \frac{e^2}{4\pi c} \frac{|\hat{n} \wedge ((\hat{n}-\vec{\beta})\wedge \dot{\vec{\beta}})|^2}{(1-\vev \cdot \hat{n})^5}.
+\]
+
+The main feature of this distribution is the relativistic factor in the denominator, for ultra--relativistic motion that term is very small and dominates the distribution.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{Co-linear motion}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+In the case the velocity is parallel to the acceleration one of the terms vanish and calling $\theta$ at the angle between $\hat{n}$ and $\vev$ the expression can be reduced to,
+
+\[
+ \frac{dP(\tau)}{d\Omega} = \frac{e^2}{4\pi c^3}\frac{|\vea|^2 - (\vea \cdot \hat{n})^2}{(1-\vec{\beta}\cdot \hat{n})^5} = \frac{e^2a^2}{4\pi c^3}\frac{\sin(\theta)^2}{(1-\beta\cos(\theta)^2)^5} \approx \frac{e^2a^2\gamma^8}{4\pi c^3}\frac{(\gamma\theta)^2}{(1+(\gamma\theta)^2)^5}
+\]
+%
+where in the last equality we have included the small angle approximation (using $\theta << 1$, and $\beta^2=1-\frac{1}{\gamma^2}$, so that $\beta\approx 1 - \frac{1}{2\gamma^2}$).
+
+This distribution has a zero at $\theta=0$ but rises to a maximum when $\theta_{\max} \approx \frac{1}{2\gamma}$, thus we have, 
+
+\[
+ \frac{dP(\tau)}{d\Omega}(\theta_{\max}) \approx \frac{e^2a^2\gamma^8}{4\pi c^3}\frac{4^3}{5^5},
+\]
+%
+so it grows as the eighth power of $\gamma$!, see figures \ref{fig:Power_gamma_2} and \ref{fig:Power_gamma_10}.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=0.4\textwidth]{Figure/P_gamma_2.eps}
+    \caption{Power radiated by solid angle. Approximation for small angle for $\gamma=2$.}
+    \label{fig:Power_gamma_2}
+  \end{center}
+\end{figure}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=0.4\textwidth]{Figure/P_gamma_10.eps}
+    \caption{Power radiated by solid angle. Approximation for small angle for $\gamma=10$.}
+    \label{fig:Power_gamma_10}
+  \end{center}
+\end{figure}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=0.4\textwidth]{Figure/Power_co_linear_bp5_polar.eps}
+    \caption{Power radiated by solid angle in the co-linear case, $\beta=0.5$.}
+    \label{fig:Power_colinear-bp5}
+  \end{center}
+\end{figure}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=0.4\textwidth]{Figure/Power_co_linear_bp9_polar.eps}
+    \caption{Power radiated by solid angle  in the co-linear case, $\beta=0.9$.}
+    \label{fig:Power_colinear-bp9}
+  \end{center}
+\end{figure}
+
+
+\ejer{Find the angle of maximal radiation for the ultra-relativistic limit by taking a derivative of the exact expression with respect to the angle and equating to zero. Use the approximations for $\beta$ given above. Redo the calculation using the small angle approximation expression and check that the angles coincide.} 
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=0.4\textwidth]{Figure/Power_solid_angle_bp4.eps}
+    \caption{Power radiated by solid angle, velocity and acceleration co-linear, $\beta=0.4$}
+    \label{fig:Power_beta_p2_solid_angle}
+  \end{center}
+\end{figure}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=0.4\textwidth]{Figure/Power_solid_angle_bp9.eps}
+    \caption{Power radiated by solid angle, velocity and acceleration co-linear, $\beta=0.9$.}
+    \label{fig:Power_beta_p9_solid_angle}
+  \end{center}
+\end{figure}
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{Circular motion}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+In this case the velocity is perpendicular to the acceleration and we have, 
+
+\beqarr
+ \frac{dP(t')}{d\Omega} &=&  \frac{e^2a^2}{4\pi c^3}\frac{1}{(1-\beta\cos\theta)^5}[(1-\beta\cos\theta)^2a^2 - (1-\beta^2)(\vea \cdot \hat{n})^2] \nonumber \\ 
+			 &=&  \frac{e^2}{4\pi c^3}\frac{1}{(1-\beta\cos\theta)^5}[(1-\beta\cos\theta)^2 - (1-\beta^2)\sin^2\theta \cos^2\phi] \nonumber \\ 
+                        &\approx&  \frac{2e^2a^2}{\pi c^3}\frac{\gamma^6 a^2}{(1+(\gamma\theta)^2)^3}[1 - \frac{4\gamma^2\theta^2\cos(\phi)^2}{(1+\gamma^2\theta^2)^2}] \nonumber
+\eeqarr
+%
+where the angles are shown in figure \ref{fig:circ_motion}. One can see that there will be maximal radiation in the ultra--relativistic case when the angle $\phi=0$, that is in the orbit plane.
+Furthermore the maximum is along the particle motion.
+
+
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_29_circ_motion.pstex_t}
+    \caption{Angles definition for the circular motion.}
+    \label{fig:circ_motion}
+  \end{center}
+\end{figure}
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=0.4\textwidth]{Figure/Power_solid_angle_perp_bp5.eps}
+    \caption{Power radiated by solid angle, case velocity perpendicular to acceleration, $\beta=0.5$, $\phi=0$ and $\phi=\pi/2$.}
+    \label{fig:Power_perp-bp5}
+  \end{center}
+\end{figure}
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=0.4\textwidth]{Figure/Power_solid_angle_perp_bp92.eps}
+    \caption{Power radiated by solid angle, case velocity perpendicular to acceleration, $\beta=0.92$}
+    \label{fig:Power_perp}
+  \end{center}
+\end{figure}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=0.4\textwidth]{Figure/Power_solid_angle_perp_p92_cut.eps}
+    \caption{Power radiated by solid angle, case velocity perpendicular to acceleration, $\beta=0.92$, cut to see the $\phi$ dependence.}
+    \label{fig:Power_perp_cut}
+  \end{center}
+\end{figure}
+
+%\textbf{Falta finalizar: las notas de curso pueden ser complementadas con el Landau y el Jackson}
+
+
+
+
+
+
+

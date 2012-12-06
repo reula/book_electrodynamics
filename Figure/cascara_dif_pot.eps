@@ -1,0 +1,611 @@
+%!PS-Adobe-3.0 EPSF-2.0
+%%Title: Maple plot
+%%Creator: Maple 
+%%Pages:  1
+%%BoundingBox: 72 72 540 719 
+%%DocumentNeededResources: font Helvetica
+%%EndComments
+20 dict begin
+gsave
+/drawborder true def
+/m {moveto} def
+/l {lineto} def
+/C {setrgbcolor} def
+/Y /setcmykcolor where { %%ifelse Use built-in operator
+       /setcmykcolor get
+   }{ %%ifelse Emulate setcmykcolor with setrgbcolor
+       { %%def
+           1 sub 3 { %%repeat
+               3 index add neg dup 0 lt { pop 0 } if 3 1 roll
+           } repeat setrgbcolor
+       } bind
+   } ifelse def
+/G {setgray} def
+/S {stroke} def
+/NP {newpath} def
+%%%%This draws a filled polygon and avoids bugs/features
+%%%%   of some postscript interpreters
+%%%%GHOSTSCRIPT: has a bug in reversepath - removing
+%%%%the call to reversepath is a sufficient work around
+/P {gsave fill grestore reversepath stroke} def
+%%%%This function is needed for drawing text.  It takes two arguments: a
+%%%%string and a rotation. It outputs width and height.
+/stringbbox {
+    gsave NP 0 0 m    % Set origin for easy calculations.
+    dup rotate exch   % Set orientation, and put string on top.
+    false charpath flattenpath
+    0 exch sub rotate % Undo rotation.
+    pathbbox 4 2 roll pop pop  % Get dimens. of our string.
+    1.1 mul cvi exch 1.1 mul cvi exch % Pad some.
+    grestore} def
+/thin 3 def
+/medium 7 def
+/thick 16 def
+/boundarythick 20 def % thichess of bounding box
+%%IncludeResource: font Helvetica
+540.000000 72.000000 translate
+90 rotate
+/defaultTitleFont {/Helvetica findfont 219 scalefont setfont} def
+/defaultFont {/Helvetica findfont 133 scalefont setfont} def
+0.0936 0.0936 scale
+1 setlinejoin
+1 setlinecap
+0.0 setgray
+/inch {72 mul} def
+/fheight 0.35 inch neg def
+    0 G
+medium setlinewidth
+[] 0 setdash defaultFont
+  0.3 G
+NP 6215 4086 m 6230 3840 l
+S
+NP 6200 4205 m 6215 4086 l
+S
+NP 6193 4232 m 6200 4205 l
+S
+NP 6185 4244 m 6193 4232 l
+S
+NP 6178 4243 m 6185 4244 l
+S
+NP 6170 4233 m 6178 4243 l
+S
+NP 6140 4153 m 6170 4233 l
+S
+NP 6110 4075 m 6140 4153 l
+S
+NP 6096 4051 m 6110 4075 l
+S
+NP 6082 4038 m 6096 4051 l
+S
+NP 6068 4035 m 6082 4038 l
+S
+NP 6054 4040 m 6068 4035 l
+S
+NP 6026 4069 m 6054 4040 l
+S
+NP 5998 4112 m 6026 4069 l
+S
+NP 5969 4156 m 5998 4112 l
+S
+NP 5939 4190 m 5969 4156 l
+S
+NP 5925 4201 m 5939 4190 l
+S
+NP 5910 4208 m 5925 4201 l
+S
+NP 5896 4210 m 5910 4208 l
+S
+NP 5881 4208 m 5896 4210 l
+S
+NP 5826 4169 m 5881 4208 l
+S
+NP 5771 4109 m 5826 4169 l
+S
+NP 5740 4079 m 5771 4109 l
+S
+NP 5710 4058 m 5740 4079 l
+S
+NP 5694 4051 m 5710 4058 l
+S
+NP 5679 4047 m 5694 4051 l
+S
+NP 5664 4045 m 5679 4047 l
+S
+NP 5648 4047 m 5664 4045 l
+S
+NP 5595 4073 m 5648 4047 l
+S
+NP 5541 4118 m 5595 4073 l
+S
+NP 5483 4169 m 5541 4118 l
+S
+NP 5425 4204 m 5483 4169 l
+S
+NP 5410 4209 m 5425 4204 l
+S
+NP 5396 4211 m 5410 4209 l
+S
+NP 5381 4212 m 5396 4211 l
+S
+NP 5366 4211 m 5381 4212 l
+S
+NP 5337 4203 m 5366 4211 l
+S
+NP 5307 4188 m 5337 4203 l
+S
+NP 5250 4145 m 5307 4188 l
+S
+NP 5193 4096 m 5250 4145 l
+S
+NP 5163 4073 m 5193 4096 l
+S
+NP 5133 4053 m 5163 4073 l
+S
+NP 5103 4039 m 5133 4053 l
+S
+NP 5073 4032 m 5103 4039 l
+S
+NP 5059 4031 m 5073 4032 l
+S
+NP 5045 4031 m 5059 4031 l
+S
+NP 5031 4033 m 5045 4031 l
+S
+NP 5016 4037 m 5031 4033 l
+S
+NP 4988 4048 m 5016 4037 l
+S
+NP 4959 4065 m 4988 4048 l
+S
+NP 4901 4112 m 4959 4065 l
+S
+NP 4843 4165 m 4901 4112 l
+S
+NP 4787 4210 m 4843 4165 l
+S
+NP 4731 4238 m 4787 4210 l
+S
+NP 4717 4242 m 4731 4238 l
+S
+NP 4702 4244 m 4717 4242 l
+S
+NP 4687 4245 m 4702 4244 l
+S
+NP 4672 4244 m 4687 4245 l
+S
+NP 4643 4235 m 4672 4244 l
+S
+NP 4613 4220 m 4643 4235 l
+S
+NP 4559 4177 m 4613 4220 l
+S
+NP 4505 4121 m 4559 4177 l
+S
+NP 4445 4054 m 4505 4121 l
+S
+NP 4385 3998 m 4445 4054 l
+S
+NP 4357 3979 m 4385 3998 l
+S
+NP 4329 3967 m 4357 3979 l
+S
+NP 4315 3964 m 4329 3967 l
+S
+NP 4301 3962 m 4315 3964 l
+S
+NP 4287 3963 m 4301 3962 l
+S
+NP 4273 3965 m 4287 3963 l
+S
+NP 4242 3978 m 4273 3965 l
+S
+NP 4211 4001 m 4242 3978 l
+S
+NP 4180 4034 m 4211 4001 l
+S
+NP 4148 4076 m 4180 4034 l
+S
+NP 4036 4262 m 4148 4076 l
+S
+NP 3978 4352 m 4036 4262 l
+S
+NP 3920 4410 m 3978 4352 l
+S
+NP 3905 4417 m 3920 4410 l
+S
+NP 3890 4421 m 3905 4417 l
+S
+NP 3876 4421 m 3890 4421 l
+S
+NP 3861 4416 m 3876 4421 l
+S
+NP 3831 4393 m 3861 4416 l
+S
+NP 3801 4351 m 3831 4393 l
+S
+NP 3744 4208 m 3801 4351 l
+S
+NP 3687 3985 m 3744 4208 l
+S
+NP 3634 3709 m 3687 3985 l
+S
+NP 3580 3376 m 3634 3709 l
+S
+NP 3550 3164 m 3580 3376 l
+S
+NP 3519 2941 m 3550 3164 l
+S
+NP 3489 2711 m 3519 2941 l
+S
+NP 3458 2478 m 3489 2711 l
+S
+NP 3429 2253 m 3458 2478 l
+S
+NP 3399 2033 m 3429 2253 l
+S
+NP 3370 1819 m 3399 2033 l
+S
+NP 3341 1616 m 3370 1819 l
+S
+NP 3286 1276 m 3341 1616 l
+S
+NP 3232 997 m 3286 1276 l
+S
+NP 3172 772 m 3232 997 l
+S
+NP 3113 634 m 3172 772 l
+S
+NP 3099 614 m 3113 634 l
+S
+NP 3085 598 m 3099 614 l
+S
+NP 3070 587 m 3085 598 l
+S
+NP 3056 579 m 3070 587 l
+S
+NP 3042 576 m 3056 579 l
+S
+NP 3028 577 m 3042 576 l
+S
+NP 3014 582 m 3028 577 l
+S
+NP 2999 589 m 3014 582 l
+S
+NP 2940 652 m 2999 589 l
+S
+NP 2880 746 m 2940 652 l
+S
+NP 2771 926 m 2880 746 l
+S
+NP 2740 966 m 2771 926 l
+S
+NP 2709 998 m 2740 966 l
+S
+NP 2679 1020 m 2709 998 l
+S
+NP 2648 1033 m 2679 1020 l
+S
+NP 2622 1036 m 2648 1033 l
+S
+NP 2595 1031 m 2622 1036 l
+S
+NP 2569 1020 m 2595 1031 l
+S
+NP 2542 1003 m 2569 1020 l
+S
+NP 2480 946 m 2542 1003 l
+S
+NP 2417 877 m 2480 946 l
+S
+NP 2365 822 m 2417 877 l
+S
+NP 2312 779 m 2365 822 l
+S
+NP 2284 764 m 2312 779 l
+S
+NP 2255 755 m 2284 764 l
+S
+NP 2240 753 m 2255 755 l
+S
+NP 2226 753 m 2240 753 l
+S
+NP 2211 754 m 2226 753 l
+S
+NP 2197 757 m 2211 754 l
+S
+NP 2137 787 m 2197 757 l
+S
+NP 2077 835 m 2137 787 l
+S
+NP 2017 889 m 2077 835 l
+S
+NP 1957 936 m 2017 889 l
+S
+NP 1931 951 m 1957 936 l
+S
+NP 1904 961 m 1931 951 l
+S
+NP 1878 967 m 1904 961 l
+S
+NP 1851 966 m 1878 967 l
+S
+NP 1821 959 m 1851 966 l
+S
+NP 1791 945 m 1821 959 l
+S
+NP 1761 926 m 1791 945 l
+S
+NP 1731 903 m 1761 926 l
+S
+NP 1672 853 m 1731 903 l
+S
+NP 1614 809 m 1672 853 l
+S
+NP 1584 795 m 1614 809 l
+S
+NP 1555 787 m 1584 795 l
+S
+NP 1540 786 m 1555 787 l
+S
+NP 1526 786 m 1540 786 l
+S
+NP 1511 789 m 1526 786 l
+S
+NP 1496 794 m 1511 789 l
+S
+NP 1439 828 m 1496 794 l
+S
+NP 1383 878 m 1439 828 l
+S
+NP 1328 925 m 1383 878 l
+S
+NP 1273 951 m 1328 925 l
+S
+NP 1258 952 m 1273 951 l
+S
+NP 1243 951 m 1258 952 l
+S
+NP 1229 947 m 1243 951 l
+S
+NP 1214 941 m 1229 947 l
+S
+NP 1184 920 m 1214 941 l
+S
+NP 1155 892 m 1184 920 l
+S
+NP 1095 828 m 1155 892 l
+S
+NP 1036 789 m 1095 828 l
+S
+NP 1021 788 m 1036 789 l
+S
+NP 1006 792 m 1021 788 l
+S
+NP 991 800 m 1006 792 l
+S
+NP 977 813 m 991 800 l
+S
+NP 947 850 m 977 813 l
+S
+NP 918 896 m 947 850 l
+S
+NP 891 935 m 918 896 l
+S
+NP 865 960 m 891 935 l
+S
+NP 852 963 m 865 960 l
+S
+NP 839 959 m 852 963 l
+S
+NP 826 946 m 839 959 l
+S
+NP 813 924 m 826 946 l
+S
+NP 782 845 m 813 924 l
+S
+NP 752 765 m 782 845 l
+S
+NP 745 755 m 752 765 l
+S
+NP 737 754 m 745 755 l
+S
+NP 730 765 m 737 754 l
+S
+NP 722 792 m 730 765 l
+S
+NP 707 911 m 722 792 l
+S
+NP 692 1158 m 707 911 l
+S
+    0 G
+medium setlinewidth
+NP 3461 500 m 3461 4500 l
+S
+thin setlinewidth
+NP 3439 545 m 3461 545 l
+S
+NP 3439 708 m 3461 708 l
+S
+NP 3417 871 m 3461 871 l
+S
+NP 3439 1034 m 3461 1034 l
+S
+NP 3439 1196 m 3461 1196 l
+S
+NP 3439 1359 m 3461 1359 l
+S
+NP 3439 1522 m 3461 1522 l
+S
+NP 3417 1685 m 3461 1685 l
+S
+NP 3439 1848 m 3461 1848 l
+S
+NP 3439 2010 m 3461 2010 l
+S
+NP 3439 2173 m 3461 2173 l
+S
+NP 3439 2336 m 3461 2336 l
+S
+NP 3417 2499 m 3461 2499 l
+S
+NP 3439 2662 m 3461 2662 l
+S
+NP 3439 2824 m 3461 2824 l
+S
+NP 3439 2987 m 3461 2987 l
+S
+NP 3439 3150 m 3461 3150 l
+S
+NP 3417 3313 m 3461 3313 l
+S
+NP 3439 3476 m 3461 3476 l
+S
+NP 3439 3638 m 3461 3638 l
+S
+NP 3439 3801 m 3461 3801 l
+S
+NP 3439 3964 m 3461 3964 l
+S
+NP 3417 4127 m 3461 4127 l
+S
+NP 3439 4290 m 3461 4290 l
+S
+NP 3439 4452 m 3461 4452 l
+S
+medium setlinewidth
+NP 692 2499 m 6230 2499 l
+S
+thin setlinewidth
+NP 692 2466 m 692 2499 l
+S
+NP 803 2482 m 803 2499 l
+S
+NP 913 2482 m 913 2499 l
+S
+NP 1024 2482 m 1024 2499 l
+S
+NP 1135 2482 m 1135 2499 l
+S
+NP 1246 2466 m 1246 2499 l
+S
+NP 1356 2482 m 1356 2499 l
+S
+NP 1467 2482 m 1467 2499 l
+S
+NP 1578 2482 m 1578 2499 l
+S
+NP 1689 2482 m 1689 2499 l
+S
+NP 1799 2466 m 1799 2499 l
+S
+NP 1910 2482 m 1910 2499 l
+S
+NP 2021 2482 m 2021 2499 l
+S
+NP 2132 2482 m 2132 2499 l
+S
+NP 2243 2482 m 2243 2499 l
+S
+NP 2353 2466 m 2353 2499 l
+S
+NP 2464 2482 m 2464 2499 l
+S
+NP 2575 2482 m 2575 2499 l
+S
+NP 2686 2482 m 2686 2499 l
+S
+NP 2796 2482 m 2796 2499 l
+S
+NP 2907 2466 m 2907 2499 l
+S
+NP 3018 2482 m 3018 2499 l
+S
+NP 3129 2482 m 3129 2499 l
+S
+NP 3239 2482 m 3239 2499 l
+S
+NP 3350 2482 m 3350 2499 l
+S
+NP 3572 2482 m 3572 2499 l
+S
+NP 3683 2482 m 3683 2499 l
+S
+NP 3793 2482 m 3793 2499 l
+S
+NP 3904 2482 m 3904 2499 l
+S
+NP 4015 2466 m 4015 2499 l
+S
+NP 4126 2482 m 4126 2499 l
+S
+NP 4236 2482 m 4236 2499 l
+S
+NP 4347 2482 m 4347 2499 l
+S
+NP 4458 2482 m 4458 2499 l
+S
+NP 4569 2466 m 4569 2499 l
+S
+NP 4679 2482 m 4679 2499 l
+S
+NP 4790 2482 m 4790 2499 l
+S
+NP 4901 2482 m 4901 2499 l
+S
+NP 5012 2482 m 5012 2499 l
+S
+NP 5123 2466 m 5123 2499 l
+S
+NP 5233 2482 m 5233 2499 l
+S
+NP 5344 2482 m 5344 2499 l
+S
+NP 5455 2482 m 5455 2499 l
+S
+NP 5566 2482 m 5566 2499 l
+S
+NP 5676 2466 m 5676 2499 l
+S
+NP 5787 2482 m 5787 2499 l
+S
+NP 5898 2482 m 5898 2499 l
+S
+NP 6009 2482 m 6009 2499 l
+S
+NP 6119 2482 m 6119 2499 l
+S
+NP 6230 2466 m 6230 2499 l
+S
+medium setlinewidth
+(\2611) dup 0 stringbbox 2 idiv 871 exch sub exch 3398 exch sub exch m show
+(\2610.5) dup 0 stringbbox 2 idiv 1685 exch sub exch 3398 exch sub exch m show
+(0) dup 0 stringbbox 2499 exch sub exch 3398 exch sub exch m show
+(0.5) dup 0 stringbbox 2 idiv 3313 exch sub exch 3398 exch sub exch m show
+(1) dup 0 stringbbox 2 idiv 4127 exch sub exch 3398 exch sub exch m show
+(\2611) dup 0 stringbbox 2452 exch sub exch 2 idiv 692 exch sub exch m show
+(\2610.8) dup 0 stringbbox 2452 exch sub exch 2 idiv 1246 exch sub exch m show
+(\2610.6) dup 0 stringbbox 2452 exch sub exch 2 idiv 1799 exch sub exch m show
+(\2610.4) dup 0 stringbbox 2452 exch sub exch 2 idiv 2353 exch sub exch m show
+(\2610.2) dup 0 stringbbox 2452 exch sub exch 2 idiv 2907 exch sub exch m show
+(0.2) dup 0 stringbbox 2452 exch sub exch 2 idiv 4015 exch sub exch m show
+(0.4) dup 0 stringbbox 2452 exch sub exch 2 idiv 4569 exch sub exch m show
+(0.6) dup 0 stringbbox 2452 exch sub exch 2 idiv 5123 exch sub exch m show
+(0.8) dup 0 stringbbox 2452 exch sub exch 2 idiv 5676 exch sub exch m show
+(1) dup 0 stringbbox 2452 exch sub exch 2 idiv 6230 exch sub exch m show
+(x) dup 0 stringbbox 2179 exch sub exch 2 idiv 4846 exch sub exch m show
+boundarythick setlinewidth
+% The following draws a box around the plot,
+% if the variable drawborder is true
+drawborder { 
+/bd boundarythick 2 idiv def
+[] 0 setdash 
+NP bd bd m bd 5000 bd sub l 
+6923 bd sub 5000 bd sub l 
+6923 bd sub bd l 
+bd bd l S
+} if % end of if to draw the border
+
+showpage
+grestore
+end
+%%EOF

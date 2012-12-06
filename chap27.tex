@@ -1,0 +1,813 @@
+\chapter{Wave Propagation in Continuum Media}
+\label{chap:WP_CM}
+
+\section{The polarizability model for time dependent fields.}
+
+The leading effect on wave propagation on continuum media is due to polarizability effects, so we shall concentrate here in this case, although much of the formulae can be easily adapted to include magnetic effects.
+
+To study the polarizability effects on time varying fields a dynamical model is needed. The simplest one is to represent the atomic dipoles as charges of opposite sign with a force acting upon them in the linear approximation, but including a viscosity term representing energy absorption by the system. If $m$ represents the mass, $e$ the charge, and $\vex_l$ the displacement from equilibrium of particle at rest position $\vex$, we have the equation:
+
+\[
+ m[\ddot{\vex}_l + \gamma \dot{\vex}_l + \omega_0^2 \vex_l] = -e \veE(\vex,t)
+\]
+%
+Here, $\gamma$, with dimensions of $\frac{1}{time}$, is an attenuation factor modeling different energy losses.
+They are due to exitation of other atomic modes, or the crystal net where it is embedded. There also losses due to 
+radiation. Since the energy of the particles must decay in time, we assume $\gamma \geq 0$. 
+The frequency $\omega_0$ represents the resonance frequency of the system, it is the derivative of the 
+acting forces at the equilibrium point with respect to position.
+We have excluded the magnetic field term form Lorentz force, for we are assuming the velocity of the charged particles
+to be small when compared with the speed of light. Clearly one can envision cases on which this is not true.
+
+If we assume a harmonic dependence on the fields, 
+
+\[
+ \veE(\vex,t) = \veE_0(\vex) e^{-i\omega t},
+\]
+% 
+and consider long enough wave lengths so that the spatial dependence can be ignored, the the solution is:
+
+\[
+ \vex(t)_l = \frac{-e}{m} \Re[\frac{\veE_0(\vex) e^{-i\omega t}}{\omega_0^2 - \omega^2 - i \omega \gamma}].
+\]
+%
+besides this solution there are homogeneous ones, but they decay exponentially on times of the order of 
+$T=\frac{1}{\gamma}$, and so, after that transient they do not play any role.
+
+\ejer{Find the homogeneous solutions and check the above assertion.}
+
+Thus we see the interaction results in a dipole,
+
+\[
+ \vep(\vex,t)_l = -e\vex_l \approx \frac{e^2}{m}\frac{\veE_0 e^{-i\omega t}}{ \omega_0^2 - \omega^2 - i \omega \gamma},
+\]
+%
+which oscillates to the same frequency as the electric field, but with a different phase and an amplitude 
+that depends on the frequency. 
+
+In fact, in Fourier space, summing over all contributions, 
+
+\[
+ \vep_{\omega}(\vex) = \chi_e(\omega) \veE_{\omega}(\vex) = \frac{e^2 N }{m}[\omega_0^2 - \omega^2 - i \omega \gamma]^{-1} \veE_{\omega}(\vex),
+\]
+%
+where $N$ is the particle number density. 
+Thus,
+
+\[
+ \veD_{\omega}(\vex) = \eps(\omega)\veE_{\omega}(\vex),
+\]
+%
+with,
+
+\[
+ \eps(\omega) = 1 + 4\pi \chi_e(\omega).
+\]
+
+We have then:
+
+\begin{enumerate}
+ \item The polarizability of a medium depends on the frequency, if we have different types of dipoles, 
+\[
+ \chi_e(\omega) = \sum_j \frac{e_j^2 N_j}{m_j} \frac{1}{\omega_j^2 - \omega^2 - i\gamma_j \omega},
+\]
+ % 
+where $N_j$ is the number density of dipole sites times the number of charged particles per site.
+
+\item If $\gamma \geq 0$ then for $\omega \geq 0$),
+
+\[
+ \Im{\eps(\omega)} = \Im \sum_j \frac{e_j^2 N_j}{m_j} \frac{\omega_j^2 - \omega^2 + i\gamma_j \omega}{|\omega_j^2 - \omega^2 - i\gamma_j \omega|^2}= \sum_j \frac{e_j^2 N_j}{m_j} \frac{\gamma_j \omega}{|\omega_j^2 - \omega^2 - i\gamma_j \omega|^2}  \geq 0.
+\]
+%
+This fact will be very important in what follows. We shall see that is a necessary condition for not
+having \textsl{strange} waves and for the theory to by causal.
+
+\item Near resonances, $\omega \approx \omega_i$, $\chi_e(\omega)$ is almost purely imaginary, so $\veE_{\omega_j}$ and $\vep_{\omega_j}$ have maximum phase difference.
+
+\item Contrary to what many textbooks state, but fortunately do not use:
+
+\[
+ \frac{\partial \veD}{\partial t} \neq \eps \frac{\partial \veE}{\partial t}.
+\]
+%
+
+Indeed, 
+
+\beqarr
+\veD(t,\vex) &:=& \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{\infty} \eps(\omega)\veE_{\omega}(\vex) e^{-i\omega t} \;d\omega \nonumber \\
+             & =& \frac{1}{2\pi} \int_{-\infty}^{\infty}\int_{-\infty}^{\infty} \int_{-\infty}^{\infty}\eps(\tilde{\omega}) e^{-i(\tilde{\omega} - \omega) \tilde{t}} \veE_{\omega}(\vex) e^{-i\omega t} \;d\omega  d\tilde{\omega} d\tilde{t} \nonumber \\
+             & =& \frac{1}{2\pi} \int_{-\infty}^{\infty}\int_{-\infty}^{\infty} \int_{-\infty}^{\infty}\eps(\tilde{\omega}) e^{-i\tilde{\omega}\tilde{t}} \veE_{\omega}(\vex) e^{-i\omega(t-\tilde{t})} \;d\omega  d\tilde{\omega} d\tilde{t} \nonumber \\
+             & =& \int_{-\infty}^{\infty}\eps(\tilde{t}) \veE_{\omega}(\vex,t - \tilde{t}) d\tilde{t} \nonumber 
+\eeqarr
+%
+where in the second step we have used that,
+
+\[
+ \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{\infty}  e^{-i(\tilde{\omega} - \omega) \tilde{t}}d\tilde{t} = \delta(\tilde{\omega}-\omega).
+\]
+%
+Thus, 
+
+\[
+  \frac{\partial \veD}{\partial t} = \int_{-\infty}^{\infty}\eps(\tilde{t})  \frac{\partial \veE_{\omega}(\vex,t-\tilde{t})}{\partial t} d\tilde{t} \neq \eps \frac{\partial \veE}{\partial t},
+\]
+%
+unless $\eps(t)=\eps_0 \delta(t)$. Which in general, as in our model, is not the case. This implies that in general the space-time equations describing these fenomena are no longer partial differential equations, and are, at best, integro-diferencial ones.
+
+\item \underline{Dielectrics:} If $\omega_j\neq 0 \;\; \forall j$, so that there are no free electrons, then at low frequencies,
+
+\[
+ \eps(\omega) = 1 + 4\pi \sum_j \frac{e_j^2 N_j}{m_j} \frac{1}{\omega_j^2} := \tilde{\eps}.
+\]
+%
+is real and we have the dielectric model already studied in electrostatics.
+
+\item \underline{Conductors:} If there are free electrons, then $\omega_0=0$ and so,
+
+\[
+ \eps(\omega) = \tilde{\eps} + \frac{i 4 \pi e^2 N}{m} \frac{1}{\omega(\gamma_0 - i\omega)},
+\]
+%
+where in $\tilde{\eps}$ we have included the contributions due to the other dipoles with $\omega_j \neq 0$.
+This term can be related to the media conductivity. Indeed substituting 
+$\veD_{\omega} = \eps_{\omega}\veE_{\omega}$ in,
+
+\[
+ \grad \wedge \veB_{\omega} =  - \frac{i\omega}{c} \veD_{\omega}.
+\]
+%
+(where we have assumed no free current), we get,
+
+\[
+ \grad \wedge \veB_{\omega} =  - \frac{i\omega}{c}[\tilde{\eps} + \frac{i 4\pi e^2 N}{m\omega\gamma_0}] \veE_{\omega} = - [\frac{i\omega}{c}\tilde{\eps} - \frac{4\pi e^2 N}{m c\gamma_0}] \veE_{\omega} = - \frac{i\omega}{c} \tilde{\eps} \veE_{\omega} + \frac{4\pi}{c} \veJ_l,
+\]
+%
+Where in the last step we have  assumed Ohm's law to hold at these frequencies,
+
+\[
+ \veJ_l = \sigma_0 \veE,
+\]
+%
+with
+
+\[
+ \sigma_0 = \frac{e^2 N}{m\gamma_0}.
+\]
+%
+So we see that we recuperate this way Maxwell's equations at the given frequency. In the low frequency limit, $\tilde{\eps}$ does not depend on the frequency and so we can recuperate a partial differential equation, namely,
+
+
+\[
+ \grad \wedge \veB(t,\vex) =  \frac{1}{c} \tilde{\eps} \frac{\partial \veE}{\partial t}(t,\vex) + \frac{4\pi}{c} \veJ_l(t,\vex) = \frac{1}{c} \frac{\partial \veD}{\partial t}(t,\vex) + \frac{4\pi}{c} \veJ_l(t,\vex).
+\]
+%
+with the understanding that is only valid for low frequencies, $\omega << \omega_j$.
+
+\item For frequencies higher than resonance, $\omega >> \omega_j$, 
+
+\[
+ \eps(\omega) \approx 1 - \frac{\omega_p^2}{\omega^2}
+\]
+%
+with 
+\[
+ \omega_p^2 = \frac{4\pi e^2 N}{m},
+\]
+%
+where $N$ is the total electron number density, usually $N=N_A Z \;(= \# \; atoms \; \times \; atomic \; \# \; per \; unit \; volume)$. 
+
+For dielectrics, in general $\omega_p \leq \omega_j$ and so the above formula only says that 
+
+\[
+ \eps(\omega) \leq 1,
+\]
+%
+for it only holds when $\omega >> \omega_j \geq \omega_p$.
+
+but for an electron gas (plasm) or in a metal, which in most aspects behaves like an electron gas, the above expression is valid for $\omega \approx \omega_p$,
+and so $\eps(\omega) \approx 0$. We shall see later some consequences of this.
+
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Plane Waves in Homogeneous and Isotropic Media.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+If the medium is isotropic then $\eps^i{}_j = \eps \delta^i{}_j$, and so is determined by a scalar, $\eps$. If the medium is furthermore homogeneous,
+
+\[
+ \eps(\omega,\vex) = \eps(\omega).
+\]
+%
+we look now for solutions representing plane waves, in the frame where the medium is at rest we then have,
+
+\beqarr
+\veE(t,\vex) &=& \Re(\veE_{\omega} e^{-i(\omega t - \vek \cdot \vex)}) \nonumber \\
+\veB(t,\vex) &=& \Re(\veB_{\omega} e^{-i(\omega t - \vek \cdot \vex)}), \nonumber 
+\eeqarr
+%
+that is plane waves traveling along the $\vek$ direction. The phase speed of this waves would be, (keeping the phase, $\omega t - \vek \cdot \vex$ constant),
+
+\beq
+|\vev| = \frac{\omega}{|\vek|} = \frac{\omega}{k}.
+\eeq
+%
+
+Inserting this ansatz in Maxwell's equations we get,
+
+\beqarr
+\frac{-i \omega \mu \eps}{c} \veE_{\omega} &=& i \vek \wedge \veB_{\omega} \label{eqn:wave-1} \\
+\frac{-i \omega}{c} \veB_{\omega} &=& -i \vek \wedge \veE_{\omega} \label{eqn:wave-2} \\
+\vek \cdot \veE_{\omega} &=& 0 \label{eqn:wave-3} \\
+\vek \cdot \veB_{\omega} &=& 0 \label{eqn:wave-4}
+\eeqarr
+%
+Notice that when $\omega \neq 0$ the last two equations are a consequence of the first two.
+
+This is an eigenvalue-eigenvector problem identical to the one studied for the case of monochromatic modes in resonant cavities. 
+To obtain the eigenvectors we proceed in a similar way, taking the vector product of the first equation with $\vek$ we get, 
+
+\beq
+\frac{-i \omega \mu \eps}{c} \vek \wedge \veE_{\omega} = i \vek \wedge (\vek \wedge \veB_{\omega})  = i (\vek \cdot \veB_{\omega}) \vek - (\vek \cdot \vek) \veB_{\omega},
+\eeq
+%
+  using now the second equation on the left and the fourth equation on   right we get,
+
+\beq
+ \frac{-\omega^2 \mu \eps}{c} \veB_{\omega} = -(\vek \cdot \vek) \veB_{\omega},
+\eeq
+%
+from which it follows that 
+
+\beq
+ \frac{\omega^2 \mu \eps}{c} = \vek \cdot \vek
+\eeq
+%
+or defining $n^{2} := \mu\eps$, and $k^{2}= \vek \cdot \vek$,
+
+\beq
+k = \frac{\omega n}{c}  \;\;\;\;\; or \;\;\;\;\; \omega = \frac{kc}{n}
+\eeq
+%
+which is called the \textsl{dispersion relation}~\index{dispersion relation} of the medium.
+
+\begin{enumerate}
+
+\item Notice that the phase speed is now,
+
+\beq
+|\vev|  = \frac{\omega}{k} = \frac{c}{n}.
+\eeq
+%
+Although this speed can be larger than the speed of light, it is just the phase speed and not the real propagation speeds of perturbations of compact support, which is called the group 
+velocity  and it is given by,
+
+\beq
+v_{g} = \frac{d\omega}{dk},
+\eeq
+%
+and this is in general smaller or equal to $c$.
+We shall prove in the next chapter that under very general conditions in $\eps(\omega)$ all solutions propagate at speeds limited by the vacuum speed of light.
+
+
+
+\item Since $\eps$ can be in general complex (or also real but negative), $n$, and therefore $\vek$, are complex. So care must be exercised when asymptotic conditions are imposed, since 
+there could be asymptotically growing modes.
+
+Indeed, considering for simplicity, the case $\mu=1$, we see that there are three possibilities:
+
+\begin{itemize}
+
+\item[a)] $\eps$ real, $\eps >0$. In this case $n>0$ and so $\vek$ can be taken to be real. In our simple matter model this corresponds to systems with no dissipation, $\gamma=0$, and indeed the resulting wave propagates with no dissipation along any arbitrary $\hat{k}$ direction. 
+We call this a transparent medium.
+
+\item[b)] $\eps$ real, $\eps <0$. In this case $n$ is purely imaginary, $n=i\kappa$, $\kappa$ real. In general in this case $\vek$ is a complex vector, but there are solutions where $\vek=i\kappa \hat{k}$, with $\hat{k}$ a real unit vector. For instance the vector $\vek = (1,2i,0)$, has $\vek \cdot \vek = -3$.
+
+\item[c)] $\eps$ complex, $n=\tilde{n} + i \kappa$, and so $\vek$ is complex, as in the former case there are solutions with $\vek = (\tilde{n} + i\kappa)\hat{k}$, with $\hat{k}$ a real unit vector.
+But there are many others. These other solutions are not plane waves, for there is no real plane perpendicular to a generic complex vector, so the generic solution depends on three variables, the time and two other spatial directions. There are cases where these solutions must be considered.
+In the case a real direction can be defined, namely when $\vek = (\tilde{n} + i\kappa)\hat{k}$, the cuantity $\tilde{n}$ is also called the \textsl{refractive index}~\index{refractive index}
+of the medium, and $\kappa$ the \textsl{absortion coefficient}~\index{absortion coefficient}.
+\end{itemize}
+
+\item Notice that already in cases b, and c, above the solutions grow exponentially in one direction and decay exponentially in the opposite. In the case $\vek = (\tilde{n}+i\kappa) $, with $\hat{k}$ a real unit vector, if $sign(\tilde{n}) = sign(\kappa)$, say positive, then we have a wave traveling along $\hat{k}$ and decaying along the same direction. This is acceptable because it means there is absorption from the media, but if $sign(\kappa)$ is the opposite to $sign(\tilde{n})$, then we should be having a medium producing the wave and this one growing exponentially as it travels.
+This is not physically acceptable, so we should always have, $\Im \eps \geq 0$. 
+
+Indeed, if 
+\beq
+\eps = |\eps| e^{i\theta},
+\eeq
+%
+then 
+
+\beq 
+n = \pm\sqrt{|\eps|}e^{i\theta/2},
+\eeq
+%
+and so 
+
+\beq
+sign(\tilde{n}) = sign(\kappa) \;\; \Longleftrightarrow \;\; 0 \leq \theta/2 \leq \pi/2 \;\; or \;\; \pi \leq \theta/2 \leq 3\pi/2 \;\; \Longleftrightarrow \;\;  0\leq \theta \leq \pi,
+\eeq
+%
+but that is just the condition,
+\beq
+\label{eqn:im_eps_geq0}
+\Im \eps \geq 0
+\eeq
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_27_theta2.pstex_t}
+    \caption{Relation between $\eps$ and $n$ in the complex plane.}
+    \label{fig:27_1}
+  \end{center}
+\end{figure}
+
+\item Since $\veB_{\omega} = - \frac{c}{\omega}\vek \wedge \veE_{\omega}$, and $\vek \cdot \veE_{\omega} = 0$, we have, 
+
+\[
+ \veE_{\omega} \wedge \veB^{\star}_{\omega} = - \frac{c}{\omega} \veE_{\omega} \wedge (\vek^{\star} \wedge \veE^{\star}_{\omega}) = \frac{c}{\omega}[- (\veE_{\omega} \cdot \vek^{\star})\veE^{\star}_{\omega} + \vek^{\star} \veE_{\omega}\cdot \veE_{\omega}^{\star}].
+\]
+
+Thus, the time averaged Poynting vector is given by,
+
+\[
+ \langle \veS \rangle 
+= \frac{c^2}{8\pi\omega} \Re\{ \veE_{\omega} \wedge \veB^{\star}_{\omega}\} 
+= \frac{c}{8\pi}[\frac12 \{(\veE_{\omega} ^{\star}\cdot (\vek - \vek^{\star})) \veE_{\omega} - (\veE_{\omega} \cdot (\vek - \vek^{\star})) \veE_{\omega}^{\star}\} + \Re\{\vek\} |\veE_{\omega}|^2]
+\]
+
+In particular, along the real direction $\vel := -i(\vek - \vek^{\star})$ we have, 
+
+\[
+ \langle \veS \rangle \cdot \vel 
+= \frac{c}{\omega}(\Re\{\vek\}\cdot \vel) |\veE_{\omega}|^2
+\]
+%
+It is necessary to remark that this expression for Poynting's vector is only valid for transparent media, $\kappa=0$. In general the more general setting we are now considerin Poynting's vector can be defined as 
+
+\end{enumerate}
+
+\ejer{Check that our model satisfies the above condition, \ref{eqn:im_eps_geq0}.}
+
+\ejer{Check that 
+$|\vek \wedge \veE|^2 := (\vek{}^{\star} \wedge \veE{}^{\star})\cdot (\vek \wedge \veE) = (\vek \cdot \vek{}^{\star} ) \veE \cdot \veE{}^{\star} - (\vek\cdot \veE{}^{\star})(\vek{}^{\star}\cdot \veE)$.}
+
+\ejer{Check that the group velocity in the high frequency limit is smaller than $c$.}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Reflection and Refraction across interfaces, the Perpendicular Case.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ 
+Here we study the case of a plane wave whose symmetry plane coincides with the interface plane.
+In that case the symmetry of the incoming wave is respected and the whole solution would have
+such symmetry. Otherwise, by applying a rotation along the symmetry plane we would obtain 
+another solution for the same incoming wave, that is for the same (asymptotic) initial conditions.
+
+Thus, we expect to find a solution composed of three plane waves, all conforming with the symmetry (that is with their wave vectors proportional to each other), 
+the incoming wave, the transmitted wave on the other side of the interface and a reflected wave on the same side of the incoming wave.
+
+Maxwell's equations provide us with the jumping conditions for this problem, indeed, performing loop and box integrations as in the electrostatic/magnetostatic cases, (assuming $\mu=1$ and so $\veB=\veH$, and that the time derivatives of the fields are finite at the interfaces, so that their contributions vanish in the limit the integrations are at the boundary),  we get
+
+
+\beqarr
+\hat{n} \wedge [\veE_{\omega}]|_S &=& 0 \\
+\hat{n}\cdot [\veB_{\omega}]|_S &=&0 \\
+\hat{n} \wedge [\veB_{\omega}]|_S &=& 0 \\
+\hat{n}\cdot [n^{2}\veE_{\omega}]|_S &=&0
+\eeqarr
+%
+Where$[\cdot]$ indicates the field difference across the interface, and $n^{2}:=\eps\mu$. So we see that in this case the only lack of continuity is in the normal component of the electric field.
+
+Since the jumps are fixed, we must have that the waves have all the same time dependence, so the $\omega$'s are all the same.
+From the conditions,
+
+\[
+ k^2_I = k^2_R = \frac{\omega^2 n^2}{c^2} \;\;\; and \;\;\; k^2_T = \frac{\omega^2 n'^2}{c^2} = \frac{n'^2}{n^2}k^2_I
+\]
+%
+where $n$, ($n'$) are the left, respectively right, refraction indexes. 
+From this we see we can take 
+$k_R = -k_I$ (the other sign would just produce two waves in the same direction), and 
+$k_T = \frac{n'}{n} k_I$.
+
+We must see now what are the relative field strengths. From the above boundary conditions and equations \ref{eqn:wave-1}-\ref{eqn:wave-4}
+we get the following relations:
+
+
+\beqarr
+\veE_I + \veE_R - \veE_T &=& 0 \;\;\; \mbox{continuity of electric field,} \\
+n(\veE_I - \veE_R) - n'\veE_T &=& 0 \;\;\; \mbox{continuity of magnetic field, and \ref{eqn:wave-2}.} 
+\eeqarr
+%
+From which we obtain, 
+
+\beqarr
+\veE_T &=& \frac{2n}{n+n'}\veE_I \\
+\veE_R &=& \frac{n-n'}{n+n'} \veE_I
+\eeqarr
+
+For transparent media ($\eps$ real and positive), we have three plane waves without any dispersion nor dissipation and without any phase difference.
+In that case the energy fluxes of the incoming wave minus the one of the reflected wave should equal the one of the transmitted wave, indeed,
+recalling that $\veB = n \veE$ we have, 
+
+\beqarr
+\langle S_{left}\rangle_T \cdot \hat{n} &=& (\langle\veS_I\rangle_{T} - \langle \veS_R \rangle_{T})\cdot \hat{n} \nonumber \\
+                          &=& \frac{c\Re{n}}{8\pi}\{||\veE_I|^{2} - |\veE_R|^{2} \}\nonumber \\
+                          &=& \Re{n}(1-\frac{|n-n'|^2}{|n+n'|^2})|\veE_I|^2 = \frac{c}{8\pi}\frac{4\Re{n}|n||n'|}{|n+n'|^{2}}|\veE_I|^2 \nonumber
+\eeqarr
+%
+while, 
+\beq
+\langle S_{right}\rangle_T \cdot \hat{n} = \langle \veS_T \rangle_{T} \cdot \hat{n} = \frac{c\Re{n'}}{8\pi}|\veE_T|^2 = \frac{4|n|^{2}\Re{n'}}{|n+n'|^{2}}|\veE_I|^2 \nonumber
+\eeq 
+
+
+These two expressions coincide, as it should be because of energy conservation. 
+\ejer{Assume the left side medium is transparent while the one at the right is dissipative. Should the energy fluxes also coincide at the interface?
+Compute the energy flux as a function of the depth in the right media.}
+
+\ejer{If the incident media is not transparent both expressions do not coincide. Nevertheless energy conservation must hold, so there is an assumption which is invalid. Which one?}
+
+\ejer{Compute Poynting's vector for the total field on the left (incident plus reflected) and see under which conditions holds that it is the sum of individual Poynting's vector for each of the two fields.}  
+ 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Reflection and Refraction, the General Case.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ 
+
+We consider now the general case of reflection and refraction, that is the phenomena that can occur when a plane wave reaches a flat surface of discontinuity between two otherwise homogeneous and isotropic media. 
+We recall the general solution for plane waves,
+
+\beqarr
+\veE(t,\vex) &=& \Re(\veE_{\omega} e^{-i(\omega t - \vek \cdot \vex)}) \nonumber \\
+\veB(t,\vex) &=& \Re(\veB_{\omega} e^{-i(\omega t - \vek \cdot \vex)}), \nonumber 
+\eeqarr
+%
+with $\omega^{2} = \frac{\vek \cdot \vek c^{2}}{n^{2}}$, and $\vek \cdot \veE_{\omega}=0$.
+For some cases we shall allow $\vek$ to be complex, and not only of the form $\vek=a\vek'$ with $a$ complex and $\vek'$ real. 
+With $\vek$ not defining a real direction the solutions are strictly speaking no longer plane waves, for they do not have a planar symmetry in real space.
+
+We shall choose coordinates so that the plane $z=0$ is the interface plane, to the left we shall have a medium with refraction index $n$, and an incident wave on it.
+To the right we shall denote the refraction index by $n'$.
+Let us assume that the incident wave is a plane wave with wave number, $\vek_{I}$, real. Let us denote by $\hat{n}$ the unit normal to the discontinuity surface. If $\hat{n}$ is parallel to 
+$\vek_{I}$ we are in the case already considered, so we assume they are not parallel, so both define a plane, called the incidence plane, in our figure the $(x,z)$ plane.
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_27_reflexion_3d.pstex_t}
+    \caption{The incidence plane, 3 dimensional view.}
+    \label{fig:27_1}
+  \end{center}
+\end{figure}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_27_incidence_angle.pstex_t}
+    \caption{The incidence plane.}
+    \label{fig:27_1}
+  \end{center}
+\end{figure}
+ 
+As before we shall propose an ansatz consisting in a transmitted wave, with wave number vector $\vek_{T}$, and a reflected wave, with wave number vector $\vek_{R}$.
+Since the incident wave and the interface plane have a direction in common that direction will remain a symmetry direction, in our scheme that coincides with the $\hat{y}$
+direction, so we expect the wave vectors will not have any component along it, $k_{Iy}=k_{Ty}=k_{Ry}=0$.
+ 
+In order to be able to satisfy the jumping conditions at the interface we need the waves at both sides to have the same functional dependence both in time and in the directions tangent to the 
+interface, that is at the plane $z=0$.
+This means that $\omega_{I}=\omega_{R}=\omega_{T}$ and 
+$k_{Ix}=k_{Tx}=k_{Rx}$.
+
+Furthermore we have that 
+\beq
+\label{eqn:WV_norms}
+ \vek_{I}\cdot \vek_{I}=\vek_{R}\cdot\vek_{R}= \frac{n^{2}\omega^{2}}{c^{2}}.
+\eeq
+
+Since  $k_{Ix}=k_{Rx}$ and $\vek_{I}\cdot \vek_{I}=\vek_{R}\cdot\vek_{R}$, that is $k_{I}=k_{R}$, we have,
+
+\beq
+\frac{k_{Rx}}{k_{R}} = \frac{-k_{Ix}}{k_{I}}
+\eeq
+%
+if the medium to the left is transparent, then 
+\beq
+\sin\theta_{R} := \frac{k_{Rx}}{k_{R}} = \frac{-k_{Ix}}{k_{I}}:=-\sin\theta_{I},
+\eeq 
+so the reflection angle equals the incidence angle.
+
+Furthermore we have, 
+\beq
+ k^{2}_{Iz} = k^2_I - k^2_{Ix} = k^2_R - k^2_{Rx} = k^{2}_{Rz} \;\;\; or \;\;\;  k_{Iz} = \pm k_{Rz}.
+\eeq
+%
+we shall take $k_{Iz} = - k_{Rz}$ for we know we need a reflected wave (traveling to the left) to have a consistent solution.
+
+Since $k^{2}_{T}=\frac{n'^{2}\omega^{2}}{c^{2}} = \frac{n'^{2}}{n^{2}} \frac{n^{2}\omega^{2}}{c^{2}} = \frac{n'^{2}}{n^{2}}k_{I}^{2}$, 
+in the case the right medium is transparent, we have 
+
+\beq
+\sin\theta_{T}:= \frac{k_{Tx}}{k_{T}} = \frac{k_{Ix}}{k_{T}} = \frac{n}{n'} \frac{k_{Ix}}{k_{I}} := \frac{n}{n'}\sin\theta_{I},
+\label{eqn:snell}
+\eeq
+% 
+which in optics is known as Snell's law.
+Notice also that,
+
+\beq
+k_{Tz}^{2} = k_{T}^{2} - k^{2}_{Tx} = k_{T}^{2} - k_{Ix}^{2} = \frac{n'^{2}}{n^{2}} k_{I}^{2} - k_{Ix}^{2} = k_{I}^{2}(\frac{n'^{2}}{n^{2}} - \sin^{2} \theta_{I}).
+\eeq
+%
+Thus, if $n'<n$, both real, then there are incidence angles for which $k_{Tz}$ vanishes or becomes purely imaginary. 
+We call the limiting angle, for which $k_{Tz}=0$, the total reflexion angle, $\theta_r$, it is defined by the relation,
+
+\[
+ \sin{\theta_r} = \frac{n'}{n}.
+\]
+
+For those angles with $\theta_I>\theta_r$ the field decays exponentially inside the medium on the right and so we have total reflection. 
+On the above equation we must have take the positive root, that is $\Re k_{Tz} \geq 0$, in order to have a wave traveling to the right. 
+If $\Re k_{Tz}=0$, that is when 
+$n'< n$ both real, and $\sin^{2} \theta_{I} > \frac{n'^{2}}{n^{2}}$, then one must choose, for consistency, the root with $\Im k_{Tz} \geq 0$, so that the wave decays to the right.
+If both $\Re k_{Tz} \neq 0$, and $\Im k_{Tz} \neq 0$ then we can only make one choice and check for the other, that is, if we choose the root with $\Re k_{Tz}\geq 0$, 
+then we must check that $\Im k_{Tz} \geq 0$. If this does not happens, that is if $\Im (\frac{n'^{2}}{n^{2}} - \sin^{2}) = \Im \frac{\eps'}{\eps} < 0$, then we say one of the susceptibilities is unphysical.
+
+We now look for the relative field strengths. We consider two separate cases, in the first we shall assume the electric field is perpendicular to the incidence plane, that
+is in the $\hat{y}$ direction, in the second that it is in the incidence plane, the general case can be obtained by decomposing the general wave into these two directions.
+
+\subsection{Electric field perpendicular to the incidence plane}
+ 
+For the first case, we have the same situation as for the case of normal incidence already considered, except that now the magnetic field will not, in general be tangent to the interface.
+
+\beqarr
+E_{Iy} + E_{Ry} - E_{Ty} &=& 0 \;\;\; \mbox{continuity of electric field,} \\
+k_{Iz}(E_{Iy} - E_{Ry}) - k_{Tz}E_{Ty} &=& 0 \;\;\; \mbox{continuity of magnetic field, and \ref{eqn:wave-2}.} 
+\eeqarr
+%
+where we have only considered the $x$ component of equation \ref{eqn:wave-2}, since the $z$ component is automatically satisfied the from continuity of the electric field and the tangential component of the wave vector.
+As before we obtain, 
+
+\beqarr
+E_{Ty} &=& \frac{2k_{Iz}}{k_{Iz}+k_{Tz}}E_{Iy} 
+= 
+\frac{2\cos{\theta_{I}}}{\cos{\theta_{I}} + \sqrt{\left(\frac{n'}{n}\right)^2 - \sin^{2}{\theta_{I}}}} E_{Iy} 
+= 
+\frac{2\cos{\theta_{I}}\sin{\theta_{T}}}{\sin{(\theta_{I}}+\theta_{T})}E_{Iy} 
+\nonumber \\
+E_{Ry} &=& \frac{k_{Iz}-k_{Tz}}{k_{Iz}+k_{Tz}} E_{Iy} 
+= 
+\frac{\cos{\theta_{I}} - \sqrt{\left(\frac{n'}{n}\right)^2 - \sin^{2}{\theta_{I}}}}{\cos{\theta_{I}} + \sqrt{\left(\frac{n'}{n}\right)^2 - \sin^{2}{\theta_{I}}}}E_{Iy} 
+= 
+\frac{\sin{(\theta_{T}-\theta_{I})}}{\sin{(\theta_{I}}+\theta_{T})}E_{Iy},
+\eeqarr
+%
+that is, Fresnel's law. The second formulae are valid when the incident medium is transparent. The third formulae, in terms of incidence and transmission angles, are valid only for transparent media.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=0.4\textwidth]{Figure/small_n.eps}
+    \caption{$E_{I}$ and $E_{T}$ for the case where the electric field is tangent to the interface. Case $\frac{n'}{n}<1$.}
+    \label{fig:27-small_n}
+  \end{center}
+\end{figure}
+
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=0.4\textwidth]{Figure/large_n.eps}
+    \caption{$E_{I}$ and $E_{T}$ for the case where the electric field is tangent to the interface. Case $\frac{n'}{n}>1$.}
+    \label{fig:27-n_large}
+  \end{center}
+\end{figure}
+
+
+
+The other components of the electric field, namely those at the incidence plane, are zero.
+
+\ejer{Consider the equations for these other components, show that they form a linear homogeneous system and compute its determinant.}
+
+
+\subsection{Electric field at the incidence plane}
+
+
+In this case the Magnetic field will be perpendicular to the incidence plane, indeed, both $\vek_I$ and $\veE_I$ are at the incidence plane, and are perpendicular to each other, so define it, and $\veB_I$ has to be perpendicular to both, $\veB_I=(0,B_{Iy},0)$. Since $\veB = \vek \wedge \veE$ and $\vek \cdot \veE = 0$, we have, $\vek \wedge \veB = -(\vek \cdot \vek)\veE$ and therefore,
+
+% 
+% \ejer{Write the above expressions in terms of $n$, $n'$, and the incidence and transmition angles.
+% Check that for transparent media they reduce to,
+% 
+% \beqarr
+% E_{Ty} &=& \frac{\sin(\theta_T - \theta_I)}{\sin(\theta_T + \theta_I)} E_{Iy} \\
+% E_{Ry}  &=& \frac{2\cos(\theta_I)\sin(\theta_T)}{\sin(\theta_T + \theta_I)} E_{Iy}
+% \eeqarr
+% }
+
+\[
+\veE = \frac{-\vek \wedge \veB}{k^{2}}.
+\]
+% 
+Thus we expect to have the same formulae, but replacing $\vek_{I}$ by $\frac{\vek_{I}}{n^{2}}$, and $\vek_{T}$ by $\frac{\vek_{T}}{n'^2}$.
+
+
+Thus we get, 
+
+\beqarr
+B_{Ty} &=& \frac{2n'^{2}k_{Iz}}{n'^{2}k_{Iz}+n^{2}k_{Tz}}B_{Iy} 
+= 
+2\frac{(\frac{n'}{n})^{2}\cos{\theta_{I}}}{(\frac{n'}{n})^{2}\cos{\theta_{I}} + \sqrt{(\frac{n'}{n})^{2} - \sin^{2}{\theta_{I}}}}B_{Iy}
+= 
+\frac{\sin{2\theta_{I}}}{\sin{(\theta_{I}+ \theta_{T})}\cos{(\theta_{I}-\theta_{T})}}B_{Iy}\\
+B_{Ry} &=& \frac{n'^{2}k_{Iz}-n^{2}k_{Tz}}{n'^{2}k_{Iz}+n^{2}k_{Tz}} B_{Iy}
+= 
+\frac{(\frac{n'}{n})^{2}\cos{\theta_{I}} - \sqrt{(\frac{n'}{n})^{2} - \sin^{2}{\theta_{I}}}}{(\frac{n'}{n})^{2}\cos{\theta_{I}} + \sqrt{(\frac{n'}{n})^{2} - \sin^{2}{\theta_{I}}}}B_{Iy} 
+= 
+\frac{\tan{(\theta_{I} - \theta_{T})}}{\tan{(\theta_{I}+\theta_{T})}}B_{Iy},
+\eeqarr
+%
+As above, the second formulae are valid when the incidence medium is transparent, the third, in terms of incidence and transmission angles, are valid only for transparent media.
+
+
+\subsection{Reflexion Coefficients}
+
+The reflexion coefficients are defined as the ratio of the reflected power (normal component of Poynting vector) vs the incident power for each mode.
+That is, 
+
+\[
+ R :=  \frac{\cos{\theta_R} |\veE_R||\bar{\veB_R}|}{\cos{\theta_I} |\veE_I||\bar{\veB_I}|} =  \frac{n \cos{\theta_R} |\veE_R|^2}{n \cos{\theta_I} |\veE_I|^2} = \frac{|\veE_R|^2}{|\veE_I|^2}
+\]
+
+For transparent media they become,
+
+\beqarr
+R_{\perp} &=& \frac{\sin^2{(\theta_T-\theta_R)}}{\sin^2{(\theta_T+\theta_R)}} \label{eqn:Rperp} \\
+R_{||} &=& \frac{\tan^2{(\theta_T-\theta_R)}}{\tan^2{(\theta_T+\theta_R)}} \label{eqn:R||}
+\eeqarr
+
+\ejer{From this coefficients, and energy conservation find a bound for the power of the transmitted power as a function of the incident power.}
+
+\subsection{Total Polarization Angle or Brewster angle}
+
+Note that the numerator in the expression for $B_{Ry}$ in the case the incidence medium is transparent can be made to vanish for a given angle.
+In this case we will also have $R_{||}=0$. 
+Indeed, setting $B_{Ry}=0$ in the expression above and squaring each part we get,
+
+\[
+ \left(\frac{n'}{n}\right)^4 \cos^2{\theta_I} = \left(\frac{n'}{n}\right)^2 - \sin^2{\theta_I}
+\]
+%
+This is a quadratic equation for $x:=\left(\frac{n'}{n}\right)^2$. By inspection we see that one solution of it is, 
+
+\[
+ \left(\frac{n'}{n}\right) = \tan{\theta_I}
+\]
+%
+Thus, there is always an incidence angle, called the \textsl{Brewster angle}~\index{Brewster angle},
+
+\[
+ \arctan{\theta_b} := \left(\frac{n'}{n}\right)
+\]
+ such that the reflected wave is totally polarized in the direction tangent to the interface.
+From the above expression we see that these incidence angle satisfies, 
+
+
+\[
+\cos{\theta_b} = \left(\frac{n}{n'}\right) \sin{\theta_b} = \sin{\theta_T}
+\]
+% 
+where we have used \ref{eqn:snell}, and where $\theta_T$ is the transmission angle corresponding to the incidence angle $\theta_b$.
+Therefore we see that $\theta_T = \frac{\pi}{2} + \theta_b$ so the incidence direction is perpendicular to the transmission direction.
+Notice that in this case the denominator in \ref{eqn:R||} for $R_{||}$. So this coefficient indeed vanishes.
+
+\subsection{Total Reflexion}
+
+Another interesting feature of the reflexion coefficients arises in the case in which the reflection media is less optically dense than the incidence media, $n'<n$. 
+As we saw, in this case, for angles bigger than $\theta_r$, those fields have the form,
+
+\[
+ \frac{a - ib}{a + ib}, \;\;\;\; \mbox{$a$ and $b$ real}
+\]
+
+so they absolute value is unity. Thus $R_{\perp}=R_{||}=1$. Energy conservation then implies that the transmitted flux in the incidence direction vanishes.
+This does not means that the fields inside vanish, they decay inside, but their Poynting vector is tangent to the interface.
+Note that although the magnitude of the reflected field coincide with that of the incidence one,  there is a phase change between them.
+It is given by
+
+\[
+ e^{-i\delta} = \frac{a - ib}{a + ib},\;\; \Longleftrightarrow \;\; \tan{\frac{\delta}{2}}=\frac{b}{a}
+\]
+
+\ejer{Find the expression for the phase difference between the parallel and perpendicular phases.}
+
+The general behavior of the reflexion coefficients can be seen on the following figures [\ref{fig:27-RefCoef}-\ref{fig:27-RefCoef-01}].
+Notice that $R_{||} \leq R_{\perp}$ so that in general the reflected light is (partially) polarized in the normal direction to the incidence angle. 
+ 
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=0.4\textwidth]{Figure/reflexion_coeff.eps}
+    \caption{Reflexion coefficient for the case $n' > n$. }
+    \label{fig:27-RefCoef}
+  \end{center}
+\end{figure}
+
+\begin{figure}[htbp]
+  \begin{center}
+     \includegraphics[width=0.4\textwidth]{Figure/reflexion_coeff_01.eps}
+    \caption{Reflexion coefficient for the case $n' < n$. }
+    \label{fig:27-RefCoef-01}
+  \end{center}
+\end{figure}
+
+%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Skin effect and the surface impedance of metals}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+An important case is the low frequency limit of a conducting medium, that is, a metal. In that case,
+
+\[
+\eps' \approx \frac{i4\pi \sigma}{\omega}, \;\;\; |\eps| >> 1.
+\]
+%
+and so,
+
+\[
+n' \approx \sqrt{\frac{2\pi \sigma}{\omega}}(1+i),
+\]
+%
+If the wave length of a wave incident in the metal surface is much longer than $\delta := \frac{c}{\sqrt{2\pi \sigma \omega}}$ the tangential component of the transmitted wave vector will be small compared with
+the normal component. 
+Thus, inside a metal we will have a wave vector given by $\vek \approx \frac{\sqrt{2\pi \sigma \omega}}{c}(1+i)\hat{k}$ and so will decays along that direction like 
+$e^{\frac{\sqrt{2\pi \sigma \omega}}{c}z}$, that is, at a distance,
+
+\[
+ \delta = \frac{c}{\sqrt{2\pi \sigma \omega}}
+\]
+%
+the field has decreased to half its value. The fact that we have decay does not means there is absorption, it could means reflection, or in general, scattering. 
+The skin effect is the fact that the electric fields penetrate a metal a length $\delta$ called the metal skin thickness.
+
+Thus, the derivatives which are really important in Maxwell's equations inside the metal are the normal derivatives. 
+Thus, inside the metal the solution would be approximately a plane wave perpendicular to the metal surface.
+That is, defining $\zeta = \frac{1}{n'}$,
+
+\beq
+\label{eqn:metalBC}
+ \veE_T = \sqrt{\frac{\mu'}{\eps'}} \veH_T \wedge \hat{k} := \zeta  \veH_T \wedge \hat{k}.
+\eeq
+
+For the case we are dealing with, 
+
+\[
+ \zeta = \zeta_r + i \zeta_i = (1-i)\sqrt{\frac{\omega\mu'}{8\pi \sigma}} \;\;\;\;\; |\zeta| << 1,
+\]
+% 
+where we are considering $\mu$ and $\sigma$ (the resistivity) to be real.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=0.4\textwidth]{Figure/metal.eps}
+    \caption{$E_{I}$ and $E_{T}$ for a metal in the case where the incident electric field is tangent to the interface. }
+    \label{fig:27-Metal}
+  \end{center}
+\end{figure}
+
+ 
+Expression \ref{eqn:metalBC} can be considered as a boundary condition to the external fields. This is so because they are tangential components of the fields and so are continuous across the metal surface.
+Indeed, for the expert, this expression can be considered as a mixture of outgoing and incoming modes for Maxwell's equations.
+The condition is stable, and so allowed, if the energy leaks from the interface towards the inside of the metal, that is, if the normal component of Poynting vector is positive,
+
+\[
+\label{eqn:metalEL}
+ \langle \veS \cdot \hat{k} \rangle := \frac{c}{8\pi}\real (\veE_T \wedge \veH^{\star}_T) = \frac{c}{8\pi} \zeta_r |\veH_T|^2 \geq 0.
+\]
+
+So \ref{eqn:metalBC} is a good boundary condition  provided that,
+
+\[
+ \zeta_r > 0.
+\]
+So the correct root must be taken in the relation defining $\zeta$.
+
+Since $\zeta$ is small compared to unity we can approximate the outside field as the field with trivial boundary condition where no field is allowed inside the metal.
+With this approximation we can estimate, using \ref{eqn:metalEL}, and the magnetic field computed, the energy lost inside the metal by unit surface and unit time.
+
+\ejer{Find the frequency range (or/and wave length) for which cooper satisfies the approximations assumed above. Compute $\delta_{cooper}$.}
+
+For cooper we have, $\rho = 1.68 \times 10^{-8} \;\frac{Ohm}{m} = 1.18\times 10^{-17}\; s$ or $\sigma=5.\times 10^{17}\; s^{-1}$.
+
+Defining $\delta_{\sigma} := \frac{c}{2\pi \sigma} = \frac{c\rho}{2\pi}$, then the decay length is given by $\delta = \sqrt{\delta_{\sigma}\lambda}$, where $\lambda:=\frac{c}{\omega}$ is the vacuum wave length of the incident wave. While $|\zeta| = \sqrt{\frac{\delta_{\sigma}}{\lambda}}$. For cooper we have, $\delta_{\sigma} \approx 10^{-2}nm$, while visible light has a wave length of the order of $\lambda = 100 nm$.

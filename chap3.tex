@@ -1,0 +1,539 @@
+%\documentstyle{book} \myinput{extdef} \myinput{format} \begin{document}
+
+\chapter{The Symmetries of Maxwell's Equations}
+\label{chap_SME}
+
+
+A very important tool for understanding the physics has been the study of
+its symmetries. 
+
+What is a symmetry? Is a property of the equations which allow to find
+more solutions once one is given. Some times, as we saw in the case of the
+wave equation, all solutions.
+
+\section{Time Translation}
+
+A simple example, which already appears in classical mechanics, is the
+symmetry under time translation: Since Maxwell's equations do not depend
+explicitly on the time variable, that is there is no preferred origin of
+time, if \((\veE (t, \vex), \veB(t, \vex))\) is a solution with sources
+\((\rho (t, \vex), J(t, \vex))\), then 
+\(\veE_{T}(t, \vex), \veB_{T}(t, \vex)) := (\veE (t - T, \vex), \veB(t - T,
+\vex))\) is also a solution with sources 
+
+\noindent
+\((\rho_{T}(t, \vex), \veJ_{T}
+(t, \vex)) = (\rho (t - T, \vex), \veJ (t - T, \vex))\). To see this, we
+insert the potentially new solution into Maxwell's equations,define \(u := t - T\), 
+and use the chain rule to obtain:
+
+\begin{eqnarray*}
+\frac{\partial \veE_{T}}{\partial t} (t, \vex) & = & \frac{\partial
+\veE}{\partial t} (u, \vex) = \frac{\partial u}{\partial t} \frac{\partial
+\veE}{\partial u} (u, \vex)\\
+& = & \frac{\partial \veE}{\partial u} (u, \vex) = c \grad \wedge \veB (u,
+\vex) - 4 \pi \veJ (u, \vex) \\
+& = & c \grad \wedge \veB_{T} (t, \vex) - 4 \pi \veJ_{T} (t, \vex).
+\end{eqnarray*}
+
+\noindent
+%
+For the other equations the procedure is identical and is left as an
+exercise. 
+
+\ejer{To see that there are equations which do not have such a symmetry
+consider the equation \( \frac{\partial \veE}{\partial t} = t \grad \wedge
+\veE\). Show that this one does not have the above time symmetry. Does it
+have another symmetry?}
+
+\section{Space Translations}
+
+Time translation can easily explained by saying: {\it Since in physics
+there is no privileged time instants (not so in Cosmology), then any
+starting point is equivalent and so if we have a given evolution
+-solution- we also could have an ``advanced one", by an arbitrary time
+interval.} 
+
+By the same reasoning, since no spatial (cartesian) coordinates
+explicitly appear, (nor in any of the fundamental equations of physics)
+there is no preferred origin and therefore if we have a solution, \((\veE (t, \vex), \veB (t,
+\vex))\), corresponding to a charge a distribution \((\rho (t, \vex),
+\veJ(t, \vex))\), we also have its translated, \((\veE_{\veL}(t, \vex),
+\veB_{\veL}(t, \vex)) = (\veE(t, \vex - \veL), \veB(t, \vex - \veL))\) which
+correspond to the translated charge distribution, 
+\((\rho_{\veL}(t, \vex), \veJ_{\veL}(t, \vex)) = (\rho(t, \vex - \veL), \veJ(t, \vex - \veL))\),
+where $\veL$ is a constant vector which indicates the distance and
+direction of the translation. Again, we check this for one of the
+Maxwell's equation, leaving the checking on the others as an exercise. 
+
+\begin{eqnarray*}
+\frac{\partial \veE_{\veL}}{\partial t} (t, \vex) & = & 
+                      \frac{\partial \veE}{\partial t} (t, \vex - \veL) \\
+                    & = & \frac{\partial \veE}{\partial t} (t, \vex') \\
+                    & = & c \grad' \wedge \veB (t, \vex') - 4 \pi \veJ(t, \vex'),
+\end{eqnarray*}
+
+\noindent
+where we have defined \(\vex' := \vex - \veL\).
+%
+Since
+\begin{eqnarray*}
+\frac{\partial \veB}{\partial x^{i}} & = & \frac{\partial x'{}^{j}}{\partial
+x^{i}} \frac{\partial \veB}{\partial x'{}^{j}} = \delta_i{}^j \frac{\partial
+\veB}{\partial x^{'j}} = \frac{\partial \veB}{\partial x'{}^{i}} ,
+\end{eqnarray*}
+
+\begin{eqnarray*}
+\grad' \wedge \veB(t, \vex') & = & 
+\grad \wedge \veB(t, \vex'(\vex)) 
+= \grad \wedge \veB(t, \vex - \veL) = \grad \wedge \veB_{\veL} (t,\vex),
+\end{eqnarray*}
+
+\noindent
+and the result follow immediately. 
+
+\section{Rotation}
+
+Space do not only does not have a preferred origin, but also does not have
+a preferred direction or orientation, all of them are alike. 
+Thus, if we rotate any given solution we should expect to get another
+solution, and this for any origin we phase. Since in Maxwell's equations
+we are dealing with vectorial quantities, we must be a bit more
+careful and note that the vectors also must rotate! See figure.
+
+%\vspace{5cm}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \myinput{Figure/fig3_1}
+    \caption{A 90 degree rotation}
+    \label{fig:3_1}
+  \end{center}
+\end{figure}
+
+The rotated solution would be 
+\[
+(\veE_{R}(t, \vex), \veB_{R}(t, \vex)) = (R (\veE(t, R^{-1} (\vex))),
+R(\veB(t, R^{-1}(\vex))))\]
+corresponding to the rotated source:
+\[
+(\rho_{R}(t, \vex), \veJ_{R}(t, \vex)) = (\rho (t, R^{-1}(\vex)),
+R(\veJ(t, R^{-1}(\vex))))\]
+where \([R(\veE)]^{i} = R^i{}_j E^{j}\) and \([R^{-1} (\vex)]^{i} =
+[R^{-1}]^{i}{}_j x^{j}\).
+
+We check this for the evolution and constraint equations for $\veE$. The
+others are similar. 
+\begin{eqnarray*}
+\frac{\partial \veE_{R}}{\partial t} (t, \vex) & = &
+\frac{\partial}{\partial t} 
+R (\veE(t, R^{-1}(\vex))) = R (\frac{\partial \veE}{\partial t} (t, R^{-1}
+(\vex)))  \\
+& = & c R (\grad' \wedge \veB(t, R^{-1} (\vex)) - 4 \pi R \veJ(t, R^{-1}
+(\vex)), 
+\end{eqnarray*}
+
+\noindent
+where the curl is with respect to the variable \(\vex' = R^{-1}(\vex)\). 
+We write now the curl in components, 
+\[
+[\grad' \wedge \veB (t, \vex')]^{i} = {\cal E}^{ijk} \frac{\partial}{\partial x'{}^{j}} B_{k}(t, \vex') 
+                                    = {\cal E}^{ijk}  \frac{\partial x^{e}}{\partial x^{'j}} \frac{\partial B_{k}}{\partial x'{}^{e}} (t, \vex),
+\]
+
+\noindent
+but \(x^{e} = R^{e}{}_n x^{'n}\) and so \(\frac{\partial x^{e}}{\partial
+x'{}^{j}} = R^{e}{}_j\). 
+
+On the other hand, since $\veB$ appears in the curl with its ``index
+down", and \(\veB \cdot \veB = B^{k} B_{k}\) must be a scalar,
+we must have that 
+\(\veB \cdot \veB = \veB_R \cdot \veB_R\), so the index down version of
+$\veB$ must change with the inverse transformation, $[B_R]_k = [R^{-1}]{}^l{}_k [B]_l$.
+Therefore, \([B]_{k} = R^{l}_k [B_{R}]_l\), 
+[Notice that this is the same change as the one for the differential $\nabla_i$.] 
+so, 
+\[
+[\grad' \wedge \veB]^{i} = {\cal E}^{ijk} R^{e}{}_j R^{n}{}_k [\grad]_e
+[\veB_{R}]_{k}. 
+\]
+%
+But the vector product is an invariant operation, and so the vector
+product of two rotated vectors should be the rotated of the vector product
+of the vectors prior to the rotation, that is 
+\(R(v) \wedge R(w) = R(v \wedge w)\), but distinguishing between vectors
+with the index up to the ones with the index down in the formulae, this
+implies, 
+\[
+{\cal E}^{ijk} R^{e}{}_j R^{n}{}_k = [R^{-1}]^{i}{}_m {\cal E}^{men},
+\]
+
+\noindent
+(or equivalently, \({\cal E}^{ijk} R^{m}{}_i R^{l}{}_j R^{n}{}_k = det (R)
+{\cal E}^{mln}, \) that is \(det R = 1\) for rotations.)
+
+\noindent
+with this formula, we see that, 
+
+\begin{eqnarray*}
+& & c  (R (\grad' \wedge \veB (t, \vex')) - 4 \pi/c \veJ(t,\vex'))\\ 
+& = & c \grad \wedge \veB_{R} (t, \vex) - 4 \pi \veJ_{R}(t, \vex)
+\end{eqnarray*}
+%
+and the result follows.
+
+\ejer{Check that: \({\cal E}^{ijk} R^{l}{}_i R^{m}{}_{j} R^{n}{}_k = det(R)
+{\cal E}^{lmn}\), for any matrix $R^{l}{}_i$; and that $det (R) = 1$ for
+rotations. Hint: for the last part use that any rotation can be given in
+term of five known consecutive transformations, each one of determinant
+one. Or realize that the final expression is independent of the coordinate system and choose the coordinates after giving
+the rotation so as to make it leave invariant one of the axis.} 
+
+We check now the constraint equation for $\veE$.
+
+\begin{eqnarray*}
+\grad \cdot \veE_{R}(t, \vex) & = & \grad \cdot R(\veE(t, R^{-1}(\vex))) \\
+                              & = & \frac{\partial}{\partial x^{l}} R^{l}{}_k[\veE (t, \vex')]^{k} \\
+                              & = & \frac{\partial x'{}^{i}}{\partial x^{l}} R^{l}{}_k\frac{\partial}{\partial x^{'i}} [\veE (t, \vex')]^{k} \\
+                              & = & [R^{-1}]^{i}{}_l R^{l}{}_k \frac{\partial}{\partial x^{'i}} [\veE(t,\vex')]^{k} \\
+                              & = & \frac{\partial}{\partial x'{}^{k}}[\veE(t, \vex')]^{k} \\
+                              & = & \grad' \cdot \veE(t, \vex') \\
+                              & = & 4 \pi \rho (t,\vex') \\
+                              & = & 4 \pi \rho (t,R^{-1}(\vex)) \\
+                              & = & 4 \pi \rho_{R} (t, \vex).
+\end{eqnarray*}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Discrete Symmetries}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+The symmetries we where considering until now were continuous, because the
+parameters, $T, \veL$ and $R$ could be made to vary continuously from point
+to point, even more, they could be deformed up to the identity
+transformation: \(( T \to 0, \veL \to 0, R \to I)\). We now look at
+transformations which do not have this properties. 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{Time Inversion}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+Maxwell's equations not only do not have a preferred origin of time but
+also do not have an arrow of time. This property, which is also shared
+with all fundamental equations of physics, says that if we have a
+solution, we also have its time reserved one, that is, where all happens
+as if we where watching a movie starting from the end. As in the case of
+rotations, in this case the symmetry does not only involve the change 
+$t \to -t$, but it also must involves same change on the fields, $\veE$ and $\veB$. 
+For simplicity in the presentation we shall assume each of one these vectors
+changes just by a constant factor. Since the application of two
+consecutive time inversion is the identity \((t \to -t, (-t) \to - (-t) =
+t)\), those constant factors must have unit square and so they must be $+1$
+or $- 1$. Thus we assume the symmetry has the form:
+\[
+(\veE_I (t, \vex), \veB_I(t, \vex)) = (a_{E} \veE(-t, \vex), a_{B}
+\veB(-t, \vex)) \]
+with \(a^{2}_{E} = a^2_{B} = 1\), both real. 
+Using now the equations we shall fix these values.
+
+Since this symmetry concerns only with the time variable the constraint
+equations must hold identically, so in particular we must have the obvious
+result, \(\rho_{I}(t, \vex) = a_{E} \rho(-t, \vex)\). 
+
+Since
+\begin{eqnarray*}
+ \frac{\partial \veE_{I}}{\partial t} (t, \vex) 
+& = & a_{E}\frac{\partial \veE}{\partial t} (-t, \vex) \nonumber \\
+& = & a_{E} \frac{\partial (-t)}{\partial t} \frac{\partial \veE}{\partial (-t)} (-t, \vex) \nonumber \\
+& = & - a_{E} \frac{\partial \veE}{\partial u} (u, \vex), 
+\end{eqnarray*}
+we have,
+\begin{eqnarray*}
+\frac{\partial \veE_{I}}{\partial t} (t, \vex) 
+&=& - a_{E} [c \grad \wedge \veB (u, \vex) - 4 \pi \veJ(u, \vex)] \nonumber \\ 
+& = & -a_{E} [a_{B} c \grad \wedge \veB_{I}(t, \vex) -4 \pi \veJ(- t, \vex)]
+\end{eqnarray*}
+similarly,
+\begin{eqnarray*}
+\frac{\partial \veB_{I}}{\partial t}(t, \vex) & = &
+-a_{B} \frac{\partial \veB}{\partial u} (u, \vex) \nonumber \\
+& = & - a_{B} [- c \grad \wedge \veE (u, \vex)] \nonumber \\
+& = & + a_{B} a_{E} [c \grad \wedge \veE_{I}(t, \vex)]
+\end{eqnarray*}
+
+\noindent
+thus we must have, $a_{B} a_{E} = - 1$ and \(\veJ_{I}(t, \vex) = - a_{E}
+\veJ(-t, \vex) \;\; \rho_{I}(t, \vex) = a_{E} \rho(-t, \vex)\). It is then
+natural to take $a_{E} = 1$ and $a_{B} = -1$, for since $\veJ$ is a
+current, (charge density times velocity) it should change sign with time
+reversal, for velocities certainly do. 
+Thus we conclude that time reversal involves a sign change in $\veB$ and
+$\veJ$. 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{Space Inversion}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+Space inversion is the symmetry which you experiment daily when you comb
+the hair of that ugly guy which look at you from inside the mirror. That
+guy is the space inverted symmetric of yours, in that case the axis
+perpendicular to the mirror has been inverted. So we now, instead of
+changing the time from $t$ to $-t$, we change the axis $\hat{z}$, say,
+from $z$ to $-z$. This is a linear transformation which changes -inverts- the $\hat{z}$ axis and leave invariant the other two, so it is like a
+rotation, but with determinant equal to $-1$. 
+
+\ejer{Check this last assertion.}
+
+\ejer{Check that inverting two axis is a transformation with determinant
+one. Check that indeed this that can be accomplished by a rotation.}
+
+Since the transformation is linear we do not have to redo the calculation
+we made for rotations, it is similar to it except that since the
+determinant of the transformation is minus one, in analogy with the time
+inversion symmetry, $\veB$ must have an extra $-1$ change!
+
+As we shall see latter this comes about because $\veB$ itself is in fact
+made out of the curl of a proper vector, i.e. one which changes like
+$\veE$ under a space inversion, and so, since the Levi-Civita symbol
+changes sign under space inversion, so does $\veB$. 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\section{Galilean Transformations.}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+According to the Galilean principle of relativity, the laws of physics
+should be the same for systems which are moving with respect to each other
+with constant relative velocities [one in uniform motion with respect to
+the other.] Consider, for instance, the equation of motion for a system of two
+particles which are subject to a force which only depends on the relative position of that particles,
+that is, 
+
+\begin{eqnarray*}
+ m \frac{d^2 \vex_1(t)}{d t^2} &=& \veF_1(\vex_1(t)-\vex_2(t))\\
+ m \frac{d^2 \vex_2(t)}{d t^2} &=& \veF_2(\vex_1(t)-\vex_2(t)),
+\end{eqnarray*}
+as it would be the case for motion under the influence of their gravitational attraction.
+The Galilean principle of relativity, for this case would then imply that 
+\((\vex_1'(t),\vex_2'(t)) = (\vex_1(t) + \vev t, \vex_2(t) + \vev t)\) is also a solution, 
+if \((\vex_1'(t),\vex_2'(t))\)  was one.
+Indeed, 
+\begin{eqnarray*}
+m \frac{d^{2}\vex_1'}{d t^{2}} & = & m \frac{d^{2}}{d t^{2}} (\vex_1(t) + \vev t) \\
+                               & = & m \frac{d^{2}}{ d t^{2}} \vex_1(t) \\
+                               & = & \veF(\vex_1(t)-\vex_2(t))  \\
+                               & = & \veF(\vex_1(t) + \vev t - (\vex_2(t)-\vev t) )\\
+                               & = & \veF(\vex_1'(t) - \vex_2'(t) ).
+\end{eqnarray*}
+
+\ejer{Check this for the case of two particles interacting through a spring of Hooke constant $k$, that is
+find the solution corresponding to the particles (and the spring) traveling with constant
+velocity $\vev$.}
+
+In the case of electromagnetism this principle would imply, for instance,
+that if one has two equal capacitors with the same potential difference
+between its plates, and one is in the surface of the earth and the other
+over a ship sailing nearby, then the forces between the plates should be
+equal for both capacitors. In galilean terms we are then saying, if 
+\((\veE(t, \vex), \veB(t, \vex))\) is a solution, then 
+
+\[
+(E_{g}(t, \vex) := F_{\vev} \veE(t, \vex - \vev t) + G_{\vev} \veB(t, \vex
+- \vev t), \veB_{j}(t, \vex) := \tilde{F}_{\vev} \veE(t, \vex - \vev t) +
+\tilde{G}_{\vev} \veB(t, \vex - \vev t) 
+\]
+
+\noindent
+should be also a solution, for some set of linear transformations,
+\((F_{\vev}, G_{\vev}, \tilde{F}_{\vev}, \tilde{G}_{\vev})\) where 
+\([F_{\vev} \veE]^{i} = F^{i}_{\vev j} [\veE]^{j}\), etc.
+
+Since $\vev$ is a constant velocity, not only in time but also in space,
+and because of the linearity of Maxwell's equations the linear
+transformations can neither depend on the fields $\veE$ nor $\veB$, they
+must be constant in both time and space and only depend on $\vev$.
+Furthermore, 
+\[
+F_{\veo} = Id. \;\;\; G_{\veo} = 0, \;\;\; \tilde{F}_{\veo} = 0 , \;\;\; \tilde{G}_{\veo} = Id.
+\]
+
+Notice that we have to allow for this type of transformation which mixes
+both $\veE$ and $\veB$, for in the above example the capacitor plates would
+be moving and so generating currents, this in turn would generate magnetic
+fields which in turn would contribute to the total force.
+
+Let us see now if these new fields we have defined also satisfy Maxwell's
+equations. To simplify the calculation we consider only vacuum solutions
+(or just look at the solution in an empty region) and decouple them taking
+a time derivative to the solution equations to get, 
+\begin{eqnarray*}
+\frac{\partial^{2}}{\partial t^{2}} \veE & - & c^2 \Delta \veE = 0 \\
+\frac{\partial^{2}}{\partial t^{2}} \veB & - & c^2 \Delta \veB = 0.
+\end{eqnarray*}
+
+We apply these two equations to $\veE_{g}$ and $\veB_{g}$ respectively, if
+they are not solutions to these equations they can not be solutions to the
+complete set of Maxwell's equations either. 
+
+Substituting in the equation for $\veE$ we get, 
+
+\begin{eqnarray*}
+(\partial^{2}_{t} \veE_{g} - c^{2} \Delta \veE_{g}) 
+& = & F_{\vev} (\frac{\partial^{2}}{\partial t^{2}} \veE{(t, \vex')} - c^2 \Delta' \veE{(t, \vex')}) 
++ G_{\vev}(\frac{\partial^{2}}{\partial t^{2}} \veB{(t, \vex')} - c^2 \Delta' \veB{(t, \vex')})\\
+& & - 2 \vev \cdot \grad' (\frac{\partial}{\partial t} (F_{\vev} \veE(t, \vex') + G_{\vev} \veB(t, \vex'))) \\
+& & + ( \vev \cdot \grad')(\vev \cdot \grad')(F_{\vev} \veE(t, \vex') + G_{\vev} \veB(t, \vex')),
+\end{eqnarray*}
+
+\noindent
+where we have used that 
+\(\frac{\partial}{\partial t} \mid_{\vex} f(t,
+\vex - \vev t) = \frac{\partial f}{\partial t}(t, \vex') - \vev \cdot
+\grad' f(t, \vex')\), and that \(\grad f(t, \vex - \vev t) = \grad' f(t,
+\vex')\)
+ with 
+\(\vex' = \vex - \vev t \). 
+
+Using that the original $\veE$ and $\veB$ satisfy the wave equation, and
+the evolution equations we see that $\veE_{g}$ satisfies the wave equation
+if and only if
+\begin{eqnarray*}
+& & - 2 c(\vev \cdot \grad')(F_{\vev}(\grad' \wedge \veB(t, \vex')) -
+G_{\vev}(\grad \wedge \veE(t, \vex')))\\
+& & + (\vev \cdot \grad')(\vev \cdot \grad')(F_{\vev}(\veE(t, \vex') +
+G_{\vev}(B(t, \vex'))) = 0
+\end{eqnarray*}
+
+Consider now this relation at $t = 0$. We see that this is a relation
+between initial data, and that this relation is different than the
+constraint equations (for it involves curls). So this relation is
+enforcing further constraints to the ones already imposed by Maxwell, that
+is, imposing that the transformation \((\veE, \veB)
+\stackrel{\vev}{\longrightarrow} 
+(\veE_{g}, \veB_{g})\) be invertible, which should be the case, for the
+transformation with $- \vev$, is certainly its inverse, one can see that
+there are solutions to Maxwell's equations (initial data to them) which
+would not satisfy Galilean Relativity~\footnote{To see this in more detail,
+assuming our transformations are smooth note that \(F_{\vev} = Id + O(\mid
+\vev \mid)\) and \(G_{\vev} = O(\mid \vev \mid)\), since the relation has
+to vanish order by order we see that to first order we must have, 
+\((\vev \cdot \grad')(\grad' \wedge \veB(t, \vex')) = 0\), which is
+clearly an extra constraint.}.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \myinput{Figure/fig3_2}
+    \caption{A wave seen by two observers}
+    \label{fig:3_2}
+  \end{center}
+\end{figure}
+
+
+We are in trouble, either Galilean Relativity is wrong or Maxwell's
+equations are wrong. The two together are inconsistent. One has two
+logically consistent formalism, only experiments can decide. The incredible
+amount of phenomena described by Maxwell's equations tell us that it is
+the Galilean Principle of Relativity the one which must be abandoned. We
+shall come back to this point latter in the book. 
+
+One could have guessed the result of our calculation, for we already
+remarked that in Maxwell's equation there appears a constant with
+dimensions of velocity. In that moment we should have asked: What is
+moving with that velocity? and: With respect to what are we computing that
+velocity? The answer to the first was already given, it is the velocity of
+propagation of electromagnetic waves. The second will be answered latter
+in the book. For the moment we shall content ourselves to seeing how 
+the constant $c$ appears on Maxwell equation.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{The origin of the constant $c$ on Maxwell's equations}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+To see how it appears we shall resort to there experimental facts:
+
+1.-) Charge Conservation. Mathematically this translate into the
+continuity equation, 
+\[
+\frac{\partial \rho}{\partial t} + \grad \cdot \veJ = 0 
+\]
+
+From this we can obtain the dimensions of the electric current across a
+surface, $S$, \(I = \int_{s} \veJ \cdot \ven ds\). Therefore,
+\footnote{Square brackets here means ``the dimension of" the quantity
+inside them.} 
+\[
+[I] = [J] L^2 = ([\rho] \frac{L}{T}) L^2,
+\]
+where $L$ is length and $T$ time. But \(q = \int_{v} \rho d v\) and so 
+
+\noindent
+\([I] = (\frac{[q]}{L^3}) \frac{L^3}{T} = \frac{[q]}{T}\).
+
+2.-) Coulomb's Law. The electric force between two particles of charge $q$
+and $q'$ respectively is,
+\[
+F_{c} = k_{1} \frac{q q'}{r^{2}}
+\]
+where $r$ is the distance between them. From this we deduce, 
+\[
+[k_{1}] = [F] \frac{L^2}{[q]^2} = \frac{ML}{T^2} \frac{L^{2}}{[q]^2}.
+\]
+
+3.-) Amp\`{e}re's Law. The force between two parallel wires of length $l$
+and separation $d$ carrying currents $I$ and $I'$ respectively is: 
+\[
+F_{A} = k_{2} I I' \frac{l}{d}
+\]
+
+From here we see that,
+
+\[
+[k_2] = \frac{[F_{A}]}{[I]^2} = \frac{[F_{A}] T^2}{[q]^2} \mbox{therefore,}
+\]
+
+\[
+\frac{[k_{1}]}{[k_{2}]} = \frac{L^{2}}{T^{2}} = [c]^2
+\]
+
+Of course these laws not only allow to know the dimensions of $c$, put
+also its value! In spite of the fact that they are basically stationary
+experiments, where nothing travels to the speed $c$.
+
+\section{Other Symmetries}
+
+\ejer{Check that in vacuum Maxwell's equations also have the symmetry:
+
+\begin{eqnarray}
+ \tilde{\veE} &=& \cos(\alpha) \veE + \sin(\alpha) \veB \nonumber \\
+ \tilde{\veB} &=& \cos(\alpha) \veB - \sin(\alpha) \veE.
+\end{eqnarray}
+Generalize it further. }
+
+
+\ejer{Check that the energy does not change under the above symmetry.}
+
+\ejer{Use the vacuum Maxwell's equations to find the time derivative and divergence of 
+$\veW := \veE + i\veB$}
+
+
+
+
+
+
+
+%\end{document}
+
+

@@ -1,0 +1,21 @@
+\begin{picture}(0,0)%
+\includegraphics{Figure/fig_27_reflexion_3d.eps}%
+\end{picture}%
+\setlength{\unitlength}{2901sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(4444,4704)(-1001,-3853)
+\put(2116,-1726){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,0}$\fve{n}$}%
+}}}}
+\put(1486,-2581){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.53,.81,1}$\ve{k}_{I}$}%
+}}}}
+\put(3196,-1411){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.53,.81,1}$\ve{k}_{I}$}%
+}}}}
+\put(-449,-1456){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.53,.81,1}$\ve{k}_{T}$}%
+}}}}
+\end{picture}%

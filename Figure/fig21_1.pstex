@@ -1,0 +1,582 @@
+%!PS-Adobe-2.0 EPSF-2.0
+%%Title: fig21_1.fig
+%%Creator: fig2dev Version 3.2 Patchlevel 5a
+%%CreationDate: Tue Aug 23 17:43:38 2011
+%%BoundingBox: 0 0 187 169
+%Magnification: 0.3000
+%%EndComments
+%%BeginProlog
+/$F2psDict 200 dict def
+$F2psDict begin
+$F2psDict /mtrx matrix put
+/col-1 {0 setgray} bind def
+/col0 {0.000 0.000 0.000 srgb} bind def
+/col1 {0.000 0.000 1.000 srgb} bind def
+/col2 {0.000 1.000 0.000 srgb} bind def
+/col3 {0.000 1.000 1.000 srgb} bind def
+/col4 {1.000 0.000 0.000 srgb} bind def
+/col5 {1.000 0.000 1.000 srgb} bind def
+/col6 {1.000 1.000 0.000 srgb} bind def
+/col7 {1.000 1.000 1.000 srgb} bind def
+/col8 {0.000 0.000 0.560 srgb} bind def
+/col9 {0.000 0.000 0.690 srgb} bind def
+/col10 {0.000 0.000 0.820 srgb} bind def
+/col11 {0.530 0.810 1.000 srgb} bind def
+/col12 {0.000 0.560 0.000 srgb} bind def
+/col13 {0.000 0.690 0.000 srgb} bind def
+/col14 {0.000 0.820 0.000 srgb} bind def
+/col15 {0.000 0.560 0.560 srgb} bind def
+/col16 {0.000 0.690 0.690 srgb} bind def
+/col17 {0.000 0.820 0.820 srgb} bind def
+/col18 {0.560 0.000 0.000 srgb} bind def
+/col19 {0.690 0.000 0.000 srgb} bind def
+/col20 {0.820 0.000 0.000 srgb} bind def
+/col21 {0.560 0.000 0.560 srgb} bind def
+/col22 {0.690 0.000 0.690 srgb} bind def
+/col23 {0.820 0.000 0.820 srgb} bind def
+/col24 {0.500 0.190 0.000 srgb} bind def
+/col25 {0.630 0.250 0.000 srgb} bind def
+/col26 {0.750 0.380 0.000 srgb} bind def
+/col27 {1.000 0.500 0.500 srgb} bind def
+/col28 {1.000 0.630 0.630 srgb} bind def
+/col29 {1.000 0.750 0.750 srgb} bind def
+/col30 {1.000 0.880 0.880 srgb} bind def
+/col31 {1.000 0.840 0.000 srgb} bind def
+/col32 {0.251 0.251 0.251 srgb} bind def
+/col33 {0.502 0.502 0.502 srgb} bind def
+/col34 {0.753 0.753 0.753 srgb} bind def
+/col35 {0.878 0.878 0.878 srgb} bind def
+/col36 {0.502 0.502 0.502 srgb} bind def
+/col37 {0.753 0.753 0.753 srgb} bind def
+/col38 {0.878 0.878 0.878 srgb} bind def
+/col39 {0.267 0.267 0.267 srgb} bind def
+/col40 {0.557 0.561 0.557 srgb} bind def
+/col41 {0.867 0.616 0.576 srgb} bind def
+/col42 {0.945 0.925 0.878 srgb} bind def
+/col43 {0.765 0.765 0.765 srgb} bind def
+/col44 {0.886 0.784 0.659 srgb} bind def
+/col45 {0.882 0.882 0.882 srgb} bind def
+/col46 {0.824 0.824 0.824 srgb} bind def
+/col47 {0.929 0.929 0.929 srgb} bind def
+/col48 {0.855 0.478 0.102 srgb} bind def
+/col49 {0.945 0.894 0.102 srgb} bind def
+/col50 {0.533 0.490 0.761 srgb} bind def
+/col51 {0.690 0.631 0.576 srgb} bind def
+/col52 {0.514 0.486 0.867 srgb} bind def
+/col53 {0.839 0.839 0.839 srgb} bind def
+/col54 {0.549 0.549 0.647 srgb} bind def
+/col55 {0.290 0.290 0.290 srgb} bind def
+/col56 {0.549 0.420 0.420 srgb} bind def
+/col57 {0.353 0.353 0.353 srgb} bind def
+/col58 {0.388 0.388 0.388 srgb} bind def
+/col59 {0.557 0.557 0.557 srgb} bind def
+/col60 {0.718 0.608 0.451 srgb} bind def
+/col61 {0.255 0.576 1.000 srgb} bind def
+/col62 {0.749 0.439 0.231 srgb} bind def
+/col63 {0.859 0.467 0.000 srgb} bind def
+/col64 {0.855 0.722 0.000 srgb} bind def
+/col65 {0.000 0.392 0.000 srgb} bind def
+/col66 {0.353 0.420 0.231 srgb} bind def
+/col67 {0.827 0.827 0.827 srgb} bind def
+/col68 {0.667 0.667 0.667 srgb} bind def
+/col69 {0.557 0.557 0.643 srgb} bind def
+/col70 {0.953 0.725 0.365 srgb} bind def
+/col71 {0.537 0.600 0.420 srgb} bind def
+/col72 {0.392 0.392 0.392 srgb} bind def
+/col73 {0.718 0.902 1.000 srgb} bind def
+/col74 {0.525 0.753 0.925 srgb} bind def
+/col75 {0.741 0.741 0.741 srgb} bind def
+/col76 {0.827 0.584 0.322 srgb} bind def
+/col77 {0.596 0.824 0.996 srgb} bind def
+/col78 {0.380 0.380 0.380 srgb} bind def
+/col79 {0.682 0.698 0.682 srgb} bind def
+/col80 {0.443 0.443 0.443 srgb} bind def
+/col81 {1.000 0.604 0.000 srgb} bind def
+/col82 {0.549 0.612 0.420 srgb} bind def
+/col83 {0.969 0.420 0.000 srgb} bind def
+/col84 {0.353 0.420 0.224 srgb} bind def
+/col85 {0.549 0.612 0.420 srgb} bind def
+/col86 {0.549 0.612 0.482 srgb} bind def
+/col87 {0.094 0.290 0.094 srgb} bind def
+/col88 {0.678 0.678 0.678 srgb} bind def
+/col89 {0.969 0.741 0.353 srgb} bind def
+/col90 {0.388 0.420 0.612 srgb} bind def
+/col91 {0.969 0.969 0.969 srgb} bind def
+/col92 {0.871 0.000 0.000 srgb} bind def
+/col93 {0.678 0.678 0.678 srgb} bind def
+/col94 {0.969 0.741 0.353 srgb} bind def
+/col95 {0.678 0.678 0.678 srgb} bind def
+/col96 {0.969 0.741 0.353 srgb} bind def
+/col97 {0.388 0.420 0.612 srgb} bind def
+/col98 {0.322 0.420 0.161 srgb} bind def
+/col99 {0.580 0.580 0.580 srgb} bind def
+/col100 {0.000 0.388 0.000 srgb} bind def
+/col101 {0.000 0.388 0.290 srgb} bind def
+/col102 {0.482 0.518 0.290 srgb} bind def
+/col103 {0.906 0.741 0.482 srgb} bind def
+/col104 {0.647 0.710 0.776 srgb} bind def
+/col105 {0.420 0.420 0.580 srgb} bind def
+/col106 {0.518 0.420 0.420 srgb} bind def
+/col107 {0.322 0.612 0.290 srgb} bind def
+/col108 {0.839 0.906 0.906 srgb} bind def
+/col109 {0.322 0.388 0.388 srgb} bind def
+/col110 {0.094 0.420 0.290 srgb} bind def
+/col111 {0.612 0.647 0.710 srgb} bind def
+/col112 {0.000 0.000 0.000 srgb} bind def
+/col113 {0.969 0.220 0.161 srgb} bind def
+/col114 {0.000 0.000 0.000 srgb} bind def
+/col115 {1.000 1.000 0.322 srgb} bind def
+/col116 {0.322 0.475 0.290 srgb} bind def
+/col117 {0.388 0.604 0.353 srgb} bind def
+/col118 {0.776 0.380 0.259 srgb} bind def
+/col119 {0.906 0.412 0.259 srgb} bind def
+/col120 {1.000 0.475 0.322 srgb} bind def
+/col121 {0.871 0.871 0.871 srgb} bind def
+/col122 {0.953 0.933 0.827 srgb} bind def
+/col123 {0.961 0.682 0.365 srgb} bind def
+/col124 {0.584 0.808 0.600 srgb} bind def
+/col125 {0.710 0.082 0.490 srgb} bind def
+/col126 {0.933 0.933 0.933 srgb} bind def
+/col127 {0.518 0.518 0.518 srgb} bind def
+/col128 {0.482 0.482 0.482 srgb} bind def
+/col129 {0.000 0.353 0.000 srgb} bind def
+/col130 {0.906 0.451 0.451 srgb} bind def
+/col131 {1.000 0.796 0.192 srgb} bind def
+/col132 {0.161 0.475 0.290 srgb} bind def
+/col133 {0.871 0.157 0.129 srgb} bind def
+/col134 {0.129 0.349 0.776 srgb} bind def
+/col135 {0.973 0.973 0.973 srgb} bind def
+/col136 {0.902 0.902 0.902 srgb} bind def
+/col137 {0.388 0.451 0.482 srgb} bind def
+/col138 {0.129 0.518 0.353 srgb} bind def
+/col139 {0.886 0.886 0.933 srgb} bind def
+/col140 {0.580 0.580 0.604 srgb} bind def
+/col141 {0.859 0.859 0.859 srgb} bind def
+/col142 {0.631 0.631 0.718 srgb} bind def
+/col143 {0.612 0.000 0.000 srgb} bind def
+/col144 {0.525 0.675 1.000 srgb} bind def
+/col145 {0.439 0.439 1.000 srgb} bind def
+/col146 {0.761 0.761 0.761 srgb} bind def
+/col147 {0.431 0.431 0.431 srgb} bind def
+/col148 {0.682 0.682 0.682 srgb} bind def
+/col149 {0.200 0.200 0.200 srgb} bind def
+/col150 {0.580 0.576 0.584 srgb} bind def
+/col151 {0.455 0.439 0.459 srgb} bind def
+/col152 {0.333 0.333 0.333 srgb} bind def
+/col153 {0.702 0.702 0.702 srgb} bind def
+/col154 {0.427 0.427 0.427 srgb} bind def
+/col155 {0.271 0.271 0.271 srgb} bind def
+/col156 {0.549 0.549 0.549 srgb} bind def
+/col157 {0.259 0.259 0.259 srgb} bind def
+/col158 {0.549 0.549 0.549 srgb} bind def
+/col159 {0.259 0.259 0.259 srgb} bind def
+/col160 {0.549 0.549 0.549 srgb} bind def
+/col161 {0.259 0.259 0.259 srgb} bind def
+/col162 {0.549 0.549 0.549 srgb} bind def
+/col163 {0.259 0.259 0.259 srgb} bind def
+/col164 {0.549 0.549 0.549 srgb} bind def
+/col165 {0.259 0.259 0.259 srgb} bind def
+/col166 {0.549 0.549 0.549 srgb} bind def
+/col167 {0.259 0.259 0.259 srgb} bind def
+
+end
+
+/cp {closepath} bind def
+/ef {eofill} bind def
+/gr {grestore} bind def
+/gs {gsave} bind def
+/sa {save} bind def
+/rs {restore} bind def
+/l {lineto} bind def
+/m {moveto} bind def
+/rm {rmoveto} bind def
+/n {newpath} bind def
+/s {stroke} bind def
+/sh {show} bind def
+/slc {setlinecap} bind def
+/slj {setlinejoin} bind def
+/slw {setlinewidth} bind def
+/srgb {setrgbcolor} bind def
+/rot {rotate} bind def
+/sc {scale} bind def
+/sd {setdash} bind def
+/ff {findfont} bind def
+/sf {setfont} bind def
+/scf {scalefont} bind def
+/sw {stringwidth} bind def
+/tr {translate} bind def
+/tnt {dup dup currentrgbcolor
+  4 -2 roll dup 1 exch sub 3 -1 roll mul add
+  4 -2 roll dup 1 exch sub 3 -1 roll mul add
+  4 -2 roll dup 1 exch sub 3 -1 roll mul add srgb}
+  bind def
+/shd {dup dup currentrgbcolor 4 -2 roll mul 4 -2 roll mul
+  4 -2 roll mul srgb} bind def
+ /DrawEllipse {
+	/endangle exch def
+	/startangle exch def
+	/yrad exch def
+	/xrad exch def
+	/y exch def
+	/x exch def
+	/savematrix mtrx currentmatrix def
+	x y tr xrad yrad sc 0 0 1 startangle endangle arc
+	closepath
+	savematrix setmatrix
+	} def
+
+/$F2psBegin {$F2psDict begin /$F2psEnteredState save def} def
+/$F2psEnd {$F2psEnteredState restore end} def
+
+/pageheader {
+save
+newpath 0 169 moveto 0 0 lineto 187 0 lineto 187 169 lineto closepath clip newpath
+-12.5 179.4 translate
+1 -1 scale
+$F2psBegin
+10 setmiterlimit
+0 slj 0 slc
+ 0.01890 0.01890 sc
+} bind def
+/pagefooter {
+$F2psEnd
+restore
+} bind def
+%%EndProlog
+pageheader
+%
+% Fig objects follow
+%
+% 
+% here starts figure with depth 50
+% Ellipse
+7.500 slw
+n 1175 8333 141 141 0 360 DrawEllipse gs col11 1.00 shd ef gr gs col0 s gr
+
+% Polyline
+0 slj
+0 slc
+n 1032 9405 m 1032 9119 l 1032 8976 l 1032 8848 l 1018 8747 l 961 8547 l
+ 675 8690 l 675 8619 l 961 8476 l 1389 8476 l 1675 8619 l
+ 1675 8690 l 1389 8562 l 1332 8747 l 1318 8848 l 1318 8962 l
+ 1318 9119 l 1318 9405 l 1218 9405 l 1218 8976 l 1132 8976 l
+ 1132 9405 l 1061 9405 l
+ cp gs col11 1.00 shd ef gr gs col0 s gr 
+% Polyline
+30.000 slw
+n 1204 8676 m
+ 1304 8562 l gs col18 s gr 
+% Polyline
+n 1204 8562 m
+ 1304 8676 l gs col18 s gr 
+% Ellipse
+7.500 slw
+n 1260 771 139 139 0 360 DrawEllipse gs col11 1.00 shd ef gr gs col0 s gr
+
+% Polyline
+n 1147 1831 m 1147 1548 l 977 1548 l 1048 1351 l 1105 1181 l 1119 1054 l
+ 765 1124 l 765 1054 l 1119 913 l 1401 913 l 1755 1054 l
+ 1755 1124 l 1401 1054 l 1415 1181 l 1472 1351 l 1543 1548 l
+ 1373 1548 l 1373 1831 l 1303 1831 l 1303 1548 l 1217 1548 l
+ 1217 1831 l
+ cp gs col11 1.00 shd ef gr gs col0 s gr 
+% Polyline
+30.000 slw
+n 1283 1004 m
+ 1382 1117 l gs col18 s gr 
+% Polyline
+n 1285 1120 m
+ 1384 1007 l gs col18 s gr 
+% Ellipse
+7.500 slw
+n 2610 1851 139 139 0 360 DrawEllipse gs col11 1.00 shd ef gr gs col0 s gr
+
+% Polyline
+n 2497 2911 m 2497 2628 l 2327 2628 l 2398 2431 l 2455 2261 l 2469 2134 l
+ 2115 2204 l 2115 2134 l 2469 1993 l 2751 1993 l 3105 2134 l
+ 3105 2204 l 2751 2134 l 2765 2261 l 2822 2431 l 2893 2628 l
+ 2723 2628 l 2723 2911 l 2653 2911 l 2653 2628 l 2567 2628 l
+ 2567 2911 l
+ cp gs col11 1.00 shd ef gr gs col0 s gr 
+% Polyline
+30.000 slw
+n 2633 2084 m
+ 2732 2197 l gs col18 s gr 
+% Polyline
+n 2635 2200 m
+ 2734 2087 l gs col18 s gr 
+% Ellipse
+7.500 slw
+n 9540 8421 139 139 0 360 DrawEllipse gs col11 1.00 shd ef gr gs col0 s gr
+
+% Polyline
+n 9427 9481 m 9427 9198 l 9257 9198 l 9328 9001 l 9385 8831 l 9399 8704 l
+ 9045 8774 l 9045 8704 l 9399 8563 l 9681 8563 l 10035 8704 l
+ 10035 8774 l 9681 8704 l 9695 8831 l 9752 9001 l 9823 9198 l
+ 9653 9198 l 9653 9481 l 9583 9481 l 9583 9198 l 9497 9198 l
+ 9497 9481 l
+ cp gs col11 1.00 shd ef gr gs col0 s gr 
+% Polyline
+30.000 slw
+n 9563 8654 m
+ 9662 8767 l gs col18 s gr 
+% Polyline
+n 9565 8770 m
+ 9664 8657 l gs col18 s gr 
+% Ellipse
+7.500 slw
+n 8100 7656 139 139 0 360 DrawEllipse gs col11 1.00 shd ef gr gs col0 s gr
+
+% Polyline
+n 7987 8716 m 7987 8433 l 7817 8433 l 7888 8236 l 7945 8066 l 7959 7939 l
+ 7605 8009 l 7605 7939 l 7959 7798 l 8241 7798 l 8595 7939 l
+ 8595 8009 l 8241 7939 l 8255 8066 l 8312 8236 l 8383 8433 l
+ 8213 8433 l 8213 8716 l 8143 8716 l 8143 8433 l 8057 8433 l
+ 8057 8716 l
+ cp gs col11 1.00 shd ef gr gs col0 s gr 
+% Polyline
+30.000 slw
+n 8123 7889 m
+ 8222 8002 l gs col18 s gr 
+% Polyline
+n 8125 8005 m
+ 8224 7892 l gs col18 s gr 
+% Ellipse
+7.500 slw
+n 6750 6981 139 139 0 360 DrawEllipse gs col11 1.00 shd ef gr gs col0 s gr
+
+% Polyline
+n 6637 8041 m 6637 7758 l 6467 7758 l 6538 7561 l 6595 7391 l 6609 7264 l
+ 6255 7334 l 6255 7264 l 6609 7123 l 6891 7123 l 7245 7264 l
+ 7245 7334 l 6891 7264 l 6905 7391 l 6962 7561 l 7033 7758 l
+ 6863 7758 l 6863 8041 l 6793 8041 l 6793 7758 l 6707 7758 l
+ 6707 8041 l
+ cp gs col11 1.00 shd ef gr gs col0 s gr 
+% Polyline
+30.000 slw
+n 6773 7214 m
+ 6872 7327 l gs col18 s gr 
+% Polyline
+n 6775 7330 m
+ 6874 7217 l gs col18 s gr 
+% Ellipse
+7.500 slw
+n 5980 6308 141 141 0 360 DrawEllipse gs col11 1.00 shd ef gr gs col0 s gr
+
+% Polyline
+n 5837 7380 m 5837 7094 l 5837 6951 l 5837 6823 l 5823 6722 l 5766 6522 l
+ 5480 6665 l 5480 6594 l 5766 6451 l 6194 6451 l 6480 6594 l
+ 6480 6665 l 6194 6537 l 6137 6722 l 6123 6823 l 6123 6937 l
+ 6123 7094 l 6123 7380 l 6023 7380 l 6023 6951 l 5937 6951 l
+ 5937 7380 l 5866 7380 l
+ cp gs col11 1.00 shd ef gr gs col0 s gr 
+% Polyline
+30.000 slw
+n 6009 6651 m
+ 6109 6537 l gs col18 s gr 
+% Polyline
+n 6009 6537 m
+ 6109 6651 l gs col18 s gr 
+% Ellipse
+7.500 slw
+n 4135 7028 141 141 0 360 DrawEllipse gs col11 1.00 shd ef gr gs col0 s gr
+
+% Polyline
+n 3992 8100 m 3992 7814 l 3992 7671 l 3992 7543 l 3978 7442 l 3921 7242 l
+ 3635 7385 l 3635 7314 l 3921 7171 l 4349 7171 l 4635 7314 l
+ 4635 7385 l 4349 7257 l 4292 7442 l 4278 7543 l 4278 7657 l
+ 4278 7814 l 4278 8100 l 4178 8100 l 4178 7671 l 4092 7671 l
+ 4092 8100 l 4021 8100 l
+ cp gs col11 1.00 shd ef gr gs col0 s gr 
+% Polyline
+30.000 slw
+n 4164 7371 m
+ 4264 7257 l gs col18 s gr 
+% Polyline
+n 4164 7257 m
+ 4264 7371 l gs col18 s gr 
+% Ellipse
+7.500 slw
+n 2830 7568 141 141 0 360 DrawEllipse gs col11 1.00 shd ef gr gs col0 s gr
+
+% Polyline
+n 2687 8640 m 2687 8354 l 2687 8211 l 2687 8083 l 2673 7982 l 2616 7782 l
+ 2330 7925 l 2330 7854 l 2616 7711 l 3044 7711 l 3330 7854 l
+ 3330 7925 l 3044 7797 l 2987 7982 l 2973 8083 l 2973 8197 l
+ 2973 8354 l 2973 8640 l 2873 8640 l 2873 8211 l 2787 8211 l
+ 2787 8640 l 2716 8640 l
+ cp gs col11 1.00 shd ef gr gs col0 s gr 
+% Polyline
+30.000 slw
+n 2859 7911 m
+ 2959 7797 l gs col18 s gr 
+% Polyline
+n 2859 7797 m
+ 2959 7911 l gs col18 s gr 
+% Ellipse
+7.500 slw
+n 7600 2978 141 141 0 360 DrawEllipse gs col11 1.00 shd ef gr gs col0 s gr
+
+% Polyline
+n 7457 4050 m 7457 3764 l 7457 3621 l 7457 3493 l 7443 3392 l 7386 3192 l
+ 7100 3335 l 7100 3264 l 7386 3121 l 7814 3121 l 8100 3264 l
+ 8100 3335 l 7814 3207 l 7757 3392 l 7743 3493 l 7743 3607 l
+ 7743 3764 l 7743 4050 l 7643 4050 l 7643 3621 l 7557 3621 l
+ 7557 4050 l 7486 4050 l
+ cp gs col11 1.00 shd ef gr gs col0 s gr 
+% Polyline
+30.000 slw
+n 7629 3321 m
+ 7729 3207 l gs col18 s gr 
+% Polyline
+n 7629 3207 m
+ 7729 3321 l gs col18 s gr 
+% Ellipse
+7.500 slw
+n 8770 1853 141 141 0 360 DrawEllipse gs col11 1.00 shd ef gr gs col0 s gr
+
+% Polyline
+n 8627 2925 m 8627 2639 l 8627 2496 l 8627 2368 l 8613 2267 l 8556 2067 l
+ 8270 2210 l 8270 2139 l 8556 1996 l 8984 1996 l 9270 2139 l
+ 9270 2210 l 8984 2082 l 8927 2267 l 8913 2368 l 8913 2482 l
+ 8913 2639 l 8913 2925 l 8813 2925 l 8813 2496 l 8727 2496 l
+ 8727 2925 l 8656 2925 l
+ cp gs col11 1.00 shd ef gr gs col0 s gr 
+% Polyline
+30.000 slw
+n 8799 2196 m
+ 8899 2082 l gs col18 s gr 
+% Polyline
+n 8799 2082 m
+ 8899 2196 l gs col18 s gr 
+% Ellipse
+7.500 slw
+n 10030 728 141 141 0 360 DrawEllipse gs col11 1.00 shd ef gr gs col0 s gr
+
+% Polyline
+n 9887 1800 m 9887 1514 l 9887 1371 l 9887 1243 l 9873 1142 l 9816 942 l
+ 9530 1085 l 9530 1014 l 9816 871 l 10244 871 l 10530 1014 l
+ 10530 1085 l 10244 957 l 10187 1142 l 10173 1243 l 10173 1357 l
+ 10173 1514 l 10173 1800 l 10073 1800 l 10073 1371 l 9987 1371 l
+ 9987 1800 l 9916 1800 l
+ cp gs col11 1.00 shd ef gr gs col0 s gr 
+% Polyline
+30.000 slw
+n 10059 1071 m
+ 10159 957 l gs col18 s gr 
+% Polyline
+n 10059 957 m
+ 10159 1071 l gs col18 s gr 
+% Ellipse
+7.500 slw
+n 5085 6306 139 139 0 360 DrawEllipse gs col11 1.00 shd ef gr gs col0 s gr
+
+% Polyline
+n 4972 7366 m 4972 7083 l 4802 7083 l 4873 6886 l 4930 6716 l 4944 6589 l
+ 4590 6659 l 4590 6589 l 4944 6448 l 5226 6448 l 5580 6589 l
+ 5580 6659 l 5226 6589 l 5240 6716 l 5297 6886 l 5368 7083 l
+ 5198 7083 l 5198 7366 l 5128 7366 l 5128 7083 l 5042 7083 l
+ 5042 7366 l
+ cp gs col11 1.00 shd ef gr gs col0 s gr 
+% Polyline
+30.000 slw
+n 5108 6539 m
+ 5207 6652 l gs col18 s gr 
+% Polyline
+n 5110 6655 m
+ 5209 6542 l gs col18 s gr 
+% Ellipse
+7.500 slw
+n 5085 4970 139 139 0 360 DrawEllipse gs col11 1.00 shd ef gr gs col0 s gr
+
+% Polyline
+n 4972 6030 m 4972 5747 l 4802 5747 l 4873 5550 l 4930 5380 l 4944 5253 l
+ 4590 5323 l 4590 5253 l 4944 5112 l 5226 5112 l 5580 5253 l
+ 5580 5323 l 5226 5253 l 5240 5380 l 5297 5550 l 5368 5747 l
+ 5198 5747 l 5198 6030 l 5128 6030 l 5128 5747 l 5042 5747 l
+ 5042 6030 l
+ cp gs col11 1.00 shd ef gr gs col0 s gr 
+% Polyline
+30.000 slw
+n 5108 5203 m
+ 5207 5316 l gs col18 s gr 
+% Polyline
+n 5110 5319 m
+ 5209 5206 l gs col18 s gr 
+% Ellipse
+7.500 slw
+n 5980 4958 141 141 0 360 DrawEllipse gs col11 1.00 shd ef gr gs col0 s gr
+
+% Polyline
+n 5837 6030 m 5837 5744 l 5837 5601 l 5837 5473 l 5823 5372 l 5766 5172 l
+ 5480 5315 l 5480 5244 l 5766 5101 l 6194 5101 l 6480 5244 l
+ 6480 5315 l 6194 5187 l 6137 5372 l 6123 5473 l 6123 5587 l
+ 6123 5744 l 6123 6030 l 6023 6030 l 6023 5601 l 5937 5601 l
+ 5937 6030 l 5866 6030 l
+ cp gs col11 1.00 shd ef gr gs col0 s gr 
+% Polyline
+30.000 slw
+n 6009 5301 m
+ 6109 5187 l gs col18 s gr 
+% Polyline
+n 6009 5187 m
+ 6109 5301 l gs col18 s gr 
+% Ellipse
+7.500 slw
+n 6700 3833 141 141 0 360 DrawEllipse gs col11 1.00 shd ef gr gs col0 s gr
+
+% Polyline
+n 6557 4905 m 6557 4619 l 6557 4476 l 6557 4348 l 6543 4247 l 6486 4047 l
+ 6200 4190 l 6200 4119 l 6486 3976 l 6914 3976 l 7200 4119 l
+ 7200 4190 l 6914 4062 l 6857 4247 l 6843 4348 l 6843 4462 l
+ 6843 4619 l 6843 4905 l 6743 4905 l 6743 4476 l 6657 4476 l
+ 6657 4905 l 6586 4905 l
+ cp gs col11 1.00 shd ef gr gs col0 s gr 
+% Polyline
+30.000 slw
+n 6729 4176 m
+ 6829 4062 l gs col18 s gr 
+% Polyline
+n 6729 4062 m
+ 6829 4176 l gs col18 s gr 
+% Ellipse
+7.500 slw
+n 4590 3876 139 139 0 360 DrawEllipse gs col11 1.00 shd ef gr gs col0 s gr
+
+% Polyline
+n 4477 4936 m 4477 4653 l 4307 4653 l 4378 4456 l 4435 4286 l 4449 4159 l
+ 4095 4229 l 4095 4159 l 4449 4018 l 4731 4018 l 5085 4159 l
+ 5085 4229 l 4731 4159 l 4745 4286 l 4802 4456 l 4873 4653 l
+ 4703 4653 l 4703 4936 l 4633 4936 l 4633 4653 l 4547 4653 l
+ 4547 4936 l
+ cp gs col11 1.00 shd ef gr gs col0 s gr 
+% Polyline
+30.000 slw
+n 4613 4109 m
+ 4712 4222 l gs col18 s gr 
+% Polyline
+n 4615 4225 m
+ 4714 4112 l gs col18 s gr 
+% Ellipse
+7.500 slw
+n 3825 2976 139 139 0 360 DrawEllipse gs col11 1.00 shd ef gr gs col0 s gr
+
+% Polyline
+n 3712 4036 m 3712 3753 l 3542 3753 l 3613 3556 l 3670 3386 l 3684 3259 l
+ 3330 3329 l 3330 3259 l 3684 3118 l 3966 3118 l 4320 3259 l
+ 4320 3329 l 3966 3259 l 3980 3386 l 4037 3556 l 4108 3753 l
+ 3938 3753 l 3938 4036 l 3868 4036 l 3868 3753 l 3782 3753 l
+ 3782 4036 l
+ cp gs col11 1.00 shd ef gr gs col0 s gr 
+% Polyline
+30.000 slw
+n 3848 3209 m
+ 3947 3322 l gs col18 s gr 
+% Polyline
+n 3850 3325 m
+ 3949 3212 l gs col18 s gr 
+% here ends figure;
+pagefooter
+showpage
+%%Trailer
+%EOF

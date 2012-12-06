@@ -1,0 +1,710 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\chapter{Resonant Cavities and Wave Guides}
+\label{chap:RC_WG}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Resonant Cavities}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+We want to consider now waves in a compact region of vacuum space, $V$, enclosed by a conductor, as shown on Figure \ref{fig:ResCav}.
+In this region the electromagnetic field will satisfy Maxwell vacuum equations,
+
+\beq
+\frac{\partial \veE}{\partial t} = c \grad \wedge \veB
+\label{eq:Edot-RC_WG}
+\eeq
+
+\beq
+\frac{\partial \veB}{\partial t} = - c \grad \wedge \veE
+\label{eq:Bdot-RC_WG}
+\eeq
+
+\beq
+\grad \cdot \veE = 0
+\label{eq:divE-RC_WG}
+\eeq
+
+\beq
+\grad \cdot \veB = 0 
+\label{eq:divB-RC_WG}
+\eeq
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_26_1.pstex_t}
+    \caption{A resonant cavity.}
+    \label{fig:26_1}
+  \end{center}
+\end{figure}
+
+
+In the approximation were the conductor is perfect (something which depends on the frequency of the waves, but that here we assume
+valid for all frequencies) we have that at the boundary the electric field must be perpendicular to it,
+
+\beq
+\label{eqn:boundary-condition-RC_WG}
+\hat{n} \wedge \veE |_{\partial V} = 0
+\eeq
+%
+this is the boundary condition we have. It is therefore simple to express the equations and their solutions in terms of the electric field.
+To do that we take another time derivative to the equation for the electric field, \ref{eq:Edot-RC_WG}, and use \ref{eq:Bdot-RC_WG} to get,
+
+\beq
+\frac{-1}{c^2} \partial_t^2 E^i + \Delta E^i = 0
+\eeq
+
+We add to it equation \ref{eq:divE-RC_WG}. Given as initial data, $\veE(0,\vex)=\veF(\vex)$, and $\partial_{t}\veE(t,\vex)|_{t=0} = c \grad \wedge \veB(0,\vex) = c \grad \wedge \veG(\vex)$, satisfying $\grad \cdot \veF = \grad \cdot \veG = 0$ and the boundary condition, \ref{eq:divE-RC_WG}, there is a unique solution to the wave equation in $[0,\infty) \times V$ satisfying the constraints, and the boundary condition for all times. 
+Once the electric field is computed, the magnetic field is obtained
+by integrating in time equation \ref{eq:Bdot-RC_WG} with arbitrary initial conditions  $\veB=\veG$ satisfying \ref{eq:divB-RC_WG}.
+
+We shall not prove this assertion, but it follows from the fact that with this boundary conditions the electromagnetic energy inside de cavity is conserved (the Poynting vector is tangent to the surface).
+The applied boundary condition can be expressed as the condition that the normal to the surface outgoing plane waves are equal to the normal incoming plane waves (normal reflexion) and this is an admissible boundary condition from the point of view of the mathematical theory behind this assertion.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{Monochromatic solutions}
+\label{Monochromatic-solutions}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+To find the solutions to the above problem we consider monochromatic solutions, namely electromagnetic fields of the form, 
+
+
+ \beq
+ \veE(t,\vex) = \veE_{\omega}(\vex) e^{i\omega t} \;\;\;\; \veB(t,\vex) = \veB_{\omega}(\vex) e^{i\omega t}
+ \eeq
+
+We need to solve then the following eigenvalue-eigenfunctions system, 
+
+
+\beqarr
+ \grad \wedge \veE_{\omega} &=& \frac{-i\omega}{c} \veB_{\omega}  \nonumber \\
+ \grad \wedge \veB_{\omega} &=& \frac{i\omega}{c} \veE_{\omega}  \nonumber \\
+ \grad \cdot \veE_{\omega}  &=& 0 \nonumber \\
+ \grad \cdot \veB_{\omega}  &=& 0 \nonumber \\
+ \hat{n} \wedge \veE_{\omega} |_{\partial V} &=& 0
+\eeqarr
+
+Note that the divergence equations are consisten with the first two equations.
+
+We now assert:
+\textsl{
+There is a  countable, and infinite set of real frequencies, $\{\omega_i\}, \;\; i=0..\infty$ for which this system of equations has solutions $(\veE^{l_i}_{\omega_i},\veB^{l_i}_{\omega_i})$, 
+the $l_i$ supra-index meaning that in general there will be two solutions for each $\omega_i$. 
+Given an arbitrary initial data set $(\veE_0(\vex),\veB_0(\vex)$, satisfying $\grad \cdot E_0=0$, $\grad \cdot B_0=0$, and the boundary condition, \ref{eqn:boundary-condition-RC_WG}, the resulting solution can be expressed 
+as a linear combination of the above monochromatic solutions.
+}
+
+
+This assertion is based in the following observations:
+
+\begin{itemize}
+\item The above system can be considered as a system in the Hilbert space of square integrable fields with zero divergence (in the distributional sense),
+
+\[
+ \mathcal{H}=\{(\veE,\veB) \in L^2 | \grad \cdot \veE_{\omega}=\grad \cdot \veB_{\omega} \}.
+\]
+
+\item $\mathcal{H}$ is (formally) invariant under the action of operator 
+
+\[
+ \fve{A}(\veE, \veB) := \left(
+                        \begin{array}{cc}
+                         0 & -i\grad \wedge \\
+                         i \grad \wedge & 0
+                        \end{array}
+                  \right)
+			  \left(
+				\begin{array}{c}
+				 \veE \\
+				 \veB
+				\end{array}
+                         \right).
+\]
+%
+
+\item In $\mathcal{H}$ the operator is elliptic. For plane solutions with dependence $e^{i\vek \cdot \vex}$ and $\vek \cdot \veE = \vek \cdot \veB = 0$ we have, 
+\[
+ |\fve{A}(\veE,\veB)| = |\vek|^2[|\veE|^2 + |\veB|^2]. 
+\]
+
+\item With the above boundary condition the operator $\fve{A}$ is formally self adjoint in $\mathcal{H}$.
+
+\begin{eqnarray}
+ \langle(\veE_2,\veB_2), \fve{A}(\veE_1,\veB_1)\rangle &=& \int_V(-i \bar{\veE_2}\cdot \grad \wedge \veB_1 + i\bar{\veB_2} \cdot \grad \wedge \veE_1) \; dV \nonumber \\ 
+                                                                    &=& \int_{\Sigma}[-i \veB_1 \cdot \grad \wedge \bar{\veE_2} + i \veE_1 \cdot \grad \wedge \bar{\veB_2} \nonumber \\
+                                                                    &+& i \grad \cdot (\bar{\veE_2} \wedge \veB_1 + \veE_1 \wedge \bar{\veB_2}) ]\;  dV \nonumber \\
+                                                                    &=& \int_{\Sigma} [\bar{-i (\grad \wedge \veB_2)} \cdot \veE_1 + \bar{i (\grad \wedge \veE_2) } \cdot \veB_1] \; dV \nonumber \\
+                                                                    &+& i \oint_{\partial V} \hat{n} \cdot [\bar{\veE_2} \wedge \veB_1 + \veE_1 \wedge \bar{\veB_2}] \; d\Sigma \nonumber \\
+                                                                    &=& \langle \fve{A}(\veE_2,\veB_2), (\veE_1,\veB_1) \rangle.
+\end{eqnarray}
+%
+where in the last step we have used the boundary condition.
+
+
+
+\end{itemize}
+
+
+
+% To find solutions to the above problem we consider monochromatic solutions, namely electric fields of the form, 
+% 
+% \beq
+% \veE(t,\vex) = \veE_{\omega}(\vex) e^{i\omega t}
+% \eeq
+% %
+% substituting into the equations we get,
+% 
+% \beqarr
+% \frac{\omega^2}{c^2} \veE_{\omega} + \Delta \veE_{\omega} &=& 0 \nonumber \\
+% \grad \cdot \veE_{\omega}  &=& 0 \nonumber \\
+% \hat{n} \wedge \veE_{\omega} |_{\partial V} &=& 0
+% \eeqarr
+% %
+% We now assert:
+% \textsl{
+% There is a  countable, and infinite set of frequencies, $\{\omega_i\}, \;\; i=0..\infty$ for which this system of equations has solutions $\veE^{\pm}_{\omega_i}$, 
+% the $\pm$ meaning that in general there will be two solutions for each $\omega_i$. 
+% Given an arbitrary initial data set $\veE_0(\vex)$, satisfying $\grad \cdot E_0=0$ and the boundary condition, \ref{eqn:boundary-condition-RC_WG}, the resulting solution can be expressed 
+% as a linear combination of the above monochromatic solutions.
+% }
+
+% Alternatively we can consider the equivalent system, 
+% 
+% \beqarr
+% \frac{\omega^2}{c^2} \veE_{\omega} + \Delta \veE_{\omega} &=& 0 \nonumber \\
+% \hat{n}\cdot \grad(\hat{n} \cdot \veE_{\omega})  &=& 0 \nonumber \\
+% \hat{n} \wedge \veE_{\omega} |_{\partial V} &=& 0
+% \eeqarr
+% %
+% where the divergence free condition has been traded by an extra boundary value condition which ensures it through the equations.
+%  
+
+\ejer{Check that using that $i\omega \veB_{\omega} = c \grad \wedge \veE_{\omega}$ that the other boundary condition, $\veB_{\omega}\cdot \hat{n}|_{\partial V}=0$ is also satisfied. 
+}
+
+We shall not prove the above assertion, but show its implication in a example.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{Rectangular hole}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Consider a region given by the interior of a .... of sides $(a,b,c)$ at which we attach our Cartesian coordinate system. 
+In these coordinates the wave equation can be separated, so that we have, that, for each component of the electric field, 
+$\Phi=X(x)Y(y)Z(z)$, we must have, 
+
+\beq
+\label{eqn:disp_rel_RC_WG}
+YZ\frac{\partial^2 X}{\partial x^2} + XZ\frac{\partial^2 Y}{\partial y^2} + XY\frac{\partial^2 Z}{\partial z^2} + \frac{\omega^2}{c^2} XYZ = 0
+\eeq
+%
+so that, 
+
+\beqarr
+\frac{\partial^2 X}{\partial x^2} &=& -k^2_x X \nonumber \\
+\frac{\partial^2 Y}{\partial y^2} &=& -k^2_y Y \nonumber \\
+\frac{\partial^2 Z}{\partial z^2} &=& -k^2_z Z \nonumber
+\eeqarr
+% 
+and, 
+
+\beq
+\frac{\omega^2}{c^2} = k^2_x + k^2_y + k^2_z
+\eeq
+
+The solutions to the above system are, $X(x) = A^+ e^{ik_x x} + A^- e^{-ik_x x}$, and similarly for the other coordinates.
+In particular if we want, for instance, that $X(0) = X(a) = 0$, then the solution is $X(x) = A \sin(k_x x)$ with $k_x = \frac{\pi l}{a}$.
+
+We now impose the boundary conditions, we have then, 
+
+\beqarr
+E^1_{\omega} &=& (E^1_+ e^{i k_x x} + E^1_- e^{-i k_x x})\sin(k_y y) \sin(k_z z) \nonumber \\
+E^2_{\omega} &=& (E^2_+ e^{i k_y y} + E^2_- e^{-i k_y y})\sin(k_x x) \sin(k_z z) \nonumber \\
+E^3_{\omega} &=& (E^3_+ e^{i k_z z} + E^3_- e^{-i k_z z})\sin(k_x x) \sin(k_y y) \nonumber \\
+\eeqarr
+%
+where for each solution we have, in principle, a different pair of wave vectors $\vek = (k_x,k_y,k_z)$ each one of them satisfying the above dispersion 
+relation \ref{eqn:disp_rel_RC_WG}, and furthermore for the first, $k_y=\frac{\pi n}{b}$, and $k_z = \frac{\pi m}{c}$, etc.
+
+It remains now to impose the divergence free condition,
+
+\beq
+\partial_x X^1 Y^1Z^1 + X^2 \partial_y Y^2 Z^2 + X^3 Y^3 \partial_z Z^3 = 0
+\eeq
+%
+dividing by $Y^1 Z^1$ we find that $\partial_x X^1$, $X^2$, and, $X^3$ are proportional among each other. Likewise for the $Y$ and $Z$ functions, so we see that
+all the vectors $\vek$ must be the same, and furthermore, $E^i_+ = E^i_-$, and so the general solution has the form,
+
+\beq
+\veE_{\omega} = \left(
+		\barr{c}
+                 E^1 \cos(k_x x)\sin(k_y y) \sin(k_z z) \\ 
+                 E^2 \cos(k_y y)\sin(k_x x) \sin(k_z z) \\ 
+                 E^3 \cos(k_z z)\sin(k_x x) \sin(k_y y)
+		\earr
+                \right)
+\eeq
+%
+with, 
+
+\beq
+\label{eqn:div-cond-RC-WG}
+k_x E^1 + k_y E^2 + k_z E^3 = 0,
+\eeq
+%
+the last requirement from the divergence free condition, and 
+
+\beq
+\vek = (\frac{\pi l}{a},\frac{\pi n}{b},\frac{\pi m}{c})
+\eeq
+%
+Since 
+\[
+ \omega_{lnm} = \pm \pi \sqrt{\frac{l^2}{a^2}+\frac{m^2}{b^2} + \frac{n^2}{c^2}},
+\]
+%
+we see that it is real and there are a countable infinite number of them. For each vector $\vek_{lmn}$ there are two linearly independent solutions, 
+according to \ref{eqn:div-cond-RC-WG}, we can choose any two vectors perpendicular to $\vek_{lmn}$, except for the case where one of the integers vanish,
+in that case the vector direction is completely determined. For instance if $l=0$ then the vector is 
+
+\beq
+(E^1 \sin(k_y y) \sin(k_z z), 0, 0).
+\eeq
+%
+In the general case it is simple to take these two vectors to be also perpendicular among each other, we shall call them $\veE_{lmn}^{+}$ and $\veE_{lmn}^{-}$.~\footnote{Actually is better to choose a complex vector, $\veE^{+} + i\veE^{-}$ for performing calculations.}
+
+Notice that all these eigenfunctions are orthogonal among each others (in the square integral norm) and one can show that they form a complete set.
+Thus the general solution can be written in terms of them,
+
+\beq
+\veE(t,\vex) = \sum_{l,n,m} [
+	(C^{++}_{lmn} e^{i\omega_{lmn}t} + C^{-+}_{lmn}e^{-i\omega_{lmn}t})\veE^{+}_{lmn}(\vex)  +
+	(C^{+-}_{lmn} e^{i\omega_{lmn}t} + C^{--}_{lmn}e^{-i\omega_{lmn}t})\veE^{-}_{lmn}(\vex)]
+\eeq   
+%
+Notice that these are all standing waves, namely waves which do not propagate, their nodes remain at fixed points in space. Nevertheless they can describe 
+general solutions which can travel along the cavity bouncing in their walls. 
+
+\ejer{Check that given initial data $(\veE_0,\veB_0)$ satisfying the constraint equations we can construct a solution.  Find the explicit values for $C^{\pm\pm}_{lmn}$.} 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\ejer{Show that for a mode in a cavity, 
+
+\[
+ \int_V |\veE_{\omega}|^2 \;dV =  \int_V |\veB_{\omega}|^2 \;dV = 
+\]
+
+Hint: use $\frac{\omega^2}{c^2} \veE_{\omega} + \Delta \veE_{\omega} = 0$ and $-i\omega \veB_{\omega} = \grad \wedge \veE_{\omega}$.
+This is a type of energy equipartition theorem. 
+}
+
+%\subsection{Cilindrical Resonant Cavity}
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Wave Guides}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+We consider here the case of a hole in a conductor which is invariant under translation along a given direction, that is, it is an infinite tunnel carved inside a conductor, 
+as shown in the figure. We shall choose the z-axis in that direction, which we denote by $\hat{k}$ (the Killing vector realizing the translational symmetry).
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_26_2.pstex_t}
+    \caption{A wave guide.}
+    \label{fig:26_2}
+  \end{center}
+\end{figure}
+
+
+Because this translational invariance, all the relevant equations will be confined to the perpendicular section, which we shall call $\Sigma$.
+Out of all components of the electric and magnetic fields of particular relevance will be the following two scalars, $E_{z} := \hat{k} \cdot \veE$ and  $B_{z} := \hat{k} \cdot \veB$.
+
+Since each of the component of the electric and magnetic fields satisfy the wave equation, we can see, using separation of variables that each component must be of the form, 
+
+\beq
+U(t,x,y,z) = V(x,y)e^{-i(\omega t \pm k_z z)},
+\eeq
+%
+where $V(x,y)$ satisfies the following eigenvalue-eigenfunctions equation,
+
+\beq
+\Delta_2 V = -k^2 V
+\eeq
+%
+with,
+
+\beq
+k^2:= \frac{\omega^2}{c^2} - k_z^2,
+\eeq
+%
+where $\Delta_{\Sigma}:= \partial_x^2 + \partial_y^2$ is the two dimensional Laplacian in the guide section, $\Sigma$.
+We recall that not all components are independent since the divergence of the both fields must vanish and we have the evolution equations which give one of the field
+by time integration when the other is known.
+
+
+We shall consider forward going solutions, that is with the dependence $e^{-i(\omega t - k_z z)}$, where we are assuming $sign(\omega) = sign(k_{z})$. 
+The treatment for the others is completely analogous. 
+
+In this case Maxwell's evolution equations become, 
+
+\beqarr
+\partial_y E_z - i k_z E_y &=& \frac{i\omega}{c}B_x  \label{eqn:WG_rotE_x}\\ 
+-\partial_x E_z + i k_z E_x &=& \frac{i\omega}{c}B_y \label{eqn:WG_rotE_y} \\ 
+\partial_y E_x - \partial_x E_y &=& \frac{i\omega}{c}B_z  \label{eqn:WG_rotE_z}
+\eeqarr
+%
+and
+\beqarr
+\partial_y B_z - i k_z B_y &=& \frac{-i\omega}{c}E_x \label{eqn:WG_rotB_x} \\ 
+-\partial_x B_z + i k_z B_x &=& \frac{-i\omega}{c}E_y  \label{eqn:WG_rotB_xy}\\ 
+\partial_y B_x - \partial_x B_y &=& \frac{-i\omega}{c}E_z. \label{eqn:WG_rotB_z}
+\eeqarr
+%
+We further have the two constraint equations, 
+
+\beqarr
+\partial_x E_x + \partial_y E_y + ik_zE_z &=& 0 \label{eqn:WG_divE}\\ 
+\partial_x B_x + \partial_y B_y + ik_zB_z &=& 0 \label{eqn:WG_divB}
+\eeqarr  
+
+
+
+
+To study the different solutions it is helpful to classify them according as to whether they have components along the symmetry direction, $\hat{k}$. 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{Case 1: Transversal (T) waves, $E_z=B_z=0$.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+In this case the above equations imply,
+
+\beq
+-ik_z E_y = \frac{i\omega}{c} B_x,
+\eeq
+%
+and
+
+\beq
+ik_z B_x = \frac{-i\omega}{c}E_y,
+\eeq
+%
+that is, 
+
+\beq
+k_z^2=\frac{\omega^2}{c^2} \;\;\;\; \mbox{or} \;\;\;\; k^2=0
+\eeq
+
+Thus this waves travel to the speed of light. Since we are assuming $sign({k_z}) = sign({\omega})$, we have, $B_x=-E_y$, and $B_y=E_x$,
+that is,
+
+\beq
+\veB = \hat{k} \wedge \veE,
+\eeq
+%
+and $\veB$ is completely determined once we know $\veE$.
+
+The remaining  two equations are:
+
+\beqarr
+\partial_yE_x - \partial_xE_y &=& 0 \nonumber \\
+\partial_xE_x + \partial_y E_y &=& 0 \nonumber
+\eeqarr
+%
+and identical equations for $\veB$ which we shall not need.
+The first equation tell us that there exists a scalar field $\phi(x,y)$ such that  $\veE = -\grad \phi$.
+The second that it must satisfy,
+
+\beq
+\Delta_2 \phi = 0, 
+\eeq
+in the guide section. Since we are assuming the conductor is perfect at its boundary we must have,
+
+\beq
+(\hat{n} \wedge \veE )|_{\partial \Sigma} = (\hat{n} \wedge \grad \phi )|_{\partial \Sigma} = 0, \nonumber
+\eeq
+%
+
+Thus, the boundary condition implies that on each connected component of the boundary,
+
+\beq
+\phi|_{\Sigma_i} = \phi_{i} = const.
+\eeq
+%
+From the uniqueness of solutions to the Laplace equations we see that in order to have nontrivial solutions we need at
+least a guide with two separate conductors at different potentials, for instance the ones in the figure \ref{}.
+Otherwise, if $\partial \Sigma $ is connected, then $\phi=\phi_{0}$ in all of $\partial \Sigma $, then $\delta \phi := \phi -\phi_{0}$ satisfies $\Delta_2 \delta \phi=0$, $\delta \phi|_{\partial \Sigma} =0$ and so
+$\delta \phi=0$ on $\Sigma$.
+When the guide configuration allows for these waves they propagate at the speed of light along the $\hat{k}$ direction with the electric and magnetic
+fields perpendicular to it and to each other.
+
+
+Notice that the following condition on the magnetic field follows from the first, namely
+\[
+(\veB \cdot \hat{n})|_{\Sigma} = 0. \nonumber
+\]
+%
+Indeed, 
+\beq
+\veB \cdot \hat{n} = (\hat{k} \wedge \veE) \cdot  \hat{n} = \hat{k} \cdot (\veE \wedge \hat{n}).
+\eeq
+%
+
+%FIGURE
+
+\ejer{Make a qualitative drawing of the fields for the wave guide in the right.}
+
+\ejer{Show that the magnetic field satisfy the remaining equations.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{Case 2: Transverse Magnetic (TM) waves, $B_z=0$.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+In this case the above equations imply,
+
+\beq
+\partial_y E_z -ik_z E_y = \frac{i\omega}{c} B_x,
+\eeq
+%
+and
+
+\beq
+ik_z B_x = \frac{-i\omega}{c}E_y,
+\eeq
+%
+that is, 
+
+\beq 
+\partial_y E_z = [ik_z + i\frac{\omega}{c}(\frac{-\omega}{k_zc})]E_y = ik_z[1-\frac{\omega^2}{c^2k_z^2}]E_y = \frac{k^2}{ik_z}E_y.
+\eeq 
+%
+If $k^2=0$ then $\partial_y E_z=0$ and the boundary condition $E_z|_{\Sigma}=0$ implies $E_z=0$ in the whole section and we are back to Case 1. 
+So we consider $k^2 \neq 0$. In this case then $E_y$ is completely determined buy $E_z$, 
+
+\beq 
+E_y = \frac{ik_z}{k^2} \partial_y E_z
+\eeq
+
+Similarly we obtain, 
+
+\beq
+E_x = \frac{ik_z}{k^2} \partial_x E_z
+\eeq
+%
+So, 
+
+\beq 
+\veE_{\Sigma} = \frac{ik_z}{k^2} \grad_{\Sigma} E_z.
+\eeq 
+%
+%
+where the label $\Sigma$ means projection into the two dimensional section $\Sigma$.
+
+
+The other equation are as in Case 1, so we get, 
+
+\beq 
+\veB = \frac{\omega}{ck_z}(\hat{k} \wedge \veE_{\Sigma}) = \frac{\omega}{ck_z}(\hat{k} \wedge \veE).
+\eeq
+Thus, every field depends on $E_z$, this is the only quantity we need to compute now. But we already have seen that $E_z$ must satisfy,
+
+\beq 
+\label{eqn:eigenvalue_CR-WG}
+\Delta_{\Sigma} E_z = - k^2 E_z.
+\eeq 
+%
+One can check that this is equivalent to the divergence free equation, \ref{eqn:WG_divE}.
+
+To see which is the appropriate boundary condition for this case, we compute, 
+
+\beqarr
+(\hat{n} \wedge \veE)|_{\Sigma} &=& (\hat{n} \wedge (\veE_{\Sigma} + \hat{k}E_z))|_{\Sigma} \nonumber \\
+                                      &=&  (\hat{n} \wedge (\frac{ik_z}{k^2} \grad E_z + \hat{k}E_z))|_{\Sigma}  \nonumber \\
+                                      &=&  \frac{ik_z}{k^2} (\hat{n} \wedge \grad E_z)|_{\Sigma}  + (\hat{n} \wedge \hat{k}) E_z|_{\Sigma} 
+\eeqarr
+%
+each term points in a different direction, so they both must cancel. This is the case if we require, 
+
+\beq 
+\label{eqn:boudndary_2_CR-WG}
+E_z|_{\Sigma}=0
+\eeq 
+% 
+then both conditions are satisfied.
+As before we also have, 
+
+\beq
+\veB \cdot \hat{n} = \frac{\omega}{ck_z}(\hat{k} \wedge \veE_{\Sigma}) \cdot  \hat{n} =  \frac{\omega}{ck_z} \hat{k} \cdot (\veE \wedge \hat{n}).
+\eeq
+%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\ejer{Check that if this equation is satisfied, then we also have, $\grad \cdot \veE=\grad \cdot \veB=0$.}
+
+
+So we must solve now equation \ref{eqn:eigenvalue_CR-WG} subject to the boundary condition \ref{eqn:boudndary_2_CR-WG}.
+We know from the general theory of self-adjoint operators that this system has an infinite (countable) number of eigenvalues-eigenfunctions 
+$\{k^2_n,E_z^n\}$ which form a complete orthonormal eigenfunction base.  
+
+Multiplying both sides of \ref{eqn:eigenvalue_CR-WG} by $-E_z$ and integrating over $\sigma$ we obtain, 
+
+
+\beqarr
+\int_{\Sigma}  k^2 E_z^2  \; d^3\vex &=& \int_{\Sigma} -E_z \Delta_2 E_z \; d^3\vex \nonumber \\
+                                     &=& \int_{\Sigma} \grad E_z \cdot \grad E_z \; d^3\vex - \int_{\partial\Sigma} E_z \partial_n E_z \; d\Sigma \nonumber \\
+                                     &=& \int_{\Sigma} \grad E_z \cdot \grad E_z \; d^3\vex \nonumber \\
+                                     &\geq 0 \nonumber.
+\eeqarr
+%
+Since we have seen that $k^2=0$ reduces to the Case 1, we take $k^2>0$, thus $k$ is real and we have traveling waves. We also have,
+
+\beq 
+\frac{\omega^2}{c^2} = k^2 + k_z^2 > k_z^2,
+\eeq 
+%
+so the phase speed of these waves, $v_{p}:=\frac{\omega}{k_{z}}$, is greater than $c$. Nevertheless the group velocity, $\frac{d\omega}{dk_z} =  \frac{c^2k_z}{\omega} \leq c$. 
+Since the eigenvalues are numerable and they can at most accumulate at infinity, there is a minimal one,
+$k_{min} \approx \frac{1}{L}$ where $L$ is the maximal transversal length of $\Sigma$, and therefore a minimal frequency, $\omega_{min} = k_{min} c$ bellow which 
+there can not be transmission of TM waves.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{Case 3: Transverse Electric (TE) waves, $E_z=0$.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+From the symmetry of vacuum Maxwell equations under substitution $\veE \leftrightarrow \veB$ and time inversion we see that this situation is almost identical 
+with the one above: All fields would now depend on $B_z$ and this component would satisfy 
+
+\beq 
+\Delta_2 B_z + k^2 B_z = 0 \;\;\;\;,\;\;\; \partial_n B_z|_{\Sigma} = 0.
+\eeq
+%
+Indeed, in this case, 
+\[
+\veB_{\Sigma} = \frac{ik_z}{k^2}\grad_{\Sigma} B_z
+\]
+%
+and so,
+
+\[
+ (\hat{n} \cdot \veB)|_{\Sigma} = (\hat{n} \cdot \veB_{\Sigma})|_{\Sigma} = \frac{ik_z}{k^2}(\hat{n} \cdot \grad_{\Sigma} B_z)|_{\Sigma} = 0.
+\]
+%
+Also, since,
+
+\beq 
+\veE = \frac{-\omega}{ck_z}(\hat{k} \wedge \veB_{\Sigma}) = \frac{-\omega}{ck_z}(\hat{k} \wedge \veB).
+\eeq
+%
+
+\beqarr
+\hat{n}\wedge \veE|_{\Sigma} &=&  \frac{-\omega}{ck_z} \hat{n}\wedge (\hat{k} \wedge \veB) \nonumber \\
+                                   &=& \frac{-\omega}{ck_z} [(\hat{n}\cdot \veB) \hat{k} - (\hat{n}\cdot \hat{k}) \veB]\nonumber \\
+                                   &=& 0.
+\eeqarr                                   
+%
+and the boundary condition for the electric field is also satisfied. In this case we also have an infinite number wave modes. They are obviously 
+different than those found on the other cases.
+
+\ejer{By an argument similar to the one employed for the TM waves, see that $k^2\geq 0$.}
+ 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{Energy Flux}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The time averaged Poynting vector for the case of a TM wave is:
+
+\[
+ \langle \veS \rangle_T \cdot \hat{k} = \frac{c}{8\pi} (\veE \wedge \veB{}^{\star})\cdot \hat{k}  = \frac{c}{8\pi} \frac{\omega k_z}{ck^4}|\grad_{\Sigma}E_z|^2 
+      = \frac{\omega k_z}{8\pi k^4}|\grad_{\Sigma}E_z|^2, 
+\]
+%
+and so the energy across a section $\Sigma$ per unit time (averaged) is, 
+
+\beqarr
+ <P>_T &=& \int_{\Sigma} \hat{k} \cdot \langle \veS \rangle_T \Sigma \nonumber \\
+       &=&  \frac{\omega k_z}{8\pi k^4} \int_{\Sigma} |\grad_{\Sigma}E_z|^2 \; d\Sigma \nonumber \\
+       &=& \frac{\omega k_z}{8\pi k^4}[ \int_{\Sigma} \bar{E}_z \hat{n} \cdot \grad_{\Sigma}E_z dl - \int_{\Sigma} \bar{E}_z \Delta_2 E_z \; d\Sigma] \nonumber \\
+       &=& \frac{\omega k_z}{8\pi k^2}\int_{\Sigma} \bar{E}_z E_z \; d\Sigma \nonumber
+\eeqarr
+
+\ejer{Compute the momentum flux.}
+
+\ejer{Compute the angular momentum flux.}
+  
+\ejer{Compute the energy flux for a $T$ and a $TE$ wave.}
+
+\underline{Answer:} For a $T$ wave, $\veB = \hat{k} \wedge \veE$ and $\veE = \grad_{\Sigma} \phi$, therefore
+
+\[
+ \langle \veS \rangle_T = \frac{c}{8\pi}|\veE|^2 \hat{k},
+\]
+%
+and
+
+\beqarr
+ <P>_T &=&  \frac{c}{8\pi} \int_{\Sigma} |\veE|^2 d\Sigma \nonumber \\
+       &=& \frac{c}{8\pi} \int_{\Sigma} |\grad_{\Sigma} \phi|^2 d\Sigma \nonumber \\
+       &=& \frac{c}{8\pi} \int_{\Sigma} \bar{\phi} \hat{n}\cdot \veE d\Sigma \nonumber \\
+       &=& \frac{c}{2} \int_{\Sigma} \bar{\phi} \sigma d\Sigma \nonumber \\
+       &=& \frac{c}{2} \sum_i \bar{\phi}_{i} Q^i \nonumber \\
+       &=& \frac{c} \sum_i \langle \phi_{i}(t) Q^i(t) \rangle \nonumber  
+\eeqarr
+%
+where $Q^i$, and $\phi_i$ are respectively  the total charges by unit length, and the potentials (constants) on the conducting boundaries.
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%\section{Further Results}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Here we shall list the elements leading to the proof of the assertion about the eigenvalues and eigenvectors in \S \ref{Monochromatic-solutions} is true.
+% The Laplacian is a self-adjoint operator for these boundary conditions, indeed, we have,
+% 
+% \beq
+% \int_V [\veE_1 \cdot \Delta \veE_2 - \veE_2 \cdot \Delta \veE_1 ] \; d^3 \vex = \int_{\partial V} [\veE_1 \cdot \partial_n \veE_2 - \veE_2 \cdot \partial_n \veE_1]\;d\Sigma.
+% \eeq
+% %
+% The last term vanishes because at the boundary the tangential components of the electric fields vanish and the divergence free condition then implies that the normal derivative 
+% of the normal component is proportional to it, ($\partial_n E_n = k E_n$, where $k$ is the trace of the extrinsic curvature of the surface) so that term in the surface integral also vanish.
+% On the other hand, this operator commutes with the divergence operator, so we can restrict consideration to the Hilbert space of all electric fields with the norm, 
+% 
+% \beq
+% ||\veE||^2 := \int_V [E^i E_i +  \partial^iE^j \partial_i E_j] \;d^3\vex
+% \eeq 
+% which satisfy the divergence free condition and the boundary conditions. In that Hilbert space the operator is self-adjoint 
+% and so it has a complete set of eigenvectors and, due to the 
+% compactness of the region, the eigenvalues are discrete with no accumulation point except infinity.
+%   
+
+
+
+ 
+

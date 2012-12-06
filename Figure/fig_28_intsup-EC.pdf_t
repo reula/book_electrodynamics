@@ -1,0 +1,17 @@
+\begin{picture}(0,0)%
+\includegraphics{fig_28_intsup-EC.pdf}%
+\end{picture}%
+\setlength{\unitlength}{2901sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(5174,3419)(-21,-2168)
+\put(3691,-196){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{1,.5,.5}$C_+(\rho)$}%
+}}}}
+\put(1981,-646){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{1,.63,.63}$\rho$}%
+}}}}
+\end{picture}%

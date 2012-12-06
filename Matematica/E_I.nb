@@ -1,0 +1,278 @@
+(* Content-type: application/mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 7.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       145,          7]
+NotebookDataLength[     12148,        269]
+NotebookOptionsPosition[     11467,        243]
+NotebookOutlinePosition[     11827,        259]
+CellTagsIndexPosition[     11784,        256]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+Cell[TextData[{
+ "\n",
+ StyleBox["El campo el\[EAcute]ctrico transmitido entre dos interfaces diel\
+\[EAcute]ctricas con \[Epsilon]/\[Epsilon]' = a, complex. Caso donde el campo \
+el\[EAcute]ctrico es perpendicular al plano de incidencia.\n   ", "Subtitle"]
+}], "Text",
+ CellGroupingRules->"NormalGrouping",
+ CellChangeTimes->{{3.561187941508587*^9, 3.561188009612721*^9}, {
+  3.561188183467021*^9, 3.561188234599312*^9}, {3.561188646760548*^9, 
+  3.56118876351751*^9}, {3.561188923577197*^9, 3.561188950666397*^9}},
+ TextAlignment->Left,
+ TextJustification->1],
+
+Cell[CellGroupData[{
+
+Cell[TextData[StyleBox["The wave vector the interface is at z = 0. ", \
+"Subsubtitle"]], "Item",
+ CellChangeTimes->{{3.561188926294557*^9, 3.561188928293393*^9}}],
+
+Cell[TextData[StyleBox["The vector has only components in the y = 0 plane.  \
+", "Subsubtitle"]], "Item",
+ CellChangeTimes->{{3.56118893681354*^9, 3.56118894384291*^9}}],
+
+Cell[TextData[StyleBox["\[Theta] is the incidence angle. ", "Subsubtitle"]], \
+"Item",
+ CellChangeTimes->{3.561188944715353*^9}]
+}, Open  ]],
+
+Cell[BoxData[
+ RowBox[{"\[IndentingNewLine]", "\[IndentingNewLine]", 
+  StyleBox[
+   RowBox[{
+    RowBox[{
+     RowBox[{"kIz", "[", 
+      RowBox[{
+      "z_", ",", " ", "\[Alpha]r_", ",", " ", "\[Alpha]i_r", ",", " ", 
+       "\[CapitalTheta]_"}], "]"}], " ", ":=", " ", 
+     RowBox[{"If", "[", 
+      RowBox[{
+       RowBox[{"z", " ", "<", " ", "0"}], ",", " ", 
+       RowBox[{"Cos", "[", "\[CapitalTheta]", "]"}], ",", " ", 
+       RowBox[{"Sqrt", "[", 
+        RowBox[{
+         RowBox[{
+          RowBox[{"(", 
+           RowBox[{"\[Alpha]r", " ", "+", " ", 
+            RowBox[{"I", "*", "\[Alpha]i"}]}], ")"}], "^", "2"}], " ", "-", 
+         " ", 
+         RowBox[{
+          RowBox[{"Sin", "[", "\[CapitalTheta]", "]"}], "^", "2"}]}], "]"}]}],
+       "]"}]}], "\[IndentingNewLine]", "\[IndentingNewLine]", 
+    RowBox[{"?", "kIz"}], "\n", "\[IndentingNewLine]", 
+    RowBox[{
+     RowBox[{"EI", "[", 
+      RowBox[{
+      "z_", ",", " ", "\[Alpha]r_", ",", " ", "\[Alpha]i_", ",", " ", 
+       "\[CapitalTheta]_"}], "]"}], " ", ":=", " ", 
+     RowBox[{"2.", "*", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"Cos", "[", "\[CapitalTheta]", "]"}], "/", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"Cos", "[", "\[CapitalTheta]", "]"}], " ", "+", " ", 
+          RowBox[{"kIz", "[", 
+           RowBox[{
+           "z", ",", " ", "\[Alpha]r", ",", " ", "\[Alpha]i", ",", " ", 
+            "\[CapitalTheta]"}], "]"}]}], ")"}]}], ")"}]}]}], "\n", 
+    "\[IndentingNewLine]", 
+    RowBox[{"?", "EI"}], "\n", "\[IndentingNewLine]", 
+    RowBox[{"kIz", "[", 
+     RowBox[{"2.", ",", " ", "1.", ",", " ", "2.", ",", " ", "1."}], "]"}]}], 
+   "Input"]}]], "Input",
+ CellFrame->{{0, 0}, {0, 2}},
+ CellGroupingRules->"NormalGrouping",
+ CellChangeTimes->{{3.561107773084556*^9, 3.561107776580497*^9}, {
+   3.56110788410401*^9, 3.5611078922072153`*^9}, {3.561107969046706*^9, 
+   3.561107999940322*^9}, {3.5611080303005743`*^9, 3.5611081096908693`*^9}, {
+   3.5611081882413683`*^9, 3.561108217208934*^9}, {3.5611083913435926`*^9, 
+   3.561108442277989*^9}, {3.5611085147186947`*^9, 3.561108522492797*^9}, 
+   3.5611087257843237`*^9, {3.5611088244487667`*^9, 3.561108859997581*^9}, {
+   3.56110889265555*^9, 3.561108948028304*^9}, {3.561109084800643*^9, 
+   3.56110913481145*^9}, 3.5611093541278677`*^9, {3.561109524747304*^9, 
+   3.561109564224716*^9}, 3.561109609529523*^9, 3.561109666448346*^9, {
+   3.561109808012225*^9, 3.5611098135974827`*^9}, {3.56111137941014*^9, 
+   3.561111474831601*^9}, {3.561111538412781*^9, 3.561111605708568*^9}, {
+   3.561111978743754*^9, 3.561112015269841*^9}, {3.561112054809586*^9, 
+   3.561112083714538*^9}, {3.561112162927938*^9, 3.5611122179668417`*^9}, {
+   3.561112797034157*^9, 3.5611129082790937`*^9}, 3.561113053428623*^9, {
+   3.5611131317468023`*^9, 3.561113186831934*^9}, {3.561188274385008*^9, 
+   3.561188378752293*^9}, {3.561188410960421*^9, 3.5611884120029573`*^9}, {
+   3.56118863611742*^9, 3.561188637837988*^9}, 3.5611886749766703`*^9, {
+   3.5611892625479097`*^9, 3.561189263219879*^9}, {3.5611893163500643`*^9, 
+   3.561189354372253*^9}, {3.561189393675832*^9, 3.561189399166843*^9}, {
+   3.561189432331353*^9, 3.5611894356787863`*^9}, {3.561189499994239*^9, 
+   3.561189604326076*^9}, {3.5611896541354523`*^9, 3.561189690596939*^9}, 
+   3.561216794469511*^9, {3.561216981268482*^9, 3.5612169822919893`*^9}, {
+   3.561217044069766*^9, 3.561217046070218*^9}, {3.5612173465451183`*^9, 
+   3.5612173966915007`*^9}, {3.561217449468609*^9, 3.561217456484437*^9}, 
+   3.561217593165284*^9, {3.56121762529123*^9, 3.561217627328388*^9}, {
+   3.561217722145616*^9, 3.561217754438139*^9}, {3.5612177891017942`*^9, 
+   3.561217791117393*^9}, 3.561217897880815*^9, 3.561217939726273*^9}],
+
+Cell[BoxData[
+ RowBox[{"\[IndentingNewLine]", 
+  StyleBox[
+   RowBox[{"Manipulate", "[", 
+    RowBox[{
+     RowBox[{"Plot3D", "[", 
+      RowBox[{
+       RowBox[{"Re", "[", 
+        RowBox[{
+         RowBox[{"EI", "[", 
+          RowBox[{
+          "z", ",", " ", "\[Alpha]r", ",", " ", "\[Alpha]i", ",", " ", 
+           "\[Theta]"}], "]"}], "*", 
+         RowBox[{"Exp", "[", 
+          RowBox[{"I", "*", 
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{
+              RowBox[{"Sin", "[", "\[Theta]", "]"}], "*", "x"}], " ", "+", 
+             " ", 
+             RowBox[{
+              RowBox[{"kIz", "[", 
+               RowBox[{
+               "z", ",", " ", "\[Alpha]r", ",", " ", "\[Alpha]i", ",", " ", 
+                "\[Theta]"}], "]"}], "*", "z"}]}], ")"}]}], "]"}]}], "]"}], 
+       ",", " ", 
+       RowBox[{"{", 
+        RowBox[{"x", ",", " ", "0", ",", " ", "10"}], "}"}], ",", " ", 
+       RowBox[{"{", 
+        RowBox[{"z", ",", " ", 
+         RowBox[{"-", "4"}], ",", " ", "4"}], "}"}]}], "]"}], ",", " ", 
+     RowBox[{"{", 
+      RowBox[{"\[Alpha]r", ",", " ", "0", ",", " ", "2"}], "}"}], ",", " ", 
+     RowBox[{"{", 
+      RowBox[{"\[Alpha]i", ",", " ", "0", ",", " ", "2"}], "}"}], ",", " ", 
+     RowBox[{"{", 
+      RowBox[{"\[Theta]", ",", " ", "0", ",", " ", "1.56"}], "}"}]}], "]"}], 
+   "Input"]}]], "Text",
+ CellGroupingRules->"NormalGrouping",
+ CellChangeTimes->{{3.561107773084556*^9, 3.561107776580497*^9}, {
+   3.56110788410401*^9, 3.5611078922072153`*^9}, {3.561107969046706*^9, 
+   3.561107999940322*^9}, {3.5611080303005743`*^9, 3.5611081096908693`*^9}, {
+   3.5611081882413683`*^9, 3.561108217208934*^9}, {3.5611083913435926`*^9, 
+   3.561108442277989*^9}, {3.5611085147186947`*^9, 3.561108522492797*^9}, 
+   3.5611087257843237`*^9, {3.5611088244487667`*^9, 3.561108859997581*^9}, {
+   3.56110889265555*^9, 3.561108948028304*^9}, {3.561109084800643*^9, 
+   3.56110913481145*^9}, {3.5611093541278677`*^9, 3.56110942950228*^9}, {
+   3.561109833877009*^9, 3.561109885811739*^9}, {3.561109985344693*^9, 
+   3.561110060576096*^9}, {3.5611102468871098`*^9, 3.5611102531398363`*^9}, {
+   3.561110302684929*^9, 3.561110306773437*^9}, {3.561110353970099*^9, 
+   3.561110354273891*^9}, {3.561110405977304*^9, 3.561110406194888*^9}, {
+   3.5611105974166183`*^9, 3.561110626131976*^9}, {3.561110704909088*^9, 
+   3.5611107051127653`*^9}, {3.561110793018701*^9, 3.561110794867852*^9}, {
+   3.561110890475621*^9, 3.561110905471979*^9}, {3.561110963969922*^9, 
+   3.561110964767277*^9}, {3.561111100575364*^9, 3.561111102197707*^9}, {
+   3.561111142711144*^9, 3.5611111440120573`*^9}, {3.561111876679964*^9, 
+   3.5611118838629932`*^9}, {3.5611121550934258`*^9, 3.561112158869649*^9}, {
+   3.561112333914763*^9, 3.561112336639104*^9}, {3.56111291713194*^9, 
+   3.561112967147039*^9}, 3.561188432559342*^9, {3.56118913166512*^9, 
+   3.561189163637623*^9}, {3.561217054710825*^9, 3.561217074287546*^9}, {
+   3.561217225002664*^9, 3.5612172399257517`*^9}, 3.56121742518893*^9, {
+   3.561217466594512*^9, 3.561217490779709*^9}}],
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`\[Alpha]i$$ = 
+    0.8150000000000001, $CellContext`\[Alpha]r$$ = 
+    0.445, $CellContext`\[Theta]$$ = 0.498, Typeset`show$$ = True, 
+    Typeset`bookmarkList$$ = {}, Typeset`bookmarkMode$$ = "Menu", 
+    Typeset`animator$$, Typeset`animvar$$ = 1, Typeset`name$$ = 
+    "\"untitled\"", Typeset`specs$$ = {{
+      Hold[$CellContext`\[Alpha]r$$], 0, 2}, {
+      Hold[$CellContext`\[Alpha]i$$], 0, 2}, {
+      Hold[$CellContext`\[Theta]$$], 0, 1.56}}, Typeset`size$$ = {
+    341., {107., 111.}}, Typeset`update$$ = 0, Typeset`initDone$$, 
+    Typeset`skipInitDone$$ = True, $CellContext`\[Alpha]r$2343$$ = 
+    0, $CellContext`\[Alpha]i$2344$$ = 0, $CellContext`\[Theta]$2345$$ = 0}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, 
+      "Variables" :> {$CellContext`\[Alpha]i$$ = 0, $CellContext`\[Alpha]r$$ = 
+        0, $CellContext`\[Theta]$$ = 0}, "ControllerVariables" :> {
+        Hold[$CellContext`\[Alpha]r$$, $CellContext`\[Alpha]r$2343$$, 0], 
+        Hold[$CellContext`\[Alpha]i$$, $CellContext`\[Alpha]i$2344$$, 0], 
+        Hold[$CellContext`\[Theta]$$, $CellContext`\[Theta]$2345$$, 0]}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$}, "Body" :> Plot3D[
+        Re[$CellContext`EI[$CellContext`z, $CellContext`\[Alpha]r$$, \
+$CellContext`\[Alpha]i$$, $CellContext`\[Theta]$$] 
+         Exp[I (Sin[$CellContext`\[Theta]$$] $CellContext`x + \
+$CellContext`kIz[$CellContext`z, $CellContext`\[Alpha]r$$, $CellContext`\
+\[Alpha]i$$, $CellContext`\[Theta]$$] $CellContext`z)]], {$CellContext`x, 0, 
+         10}, {$CellContext`z, -4, 4}], 
+      "Specifications" :> {{$CellContext`\[Alpha]r$$, 0, 
+         2}, {$CellContext`\[Alpha]i$$, 0, 2}, {$CellContext`\[Theta]$$, 0, 
+         1.56}}, "Options" :> {}, "DefaultOptions" :> {}],
+     ImageSizeCache->{384., {180.34375, 185.65625}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Text",
+ CellGroupingRules->"NormalGrouping",
+ CellChangeTimes->{
+  3.5611079235882177`*^9, 3.561108004138914*^9, 3.561108728607058*^9, 
+   3.561108956847519*^9, 3.5611093408380547`*^9, {3.561110045922186*^9, 
+   3.561110063900485*^9}, 3.561110408883933*^9, 3.56111063094233*^9, 
+   3.561110710256433*^9, 3.561110798805264*^9, 3.56111090797044*^9, 
+   3.561110966503283*^9, 3.561111104069448*^9, 3.5611111458516283`*^9, 
+   3.5611118930352793`*^9, 3.561111925425173*^9, 3.5611120356755867`*^9, 
+   3.561112233461027*^9, 3.56111298440256*^9, 3.561113039470251*^9, 
+   3.561188445297571*^9, 3.56118849145866*^9}]
+},
+WindowSize->{908, 708},
+WindowMargins->{{31, Automatic}, {Automatic, 0}},
+ShowSelection->True,
+FrontEndVersion->"7.0 for Mac OS X x86 (32-bit) (November 10, 2008)",
+StyleDefinitions->"Default.nb"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[545, 20, 561, 11, 134, "Text",
+ CellGroupingRules->"NormalGrouping"],
+Cell[CellGroupData[{
+Cell[1131, 35, 162, 2, 24, "Item"],
+Cell[1296, 39, 169, 2, 24, "Item"],
+Cell[1468, 43, 128, 2, 24, "Item"]
+}, Open  ]],
+Cell[1611, 48, 3750, 73, 188, "Input",
+ CellGroupingRules->"NormalGrouping"],
+Cell[5364, 123, 3066, 61, 57, "Text",
+ CellGroupingRules->"NormalGrouping"],
+Cell[8433, 186, 3030, 55, 382, "Text",
+ CellGroupingRules->"NormalGrouping"]
+}
+]
+*)
+
+(* End of internal cache information *)

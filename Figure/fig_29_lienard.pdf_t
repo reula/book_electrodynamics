@@ -1,0 +1,25 @@
+\begin{picture}(0,0)%
+\includegraphics{fig_29_lienard.pdf}%
+\end{picture}%
+\setlength{\unitlength}{2486sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(12623,8776)(2153,-7813)
+\put(4674,-5209){\makebox(0,0)[lb]{\smash{{\SetFigFont{7}{8.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,.56}$u^{\mu}$}%
+}}}}
+\put(4615,-7026){\makebox(0,0)[lb]{\smash{{\SetFigFont{7}{8.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.56,0,0}$x^{\mu}(\tau)$}%
+}}}}
+\put(7137,-6056){\makebox(0,0)[lb]{\smash{{\SetFigFont{7}{8.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,.56}$\vex-\vex$}%
+}}}}
+\put(9126,-630){\makebox(0,0)[lb]{\smash{{\SetFigFont{7}{8.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,.56}$(t,\vex)$}%
+}}}}
+\put(9546,-3261){\makebox(0,0)[lb]{\smash{{\SetFigFont{7}{8.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,.56}$t=\frac{|\vex-\vex|}{c}$}%
+}}}}
+\put(6980,-3539){\makebox(0,0)[lb]{\smash{{\SetFigFont{7}{8.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,.56}$l^{\mu}$}%
+}}}}
+\end{picture}%

@@ -1,0 +1,21 @@
+\begin{picture}(0,0)%
+\includegraphics{Figure/fig_28_intclosed.pstex}%
+\end{picture}%
+\setlength{\unitlength}{2901sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(5589,3419)(-400,-2019)
+\put(3856,444){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{1,.5,.5}$C(\rho)$}%
+}}}}
+\put(2881,-496){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{1,.63,.63}$\rho$}%
+}}}}
+\put(1360,-1617){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,0}$\omega=0$}%
+}}}}
+\put(2695,-1616){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,0}$\omega=\omega_0$}%
+}}}}
+\end{picture}%

@@ -1,0 +1,25 @@
+\begin{picture}(0,0)%
+\includegraphics{Figure/fig_29_circ_motion.pstex}%
+\end{picture}%
+\setlength{\unitlength}{2901sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(7615,7966)(2108,-8365)
+\put(7692,-2869){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,.56}$\hat{n}$}%
+}}}}
+\put(4441,-6384){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.56,0,.56}$\vea(\tau)$}%
+}}}}
+\put(7148,-7389){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.56,0,0}$\vey(\tau)$}%
+}}}}
+\put(5874,-5356){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.56,0,.56}$\phi$}%
+}}}}
+\put(6152,-3683){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,.56}$\theta$}%
+}}}}
+\put(6129,-2386){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,.56}$\vec{\beta}$}%
+}}}}
+\end{picture}%

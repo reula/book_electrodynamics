@@ -1,0 +1,229 @@
+%!PS-Adobe-3.0 EPSF-3.0
+%%Title: fig_27_reflexion_3d.fig
+%%Creator: fig2dev Version 3.2 Patchlevel 5d
+%%CreationDate: Wed Oct 31 08:20:36 2012
+%%BoundingBox: 0 0 196 208
+%Magnification: 0.7000
+%%EndComments
+%%BeginProlog
+/$F2psDict 200 dict def
+$F2psDict begin
+$F2psDict /mtrx matrix put
+/col-1 {0 setgray} bind def
+/col0 {0.000 0.000 0.000 srgb} bind def
+/col1 {0.000 0.000 1.000 srgb} bind def
+/col2 {0.000 1.000 0.000 srgb} bind def
+/col3 {0.000 1.000 1.000 srgb} bind def
+/col4 {1.000 0.000 0.000 srgb} bind def
+/col5 {1.000 0.000 1.000 srgb} bind def
+/col6 {1.000 1.000 0.000 srgb} bind def
+/col7 {1.000 1.000 1.000 srgb} bind def
+/col8 {0.000 0.000 0.560 srgb} bind def
+/col9 {0.000 0.000 0.690 srgb} bind def
+/col10 {0.000 0.000 0.820 srgb} bind def
+/col11 {0.530 0.810 1.000 srgb} bind def
+/col12 {0.000 0.560 0.000 srgb} bind def
+/col13 {0.000 0.690 0.000 srgb} bind def
+/col14 {0.000 0.820 0.000 srgb} bind def
+/col15 {0.000 0.560 0.560 srgb} bind def
+/col16 {0.000 0.690 0.690 srgb} bind def
+/col17 {0.000 0.820 0.820 srgb} bind def
+/col18 {0.560 0.000 0.000 srgb} bind def
+/col19 {0.690 0.000 0.000 srgb} bind def
+/col20 {0.820 0.000 0.000 srgb} bind def
+/col21 {0.560 0.000 0.560 srgb} bind def
+/col22 {0.690 0.000 0.690 srgb} bind def
+/col23 {0.820 0.000 0.820 srgb} bind def
+/col24 {0.500 0.190 0.000 srgb} bind def
+/col25 {0.630 0.250 0.000 srgb} bind def
+/col26 {0.750 0.380 0.000 srgb} bind def
+/col27 {1.000 0.500 0.500 srgb} bind def
+/col28 {1.000 0.630 0.630 srgb} bind def
+/col29 {1.000 0.750 0.750 srgb} bind def
+/col30 {1.000 0.880 0.880 srgb} bind def
+/col31 {1.000 0.840 0.000 srgb} bind def
+
+end
+
+/cp {closepath} bind def
+/ef {eofill} bind def
+/gr {grestore} bind def
+/gs {gsave} bind def
+/sa {save} bind def
+/rs {restore} bind def
+/l {lineto} bind def
+/m {moveto} bind def
+/rm {rmoveto} bind def
+/n {newpath} bind def
+/s {stroke} bind def
+/sh {show} bind def
+/slc {setlinecap} bind def
+/slj {setlinejoin} bind def
+/slw {setlinewidth} bind def
+/srgb {setrgbcolor} bind def
+/rot {rotate} bind def
+/sc {scale} bind def
+/sd {setdash} bind def
+/ff {findfont} bind def
+/sf {setfont} bind def
+/scf {scalefont} bind def
+/sw {stringwidth} bind def
+/tr {translate} bind def
+/tnt {dup dup currentrgbcolor
+  4 -2 roll dup 1 exch sub 3 -1 roll mul add
+  4 -2 roll dup 1 exch sub 3 -1 roll mul add
+  4 -2 roll dup 1 exch sub 3 -1 roll mul add srgb}
+  bind def
+/shd {dup dup currentrgbcolor 4 -2 roll mul 4 -2 roll mul
+  4 -2 roll mul srgb} bind def
+/$F2psBegin {$F2psDict begin /$F2psEnteredState save def} def
+/$F2psEnd {$F2psEnteredState restore end} def
+
+/pageheader {
+save
+newpath 0 208 moveto 0 0 lineto 196 0 lineto 196 208 lineto closepath clip newpath
+44.2 206.9 translate
+1 -1 scale
+$F2psBegin
+10 setmiterlimit
+0 slj 0 slc
+ 0.04409 0.04409 sc
+} bind def
+/pagefooter {
+$F2psEnd
+restore
+} bind def
+%%EndProlog
+pageheader
+%
+% Fig objects follow
+%
+% 
+% here starts figure with depth 52
+% Polyline
+0 slj
+0 slc
+7.500 slw
+gs  clippath
+-131 3037 m 15 3037 l 15 2992 l -131 2992 l -131 2992 l -19 3015 l -131 3037 l cp
+eoclip
+n -900 3015 m
+ 0 3015 l gs col12 s gr gr
+
+% arrowhead
+n -131 3037 m -19 3015 l -131 2992 l -109 3015 l -131 3037 l 
+ cp gs col12 1.00 shd ef gr  col12 s
+% Polyline
+n -990 4680 m -990 360 l 1080 0 l 1125 3195 l
+ cp gs col26 0.50 tnt ef gr gs col26 s gr 
+% here ends figure;
+% 
+% here starts figure with depth 50
+% Polyline
+0 slj
+0 slc
+7.500 slw
+ [60] 0 sd
+gs  clippath
+170 1950 m -15 1950 l -15 2010 l 170 2010 l 170 2010 l 20 1980 l 170 1950 l cp
+eoclip
+n 0 1980 m
+ 1035 1980 l gs col1 s gr gr
+ [] 0 sd
+% arrowhead
+n 170 1950 m 20 1980 l 170 2010 l 140 1980 l 170 1950 l 
+ cp gs col1 1.00 shd ef gr  col1 s
+% Polyline
+gs  clippath
+3250 2010 m 3435 2010 l 3435 1950 l 3250 1950 l 3250 1950 l 3400 1980 l 3250 2010 l cp
+eoclip
+n 3420 1980 m
+ 1035 1980 l gs col1 s gr gr
+
+% arrowhead
+n 3250 2010 m 3400 1980 l 3250 1950 l 3280 1980 l 3250 2010 l 
+ cp gs col1 1.00 shd ef gr  col1 s
+% Polyline
+gs  clippath
+1450 3585 m 1635 3585 l 1635 3525 l 1450 3525 l 1450 3525 l 1600 3555 l 1450 3585 l cp
+eoclip
+n 1620 3555 m
+ -765 3555 l gs col1 s gr gr
+
+% arrowhead
+n 1450 3585 m 1600 3555 l 1450 3525 l 1480 3555 l 1450 3585 l 
+ cp gs col1 1.00 shd ef gr  col1 s
+% Polyline
+15.000 slw
+gs  clippath
+3260 2044 m 3440 2006 l 3428 1947 l 3248 1985 l 3248 1985 l 3401 1984 l 3260 2044 l cp
+eoclip
+n 225 2655 m
+ 3420 1980 l gs col11 s gr gr
+
+% arrowhead
+7.500 slw
+n 3260 2044 m 3401 1984 l 3248 1985 l 3283 2008 l 3260 2044 l 
+ cp gs col11 1.00 shd ef gr  col11 s
+% Polyline
+gs  clippath
+947 2082 m 1060 1987 l 1032 1953 l 919 2047 l 919 2047 l 1020 1993 l 947 2082 l cp
+eoclip
+n 225 2655 m
+ 1035 1980 l gs col22 s gr gr
+
+% arrowhead
+n 947 2082 m 1020 1993 l 919 2047 l 950 2050 l 947 2082 l 
+ cp gs col22 1.00 shd ef gr  col22 s
+% Polyline
+15.000 slw
+gs  clippath
+2800 2685 m 2985 2685 l 2985 2625 l 2800 2625 l 2800 2625 l 2950 2655 l 2800 2685 l cp
+eoclip
+n 225 2655 m
+ 2970 2655 l gs col12 s gr gr
+
+% arrowhead
+7.500 slw
+n 2800 2685 m 2950 2655 l 2800 2625 l 2830 2655 l 2800 2685 l 
+ cp gs col12 1.00 shd ef gr  col12 s
+% Polyline
+15.000 slw
+ [90] 0 sd
+gs  clippath
+79 2088 m 24 1911 l -33 1929 l 22 2106 l 22 2106 l 6 1954 l 79 2088 l cp
+eoclip
+n 225 2655 m
+ 0 1935 l gs col11 s gr gr
+ [] 0 sd
+% arrowhead
+7.500 slw
+n 79 2088 m 6 1954 l 22 2106 l 41 2068 l 79 2088 l 
+ cp gs col11 1.00 shd ef gr  col11 s
+% Polyline
+15.000 slw
+gs  clippath
+384 2722 m 228 2621 l 196 2672 l 351 2772 l 351 2772 l 242 2666 l 384 2722 l cp
+eoclip
+n 1620 3555 m
+ 225 2655 l gs col11 s gr gr
+
+% arrowhead
+7.500 slw
+n 384 2722 m 242 2666 l 351 2772 l 342 2731 l 384 2722 l 
+ cp gs col11 1.00 shd ef gr  col11 s
+% Polyline
+gs  clippath
+141 2760 m 251 2661 l 220 2628 l 111 2727 l 111 2727 l 210 2668 l 141 2760 l cp
+eoclip
+n -765 3555 m
+ 225 2655 l gs col22 s gr gr
+
+% arrowhead
+n 141 2760 m 210 2668 l 111 2727 l 143 2728 l 141 2760 l 
+ cp gs col22 1.00 shd ef gr  col22 s
+% here ends figure;
+pagefooter
+showpage
+%%Trailer
+%EOF

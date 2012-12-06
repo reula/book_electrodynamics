@@ -1,0 +1,995 @@
+
+
+\chapter{Special Relativity}
+\label{chap_SR}
+
+\section{Introduction}
+In the previous chapter we found a new symmetry for the wave equation, which can be extended also to Maxwell's equations. 
+This symmetry is a transformation on space and time which leaves invariant the lines which move at the speed of light.
+To understand what all this means we have to change our concepts of space and time.
+
+The building block of our description happenings in a phenomena will be called an "event", that is an idealization of something
+happening in a limit where the duration of it goes to zero, as well as the size of the space where this is taken place.
+We imagine we have a big bag with all events which have occurred in history, not only the important events, but also all events
+where nothing important happened, or just where nothing happened at all! 
+We can also imagine having all events that will happens in the future. 
+That will be the sand-box where we want to describe phenomena, we shall refer to it as \textbf{space-time}~\index{space-time}. 
+If we think on our usual description of events, we see
+that we can describe them using four numbers, for instance if I have an appointment at the doctor, I need the time, the street
+name (which I can code with some number), the building number and the floor. In general, besides the time, 
+I need to define a position relative to some other objects, and for that suffices with three other numbers. 
+This way we can mark events with four numbers and so we have some notion that they form a continuum in the sense that given two events with they respective numbers we can find some other whose numbers are all equidistant to those of both events. 
+That way we can describe, say the events of a given molecule, by a continuous line, centered at the events occupied by its center of mass.
+That assumption might ultimately be wrong as we probe further and further smaller distances, but it suffices for the present description of the world.
+This is all what we meant when we say that we live in four dimensions.
+
+We can put some order on these events and draw them on a four dimensional space.
+Representing the label time going in a upright direction, so that events at the same
+time are represented by horizontal hypersurfaces, which in our drawings have one dimension suppressed.
+
+We will now describe some phenomena with these tools so as to get acquainted with the concepts. 
+
+In figure \ref{fig:cita-1} we describe the encounter of two persons in space-time by marking the events hart-beat of each one of them.
+They are not proper events for hart-beats are not localizable in time or space in arbitrarily small regions, but they suffice to describe the encounter pretty well. 
+Of course we can imagine that we look at more and more localized events, like the firing of a nerve cell in the hart, some given molecule passing a cell membrane, and so on (disregarding the quantum world for this discussion) and so as to describe
+a continuum of events. In that limit each of our persons is geometrically characterized in our space-time as a line. Each line is called
+the \textbf{world--line}~\index{wordl--line} of the person, the encounter is the point where these lines intersect.
+The important thing to realize here is that each person, or molecule inside the person is a one-dimensional object! The event \textsl{``encounter''} is a point, that is zero-dimensional, but each person, in our rough description, is a line.
+In figure \ref{fig:cita-2} we show this idealized situation.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig21_1.pstex_t}
+    \caption{Describing the event date.}
+    \label{fig:cita-1}
+  \end{center}
+\end{figure}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig21_2.pstex_t}
+    \caption{Idelized model.}
+    \label{fig:cita-2}
+  \end{center}
+\end{figure}
+
+Consider now a hair belonging to one of the persons in the previous encounter. If we imagine events taking place along the hair, say in its cells, then they would describe in our space-time a two-surface! We see then that in this way of describing phenomena a hair is no longer though as a ``line'', that is a one dimensional object, but rather as a two-dimensional one.
+If one develops the intuition to picture this situation one is half way in understanding relativity. 
+Here is a figure \ref{fig:size_0} showing our hair in space-time.
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_21_size_0.pstex_t}
+    \caption{Events history of a hair.}
+    \label{fig:size_0}
+  \end{center}
+\end{figure}
+
+Having introduced the concepts of event and of space-time we can now interpret on it our usual concepts of space and time.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{The Aristotelian viewpoint}
+
+The usual, every day, concept of space and time we use is called the Aristotelian view point. For Aristotle the ``earthly'' bodies, in contrast with the ``heavenly'' ones which he though underwent permanent circular motions, have a natural state of ``rest''. 
+So for him the surface of the earth was at rest and all things tend to lay in this state. 
+As one can see when one through a stone and it rolls for a while until stopping.
+Thus, on space-time there are world lines which are preferred in the sense that they represent objects which are at rest, for instance if one of the persons in our past description is sitting somewhere, see figure \ref{fig:Ari_1}.
+On top of this view believes in a sense of simultaneity of events, that is a sense in which we can say when two non--coinciding events occur ``at the same time''.
+Thus, we can order the events in three dimensional hypersurfaces containing events occurring simultaneously.
+Thus we have an absolute time, namely a label for these hypersurfaces, namely a function from space-time into the reals. The real value this function has on each of these hypersurfaces is not very important for now, the important thing is that it distinguishes each one of these hypersurfaces among them.
+Thus we have the following picture of this view, see figure \ref{fig:Ari_2}. Notice that since the time changes for the objects at rest, their world-lines
+transverse the simultaneity hypersurfaces and through these world-lines we can identify points at different hypersurfaces as occupying the ``same space along time''.
+The identification of all these hypersurfaces with each other along the preferred world-lines is what we call ``space''.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/ari_1.pstex_t}
+    \caption{Aristotelian view}
+    \label{fig:Ari_1}
+  \end{center}
+\end{figure}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/ari_2.pstex_t}
+    \caption{Space in the Aristotelian view}
+    \label{fig:Ari_2}
+  \end{center}
+\end{figure}
+
+We now describe in mathematical terms the structure this view assumes. 
+We have already introduced a time function and its level surfaces, the simultaneity hypersurfaces.
+The differential of this function, $dt$, allows to say which vectors are tangent to the simultaneity hypersurfaces.
+If we take coordinates describing points of space-time, $x^{\mu}$, $\mu = 0,..,3$. 
+Then a vector $\fve{a}$ of components $a^{\mu}$ is tangent to the simultaneity surfaces if 
+$\fve{a}(\fve{dt}) := a^{\mu}  \frac{\partial t}{\partial x^{\mu}} =0$. 
+This follows from the fact that the previous expression is the derivative of the function $t$ on the direction of $\fve{a}$.
+And this derivative vanishes if and only if this vector is tangent to the level surfaces of $t$.
+Then we have the preferred world-lines of objects at rest, their tangent vectors, (four-dimensional vectors) provide a vector field over the whole space-time. 
+To obtain them we use as parametrization of these lines the values of the time function as they cross the simultaneity surfaces.
+Then the preferred world lines are given by $x^{\mu}(t)$ where $t$ is the value of the function $t$. 
+Thus we have a vector $t^{\mu} = \frac{\partial  x^{\mu}(t)}{dt}$, and 
+$t^{\mu}(dt)_{\mu} := t^{\mu} \frac{\partial t}{\partial x^{\mu}} = \frac{\partial  x^{\mu}(t)}{dt} \frac{\partial t}{\partial x^{\mu}} = \frac{dt}{dt}=1$.
+There is an extra mathematical structure present in this view, namely a notion of distance between events. 
+This notion is very specific, it says that the distance between two events (in the same simultaneity hypersurface) is given by the square root of the sum of the square of the components of the vector connecting the events
+when expressed in some preferred coordinate systems.  These are the so called Cartesian coordinate systems of space. 
+One way of encoding these information without referring to particular coordinate systems is to use a \textbf{metric tensor},~\index{metric tensor} 
+namely an objet which takes two vectors, and provides a number, called the square of its norm. 
+This is a bi-function (an entry for each vector), $\fve{h}(\cdot,\cdot)$ which is linear on each entry, $\fve{h}(\fve{v},c\fve{w}+\fve{u})= c \fve{h}(\fve{v},\fve{w}) + \fve{h}(\fve{v},\fve{u})$, and 
+symmetric, $\fve{h}(\fve{v},\fve{w})=\fve{h}(\fve{w},\fve{v})$. 
+In Cartesian coordinates this tensor has components,
+$h_{ij}= \delta_{ij}$, the Kroeneker delta.~\footnote{The existence of Cartesian coordinates, in particular global ones, is a very nontrivial topic, and implies a certain structure for
+the space-time. Since this topic is too complex to be deal with here we just postulate its existence.}
+The object just described lives in our ``space'', now how do we extend it to the space-time?
+One procedure is the following, we define the Cartesian coordinates in one of the simultaneity hypersurfaces, that is, at a given time. 
+And then transport it in time requiring that the points along the preferred world-lines have the same coordinate values for all times. 
+We then extend the metric to all space-time by requiring that its component in the Cartesian coordinates remain constant for all times.
+This is not the whole prescription for symmetric two-tensors in space-time have more components, 10 instead of 6. 
+We define the other components completing the four dimensional coordinate system with the time function as the zero-index coordinate,
+$x^{0}=t$, and defining $h_{00}=0, \;\;\; h_{0i}=0, \;\;\; i=1\ldots 3$. 
+Notice that in this way, the distance between two events which are occurring at the same space point but at different time can be measured, and it has the value zero. 
+While the distance between two events at different space points have a given, positive distance among them. The ``time'' between two events is just the difference between the times of each of their simultaneity hypersurfaces, so for Aristotle it make perfect sense to measure time intervals and distances between arbitrary intervals.
+Alternatively given a vector in space-time we can decompose it in a unique way into a vector along $\fve{t}$ and another perpendicular to it, 
+
+\[
+\fve{X} =  [\fve{X}(dt)] \; \fve{t} + \fve{\tilde{X}}
+\]
+%
+since
+
+\[
+\fve{\tilde{X}}(dt) = \fve{X}(dt) - [\fve{X}(dt)] \fve{t}(dt) = 0.
+\]
+%
+Thus, the space norm of the vector $\fve{X}$ is just the norm of the vector $\fve{\tilde{X}}$.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/ari_3.pstex_t}
+    \caption{Galilean view}
+    \label{fig:Ari_3}
+  \end{center}
+\end{figure}
+%
+This completes the description of the mathematical structure of the Aristotelian view of space-time. 
+We have the set of all events which we call space-time. 
+In space-time we have a set of preferred world-lines, that representing the events taking part at objects at rest.
+We also have a time function $t$ from this set to the reals, and we call simultaneity hypersurfaces at the level set of it.
+With this function we can define the tangent vector to each preferred world-line and so have a vector field $\fve{t}$.
+We can identify these hypersurfaces with each other through the preferred world-lines thus having a notion of ``space''.
+In ``space'' we have a notions of Cartesian coordinates and distance among objects. Which we uplift to space-time using the present structure, giving a (degenerate) metric tensor $\fve{h}$ in space-time.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{The Galilean viewpoint}
+
+While trying to argue that the earth revolved around the sun Galileo had to dispose of the concept of ``natural rest state'' of things. 
+He argued that we can imagine a situation where a ball is rolling on a flat horizontal surface and that this surface is made of different materials in such a way that the friction force acting on the ball by the different surface materials is smaller and smaller, one can also consider families of balls made out of different materials so that their size are equal but their weight is growing so that the influence of air friction is each time less and less important, all the balls throned with the same initial velocity. In this limit the ball will roll indefinitely, showing that the concept of  ``natural rest'' is not fundamental, it exists in our mind due to our inability to experience the limit of frictionless motion. Once he realized this, he proposed the relativity principle which with our present concepts we can re-state as saying that there are no preferred world-lines and so no natural identification among simultaneity hypersurfaces, and so no ``space'' in the way we have introduced it before.
+%It is remarkable for how long we have kept the ``space'' concept alive even knowing for centuries that it does not make sense!
+
+If no preferred world-lines exist what does remains from the Aristotelian view? We still have simultaneity hypersurfaces and a time function, but no preferred vector $\fve t$. In each of this 
+What about the notion of distance? 
+Assume we have a given Aristotelian frame, that is a vector $\fve{t}$, then we are in the Aristotelian framework and can assume there is a space with its 3-metric $\fve{h}$ defined. We also have a coordinate system $x^{\mu}$ obtained by pulling up from one simultaneity hypersurface a Cartesian system and declaring the other coordinate to be the label of the hypersurfaces. Then in this coordinate system we can also lift up the metric tensor $h_{ij}=\delta_{ij}$, other components vanishing.
+Now imagine another family of world-lines moving at a velocity $v^{i}=(v,0,0)$ with respect to the previous one, that is, we now have coordinates which relate to the previous one as,
+
+ \begin{eqnarray}
+ x'&=& x + vt \nonumber \\
+ y'&=& y \nonumber \\
+ z'&=& z \nonumber \\
+ t' &=& t \nonumber
+ \end{eqnarray}
+ 
+ Then the components of the metric tensor above introduced in this coordinates would be, (using that components of a this tensor transform like 
+ $h_{\mu' \nu'} = \frac{\partial x^{\sigma}}{\partial x^{\mu'}}  \frac{\partial x^{\rho}}{\partial x^{\nu'}} h_{\sigma \rho}$), 
+ $h_{0'0'} = v^{2}h_{xx}$, $h_{0'i'}=-2vh_{xi}$, $h_{i'j'}=h_{ij}$. 
+ Thus we see that if we have two events at the same simultaneity hypersurface,
+ that is two events, A and B, ``occurring simultaneously'', then the vector connecting them will have the form 
+ $(0,x_{AB}{}^{i})$ and the distance between them will be, 
+ $d_{AB} = \sqrt{h_{ij}x_{AB}{}^{i}x_{AB}{}^{j}}$, the same in all coordinate systems of the above form.
+ While if the events occur at different times, say with connecting vector given by $x_{AB}=(\Delta t, \Delta x, 0,0)$, then 
+ $d_{AB} = (\Delta t)^{2}v^{2} - 2v\Delta t \Delta x + (\Delta x)^{2}$ and this number depends on the value of the relative velocity of our ``preferred'' world-line systems. 
+In fact, taking $v=\frac{\Delta x}{\Delta t}$ this number can be made to vanish!
+Thus we see that in the Galilean framework we can only measure distances among events when they are at the same simultaneity hypersurface, still we can measure the time between events as before. 
+This does not means that we are restricted on what we can describe in nature, on the contrary this framework tell us what we should expect from nature, namely that natural phenomena can not depend on ``distances'' among events at
+different times, but only on distances between events at the same simultaneity hypersurface. 
+Thus, for instance, the force between two bodies in the Newtonian theory of gravitation can not depend on their distances other that when measured at the same time.  This framework order our ideas about how nature behaves. 
+ 
+ \ejer{Check that given any two non-simultaneous events there is a world-line for which the distance between events can be made to vanish. Check that  nevertheless it can not be made to be negative.}
+ 
+ The Galilean view is democratic, in the sense that any two sets of world-lines, and so any two sets of Aristotelian frameworks are equivalent. Physics can not depend on them, and one way to make sure that one is considering physically relevant concepts is to check such equivalence.
+ 
+ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+ \subsection{There comes the light!}
+ 
+ The first successful measurement of the speed of light was made by Ole R\"omer in 1676. Looking at the time series of the intervals for which Saturn's moon, Io, was hidden behind it. 
+ Since the earth is moving with respect to Io in its orbit around the Sun that time interval changes due that the light has to cover a longer distance when the earth is going away from Io than when is coming towards it. 
+This travel difference, when added across several of Io's orbits was measurable with the technology of that time. 
+In analogy with bullets, one could also ask what happens with the velocity of light when  it leaves Io going away from the earth or when it leaves Io when it is coming in the direction of the earth. If we think of the light as bullets then in one case the light would come faster than in the other and the velocity difference would be twice the orbital speed of Io. 
+ Unfortunately that speed is not big enough, given our distance to Io,  and so 
+ can not very  easily measured. 
+ But now a days we observe binary systems (pulsars) very far away and with orbital periods of milliseconds so if this analogy with bullets were true we would see quite amazing things, like the seeing the pulsar when coming to us much younger than when going away! We don't observe this, because light does not  behave like particles o bullets. 
+ Light travels at its own velocity, c, independent of the emitter velocity! 
+ This is an undisputed observation now a days, which follows, for instance, form Michelson's experiment, and it should surprise us! 
+ Light has its own routes on space-time, its own paths. Space-time has some estrange structure that light detects
+ and so it is guided along certain paths and not along others! 
+ But is against our Galilean construction of space-time! 
+ To see this, send light in all directions from events at $t=-T$ and uncover a mirror at an event, A,  at $t=0$ wait until hypersurface $t=T$ and register where did the light reached, bouncing at $A$, from each event at $t=-T$. The line connecting these two events is a world-line, a preferred world-line!  
+ So given simultaneity hypersurfaces and trajectories fixed on space-time give us a preferred Aristotelian framework.
+ 
+ When people realized this the first attempt of an explanation was to say, 
+ after all Aristotle was right and there must be a medium against which light moves, like a sound or elastic waves in matter. 
+ But all attempts to measure the velocity difference on earth when it was moving in different directions with respect to the presumed ether gave negative results.
+ 
+ So we have to revise our space-time concepts to account for the observations.
+ 
+ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+ \subsection{ The Einstein viewpoint}
+ 
+ We come back now to the symmetries of Maxwell's  equations, namely the Lorentz transformations. That symmetry tell us that when we apply it to points  of space-time it changes our simultaneity hypersurfaces, what were two simultaneous events are no longer so. 
+ To save Galileo we must abandon simultaneity. Simultaneity, together with a constant speed of light is equivalent to an Aristotelian framework, for given a  simultaneity surface then we can construct a time direction using light rays and mirrors.
+ Indeed take an event where a mirror sphere is uncover. Previously at different times send light rays from different events with a code saying from where and when were they sent collect them into the future at different events. If they reach an event at the same time into de future with respect to the event where the  mirror sphere was uncover as the time into the past when it was emitted, then we say that the emission event and the receiving event are at the same  rest point. 
+ Doing this with many events we get a whole set of rest observers, and so an Aristotelian framework.  
+ Simultaneity actually is a very unjustified assumption, aside from the fact that worked very well in our models for describing physical phenomena aside from electromagnetism.  
+ So we just abandon it.
+ So what are we left with?  
+ It seems that with very little, we don't have any longer a way of determining the time interval between two events nor can we determine the space distance between any event, for we can not even say when two events are occurring at the same time.
+ Nevertheless it remains a quantity that we can determine, namely the quantity which we saw was invariant under a Lorentz transformation.
+ Given any Aristotelian framework and a vector connecting any two events, 
+ $\fve{x}_{AB}$ we can compute 
+ $d^{2}_{AB}:= g_{\mu \nu}x^{\mu}_{AB}x^{\nu}_{AB} := -c^{2}(x^{0}_{AB})^{2} + x^{i}_{AB}x^{j}_{AB} \delta_{ij}$ and this quantity is invariant under any of the 
+ symmetry transformations of the wave equation. This is the only invariant quantity one can built out of relative position vectors, and so the only thing that  makes physical sense.
+If this quantity is positive it means that the events are separated in a \textbf{space-like} way, that is, we can not reach one event from the other traveling at speeds smaller or equal to the speed of light. That is, with light or any other material traveling at smaller speeds we can not influence from one of these events what is going on on the the other. 
+Furthermore we can always find another Aristotelian framework for which these two events are simultaneous, and the distance between them is just $d_{{AB}}$. 
+This new Aristotelian system has a relative speed to the previous one which is smaller than $c$.
+If the above quantity is null, then we can see that one event can be reached from another one by via a light ray, but not by any material thing flying slower than light. 
+We shall say these events are \textbf{light-related}. These events are along the special paths light travel on space-time.
+If the above distance is negative, then we can find another Aristotelian framework in which both events are at the same space point, that is are along a given preferred world-line of the framework. In this case $\sqrt{-d^{2}_{AB}}$ is the time interval between these two events, we say that they are \textbf{time-like} related. 
+Again the relative velocity of this new Aristotelian framework with respect to the former one is less than the speed of light.
+This is what remains of our simultaneity surfaces, prior to this we could say whether two events were one into the future of the other or vice-versa or whether they were simultaneous (occurring simultaneously). 
+We could order them according to their time of existence. 
+Now that is not longer the case, but still we can say whether one event is into the future of another or they are like related or space
+related. This is also an ordering system, but only partial. This is all what is needed for doing physics.
+
+We are ready to define now our subject, special relativity. Which is just the following assumptions.
+
+\begin{enumerate}
+
+\item The set of events is four dimensional, that is it suffices four numbers to label all events and describe their interactions. 
+More specifically at each neighborhood $U_{p}$ of an event $p$ there exist four functions $(x^{0},x^{1}, x^{2},x^{3})$ 
+form $U_{p}$ into the reals (a coordinate system), such that any function, $f$ from $U_{p}$ into the reals can be written as 
+$f(q) = \tilde{f}((x^{0}(q),x^{1}(q), x^{2}(q),x^{3}(q)) \;\;\;\; \forall q \in U_{p}$.
+
+\item At each point of this space of events there is a metric tensor, namely an invertible, symmetric, by-tensor of signature $(-,+,+,+)$.
+
+\item There are global coordinate systems in which the metric tensor is constant and is diagonal with components, $(-c^{2},1,1,1)$.
+
+\end{enumerate}
+
+This is all what we need to have the arena where physics is played. This space-time is called the \textbf{Minkowski space-time}~\index{Minkowski space-time}.
+%
+The first two assumptions are though to be very basic. Although they are assumptions and so are constantly contested in modern physics, in particular the notion of a four dimensional space-time is abandon in string theory, although these theories have not yet succeeded in describing more physics than before. 
+The third assumption is clearly false because implies the space-time geometry does not have any curvature, and we know that matter curves space-time, for instance it is know form Eddington expedition to the island of Príncipe near Africa to watch the solar eclipse of 29 May 1919 that sun's gravity pull bends light rays.  
+Thus they do not travel along the straight lines a global coordinate system as the one above would imply.
+Nevertheless this assumption is a good first step in the sense that with it we can model many physical situations (where gravity is not important) with very high accuracy and with simple mathematical tools. In particular for this book this is enough. 
+
+In the next sections we shall develop the geometry corresponding to this new concepts, in particular the kinematics and dynamics of particles and other fields.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{The geometry of Minkowski space-time.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\subsection{4-vectors}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The simplest non-trivial structure in this space are the tangent vectors, they are, obviously, four-vectors.
+
+At every point/event of the Minkowski space-time we have the pseudo-metric $\eta_{\mu\nu}$, thus the vector space at each of these points is divided in three regions, 
+
+\begin{itemize}
+
+\item $\eta_{\mu\nu} v^{\mu} v^{\nu} > 0$, we call this vectors \textbf{time-like}~\index{time-like}.
+\item $\eta_{\mu\nu} v^{\mu} v^{\nu} < 0$, we call this vectors \textbf{space-like}~\index{space-like}.
+\item $\eta_{\mu\nu} v^{\mu} v^{\nu} = 0$, we call this vectors \textbf{null}~\index{null}.
+
+\end{itemize}
+
+Clearly if we multiply any vector by any real number the vector remains in the same set, its nature does not change.
+The zero vector is the only vector in the intersection of these sets.
+
+\ejer{
+Show that the time-like vectors form a double cone. That is, if $\fve{v}_{1}$ and $\fve{v}_{2}$ are time-like then either
+$\fve{v}_{1} + \alpha \fve{v}_{2}$ is time-like $\forall \alpha \in [0,\infty)$ or $\fve{v}_{1} - \alpha \fve{v}_{2}$ is time-like $\forall \alpha \in [0,\infty)$. Conclude that the non-zero time-like vectors are in either of two cones. One of them is called the future cone, the other the past one. Reach the same conclusion for the non-space-like vectors.
+}
+
+\ejer{
+Find two time-like vectors whose sum is space-like.
+}
+
+\ejer{
+Show that the sum of two null vectors is never a null vector. 
+}
+
+\ejer{
+Show that the sum of two future directed null vectors is a future directed time-like vector.
+}
+
+\ejer{
+Find two space-like vectors whose sum is time-like.
+}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_21_ligth_cone.pstex_t}
+    \caption{Sum of future directed time-like vectors}
+    \label{fig:21-light-cone}
+  \end{center}
+\end{figure}
+
+
+\subsection{Reference frame descriptions.}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Reference frames are useful to bring the description of physical phenomena to the more familiar Galilean or Aristotelian views.
+They are also important for there are many physically relevant quantities, measurable quantities, which depend on the observer who is realizing them, like for instance, frequencies.
+
+Given a unit time-like vector $\fve{t}$, $\fve{\eta}(\fve{t},\fve{t})=1$, at point $p$ in space-time, we can define the simultaneity hyperplane at that point as the set of space-time vectors such that $\fve{\eta}(\fve{t}, \fve{x})=0$. 
+This is a three-dimensional space with a norm, indeed $-\fve{\eta}(\fve{x},\fve{x})>0$ if $\fve{x} \neq 0$ for all the above vectors. When appropriate, for this vectors at a simultaneity space we shall write,
+\[
+-\fve{\eta}(\fve{x},\fve{y}) = \vec{x} \cdot \vec{y},
+\]
+and so make contact with the Galilean view.
+%
+% habría que ver una manera piola de probar esto.
+%
+It is useful to consider the following coordinate system:
+Given the vector $\fve{t}$ at a point $p$ we can propagate this vector to the whole space-time by applying translations, either space-like or time-like and propagating it as a constant vector. Thus we have a constant vector field on the whole space-time. The simultaneity spaces of this vector field are integrable, that is they form global hypersurfaces, global simultaneity spaces.  The Minkowski metric induced in these simultaneity spaces is constant an negative definite, so we can choose there a Cartesian coordinate system, namely any coordinate system for which the induced metric becomes, $h_{ij} = \delta_{ij}$. 
+We then extend this system to the whole space-time by declaring this coordinate system to be constant along the integral lines of the vector $\fve{t}$. 
+Furthermore we complete the coordinate system by choosing an extra coordinate, the time, by labeling the simultaneity hypersurfaces using the parameter of an integral curve of $\fve{t}$ which passes through $p$. 
+In this coordinate system the vector $\fve{t}$ has components $t^{\mu}=(1,0,0,0)$. This way we get all elements of a global  Aristotelian viewpoint. 
+
+Given the vector $\fve{t}$ we can decompose any tensor in parts along it and parts perpendicular to it. 
+For instance, given a vector $\fve{u}$ we can write it in a unique way as,
+
+\[
+\fve{u} = a \fve{t} + \fve{\tilde{u}} \;\;\;\;\;\; \mbox{with} \;\;\; \fve{\eta}(\fve{t}, \fve{\tilde{u}})=0
+\]
+ %
+ contracting with $\fve{t}$ we find that $a = \fve{\eta}(\fve{t},\fve{u})$ 
+ (so $\fve{\tilde{u}} = \fve{u} - \fve{\eta}(\fve{t},\fve{u})\fve{t} $).
+ In particular, if we have a curve in space-time, $x^{\mu}(\tau)$ then the vector connecting two near by points is given by
+ $dx^{\mu}:= \frac{dx^{\mu}}{d\tau} d\tau = \fve{u}d\tau$, 
+ thus, in the adapted coordinate system we have, 
+ 
+ \[
+ dx^{0} = \fve{\eta}(\fve{t},\fve{u}) d\tau \;\;\;\;\;\;\; dx^{i} = \tilde{u}^{i}d\tau
+ \]
+ %
+ Thus, the velocity of this curve is, for the $\fve{t}$ observer, 
+ \[
+ \beta^{i} := \frac{\tilde{u}^{i}}{\fve{\eta}(\fve{t},\fve{u}) }
+ \]
+ % 
+ Note that we use $\beta^{i}$ to express this velocity, the reason is that we are using as time function $x^{0}=ct$
+ so the velocity is dimensionless, in terms of $t$ the velocity is $v^{i} = c \beta^{i}$.
+ Note also that this 3-velocity does not depend on the parametrization of the curve, and therefore not in the magnitude of the 
+ 4-velocity vector. 
+ 
+Thus, it is better to express the above splitting in the following way,
+
+\[
+\fve{u} = \fve{\eta}(\fve{t},\fve{u})(\fve{t} + \fve{\beta}) 
+\]
+ %
+
+Contracting $\fve{u}$ with itself we get,
+
+\begin{eqnarray}
+\fve{\eta}(\fve{u},\fve{u}) &=& \fve{\eta}(\fve{t},\fve{u})^{2}\fve{\eta}(\fve{t} + \fve{\beta},\fve{t} + \fve{\beta})  \nonumber \\
+                                       &=& \fve{\eta}(\fve{t},\fve{u})^{2}[1+\fve{\eta}(\fve{\beta},\fve{\beta})]  \nonumber \\
+                                       &=& \fve{\eta}(\fve{t},\fve{u})^{2}[1- \vec{\beta}\cdot\vec{\beta}]
+\end{eqnarray}
+
+Therefore, 
+
+\[
+\fve{u} = \sqrt{\fve{\eta}(\fve{u},\fve{u})}\gamma(\fve{t} + \fve{\beta}) 
+\]
+%
+where,
+
+\[
+\gamma = \frac{\fve{\eta}(\fve{t},\fve{u})}{\sqrt{\fve{\eta}(\fve{u},\fve{u})}} = \frac{1}{\sqrt{1- \vec{\beta}\cdot\vec{\beta}}} \geq 1.
+\]
+
+\vspace{1cm}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_21_unit.pstex_t}
+    \caption{Different unit time-like vectors in a given coordinate system.}
+    \label{fig:unit}
+  \end{center}
+\end{figure}                           
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{The proper time of a trajectory.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The parametrization of the above curve, or equivalently, the magnitude of the velocity vector, does not enters in the definition of the 3-velocity this curve has with respect to some other curve. This is so because physically the relevant information about a trajectory in space-time is given by the set of points along the curve and not the curve itself. That set is a whole history,  a complete succession of events. The way we parametrize it is irrelevant. 
+ 
+ It is customary to use a parametrization which uses the only scalar intrinsic property a trajectory has, namely the length of the curve from some given point.
+To see this, consider two events, $A$, and $B$ that are time-like related, with $B$ into the future of $A$ and curves connecting them. 
+Restricting consideration to smooth curves whose tangent vector is
+everywhere along the curve time-like or null, that is its norm is positive or null. 
+We can define the distance or interval along each curve as,
+
+\begin{equation}
+\label{eqn:time-interval}
+ T_{AB} := \int_{0}^{1} \sqrt{\eta_{\mu\nu} \frac{dx^{\mu}}{d\tau} \frac{dx^{\nu}}{d\tau}} d\tau.
+\end{equation}
+%
+Notice that this quantity does not depends on the parametrization chosen for expressing the curve, indeed choosing another parametrization, $s = s(\tau)$, and the chain rule, 
+$\frac{dx^{\mu}}{d\tau}  = \frac{dx^{\mu}}{ds}\frac{ds}{d\tau}$,  
+shows that the result is the same. 
+Thus this quantity depends only on the curve, as a set, and on the metric tensor, it is the only intrinsic property we have.
+It is thought as the time interval along the curve between these two events as measured by a local clock. 
+If we choose this length to parametrize the curve, then the tangent vector has unit norm. 
+This is the customary choice.
+
+We therefore have,
+
+\[
+dx^{0} = \fve{\eta}(\fve{t},\fve{u}) d\tau = \gamma ds \geq ds
+\]
+%
+when $s$ is the proper time. Thus the coordinate interval any observer assigns between two infinitesimal intervals is always lager than the proper time between them. 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{The trajectories of free particles and a variational principle.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Consider different curves connecting the events $A$ and $B$. See figure \ref{fig:max_princ}.
+Notice that different curves would give different times between the
+events, so that different processes along different curves if synchronized at $A$ would reach $B$ clicking different times. Nevertheless we do have a sense in which there is a time interval between events $A$ and $B$. 
+
+
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_21_max.pstex_t}
+    \caption{Curve variations.}
+    \label{fig:max_princ}
+  \end{center}
+\end{figure}
+
+\begin{lem}
+The maximal interval corresponds to the straight line connecting both events. The value of this interval corresponds to the proper time of an observer moving along such curve.
+\end{lem}
+
+\begin{pru}
+Assume $x^{\mu}_{0}(s)$ is the curve which maximizes the above quantity, and consider nearby curves of the type $x^{\mu}_{\lambda}(s) = x^{\mu}_{0}(s) + \lambda x^{\mu}_{1}(s)$. 
+Since they all must leave from $A$ and reach $B$ we assume $x^{\mu}_{1}(0)=x^{\mu}_{1}(1)=0$. Using them we construct a function,
+
+ \[
+T_{AB}({\lambda}) := \int_{0}^{1} \sqrt{\eta_{\mu\nu} \frac{dx^{\mu}_{\lambda}}{d\tau} \frac{dx^{\nu}_{\lambda}}{d\tau}} \; d\tau.
+ \]
+%
+taking the derivative with respect to $\lambda$ and setting it to zero when $\lambda=0$, (the condition for $d_{AB}({\lambda=0})$ to be an extreme.
+We get, 
+
+\begin{eqnarray}
+\frac{d T_{AB}({\lambda})}{d\lambda}|_{\lambda=0} &=&  \int_{0}^{1} \frac{\eta_{\mu\nu} \frac{dx^{\mu}_{\lambda}}{ds}
+\frac{d}{d\lambda}(\frac{dx^{\nu}_{\lambda}}{ds})}{\sqrt{\eta_{\mu\nu} \frac{dx^{\mu}_{\lambda}}{ds} \frac{dx^{\nu}_{\lambda}}{ds}}} \; ds |_{\lambda=0}     \nonumber \\ 
+&=& \int_{0}^{1} \frac{\eta_{\mu\nu} \frac{dx^{\mu}_{0}}{ds}\frac{dx^{\nu}_{1}}{ds}}{\sqrt{\eta_{\mu\nu} \frac{dx^{\mu}_{0}}{ds} \frac{dx^{\nu}_{0}}{ds}}} \; ds. \nonumber
+\end{eqnarray}
+%
+choosing, for simplicity,  the parametrization so that the denominator is constant, and integrating by parts we get, 
+
+\begin{eqnarray}
+\frac{d T_{AB}({\lambda})}{d\lambda}|_{\lambda=0} &=& 
+\frac{ 1}{{\sqrt{\eta_{\mu\nu} \frac{dx^{\mu}_{0}}{ds} \frac{dx^{\nu}_{0}}{ds}}}}  [ \int_{0}^{1} -\eta_{\mu\nu} \frac{d^{2}x^{\mu}_{0}}{ds^{2}}x^{\nu}_{1} ds 
+                                                                              + \eta_{\mu\nu} \frac{dx^{\mu}_{0}}{ds}x^{\nu}_{1}|^{1}_{0}] \nonumber \\
+                                                                                  &=&                                             		
+\frac{ 1}{{\sqrt{\eta_{\mu\nu} \frac{dx^{\mu}_{0}}{ds} \frac{dx^{\nu}_{0}}{ds}}}}  
+\int_{0}^{1} -\eta_{\mu\nu} \frac{d^{2}x^{\mu}_{0}}{ds^{2}}(s) x^{\nu}_{1}(s) ds  \nonumber
+\end{eqnarray}
+%
+where in the last step we have used the initial and final conditions for both curves to coincide at $A$ and $B$.
+Since $x^{\nu}_{1}(s)$ is arbitrary, and $\eta_{\mu\nu}$ invertible we reach the conclusion that along the maximum the second derivatives of the curve, 
+that is the acceleration, must be zero.
+So the curve has constant velocity vector, and therefore it is a straight line.
+\end{pru}
+
+\ejer{Show with an example that if $\eta_{\mu\nu}$ were not invertible we would not be able to reach the above conclusion.}
+ 
+We shall say that in absence of forces particles travel along straight lines of this coordinate systems. 
+Not only that but with the parametrization used those lines can be described as linear functions of the parameters, in particular their internal 
+clocks mark the time interval between the events they occur. 
+Thus, imagine two persons which meet at event $A$ at which they synchronized their watches, then each one of them went on different paths until meeting again
+at event $B$. In general their watches will mark different times, the shorter time would correspond to the person which accelerated the most during its path.
+So if you {\it move around} you stay younger!
+
+\ejer{Show that the time difference between person going through the longest past and a person going along a nearby path is given by
+
+\[
+ \Delta T_{AB} = \int_0^s \fve{\eta}(\fve{\delta u}, \fve{\delta u}) \; ds,
+\]
+%
+where $\fve{\delta u} := \frac{dx_1}{ds}$ is the variation of the velocity in the direction perpendicular to it. 
+Notice that if we parametrize the curve with the proper time, thend, since $\fve{\eta}(\fve{u}, \fve{u})=1$, 
+$\fve{\eta}(\fve{u},\fve{\delta u})=0$ and so, $\fve{\eta}(\fve{\delta u},\fve{\delta u})$
+is negative definite unless $\fve{\delta u}=0$. Hint, perform a second variation of the above formula, and use Taylor's formula to second order to approximate $T_{AB}$ in
+terms of $\lambda$.
+} 
+
+
+\subsection{The size of objects}
+
+Consider a piece of chalk moving freely in space all its points with constant velocity, (so there is no rotation). 
+We can model it in space-time as a two surface object in a way similar as what we do to model a the history of a hair, that is suppressing its transversal directions, 
+see figure \ref{fig:size_0}.
+
+
+
+It should be clear by now that this is the object chalk, there is not a one dimensional object we can extract in a natural way from it. At most we can have a one dimensional representation
+if we fix an observer and a given event along its world-line and consider all those events at the two-surface chalk from which light emitted a them reaches our observer at the specified event.
+But that one dimensional representation depends mostly on the observer, so it is not natural by any means. Since the chalk is assumed to move at constant speed, or otherwise taking the 
+center of mass instantaneous velocity as a rest frame we have, nevertheless, one preferred simultaneity hypersurface and so a one dimensional object. So it is interesting to see how this object compares with others other observers would see when moving with respect to it. For instance we can ask what would it be the sizes these representations would have for each one
+of them. In the next figure \ref{fig:size_1} we show the situation, we have our chalk moving with velocity $\fve{u}$ from another frame, and show the two different representations by the vectors 
+$\fve{x}$, and $\tilde{\fve{x}}$.
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_21_size_1.pstex_t}
+    \caption{Chalk decription and sizes.}
+    \label{fig:size_1}
+  \end{center}
+\end{figure}
+
+From the figure we see that there must exist $\alpha$ such that
+
+\[
+\tilde{\fve{x}} = \fve{x} + \alpha \fve{u}.
+\]
+Since $\fve{u} = \gamma(\fve{t} + \fve{v})$ and $\fve{t}\cdot \fve{x}=0$, $\fve{u} \cdot \tilde{\fve{x}}=0$, contracting the above expression with $\fve{u}$ we obtain $\alpha$, and so,   
+
+\[
+\fve{x}  = -\frac{(\fve{u}\cdot \fve{x})}{c^{2}} \; \fve{u} + \tilde{\fve{x}} = -\frac{\gamma}{c^{2}}(\fve{v}\cdot \fve{x}) \; \fve{u} + \tilde{\fve{x}}
+\]
+%
+therefore, 
+
+\[
+\fve{x} \cdot \fve{x} =   \tilde{\fve{x}} \cdot \tilde{\fve{x}} + \frac{\gamma^{2}}{c^{4}} (\fve{v}\cdot \fve{x})^{2} (\fve{u} \cdot \fve{u}) 
+                                 = \tilde{\fve{x}} \cdot \tilde{\fve{x}} - \frac{\gamma^{2}}{c^{2}} (\fve{v}\cdot \fve{x})^{2} 
+\]  
+%
+and so,
+\[
+  \tilde{\fve{x}} \cdot \tilde{\fve{x}} = \fve{x} \cdot \fve{x} + \frac{\gamma^{2}}{c^{2}} (\fve{v}\cdot \fve{x})^{2}.
+\]
+%
+we see that the largest distance the object has is precisely when viewed from the frame at which it is at rest.
+
+If we choose coordinates so that the relative velocity is along the $x$ axis, $\ve{v} = (1,0,0)$, then in the other frame we have,
+
+\[
+\tilde{x}^{2} + \tilde{y}^{2} + \tilde{z}^{2} = x^{2} + y^{2} + z^{2} + \frac{x^{2}v^{2}}{c^{2}(1-v^{2}/c^{2})} =  \gamma^{2}x^{2} + y^{2} + z^{2}
+\]
+
+\subsection{Volume contraction and densities}
+
+Consider a cube of sides $(\Delta x, \Delta y, \Delta z)$ on its rest frame, if we see it from a frame moving with respect to it with speed $v$ in the $x$ direction, 
+we would see a shorter cube   $(\frac{\Delta x}{\gamma}, \Delta y, \Delta z)$ and its volume will be, $\frac{V_{0}}{\gamma}$, where $V_{0}$ is the volume at the
+frame at which is at rest. Consider now an arbitrary body, and view it from some arbitrary frame moving with respect to it, 
+since we can approximate its volume by summing over small cubes, and in particular we can take these cubes to have one of their sides aligned with the velocity
+direction we see (see figure \ref{fig:size_2}) we have the same relation among volumes as for the individual cube, namely it will be measured as smaller by a $\gamma$ factor.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_21_size_2.pstex_t}
+    \caption{Volume contraction.}
+    \label{fig:size_2}
+  \end{center}
+\end{figure}
+
+Consider now a set of N particles in a given volume, then the particle number density, $\rho := \frac{N}{V}$ will depend on the observer that is viewing it, indeed, in
+some other reference frame we will see a density given by 
+$\rho = \frac{N}{\frac{V_0}{\gamma}} = \frac{N \gamma}{V_0} = \gamma \rho_0$. 
+Nevertheless there is an object which is invariant, the current density, defined by,
+
+\[
+ \fve{j} := \rho_0 \fve{u}
+\]
+%
+where $\fve{u}$ is the four-velocity of the center of mass of the particles and $\rho_0$ the density as measured on that frame. 
+If $\fve{t}$ is another observer, then,
+$\fve{u} = \gamma(\fve{t} + \fve{v})$ with $\fve{\eta}(\fve{v},\fve{t})=0$ and therefore,
+
+\[
+ \fve{\eta}(\fve{j}, \fve{t}) = \rho_0 \fve{\eta}(\fve{u}, \fve{t}) = \gamma \rho_0
+\]
+%
+so it transform in the expected way from frame to frame. Furthermore in the coordinate system of this new frame we have, $j^{\mu} = (\rho, \rho \ve{\beta})$, 
+where $\rho := \rho_0 \gamma$, and 
+
+\[
+ \frac{\partial j^{\mu}}{\partial x^{\mu}} =  \frac{1}{c}[\frac{\partial \rho}{\partial t} + \frac{\partial (\rho v^{i})}{\partial x^{i}}]
+\]
+ %
+So we see we get the expression for particle number conservation when we set this four-divergence to zero. In general we can interpret it as the rate of particle creation. It also apply to other currents, as the charge density and electric currents, which we see they get together into a single four vector.
+
+  
+\section{Relativistic Optics}
+
+Instead of working with light rays we shall work here with rays of the wave equation. 
+The reason for doing that is simply that we have not introduced yet light rays as plane wave solutions of Maxwell's equations and that for this simple geometrical optics setting, without polarization, both solutions behave in exactly the same way.
+
+A plane wave of the wave equation is a solution of the form,
+
+\[
+ \phi(t,\vex) = f(\omega t + \vek \cdot \vex) = f(x^{\mu} k_{\mu}) 
+\]
+%
+where in the second expression we have used our relativistic notation and introduced the four dimensional co-vector 
+$k_{\mu}=(\frac{\omega}{c},\vek)$ (in coordinates $\{x^{\mu}\}$ for which $x^0=ct$). 
+In the case that $f(s) := f_0 \; e^{is}$, $\omega$ is interpreted as the \textbf{wave frequency}~\index{wave frequency}.
+This expression represents a function which is constant along the lines perpendicular to $\fve{k}$, namely the position vectors of the form, 
+\[
+ t= \frac{-\vek \cdot \vex}{\omega}
+\]
+%
+These hyperplanes are the level sets of $f$.
+
+The intersection of a simultaneity hypersurfaces of this coordinate the level sets of $f$ consists the sum of a fixed (space) position vector plus an arbitrary vector perpendicular to $\vek$.
+That is on each simultaneity hypersurface $f$ is constant along planes perpendicular to $\vek$. We can think of those space planes as moving along the lines $(t=\frac{-\vek \cdot \vex}{\omega}, \vex)$.
+
+If we apply the wave equation to this function we get,
+
+\[
+ 0= \bo \phi(t,\vex) = \frac{\partial^2 \phi }{c^{2}\partial t^2} - \Delta \phi = (\frac{\omega^2}{c^{2}} -  \vek \cdot \vek)f'' 
+\]
+%
+thus we see that in order that this be a solution we need that the four-co-vector $\fve{k}$ be a null vector, indeed the above expression is just
+\[
+\eta^{\mu\nu}k_{\mu}k_{\nu} = 0
+\]
+%
+where $\eta^{\mu\nu}$ is the inverse of the metric,
+
+\begin{equation}
+ \eta^{\mu\nu} = \left(\begin{array}{cccc}
+                        1 & 0 & 0 & 0 \\
+                        0 & -1 & 0 & 0 \\
+                        0 & 0 & -1 & 0 \\
+                        0 & 0 & 0 & -1 
+                       \end{array}
+                 \right)
+\end{equation}
+
+Therefore we must consider ray co-vectors of the form, $k_{\mu}=(\pm\frac{\omega}{c},\frac{\omega}{c} \hat{k})$ with $\hat{k}$ any unit vector.
+We shall take the plus sign for the time like part, which corresponds to a wave moving in the direction opposite to $\hat{k}$.
+This is so because the vector form of $k_{\mu}$ has the form, 
+$k^{\mu} := \eta^{\mu\nu}k_{\nu} = \frac{\omega}{c} (1, -\hat{k})$. This will be used when  discussing  aberration \S \ref{Aberration}.
+Note that given any time like vector, $\fve{t}$, any null vector can be decomposed as, 
+
+\[
+ \fve{k} = a(\fve{t} + \fve{\hat{k}}).
+\]
+%
+Contracting with $\fve{t}$ we obtain, as for the case of time-like vectors, $a=\fve{\eta}(\fve{t},\fve{k})$. 
+The value of this quantity can not be expressed in terms of the norm space part of $\fve{k}$. 
+The null character of the vector only implies that $\fve{\eta}(\fve{\hat{k}},\fve{\hat{k}}) = -1$, $\fve{\hat{k}} \cdot \fve{\hat{k}} = 1$.
+
+
+\subsection{Doppler shift}
+
+For the observer at rest with our coordinate system $\fve{t} = (1,0,0,0)$ the frequency of the wave is just, 
+
+\[
+ \omega = c\fve{t}(\fve{k}) = ct^{\mu}k_{\mu}.
+\]
+%
+recalling that $x^{0}=ct$.
+Like wise, for any other observer, 
+$\tilde{\fve{t}} = \gamma(\fve{t} + \fve{v}) = \gamma(1,\vec{v})$ the frequency will be,
+
+\[
+ \tilde{\omega} = \frac{\tilde{\fve{t}}(\fve{k})}{c}= \frac{\tilde{t}^{\mu}k_{\mu}}{c} = \gamma \frac{\omega}{c}(1+ \frac{\vec{v} \cdot \hat{k}}{c}),
+\]
+%
+and so,
+
+\[
+ \frac{\tilde{\omega}}{\omega} = \frac{1+ \frac{\vec{v} \cdot \hat{k}}{c}}{\sqrt{1-\frac{v^2}{c^2}}}
+\]
+%
+as expected from the usual derivation for sound waves, the frequency is bigger when the observer moves at a faster speed towards the light ray than the previous observer.
+In particular we can consider a light source which emits at a given frequency determined by its internal state. So on the rest frame of the source we will observe the
+real frequency as determined by its internal state, $\omega_0$. Any other observer will see this ray with a different frequency given by,
+
+\[
+ \omega = \omega_0 \frac{1 - \frac{\vec{v} \cdot \hat{k}}{c}}{\sqrt{1-\frac{v^2}{c^2}}}
+\]
+%
+where $\vec{v}$ is the velocity of the observer respect to the light source, and $\hat{k}$ is the wave direction as pointing in the direction to the other observer 
+(the negative of the previously used direction vector). Notice that the Doppler effect has two different contributions, one is the usual we know from sound waves, 
+and is related to the relative velocities of sources and receivers, and depends on the sign of that velocity. The other is a purely relativistic effect, a $\gamma$ factor,
+which is present even in the case when the source moves perpendicular to the observer direction. For relativistic situations this factor can be dominant. 
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_21_Doppler_1.pstex_t}
+    \caption{Doppler Effect}
+    \label{fig:Doppler-1}
+  \end{center}
+\end{figure}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_21_null_planes.pstex_t}
+    \caption{Null planes and unit vectors.}
+    \label{fig:null_planes}
+  \end{center}
+\end{figure}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_21_Doppler_2.pstex_t}
+    \caption{Source-receiver Doppler Effect}
+    \label{fig:Doppler-2}
+  \end{center}
+\end{figure}
+
+\ejer{At rest a interstellar hydrogen cloud absorbs light at some given spectral line frequencies, can we infer its relative motion with respect to a further away 
+background star?}
+
+\ejer{Millisecond pulsars planets}
+
+\ejer{What happens when the observer velocity is perpendicular to the line of sight of the light source object?}
+
+\ejer{Deduce the standard Doppler effect for sound.} 
+
+\subsection{Aberration}
+\label{Aberration}
+
+Light aberration is also a classical (pre-relativistic) phenomena which has also its relativistic counterpart.
+In fact was used for the second measurement of the light speed by Bradley in 1729.
+
+The observation of this effect consists in realizing that the angle at which a star is seen in the sky depends on the velocity the observer has with respect to the star.
+Indeed when the star is sufficiently far away all light coming from it can be assumed to reach the telescope at parallel rays. 
+If the telescope is at rest with respect to the star one would measure the correct angles, in particular the declination angle, $\theta$.
+If the earth, and so the telescope is moving, for simplicity in the same direction as the star is, then the light entering the telescope aperture will arrive at the 
+ocular when this has already traveled a distance from the original position, thus resulting in a measurement of the declination angle smaller that when at rest with 
+respect to the faraway star.
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_21_Aberration_cls.pstex_t}
+    \caption{Aberration}
+    \label{fig:Aberration_cls}
+  \end{center}
+\end{figure}
+
+From the figure \ref{fig:Aberration_cls} we see that $A=L \sin \theta' = R \sin \theta$, and $R=c \Delta t$, on the other hand, $B=L \cos\theta' - R \cos \theta = v \Delta t$.
+Therefore,
+
+\[
+ \cos \theta'\sin \theta - \cos \theta \sin \theta'= \frac{v}{c} \sin \theta'
+\]
+%
+For small effects, defining $d\theta = \theta' -\theta$ and to first order in $\frac{v}{c}$ we get,
+
+\[
+ d\theta = - \frac{v}{c} \sin \theta.
+\]
+
+Using measurements of this effect when the earth was in opposite sides of its orbit around the sun, Bradley, who discovered it, was able to measure
+the speed of light. Notice that, as Doppler's, is an effect of order $\frac{v}{c}$, so not so difficult to measure. It is not due to the Minkowski metric,
+which only can give effects of order $\frac{v^2}{c^2}$, and so only relativistic in the sense that the speed that appears is a relative speed.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+We now consider the full relativistic version, for this it is better to consider two stars at slightly different positions and relate all angles to the angles 
+between them. Following the situation in figure \ref{fig:Aberration}, we have two stars, each one sending light according to null vectors $\fve{k}_1$ and $\fve{k}_2$.
+At event $A$ they are registered by two observers moving with four-velocities $\fve{t}$ and $\fve{t}'$ respectively.
+In term of these two vectors we have, 
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_21_Aberration.pstex_t}
+    \caption{Relativistic Aberration}
+    \label{fig:Aberration}
+  \end{center}
+\end{figure}
+
+\begin{eqnarray}
+ \fve{k}_1 = \frac{\omega_1}{c}(\fve{t} + c\hat{k}_1) = \frac{\omega_1'}{c}(\fve{t}' + c\hat{k}_1') \nonumber \\
+ \fve{k}_2 = \frac{\omega_2}{c}(\fve{t} + c\hat{k}_2) = \frac{\omega_2'}{c}(\fve{t}' + c\hat{k}_2') \nonumber
+\end{eqnarray}
+%
+where $\hat{k}_{i}$ ( $\hat{k}_{i}'$) are unit vectors perpendicular to $\fve{t}$ (respectively $\fve{t}'$).
+%
+Therefore, 
+
+\[
+ \fve{k}_1 \cdot \fve{k}_2 = \omega_1 \omega_2 (-1+\hat{k}_1 \cdot \hat{k}_2) = \omega_1' \omega_2' (-1+\hat{k}_1' \cdot \hat{k}_2')
+\]
+%
+from where we get,
+
+\[
+ \frac{\omega_1' \omega_2'}{\omega_1 \omega_2 } = \frac{1 - \hat{k}_1 \cdot \hat{k}_2}{ 1 - \hat{k}_1' \cdot \hat{k}_2'}.
+\]
+%
+But from Doppler's effect we have,
+
+\[
+ \frac{\omega_1' \omega_2'}{\omega_1 \omega_2 } = \frac{(1 + \frac{\vec{v} \cdot \hat{k}_1}{c})(1 + \frac{\vec{v} \cdot \hat{k}_2}{c})}{1-\frac{v^2}{c^{2}}}.
+\]
+
+Defining $ \hat{k}_1 \cdot \hat{k}_2 = \cos \theta$, $\vec{v} \cdot \hat{k}_1 = v \cos \theta_1$, $\vec{v} \cdot \hat{k}_2 = v \cos \theta_2$, 
+so $\theta $ is the angle between $\hat{k}_1$ and $\hat{k}_2$, and so on, 
+we have, $1 - \hat{k}_1 \cdot \hat{k}_2 = 1 - \cos \theta = 2 (\sin \frac{\theta}{2})^2$ and,
+
+\[
+ \frac{(\sin \frac{\theta}{2})^2}{(\sin \frac{\theta'}{2})^2} = \frac{(1+\frac{v\cos \theta_1}{c})(1+\frac{v cos \theta_2}{c})}{1-\frac{v^2}{c^2}}
+\]
+%
+and this is the relativistic version of the aberration effect.
+
+
+\section{Energy-Momentum 4-vector}
+
+
+We want now to define the four dimensional dynamics, that is the dynamics in space-time. We will assume that free particles travel at speeds lower that light and 
+along straight lines, that is lines which minimize the proper time along the trajectories. Using this parametrization along the straight trajectories they can be
+expressed as linear relations among coordinates. Forces, that is interaction with external fields will cause a modification 
+on these trajectories, that is they will modify them producing some acceleration, as we know from Newtonian theory.
+So we need to generate an equation of motion, on one side should have something like an acceleration and on the other something like a force. 
+Since we are in four dimensions this should be a relation among 4-vectors.
+
+We consider a particle along a trajectory $\gamma$, for reasons we shall explain below we parametrize it with its proper time, and so we get a unique 
+tangent vector $\fve{u}$ with (negative) constant norm. 
+If we take an instantaneous reference system which is at rest with the particle at a given event, then the time in this reference coordinate system coincides with the 
+proper time of the particle at that particular event. Since along the curve $\fve{u}\cdot \fve{u}=1$ we have, 
+$\frac{d\fve{\eta}(\fve{u}, \fve{u})}{dt} = \frac{ds}{dt}\frac{d\fve{\eta}(\fve{u}, \fve{u})}{ds} = 0$, so the  
+4-acceleration $\fve{a}:=\frac{d\fve{u}}{dt}$ is perpendicular to the 4-velocity,
+\[ 
+0=\frac{d\fve{\eta}(\fve{u}, \fve{u})}{dt} = 2 \fve{\eta}(\frac{d\fve{u}}{dt}, \fve{u}) = 2 \fve{\eta}(\fve{a}, \fve{u}).
+\]
+Thus, we expect to have only three equations out of a vectorial equation determining $\fve{a}$.
+The 4-acceleration is a spatial vector with respect to the frame instantaneously co-moving with $\fve{u}$, that is,
+$\fve{a}= (0, \vec{a})$. 
+On it we impose Newtons equations,
+
+\begin{equation}
+  m_0 \vec{a} = \vec{F},
+\end{equation}
+%
+Here $m_0$ is the mass of the particle as measured in the instantaneous rest frame of the particle, a additive property of the matter. 
+If no forces are present, then we see that the velocity vector remains constant and so, in this coordinate system we have a linear relation among the coordinates 
+along the trajectory. That is why we choose the proper time parametrization, any other parametrization not proportional to proper time would make the above
+relation undetermined, unless the force would also have information on the parametrization chosen. 
+So we can remove now our frames and write an invariant four dimensional expression for the above law.
+
+\begin{equation}
+\label{eqn:Newton}
+ m_0 \frac{d\fve{u}}{ds} = \fve{f}_{\perp} := \fve{f} - \fve{\eta}(\fve{u}, \fve{f})\fve{u}
+\end{equation}
+%
+where $\fve{f}$ is any given 4-vector in space-time representing forces and we have taken in the right hand side of the equation the part of it perpendicular to $\fve{u}$,
+since we have, $  \fve{\eta}(\fve{a}, \fve{u})=0$. We have written explicitly the acceleration to remark that the derivative we are taking is with respect to proper time
+and not coordinate time, which would be wrong here, for the above expression is valid for general coordinate systems (so no reference to a particular coordinate system can occur).
+
+How this expression results in an arbitrary system?
+Consider then a system whose constant 4-velocity is $\fve{t}$, then with respect to this systems 
+$\fve{u} = \gamma(\fve{t} + \fve{v\beta})$, 
+with 
+$\gamma = \fve{\eta}(\fve{t}, \fve{u}) = \frac{1}{1-\frac{v^2}{c^2}}$. 
+For the force we get, $\fve{f}_{\perp} := \lambda \fve{t} + \frac{\fve{F}}{c}$, where, from the perpendicularity condition,
+\[
+ \lambda = -\frac{(\fve{F}\cdot \fve{u})}{c\fve{\eta}(\fve{t}, \fve{u})}= \frac{\fve{\eta}(\fve{F},\fve{u})}{c\gamma}=\frac{1}{c^{2}}\vec{F}\cdot\vec{v},
+\]
+%
+the work generated by $\vec{F}$ by unit coordinate time.  
+There results two equations, one when contracting \ref{eqn:Newton} with 
+$\fve{t}$ and the other when taking the perpendicular part, (recalling that $\fve{t}$ is a constant vector),
+
+\begin{eqnarray}
+ m_0 c^2 \frac{d\gamma}{ds} &=& \fve{F}\cdot\fve{v} \label{eqn:power}\\
+ m_0\frac{d\gamma \fve{v}}{ds} &=& \fve{F}          \label{eqn:force}
+\end{eqnarray}
+%
+as already mentioned, there are three independent equations, and in fact the first one es a consequence of the second one.
+
+To see this consider the limit of $v << c$ and perform a Taylor expansion of both equations above, since $\gamma \approx 1 + \frac{v^2}{2c^2}$,
+
+\begin{eqnarray}
+ m_0 c^2 \frac{d\gamma}{ds} &\approx& m_0\frac{d(\frac{v^2}{2})}{ds} \approx \frac{d(\frac{m_{0}v^2}{2})}{dt} \approx \fve{F}\cdot\fve{v} \\
+ m_0\frac{d\gamma \fve{v}}{ds} &\approx& m_0\frac{d\fve{v}}{ds} \approx  m_0\frac{d\fve{v}}{dt} \approx \fve{F}         
+\end{eqnarray}
+%
+therefore the first equation follows up to an integration constant from integrating the second when contracted with $\fve{v}$.
+
+\ejer{Show that the first equation follows from the second one. To see this, get an equation relating $\gamma$ $\frac{d\gamma}{ds}$, $v^2$ and $\frac{dv^2}{ds}$.
+Integrate it to get back the expression of  $\gamma$ as a function of $v^2$. Compare with the Newtonian version, obtained by Taylor expanding the above expression and
+retaining the first non-zero terms.}
+
+We can take a further step and define $\fve{p} := m_0 \fve{u}$, the 4-momentum of the particle. As in Newtonian mechanics, in cases where the masses can change
+we generalize the above system to 
+
+\begin{equation}
+ \frac{d\fve{p}}{ds} = \fve{f}
+\end{equation}
+%
+in terms of this 4-vector, 
+
+\begin{equation}
+ m_0 := \sqrt{\fve{\eta}(\fve{p}, \fve{p})}
+\end{equation}
+%
+can be taken to be the definition of rest mass. 
+We shall come back to this formula once we formulate Maxwell's fields as objects in four dimensions and introduce Lorentz force.
+
+If we have several particles, then the total 4-momentum, is given by,
+
+\begin{equation}
+ \fve{p}_T := \sum_{i=1}^N \fve{p}_i
+\end{equation}
+%
+Now, this vector is the sum of vectors of the form $m_i \fve{u}_i$, with $m_i$ positive and $\fve{u}_i$, that is vectors pointing into the future of the light cone, 
+namely the cone whose boundary consists of all vectors of norm zero, see figure \ref{fig:21-light-cone}.
+But the sum of any two vectors in this cone produces another vector inside the cone, thus any sum of vectors inside the cone gives a vector also inside it and
+so the total momentum vector is inside the light cone and future directed. So we can use its direction to define a rest frame, the center of mass rest frame of the 
+particle system.  
+
+
+
+We will be assume it is conserved in absence of external forces. This statement does not follows from the similar one in Newtonian mechanics, for it assumes
+contact forces (so as to be taking place at the same event) which in general is not the case. The general proof of this statement needs a different formalism, 
+the introduction of interaction fields in a variational setting.  This conservation law unifies both energy and momentum conservation in just one law.
+As it stands, without the existence of extra fields carrying the interactions, it can not possible be true. 
+For instance consider the two situations in the figure \ref{fig:21-TMC}, clearly on each one of these two simultaneity 
+surfaces the total momentum is different, for they are considered at different times. The only unambiguous case is when all interactions happens at the same
+event, and then all momentums are at the same point, at which, of course the calculation does not make any sense.
+The situation in which does makes sense is when the interaction among particles is limited to a region of space-time  and we look at the total 4-momentum much before 
+and much later the interaction region, in that case the trajectories are all constants and it makes sense to add vectors at different points in space-time,
+this is what is called a scattering situation, see figure \ref{fig:21-scattering}.   
+
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_21_TM.pstex_t}
+    \caption{Summing vectors at different times.}
+    \label{fig:21-TMC}
+  \end{center}
+\end{figure}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_21_scattering.pstex_t}
+    \caption{Scattering situation, the sums are done before and after all interactions have finished.}
+    \label{fig:21-scattering}
+  \end{center}
+\end{figure}
+ 
+
+
+
+

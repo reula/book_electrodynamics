@@ -1,0 +1,19 @@
+\begin{picture}(0,0)%
+\includegraphics{Figure/fig_29_cone_cutted.pstex}%
+\end{picture}%
+\setlength{\unitlength}{2901sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(10214,4978)(1036,-4350)
+\put(6391, 29){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,.56}$(t,\vex)$}%
+}}}}
+\put(1756,-3481){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,.56}$t=t_0$}%
+}}}}
+\put(8911,-2671){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,.56}$|\vex - \vex'| = ct$}%
+}}}}
+\end{picture}%

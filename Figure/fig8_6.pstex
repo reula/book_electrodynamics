@@ -1,0 +1,239 @@
+%!PS-Adobe-2.0 EPSF-2.0
+%%Title: fig8_6.fig
+%%Creator: fig2dev Version 3.2 Patchlevel 5
+%%CreationDate: Mon Jun  8 12:55:33 2009
+%%For: reula@surubi (Oscar Reula)
+%%BoundingBox: 0 0 209 155
+%Magnification: 0.8068
+%%EndComments
+/$F2psDict 200 dict def
+$F2psDict begin
+$F2psDict /mtrx matrix put
+/col-1 {0 setgray} bind def
+/col0 {0.000 0.000 0.000 srgb} bind def
+/col1 {0.000 0.000 1.000 srgb} bind def
+/col2 {0.000 1.000 0.000 srgb} bind def
+/col3 {0.000 1.000 1.000 srgb} bind def
+/col4 {1.000 0.000 0.000 srgb} bind def
+/col5 {1.000 0.000 1.000 srgb} bind def
+/col6 {1.000 1.000 0.000 srgb} bind def
+/col7 {1.000 1.000 1.000 srgb} bind def
+/col8 {0.000 0.000 0.560 srgb} bind def
+/col9 {0.000 0.000 0.690 srgb} bind def
+/col10 {0.000 0.000 0.820 srgb} bind def
+/col11 {0.530 0.810 1.000 srgb} bind def
+/col12 {0.000 0.560 0.000 srgb} bind def
+/col13 {0.000 0.690 0.000 srgb} bind def
+/col14 {0.000 0.820 0.000 srgb} bind def
+/col15 {0.000 0.560 0.560 srgb} bind def
+/col16 {0.000 0.690 0.690 srgb} bind def
+/col17 {0.000 0.820 0.820 srgb} bind def
+/col18 {0.560 0.000 0.000 srgb} bind def
+/col19 {0.690 0.000 0.000 srgb} bind def
+/col20 {0.820 0.000 0.000 srgb} bind def
+/col21 {0.560 0.000 0.560 srgb} bind def
+/col22 {0.690 0.000 0.690 srgb} bind def
+/col23 {0.820 0.000 0.820 srgb} bind def
+/col24 {0.500 0.190 0.000 srgb} bind def
+/col25 {0.630 0.250 0.000 srgb} bind def
+/col26 {0.750 0.380 0.000 srgb} bind def
+/col27 {1.000 0.500 0.500 srgb} bind def
+/col28 {1.000 0.630 0.630 srgb} bind def
+/col29 {1.000 0.750 0.750 srgb} bind def
+/col30 {1.000 0.880 0.880 srgb} bind def
+/col31 {1.000 0.840 0.000 srgb} bind def
+
+end
+save
+newpath 0 155 moveto 0 0 lineto 209 0 lineto 209 155 lineto closepath clip newpath
+-22.3 185.5 translate
+1 -1 scale
+
+/cp {closepath} bind def
+/ef {eofill} bind def
+/gr {grestore} bind def
+/gs {gsave} bind def
+/sa {save} bind def
+/rs {restore} bind def
+/l {lineto} bind def
+/m {moveto} bind def
+/rm {rmoveto} bind def
+/n {newpath} bind def
+/s {stroke} bind def
+/sh {show} bind def
+/slc {setlinecap} bind def
+/slj {setlinejoin} bind def
+/slw {setlinewidth} bind def
+/srgb {setrgbcolor} bind def
+/rot {rotate} bind def
+/sc {scale} bind def
+/sd {setdash} bind def
+/ff {findfont} bind def
+/sf {setfont} bind def
+/scf {scalefont} bind def
+/sw {stringwidth} bind def
+/tr {translate} bind def
+/tnt {dup dup currentrgbcolor
+  4 -2 roll dup 1 exch sub 3 -1 roll mul add
+  4 -2 roll dup 1 exch sub 3 -1 roll mul add
+  4 -2 roll dup 1 exch sub 3 -1 roll mul add srgb}
+  bind def
+/shd {dup dup currentrgbcolor 4 -2 roll mul 4 -2 roll mul
+  4 -2 roll mul srgb} bind def
+/$F2psBegin {$F2psDict begin /$F2psEnteredState save def} def
+/$F2psEnd {$F2psEnteredState restore end} def
+
+$F2psBegin
+10 setmiterlimit
+0 slj 0 slc
+ 0.05082 0.05082 sc
+%
+% Fig objects follow
+%
+% 
+% here starts figure with depth 50
+% Polyline
+0 slj
+0 slc
+7.500 slw
+n 525 3294 m
+ 450 3362 l gs col0 s gr 
+% Polyline
+n 459 3292 m
+ 527 3367 l gs col0 s gr 
+% Polyline
+n 3738 759 m
+ 3663 827 l gs col0 s gr 
+% Polyline
+n 3672 757 m
+ 3740 832 l gs col0 s gr 
+% Polyline
+gs  clippath
+1955 973 m 2059 863 l 2015 822 l 1911 932 l 1911 932 l 2016 866 l 1955 973 l cp
+eoclip
+n 1030 1912 m
+ 2027 854 l gs col4 s gr gr
+
+% arrowhead
+n 1955 973 m 2016 866 l 1911 932 l 1955 973 l  cp gs col4 1.00 shd ef gr  col4 s
+% Polyline
+gs  clippath
+2937 838 m 3041 728 l 2997 687 l 2893 797 l 2893 797 l 2998 731 l 2937 838 l cp
+eoclip
+n 2012 1777 m
+ 3009 719 l gs col4 s gr gr
+
+% arrowhead
+n 2937 838 m 2998 731 l 2893 797 l 2937 838 l  cp gs col4 1.00 shd ef gr  col4 s
+% Polyline
+gs  clippath
+4453 1386 m 4557 1276 l 4513 1235 l 4409 1345 l 4409 1345 l 4514 1279 l 4453 1386 l cp
+eoclip
+n 3528 2325 m
+ 4525 1267 l gs col4 s gr gr
+
+% arrowhead
+n 4453 1386 m 4514 1279 l 4409 1345 l 4453 1386 l  cp gs col4 1.00 shd ef gr  col4 s
+% Polyline
+gs  clippath
+2712 2698 m 2816 2588 l 2772 2547 l 2668 2657 l 2668 2657 l 2773 2591 l 2712 2698 l cp
+eoclip
+n 1787 3637 m
+ 2784 2579 l gs col4 s gr gr
+
+% arrowhead
+n 2712 2698 m 2773 2591 l 2668 2657 l 2712 2698 l  cp gs col4 1.00 shd ef gr  col4 s
+% Polyline
+gs  clippath
+2063 2220 m 2167 2110 l 2123 2069 l 2019 2179 l 2019 2179 l 2124 2113 l 2063 2220 l cp
+eoclip
+n 1138 3159 m
+ 2135 2101 l gs col4 s gr gr
+
+% arrowhead
+n 2063 2220 m 2124 2113 l 2019 2179 l 2063 2220 l  cp gs col4 1.00 shd ef gr  col4 s
+% Polyline
+15.000 slw
+gs  clippath
+1019 1242 m 1167 1118 l 1109 1049 l 962 1173 l 962 1173 l 1106 1112 l 1019 1242 l cp
+eoclip
+n 992 1207 m
+ 1127 1094 l gs col1 s gr gr
+
+% arrowhead
+n 1019 1242 m 1106 1112 l 962 1173 l 1019 1242 l  cp gs col1 1.00 shd ef gr  col1 s
+% Polyline
+2 slj
+n 497 3344 m 498 3342 l 500 3339 l 505 3332 l 512 3321 l 522 3306 l
+ 535 3287 l 551 3263 l 570 3235 l 592 3203 l 616 3169 l
+ 642 3132 l 669 3094 l 697 3056 l 726 3017 l 755 2979 l
+ 785 2942 l 814 2906 l 842 2872 l 870 2839 l 898 2809 l
+ 925 2780 l 952 2754 l 979 2729 l 1006 2705 l 1033 2683 l
+ 1060 2663 l 1088 2643 l 1116 2625 l 1144 2608 l 1174 2592 l
+ 1205 2576 l 1233 2563 l 1262 2550 l 1292 2537 l 1323 2524 l
+ 1354 2512 l 1387 2500 l 1421 2488 l 1456 2477 l 1492 2465 l
+ 1530 2453 l 1568 2441 l 1606 2429 l 1646 2418 l 1687 2406 l
+ 1728 2394 l 1769 2381 l 1812 2369 l 1854 2357 l 1896 2344 l
+ 1939 2331 l 1982 2318 l 2024 2305 l 2066 2292 l 2108 2278 l
+ 2149 2264 l 2190 2250 l 2230 2236 l 2269 2221 l 2308 2206 l
+ 2345 2190 l 2383 2175 l 2419 2158 l 2454 2142 l 2489 2125 l
+ 2523 2107 l 2557 2088 l 2590 2069 l 2623 2049 l 2656 2028 l
+ 2688 2007 l 2720 1984 l 2752 1961 l 2784 1937 l 2816 1911 l
+ 2847 1886 l 2879 1859 l 2910 1832 l 2941 1804 l 2972 1775 l
+ 3002 1746 l 3032 1717 l 3062 1687 l 3091 1657 l 3119 1627 l
+ 3147 1597 l 3174 1567 l 3200 1537 l 3226 1508 l 3251 1478 l
+ 3274 1450 l 3297 1422 l 3319 1394 l 3340 1368 l 3360 1342 l
+ 3380 1317 l 3398 1293 l 3415 1269 l 3432 1246 l 3447 1225 l
+ 3462 1204 l 3476 1184 l 3490 1165 l 3513 1132 l 3533 1101 l
+ 3552 1073 l 3570 1046 l 3586 1021 l 3601 997 l 3615 973 l
+ 3628 949 l 3641 926 l 3653 903 l 3664 881 l 3674 860 l
+ 3684 841 l 3691 824 l 3698 810 l 3703 800 l 3706 793 l
+ 3707 789 l
+ 3708 787 l gs col1 s gr 
+% Polyline
+gs  clippath
+2554 2142 m 2722 2048 l 2678 1970 l 2510 2064 l 2510 2064 l 2663 2030 l 2554 2142 l cp
+eoclip
+n 2447 2152 m
+ 2687 2017 l gs col1 s gr gr
+
+% arrowhead
+0 slj
+n 2554 2142 m 2663 2030 l 2510 2064 l 2554 2142 l  cp gs col1 1.00 shd ef gr  col1 s
+% Polyline
+2 slj
+n 490 3329 m 490 3327 l 490 3323 l 490 3315 l 490 3303 l 490 3286 l
+ 490 3263 l 490 3235 l 490 3201 l 491 3161 l 491 3116 l
+ 491 3067 l 492 3014 l 493 2957 l 494 2899 l 495 2839 l
+ 496 2779 l 498 2719 l 500 2659 l 502 2601 l 504 2544 l
+ 507 2489 l 509 2436 l 512 2386 l 516 2337 l 519 2291 l
+ 523 2246 l 528 2204 l 532 2164 l 537 2125 l 542 2089 l
+ 548 2053 l 554 2019 l 561 1986 l 568 1954 l 576 1923 l
+ 584 1892 l 593 1862 l 603 1829 l 614 1796 l 625 1764 l
+ 638 1731 l 651 1699 l 665 1668 l 680 1636 l 696 1604 l
+ 713 1573 l 731 1541 l 750 1510 l 769 1479 l 790 1448 l
+ 812 1418 l 835 1388 l 858 1358 l 883 1329 l 908 1301 l
+ 934 1273 l 960 1246 l 987 1219 l 1015 1194 l 1043 1169 l
+ 1072 1145 l 1101 1122 l 1131 1099 l 1161 1078 l 1191 1057 l
+ 1222 1037 l 1253 1018 l 1284 1000 l 1316 982 l 1348 965 l
+ 1381 948 l 1413 932 l 1445 917 l 1479 903 l 1513 888 l
+ 1548 874 l 1584 860 l 1621 846 l 1659 833 l 1697 820 l
+ 1737 807 l 1777 794 l 1818 782 l 1860 770 l 1903 758 l
+ 1946 747 l 1989 736 l 2032 726 l 2076 716 l 2120 706 l
+ 2163 697 l 2206 689 l 2249 681 l 2292 674 l 2334 667 l
+ 2375 660 l 2415 654 l 2455 649 l 2494 644 l 2531 640 l
+ 2568 636 l 2604 633 l 2639 630 l 2673 628 l 2707 626 l
+ 2739 625 l 2771 624 l 2808 623 l 2845 623 l 2880 624 l
+ 2916 626 l 2951 628 l 2986 631 l 3021 634 l 3057 639 l
+ 3093 644 l 3130 650 l 3169 657 l 3208 665 l 3249 674 l
+ 3290 683 l 3332 694 l 3375 704 l 3417 715 l 3459 726 l
+ 3499 737 l 3537 748 l 3572 758 l 3603 767 l 3629 775 l
+ 3651 781 l 3667 786 l 3679 790 l 3687 792 l 3691 793 l
+
+ 3693 794 l gs col1 s gr 
+% here ends figure;
+$F2psEnd
+rs
+showpage
+%%Trailer
+%EOF

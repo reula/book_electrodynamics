@@ -1,0 +1,229 @@
+% \documentclass{book} \input{extdef} \input{format}\begin{document}
+
+\chapter{The Symmetries of Maxwell's Equations Continued}
+\label{chap_SME_C}
+
+\section{Introduction}
+
+In chapter \ref{chap_SME} we saw Maxwell's equations have a number of symmetries, that is,
+transformations that take one solution into another. It was clear that most of them arise 
+because of the underlying symmetries of space and time. Indeed, time translation, or the 
+homogeneity of time implied that if $(\veE(\vex,t),\veB(\vex,t))$ was a solution,
+then $(\veE_T(\vex,t),\veB_T(\vex,t)) = (\veE(\vex,t+T),\veB(\vex,t+T))$ was also
+a solution (with the corresponding time translated sources, if any present).
+The same for space translations or rotations.
+
+But we also saw that the assumed Galilean symmetry of space-time was not a symmetry of these
+equations. Galilean symmetry can be stated in different ways, the ampler is the statement that
+by means of local experiments one can not determine the state motion of our system with respect to
+others objects outside it, namely there is no notion of absolute speed. This conception, very obvious 
+today was sharpen by Galileo as a justification why we do not feel earth motion in its orbit around the
+sun. The previous conception of space and time was due to Aristotle, which though there was a natural
+motion state for earthly bodies, namely to be at rest, meaning with respect to earth.~\footnote{Galileo's reasoning against
+this believe, thinking on situations where friction forces where smaller and smaller imagining a limit where they where
+absent and so that in this idealized situation the bodies would continue to move forever, marks the beginning of
+of one of the pillars of the scientific thinking.} 
+Since then this conception has been central for our understanding of physics. But here we are presented with
+equations which describe with incredible precision  the electromagnetic phenomena and yet have on it
+a parameter with dimension of velocity and its solutions propagate which such a speed. 
+So the natural way of interpreting this was to through away Galileo's conception and say that after all there was an
+ether, namely, something with respect to which these solutions were moving. From a mechanistic conception, still 
+strong at that time, electromagnetic waves where mechanical waves of the ether, that is local modifications of the state 
+of such a material which would propagate along it with the "sound speed" characteristic of it. A very stiff material indeed!~\footnote{Recall that the 
+sound speed of a material is given by $C_s = \sqrt{\frac{Y}{\rho}}$ where $Y$ is Young's module and measures the stiffness of a material.
+For steel $C_s \approx 6 \;\; 10^{6} \frac{m}{s}$.}
+   
+Here, instead,  we shall investigate whether there is a symmetry after all reflecting Galileo's principle of relativity of motion more general than the
+one already tried in chapter  \ref{chap_SME}.
+
+To that end, and to facilitate the calculations, we shall consider the symmetries of the wave equation, 
+
+\[
+ \bo \phi := (\frac{\partial^2}{\partial t^2} - c^2 \Delta) \phi 
+            := (\frac{\partial^2}{\partial t^2} - c^2 \delta^{ij}\frac{\partial^2}{\partial x^i \partial x^j})\phi = 0
+\]
+% 
+where the last expression is valid in Cartesian coordinates. We know that in these coordinates each component $\veE$ or $\veB$ satisfies the wave
+equation, so we know that a symmetry of Maxwell's equation necessarily must be a symmetry of the wave equation. On the other hand in this simpler
+equation we already have the fact that solutions propagate at a given speed.
+
+So we want to find a transformation among solutions which represent a given solution but as seen in constant motion from the original coordinate system.
+So we want to look for a coordinate system transformation which depend only on a constant vector $\vev$, namely the relative speed between the solutions.
+
+The most general linear transformation we can write depending on just a vector is:
+
+\begin{eqnarray}
+ \vex' &=& a \vex + b \vev t + d(\vev \cdot \vex) \vev + \tilde{d} \vev \wedge \vex \\
+ t'    &=& e t + f (\vev \cdot \vex)
+\end{eqnarray}
+  
+Redefining $a$ the last term in the first transformation can be seen to be a rotation, and we have already seen that rotations are symmetries by themselves,
+so we can safely remove that term. We also know that changing the value of $a$ amounts to a redefinition of the space scale, and that would give rise to a 
+trivial symmetry (assuming $c$ or $t$ are also scaled, and so also the equation sources, if there were). So we can set $a=1$ without lost of generality.
+Choosing to keep the value of $c$ as fixed, we see we can not re-scale $t$.
+Furthermore if we want this transformation to really represent a motion with speed $\vev$, then it should be the case that a trajectory of the form 
+$\vex(t) = \vex_o - \vev t$ should transform into a stationary trajectory, namely we should have $\frac{d}{dt}\vex'(t) = 0$.
+Plugging these two conditions on the above transformation (where we have already set $a=1$, $\tilde{d}=0$) we find,
+
+\begin{eqnarray}
+ \frac{d}{dt} \vex' &=&  \frac{d}{dt}\vex + b \vev + d(\vev \cdot \frac{d}{dt}\vex) \vev \\
+    &=& -(1+dv^2)\vev + b \vev  
+\end{eqnarray}
+%
+so the stationarity condition implies that,
+
+\begin{equation}
+\label{b_def}
+ b= 1 + dv^2.
+\end{equation}
+ 
+
+So now we assume we have a solution to the wave equation, $\phi(\vex,t)$ and want to see whether 
+$\phi_{\vev}(\vex,t) := \phi(\vex'(\vex,t),t'(\vex,t))$ is also a solution.
+This will impose conditions on the remaining free coefficients and determine them completely. 
+Notice that these coefficients can only depend on the two scalar parameters  of the problem, namely $c$, and $v:= \sqrt{\vev \cdot \vev}$.
+
+Using the chain rule we have,
+
+\begin{eqnarray}
+ \frac{\partial}{\partial t} \phi_{\vev} &=& \frac{\partial t'}{\partial t} \; \frac{\partial}{\partial t'} \phi   
+                                          + \frac{\partial x'^i}{\partial t} \; \frac{\partial}{\partial x'^i} \phi  \nonumber \\
+ \frac{\partial}{\partial x^i} \phi_{\vev} &=&  \frac{\partial t'}{\partial x^i} \; \frac{\partial}{\partial t'} \phi  
+                                          + \frac{\partial x'^l}{\partial x^i} \; \frac{\partial}{\partial x'^l} \phi \nonumber
+\end{eqnarray}
+%
+and for the second derivatives, using the fact that the Jacobian of the transformation is constant, 
+\begin{eqnarray}
+ \frac{\partial^2}{\partial t^2} \phi_{\vev} &=& \frac{\partial t'}{\partial t}\frac{\partial t'}{\partial t} \; \frac{\partial^2}{\partial t'^2} \phi   
+                                          + 2 \frac{\partial t'}{\partial t} \frac{\partial x'^i}{\partial t} \;  \frac{\partial^2}{\partial t'\partial x'^i} \phi  
+					  + \frac{\partial x'^i}{\partial t} \frac{\partial x'^j}{\partial t}  \; \frac{\partial^2}{\partial x'^i\partial x'^j} \phi  \nonumber \\
+ \frac{\partial^2}{\partial x^i \partial x^j} \phi_{\vev} &=&  \frac{\partial t'}{\partial x^i} \frac{\partial t'}{\partial x^j} \; \frac{\partial^2}{\partial t'^2} \phi  
+                                          +  \frac{\partial x'^l}{\partial x^i} \frac{\partial t'}{\partial x^j} \; \frac{\partial^2}{\partial x'^l\partial t'} \phi 
+                                          +  \frac{\partial x'^l}{\partial x^j} \frac{\partial t'}{\partial x^i} \; \frac{\partial^2}{\partial x'^l\partial t'} \phi 
+                                          + \frac{\partial x'^l}{\partial x^i}\frac{\partial x'^m}{\partial x^j} \; \frac{\partial^2}{\partial x'^l\partial x'^m} \phi \nonumber
+\end{eqnarray}
+%
+Using now that 
+\begin{eqnarray}
+ \frac{\partial x'^l}{\partial x^i} &=& \delta^l{}_i + d v^{l} v_{i} \nonumber \\
+ \frac{\partial x'^i}{\partial t} &=& b v^i \nonumber \\
+ \frac{\partial t'}{\partial t} &=& e \nonumber \\
+ \frac{\partial t'}{\partial x^j} &=& fv_j \nonumber
+\end{eqnarray}
+%
+where $v_i := \delta_{ij}v^j$, being $\delta_{ij}$ the inverse of $\delta^{ij}$, $\delta_{ij}\delta^{jk} = \delta_i{}^k$, $\vex \cdot \vev = \delta_{ij}x^i v^j$, etc.
+
+
+Therefore we have, 
+\begin{eqnarray}
+ \bo \phi_{\vev} &=& \frac{\partial^2}{\partial t'^2} \phi [e^2 - f^2 c^2 v^2] + \frac{\partial^2}{\partial t'\partial x'^i} \phi [2ebv^i - 2fc^2(1+dv^2)v^i] \nonumber \\ 
+                 &+& \frac{\partial^2}{\partial x'^l\partial x'^m} \phi [- c^2 \delta^{lm} - v^l v^m (2adc^2 + d^2 v^2c^2 - b^2)] 
+\end{eqnarray}
+Using that $\phi$ satisfies the wave equation and so, $- c^2 \delta^{lm} \frac{\partial^2}{\partial x'^l\partial x'^m} \phi = - \frac{\partial^2}{\partial t'^2} \phi$
+we get,
+
+\begin{eqnarray}
+\label{eqn:lorentz_trans1}
+ \bo \phi_{\vev} &=& \frac{\partial^2}{\partial t'^2} \phi [e^2 - f^2 c^2 v^2 -1] + \frac{\partial^2}{\partial t'\partial x'^i} \phi [2eb - 2fc^2(1+dv^2)]v^i \nonumber \\ 
+                 &+& \frac{\partial^2}{\partial x'^l\partial x'^m} \phi [v^l v^m (-(2 + d v^2)dc^2 + b^2)] 
+\end{eqnarray}
+So, if we want that $\phi_{\vev}$ satisfies the wave equation we need that every term on the right hand side must vanish. 
+At any given point in space and any time we can find solutions to the wave equation for which any of the second partial derivatives are zero except for one of them. 
+Thus, every term in brackets must vanish.
+
+\ejer{Check this! Hint: choose Cartesian coordinates $(x,y,z)$ such that $\vev = (1,0,0)$ and try with the following solutions to the wave equation:
+$tx$, $t^2-y^2$, $t^2-x^2$.}
+
+Using that $b=(1+dv^2)$ in the second term we find that 
+
+\[
+ f = \frac{e}{c^2}
+\]
+%
+substitution of this relation on the first term gives,
+
+\[
+ e^2 = \frac{1}{{1-\frac{v^2}{c^2}}} \;\;\;\; or \;\;\; e = \frac{\pm1}{\sqrt{1-\frac{v^2}{c^2}}} := \pm \gamma.
+\]
+We shall keep the plus sign, the other corresponds to a time inversion.
+The third term can be written as,
+
+\[
+0= -(2 + d v^2)dc^2 + b^2 = -(1+b)dc^2 + b^2, 
+\]
+
+or 
+$ d = \frac{b^2}{c^2(1+b)} $, upon substitution in \ref{b_def}, we obtain, 
+\[
+ b=1+\frac{b^2 v^2}{c^2(1+b)} \;\;\; or \;\;\; (1+b)(b-1) = b^2\frac{v^2}{c^2} \;\;\; or \;\;\; b=\pm \gamma. 
+\]
+We take the plus sign, for this is the value that gives the Galilean transformation in the limit of small $\vev$.
+
+So, we have found all coefficients and the final transformation is:
+
+\begin{eqnarray}
+ \vex' &=& \vex + \gamma\vev t + d(\vev \cdot \vex) \vev = \gamma (\hatn \cdot \vex)\hatn + \gamma \vev t + (\vex - (\hatn \cdot \vex)\hatn) \\
+ t'    &=& \gamma( t +  \frac{(\vev \cdot \vex)}{c^2})
+\end{eqnarray}
+%
+where $\hatn := \frac{\vev}{|\vev|}$.
+
+Finally then we have found a symmetry transformation for the wave equation that resembles a Galilean transformation as close as possible.
+Together with the transformations already found en chapter \ref{chap_SME} they are all symmetry transformations of the wave equation
+(of course one can compose many of them one after the other and obtain more transformations, but they are all generated, in this way,
+from the ones already found. 
+
+Let us analyze it in detail. Choose coordinate axis so that the velocity is in the $\vec{e}_1$ direction, $\vev = (-v,0,0)$.
+Then the symmetry transformation becomes, 
+
+\begin{eqnarray}
+ x'&=& \gamma(x-vt) \nonumber \\
+ y'&=& y \nonumber \\
+ z'&=& z \nonumber \\
+ t'&=& \gamma(t-\frac{vx}{c^2}) \nonumber
+\end{eqnarray}
+
+
+In the following figure we see what such a transformation does for a value of $\frac{v}{c} = \frac{4}{5}$, that is,
+$\gamma = \frac{1}{\sqrt{1-\frac{16}{25}}} = \frac{5}{3}$ 
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig20_1.pstex_t}
+    \caption{The Lorentz map.}
+    \label{fig:20_1}
+  \end{center}
+\end{figure}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig20_2.pstex_t}
+    \caption{How a square is transformed.}
+    \label{fig:20_2}
+  \end{center}
+\end{figure}
+
+
+\ejer{The above plot uses the value $c=1$, or alternatively it is plotted using as variable $ct$ instead of $t$. Make a 
+similar plot but now with take $c=0.1$. }
+
+\ejer{Consider the solution to the wave equation given by $f(x-ct) = \{1 \;\; \forall \;\; x-ct \in [0,1], \;\;\; 0 \;\; x \notin [0,1]\}$} 
+
+We can see from the example that points along the line $x=ct$ are transformed among each other. Let us see this in more detail.
+
+\begin{eqnarray}
+  -c^2(t')^2 + (x')^2 + (y')^2 + (dz')^2 &=& -c^2(\gamma(t+\frac{vx}{c^2}))^2 + (\gamma(x+vt))^2  + y^2 + z^2 \nonumber \\
+                                         &=& t^2(\gamma^2(-c^2 + v^2)) + x^2(\gamma^2(-v^2c^{-2} + 1)  + y^2 + z^2  \nonumber \\
+                                         &=& -c^2 t^2 + x^2  + y^2 + z^2 
+\end{eqnarray}
+%
+Thus we see that not only the lines $x=ct$ are transformed among each other, but also the lines $x=-ct$ and all the hyperbolae of the form
+$-c^2 t^2 + x^2  + y^2 + z^2 = const.$.
+
+\ejer{Draw in a diagram these hyperbolae for positive and negative constant values.}
+
+ 
+
+
+
+

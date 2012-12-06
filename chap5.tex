@@ -1,0 +1,1228 @@
+\chapter{Static Problems -- Separation of Variables}
+
+\section{Method of Separation of Variables in Cartesian Coordinates}
+
+
+We would like now to solve problems where the boundary is a rectangular surface, that is the boundary of a box.
+Thus, the coordinates addapted to such a boundary are the cartesian coordinates
+alingned perpendicular to the rectangular faces of the box. Here we shall be solving the problem
+of finding the solution inside such a box under the asumption that in one of the 
+faces the potential is a given function while in the others vanishes. Thus a general solution
+(with a potential arbitrarily given on each of the faces) can be obtained by adding six solutions
+as the one we shall find.
+
+To fix ideas consider the following rectangle $\{(x,y,z) | 0 \leq x \leq a, 0 \leq y \leq b, 0 \leq z \leq c\}$ and asumme
+the boundary conditions to be:
+
+\[
+ \phi(0,y,z) = \phi(a,y,z) = \phi(x,0,z) = \phi(x,b,z) = \phi(x,y,0) = 0 \;\;\;\;\; \phi(x,y,c) = V(xy)
+\]
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \myinput{Figure/box_potential}
+    \caption{A conducting box with only its upper face at non-zero potential.}
+    \label{fig:5_0b}
+  \end{center}
+\end{figure}
+
+In cartesian coordinates $(x,y,z)$ the Laplacian takes the form:
+
+\[
+ \Delta \phi = \frac{\partial^2}{\partial x^2} \phi + \frac{\partial^2}{\partial y^2} \phi + \frac{\partial^2}{\partial z^2} \phi.
+\]
+%
+Thus, if we assume a solution of the form,
+
+\[
+ \phi(x,y,z) = X(x) Y(y) Z(z),
+\]
+%
+we find,
+
+\[
+ \Delta \phi = Y(y)Z(z)\frac{\partial^2}{\partial x^2}X(x) + X(x)Z(z)\frac{\partial^2}{\partial y^2} Y(y) + X(x)Y(y)\frac{\partial^2}{\partial z^2}Z(z)
+\]
+%
+or
+\[
+ \Delta \phi = [\frac{1}{X(x)}\frac{\partial^2}{\partial x^2}X(x) + \frac{1}{Y(y)}\frac{\partial^2}{\partial y^2} Y(y) + \frac{1}{Z(z)}\frac{\partial^2}{\partial z^2}Z(z)]\phi(x,y,z)
+\]
+%
+Since each term inside the brackets es a function of a different variable, each term must be constant and the sum of them must be zero.
+That is, we need, 
+
+
+\[
+ \frac{\partial^2}{\partial x^2}X(x) = \alpha^2 X(x) \;\;\;\; \frac{\partial^2}{\partial y^2} Y(y) = \beta^2 Y(y) \;\;\;\; 
+                                       \frac{1}{Z(z)}\frac{\partial^2}{\partial z^2}Z(z) = \gamma^2 Z(z)
+\]
+%
+with the constants satisfying,
+\[
+ \alpha^2 + \beta^2 + \gamma^2 = 0.
+\]
+%
+We have used squared quantities for later convenience, there is no loss of generality on that for we shall consider them as complex numbers.
+We shall see later how to construct the general solution as linear combination of these basic ones.
+
+Consider any of the above equations, say,
+
+\[
+  \frac{\partial^2}{\partial x^2}X(x) = \alpha^2 X(x)
+\]
+
+The general solution to it is given by,~\footnote{Every second order equation has two linealy independent solutions, since one can prescribe two independent values 
+(for the function and its first derivative) at any given point and integrate the equation from there on.}
+
+\[
+ X(x) = A^+ e^{\alpha x} + A^- e^{- \alpha x}.
+\]
+%
+Likewise we will have, 
+
+\[
+ Y(y) = B^+ e^{\beta y} + B^- e^{-\beta y},
+\]
+%
+and
+
+\[
+ Z(z) = C^+ e^{\gamma z} + C^- e^{-\gamma z}.
+\]
+
+
+We impose now the boundary conditions, \(\phi(0,y,z)= \phi(a,y,z) = 0\).
+They are just conditions on $X(x)$ for they must hold whatever are $Y(y)$ and $Z(z)$ there.
+Evaluation of $X(x)$ at the boundaries gives,
+
+\[
+ A^+ + A^- = 0 \;\;\;\;\; A^+ e^{\alpha a} + A^- e^{-\alpha a} = 0.
+\]
+%
+That is,
+
+\[
+ A^+(e^{\alpha a} - e^{-\alpha a}) = 0.
+\]
+%
+Thus, to have a nontrivial solution we need,
+
+\[
+ e^{\alpha a} = e^{-\alpha a} \;\;\; \mbox{or} \;\;\; e^{\alpha a } = e^{-\alpha a} \;\;\; \mbox{or} \;\;\; e^{2\alpha a} = 1
+\]
+%
+Thus, $\alpha = \frac{i\pi n}{a}$, and the solutions have the form,
+
+\[
+ X(x) = A_n \sin(\frac{\pi n x}{a})
+\]
+%
+for any given $n= 1, 2, ....$.~\footnote{The solutions for negative $n$ are the same, and for $n=0$ vanishes.}
+
+Similarly for $Y(y)$,
+
+\[
+ Y(y) = B_n \sin(\frac{\pi m y}{b})
+\]
+%
+for any given $m = 0, 1, 2, ....$.
+
+But then we must have, $\gamma^2_{nm} = (\frac{\pi n}{a})^2 + (\frac{\pi m}{b})^2$, and so $\gamma$ must be real. Thus the solution is
+
+\[
+ Z(z) = C^+ e^{\gamma_{nm} z} + C^- e^{-\gamma_{nm} z}
+\]
+%
+and the boundary condition $\phi(x,y,0)=0$ implies $C^- = -C^+$.
+
+Thus, we have found solutions of the form, 
+
+\[
+ \phi_{nm}(x,y,z) = C_{nm} \sin(\frac{\pi n x}{a}) \sin(\frac{\pi m y}{b}) \sinh(\gamma_{nm} z).
+\]
+%
+We claim now that we can construct the general solution we are seeking from these ones.
+For that we consider a sum of solutions as above,
+
+
+\[
+ \phi(x,y,z) = \sum_{n=1}^{\infty}\sum_{m=1}^{\infty} C_{nm} \sin(\frac{\pi n x}{a}) \sin(\frac{\pi m y}{b}) \sinh(\gamma_{nm} z)
+\]
+%
+and the boundary condition is now,
+
+\[
+ \phi(x,y,c) = \sum_{n=1}^{\infty}\sum_{m=1}^{\infty} C_{nm} \sin(\frac{\pi n x}{a}) \sin(\frac{\pi m y}{b}) \sinh(\gamma_{nm} c) = V(x,y).
+\]
+%
+so the coefficients $C_{nm}$ just proportional to the Fourier coefficients of $V(x,y)$,~\footnote{
+To see this consider the Fourier transform on the rectangle $[-a,a]\times[-b,b]$ and describe only odd functions in both variables, thus you need only
+the $\sin$ fuctions and can dispense all the $\cos$ ones. The factor $4$ that appears in the formula is due to the fact that we perform the integrals just in one
+quarter of the whole rectangle.}
+
+\[
+ C_{nm} = \frac{4}{ab \sinh(\gamma_{nm} c)} \int_0^a \int_0^b V(x,y) \sin(\frac{\pi n x}{a}) \sin(\frac{\pi m y}{b}) \;dx \;dy.
+\]
+
+\ejer{Check the above formula by multiplying $\phi(x,y,c)$ by $\sin(\frac{\pi p x}{a})\sin(\frac{\pi q y}{b})$ and integrating  with respect to $x$ and $y$ using that 
+$\int_0^1 \sin(\pi nx) \sin(\pi px) dx = \frac12 \delta_{np}$.}
+ 
+\ejem{Box with all faces at zero potential except one at $V_0$.}{
+We take the coordinate system with the axis perpendicular to the faces and centered at one of boxes corner, so that the non-zero potential face corresponds to
+$z=c$. The Fourier coefficients are obtained from the above formula or from a table if one considers a potential function defined in the rectangle
+$[-a,a]\times[-b,b]$ in such a way that is odd under $x \to -x$ or $y \to -y$.
+In any case, the coefficients are
+
+\[
+ C_{nm}=\frac{16V_0}{\pi^2 nm} \;\; n,\;m \;\; \mbox{odd} \;\;\;\; C_{nm} = 0, \;\; \mbox{all other cases}
+\]
+
+
+%\vspace{5cm}
+
+\begin{figure}[htbp]
+  \begin{center}
+% \begin{picture}(0,0)%
+\includegraphics[width=0.4\textwidth]{Figure/corte_z01n20_box.eps}%
+%\end{picture}%
+    \caption{The value of the potential at z=c with 10 Fourier modes}
+    \label{fig:5b_1}
+  \end{center}
+\end{figure}
+
+%\vspace{3cm}
+
+\begin{figure}[htbp]
+  \begin{center}
+\includegraphics[width=0.4\textwidth]{Figure/cortey05n20_box.eps}%
+%\end{picture}%
+    \caption{The value of the potential at y=b/2 (0.5)}
+    \label{fig:5b_2}
+ \end{center}
+\end{figure}
+
+%\vspace{3cm}
+
+\begin{figure}[htbp]
+  \begin{center}
+%\begin{picture}(0,0)%
+\includegraphics[width=0.4\textwidth]{Figure/cortey05n20_box_wide.eps}%
+%\end{picture}%
+    \caption{The value of the potential at y=b/2 (5) for a wide box}
+    \label{fig:5b_3}
+  \end{center}
+\end{figure}
+
+%\vspace{3cm}
+
+\begin{figure}[htbp]
+  \begin{center}
+%\begin{picture}(0,0)%
+\includegraphics[width=0.4\textwidth]{Figure/cortey05n05_box_wide.eps}%
+%\end{picture}%
+    \caption{The value of the potential at y=5 with only 3 Fourier modes}
+    \label{fig:5b_4}
+  \end{center}
+\end{figure}
+} % end \ejem
+\vfill
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%\documentstyle{book} \input{extdef} \input{format} \begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%\setcounter{chapter}{5}
+
+%\chapter{Static Problems with Spherical Boundaries}
+ 
+\section{Method of Separation of Variables in Spherical Coordinates}
+
+In spherical coordinates $(r, \theta, \varphi)$ the Laplacian takes the form:
+
+\[
+\Delta \phi = \frac{1}{r} \frac{\partial^2}{\partial r^2} (r \phi) +
+\frac{1}{r^2 \sin \theta} \frac{\partial}{\partial \theta} (\sin \theta
+\frac{\partial \phi}{\partial \theta}) + \frac{1}{r^2 \sin^2 \theta}
+\frac{\partial^2 \phi}{\partial \varphi^2}
+\]
+
+\ejer{Show this using the chain rule.}
+
+We shall look for solutions to Laplace's equation using the method of
+separation of variables, with the hope to find enough of them to account,
+using linear combination, for all possible solution. 
+
+To this end we propose solutions of the form \(\phi (r, \theta, \varphi) =
+\frac{U (r)}{r} P(\theta) Q(\varphi)\). 
+Substituting in the above formula for the
+Laplacian and multiplying the result by \(\frac{r^2 \sin^2 \theta}{\phi
+(r, \theta, \varphi)}\) we obtain:
+
+\[
+r^2 \sin^2 \theta [\frac{1}{U} \frac{d^2 U}{d r^2} + \frac{1}{P\; r^2 \sin
+\theta} \frac{d}{d \theta} (\sin \theta \frac{d P}{d \theta})] +
+\frac{1}{Q} \frac{d^2 Q}{d \varphi^2} = 0.
+\]
+%
+Since the first term can only be a function of $r$ and $\theta$, while the
+second only a function of $\varphi$ and $r$, we conclude that in order to cancel
+each one of them must be constant, thus:
+\[
+\frac{d^2 Q}{d \varphi^2} = \alpha^2 Q, \;\;\;\;\; \mbox{for some
+constant} \;\;\;\; \alpha, 
+\]
+that is \(Q (\varphi) = Q_{\alpha} e^{\alpha \varphi}\). 
+If we look for solutions defined for all angles \(\varphi \varepsilon [0, 2 \pi]\), then
+we must have \(Q (\varphi) = Q (\varphi + 2 \pi)\) = \(Q(\varphi) e^{2\pi \alpha}$ and therefore \(\alpha
+= \pm i m\), that is \(\alpha^2 = - m^2\), and the general solution is:
+\[
+Q (\varphi) = Q^{+}_{m} e^{i m \varphi} + Q^{-}_{m} e^{- i m \varphi},
+\]
+where \(Q^{+}_{m}\) and $Q^{-}_{m}$ are two arbitrary constants to be
+determined latter when imposing boundary conditions. 
+
+The rest of the equation becomes then,
+
+\[
+\frac{r^2 \sin^2 \theta}{U} \frac{d^2 U}{d r^2} + \frac{\sin \theta}{P} \frac{d}{d \theta} (\sin \theta \frac{d P}{d \theta})] +
+\alpha^2 = 0.
+\]
+
+Thus, since the first term is the only one that depends on $r$,  we conclude that
+\[
+\frac{d^2 U}{d r^2} = \frac{\beta U}{r^2},\;\;\;\; \mbox{for some
+constant} \;\;\; \beta. 
+\]
+
+The solutions to this equation are:
+\[
+U_{\nu} (r) = A r^{\nu}, \mbox{for} \;\;\; \beta = \nu (\nu - 1).
+\]
+
+
+Note that for given $\beta$ there are two $\nu'$s, $\nu_{+}$ and
+$\nu_{-}$, \(\nu_{\pm} = \frac{1 \pm \sqrt{1 + 4 \beta}}{2}\), and \(
+\nu_{+} + \nu_{-} = 1\), thus, for given $\beta$ we have,
+
+\begin{eqnarray*}
+U_{\beta} (r) & = & U_{\beta}^{+} r^{\nu_+} + U^{-}_{\beta} r^{\nu
+_-} \\
+& = & U^{+}_{\beta} r^{\nu_+} + U_{\beta}^{-} r^{- (\nu_{+} -1)}.
+\end{eqnarray*}
+
+In terms of the potential we need, $U(r)/r$, so it is customary to express these equations in terms of the 
+parameter 
+$l = \nu_{+} - 1$,
+which we shall use from now on.
+
+The equation for \(P (\theta)\) is a bit more complicated and is:
+\[
+(l(l+1) \sin^2 \theta + \alpha^2) P + \sin \theta \frac{d}{d
+\theta} (\sin \theta \frac{d P}{d \theta}) = 0
+\]
+
+It becomes simpler if we change variables to \(x = \cos \theta\), then \(d
+x = - \sin \theta d \theta\), \(\sin \theta = \sqrt{1 - x^2}\), and
+\(\frac{d}{d \theta} = \frac{d x}{d \theta} \frac{d}{d x} = - \sin \theta
+\frac{d}{d x}\). Therefore, the above equation becomes, 
+\[
+(1 - x^2) \frac{d}{d x} ((1 - x^2) \frac{d P}{d x}) + (\alpha^2 + l (l + 1) (1 - x^2)) P = 0,
+\]
+or
+\[
+\frac{d}{d x} ((1 - x^2) \frac{d P}{d x}) + (
+\frac{\alpha^2}{1 - x^2} + l(l+1) P = 0,
+\]
+which is known as Legendre's equation.
+
+We shall first treat the case $\alpha = 0$, that is consider only
+solutions with azimuthal symmetry. Latter we shall generalize to $\alpha^2
+\neq 0$. 
+In this case the equation becomes,
+\[
+\frac{d}{d x} ((1 - x^2) \frac{d P}{d x}) + l (l + 1) P = 0.
+\]
+
+We shall look for solutions valid for the whole interval of $\theta$,
+namely $[0, \pi]$, that is for solutions valid in the $x$-interval $[- 1,
+1]$. Assuming that in that interval the solutions admit a convergent power
+series representation,
+\[
+P (x) = \sum^{\infty}_{j =0} a_{j} x^{j},
+\]
+and substituting into the equation we find, 
+\begin{eqnarray*}
+0 & = & \sum^{\infty}_{j = 0} \{ \frac{d}{d x} ((1 - x^2) j a_{j} x^{j -
+1}) + l (l + 1) a_{j} x^{j}\} \\
+& = & \sum^{\infty}_{j = 0} \{(1 - x^2) j (j - 1) a_{j} x^{j - 2} - 2 j
+a_{j} x^j + l (l + 1) a_{j} x^{j} \} \\
+& = & \sum_{j = 0}^{\infty} \{ [- j(j - 1) - 2 j  + l (l + 1)]
+a_{j}  + (j + 2) (j + 2 - 1) a_{j + 2} \} x^j = 0.
+\end{eqnarray*}
+
+Therefore we must have, 
+
+\[
+a_{j + 2} = \frac{j (j + 1)- l (l + 1)}{(j + 1) (j + 2)} a_{j}
+\]
+
+Thus, we can split the solution into two series, one with \(a_0 \neq 0, \;\;\; a_{1} = 0\) and
+the other with \(a_{0} = 0, \;\; a_{1} \neq 0\). One is even in $x$, the
+other odd, so they are linearly independent solutions. Since every second order ordinary differential equation
+has two linealy independent solutions at every point, we know we have found all possible solutions.
+
+For $j>l$, $|a_{j+2}| < \frac{j}{j+2} |a_j| < |a_j| $, so $|a_j| < c$ for some $c\geq 0$.
+Thus, in the interval of interest, $x \in [-1,1]$, we have, 
+\[
+\sum^{\infty}_{j = 0} |a_{j} x^j|  \leq  C  +  \sum^{\infty}_{j > l} |a_jx^j| \leq C + c\sum^{\infty}_{j > l} |x|^j
+\]
+where the series in the last term converges for all $|x| < 1$. 
+Thus the series converges for all $|x| < 1$. But in general it diverges at the boundaries, (see exercise below) unless it
+terminates for finite $j$. So if we want to consider solutions which are
+everywhere smooth, including the poles of the sphere, then the series must
+terminate. This happens when $l$ is an integer, and the series becomes a
+polynomial of order $l$ in $x$. They are called the Legendre Polynomials,
+and the first ones are:
+
+\begin{eqnarray*}
+P_{0} (x) & = & 1, \\
+P_{1} (x) & = & x , \\
+P_{2} (x) & = & 1/2 (3 x^2 - 1), 
+\end{eqnarray*}
+
+Notice that the first corresponds to the choice \(a_{0} = 1, a_{1} = 0, \), $l=0$, 
+the second to \(a_{0} = 0, \;\; a_{1} = 1 \), $l=1$, and the third to \(a_{0} = -
+1/2, \;\;\; a_{1} = 0\), $l=3$.
+They are normalized in such a way that, 
+\[
+P_{l} (1) = 1
+\]
+
+\ejer{ Compute $P_{3}$ and $P_{4}$ using the recursion relation found and
+the normalization condition}
+
+\ejer{Convince yourself that indeed the above series diverge at $|x|=1$ unless they terminate. 
+Hint: First show that for any $\eps > 0$ there exists integer $J$ such that $|a_{j+2}| > \frac{j}{j+2}(1-\eps)|a_j|$ $\forall \; j > J$. 
+Second use the previous point to stablish that $|a_{j+J}| > \frac{(1- \eps)^{j}J}{j} |a_J|$. Compare this result with the series
+$\sum_{j=0}^{\infty} \frac{s^{2j}}{2j}$, and $\sum_{j=0}^{\infty} \frac{s^{2j+1}}{2j+1}$.
+Show, using that $\frac{1}{1-s} = \sum_{j=0}^{\infty} s^j$ that the above series represent the functions $\frac{1}{2}\ln(1+s)(1-s)$
+and $\frac{1}{2}\ln(\frac{1+s}{1-s})$ respectively and so that they diverge for $|s|=1$. Conclude, using $s=x(1-\eps)$, and bounding one series with the other, that the series diverges for all $|x|\geq1$.}
+
+Since for each $l$ we obtain a polynomial of degree $l$ with linear
+combinations of then we can obtain all powers of $x$. But since every
+smooth function on a compact set can be approximated to arbitrary precision with a
+polynomial with appropriated coefficients. 
+We can approximate any function by linear
+combination of the Legendre polynomials, thus they form a complete basis to
+expand smooth functions in the interval \([- 1, 1]\). If we consider the
+scalar product in the space of smooth functions in $[- 1, 1]$ given by,
+\[
+< f, g> = \int_{- 1}^{1} \bar{f} (x) g (x) dx,
+\]
+then one can see that the Legendre polynomials form a orthogonal basis
+with respect to this scalar product, indeed,
+
+\hfill
+
+\begin{eqnarray*}
+&-&[l (l + 1) - l' (l' + 1)] \int_{- 1}^{1} P_l (x) P_{l'} (x) d
+x \\ 
+& = & \int^{1}_{- 1} [ \frac{d}{d x} [(1 - x^2) \frac{d P_{l}}{d x}]\;
+P_{l'} - \frac{d}{d x} [(1 - x^2) \frac{d P_{l'}}{d x}]\; P_l]\; d x \\
+& = & \int^{1}_{- 1} [- (1 - x^2) \frac{d P_{l}}{d x}\; \frac{dP_{l'}}{d x}
+ + (1 - x^2) \frac{d P_{l'}}{d x}\; \frac{d P_{l}}{d x} ]\; d x \\
+& & + \;(1 - x^2) \frac{d P_{l}}{d x} \; P_{l'} \mid^{1}_{- 1}\; - \;(1 - x^2)
+\frac{d P_{l'}}{d x} P_{l} \mid^{1}_{- 1} = 0
+\end{eqnarray*}
+thus, 
+\[
+\int_{- 1}^{1} P_{l} (x) P_{l'} (x) d x = 0 \;\;\; \mbox{if} \;\;\; l \neq
+l'. 
+\]
+
+On the other hand it can be seen using special properties of this
+polynomials that 
+\[
+\int_{- 1}^{1} P^{2}_{l} (x) d x = \frac{2}{2 l + 1}.
+\]
+
+\ejer{Use the explicit formula of the first four Legendre polynomials and
+the orthogonality relations to compute
+\[
+\int^{1}_{- 1} x^4 P_{l} (x) d x.
+\] 
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%\subsection{Example: Two spherical cups at oposite potentials.}
+\ejem{Two spherical cups at oposite potentials.}{
+
+For problems with azimuthal symmetry, that is, where the boundary conditions
+do not depend on the azimuthal angle $\varphi$ we can already use the solutions
+found. In this case the general solution has the form:
+
+\begin{equation}
+ \phi(r,\varphi) = \sum_{l=0}^{\infty}(U^+_l r^l + U^-_l r^{-(l+1)}) P_l(\cos(\theta))
+\end{equation}
+%
+For constants $U^+_l$, $U^-_l$ to be determined from the boundary conditions.
+
+Imagine you have two spherical conducting cups of radious $a$, separated by an insulator sheet.
+The north one at potential $\phi_0$, the south one at $-\phi_0$. We want to find the field
+at the external region outside the conductors.
+
+Thus we are solving the following boundary problem:
+
+\begin{eqnarray}
+ \Delta \phi &=& 0 \;\;\;\; \mbox{at} \; V = \re3 - B_a \nonumber \\
+ \phi|_{\partial V^+} &=&  \phi_0 \nonumber \\
+ \phi|_{\partial V^-} &=&  -\phi_0 \nonumber \\
+ \phi(\vex) &\to & 0 \;\; \mbox{as} \;\; |\vex| \to \infty
+\end{eqnarray}
+%
+Where we have divided the sphere into two parts, $V^+$, and $V^-$ acording to the the sign of the coordinate $z$.
+The asymptotic condition implies $U^+_l = 0 \;\; \forall l$ so we have only to find the 
+coefficients $U^{\pm}_l$ from the other two boundary conditions.
+In terms of the coordinates used these two boundary conditions result in the following one:
+
+\begin{equation}
+ \phi(a,\theta) = \sum_{l=0}^{\infty} U^-_l a^{-(l+1)} P_l(\cos(\theta)) = \phi_0(\cos(\theta))
+\end{equation}
+%
+where we have defined, (in terms of $x:=\cos(\theta)$):
+
+\begin{equation}
+ \phi_0(x) := \left\{
+              \begin{array}{rl}
+               -\phi_0 & \;\;\; x \; \in \; [-1,0] \\ 
+                \phi_0 & \;\;\; x \; \in \; [0,1]
+              \end{array}
+              \right.
+\end{equation}
+
+Using the orthogonality of the Legendre polynomials we find that~\cite{Jackson}:
+
+\begin{equation}
+ U^-_l a^{-(l+1)} = \frac{2l+1}{2}\; \int_{-1}^1 P_l(x) \phi_0(x) \; dx = \left\{
+              \begin{array}{rl}
+		  0 \;&  l \; \mbox{even} \\
+		  (-\frac{1}{2})^{(l-1)/2} \frac{(2l+1)(l-2)!!}{2(\frac{l+1}{2})!} \; & l \; \mbox{odd} 
+              \end{array}
+              \right.
+\end{equation}
+
+And therefore the potential takes the form:
+
+\begin{equation}
+ \phi(a,\theta) = \sum_{m=0}^{\infty} (-\frac{1}{2})^{m} \frac{(4m+3)(2m-1)!!}{2(m+1)!} (\frac{r}{a})^{-(2m+2)} P_{2m+1}(\cos(\theta))
+\end{equation}
+
+Evaluation at $r=a$ with up to $m=9$ is shown in the plot below.
+
+\begin{figure}[htbp]
+  \begin{center}
+\includegraphics[width=0.4\textwidth]{Figure/Cascaras_dif_pot13.eps}%
+%\end{picture}%
+    \caption{Potential at cusps with 9 coefficients.}
+    \label{fig:5b_2}
+ \end{center}
+\end{figure}
+
+The potential with twenty coefficients is shown below.
+
+\begin{figure}[htbp]
+  \begin{center}
+\includegraphics[width=0.4\textwidth]{Figure/Cascaras_dif_pot22.eps}%
+%\end{picture}%
+    \caption{Potential with 20 coefficients.}
+    \label{fig:5b_2}
+ \end{center}
+\end{figure}
+
+}
+
+\ejer{Find the solution inside the cups (assuming them hollow). Then apply Gauss law and compute the surface charge distribution.}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\ejem{Charged spherical crust with a circular hole.}{
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+We consider de case of a spherical crust of constant surface density $\sigma$ with a circular hole. This configuration has azimuthal symmetry around an axis which connects the center of the circular hole with the center of the sphere. Thus, it is convenient to use spherical coordinates with the $z$ axis along the symmetry axis. The parameters describing the problem are then, the charge density, $\sigma$, the radius of the crust, $a$, and the angular aperture of the hole, $\alpha$.
+
+The procedure to solve this problem is as follows, we know that inside the crust the potential satisfies Laplace's equation, and also outside. Thus we can propose an internal and an external solution and match them at the interface $r=a$. They are given by,
+
+\begin{eqnarray*}
+\phi_{int}(r,\theta) := \sum_{l=0}^{\infty} U_l^{int} r^l P_l(\cos(\theta)) \;\;\;\;\;\; r &<& a \\
+\phi_{ext}(r,\theta) := \sum_{l=0}^{\infty} U_l^{ext} r^{-(l+1)} P_l(\cos(\theta)) \;\;\;\;\;\; r &>& a 
+\end{eqnarray*}
+%
+The coefficients will be determined by imposing the two interface conditions: 
+
+\begin{eqnarray*}
+\phi_{int}(a,\theta) &=&\phi_{ext}(a,\theta) \;\;\;\;\;\;  \mbox{Continuity} \\
+\{\frac{\partial}{\partial r}    \phi_{int}(r,\theta) - \frac{\partial}{\partial r}  \phi_{ext}(r,\theta)\}|_{r=a} &:=& 4\pi \sigma(\theta) \;\;\;  \mbox{Gauss relation},
+\end{eqnarray*}
+%
+where 
+\[
+\sigma(\theta) := \left\{ \begin{array}{cc} 0 & 0 \leq \theta \leq \alpha \\ \sigma & \alpha < \theta \leq \pi \end{array} \right.
+\]
+The first says, 
+
+
+\[
+\phi_{int}(a,\theta) - \phi_{ext}(a,\theta) =   \sum_{l=0}^{\infty} [U_l^{int} a^l - U_l^{ext} a^{-(l+1)}] P_l(\cos(\theta)) = 0.
+\]
+%
+But the Legendre polynomials are linearly independent, so we conclude
+
+\[
+U_l^{int} a^l - U_l^{ext} a^{-(l+1)} = 0 \;\;\;\; \forall l=0 \ldots \infty.
+\]
+
+To obtain the other relation we need to express $\sigma(\theta)$ as a series in Legendre polynomials, 
+
+\begin{equation}
+\label{sigma_l}
+\sigma(\theta) := \sum_{n=0}^{\infty} \sigma_n P_n(\cos(\theta)).
+\end{equation}
+%
+In that case, Gauss relation gives, 
+
+\[
+l U_l^{int} a^{l-1} + (l+1) U_l^{ext} a^{-(l+2)} = 4\pi \sigma_l
+\]
+%
+Using the first relation we get, 
+
+\[
+(2l+1)U_l^{int} a^{l-1} = 4\pi \sigma_l
+\]
+%
+Multiplying the expression on both sides of (\ref{sigma_l}) by $P_l(\cos(\theta))$, integrating, and using the orthogonality relation among Legendre polynomials we find,
+
+\[
+\sigma_l = \frac{2l+1}{2} \int_{0}^{\pi} \sigma(\theta) P_l(\cos(\theta)) \sin(\theta) d\theta = \frac{2l+1}{2} \int_{\alpha}^{\pi} \sigma P_l(\cos(\theta)) \sin(\theta) d\theta.
+\]
+%
+To perform the integral it is useful to use the following relation among Legendre polynomials, 
+
+\[
+\frac{\partial}{\partial x} P_{l+1}(x) - \frac{\partial}{\partial x} P_{l-1}(x) - (2l+1) P_l(x) = 0.
+\]
+%
+Using it we get, 
+
+\begin{eqnarray*}
+\sigma_l &=& \frac{\sigma}{2} \int_{-1}^{\cos(\alpha)} [\frac{\partial}{\partial x} P_{l+1}(x) - \frac{\partial}{\partial x} P_{l-1}(x) ] \; dx \\
+              &=& \frac{\sigma}{2} [ P_{l+1}(\cos(\alpha)) -  P_{l+1}(-1) -  P_{l-1}(\cos(\alpha)) +  P_{l-1}(-1)] \\
+              &=& \frac{\sigma}{2} [ P_{l+1}(\cos(\alpha)) -  (-1)^{l+2} -  P_{l-1}(\cos(\alpha)) +  (-1)^l] \\
+              &=& \frac{\sigma}{2} [ P_{l+1}(\cos(\alpha)) -  P_{l-1}(\cos(\alpha))] 
+\end{eqnarray*}
+
+Thus, the second interface conditions shields, 
+
+\[
+U_l^{int} = \frac{4\pi}{2l+1} \sigma_l = \frac{2\pi}{2l+1}[ P_{l+1}(\cos(\alpha)) -  P_{l-1}(\cos(\alpha))] ,
+\]
+%
+and we have solved the problem.
+}
+
+\ejer{Express both potential in all details.}
+
+\ejer{Using the above result find the first two multipole moments in terms of the total charge of the crust, $Q$, the radius, $a$, and $\alpha$.}
+
+\ejer{Find the solutions when there are two holes, one in the north pole and one on the south, of aperture $\alpha_+$ and $\alpha_-$ respectively.
+Look at the limit, when the angles go to $\pi/2$ and $\sigma \to \infty$ but keeping the total charge constant.}
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\subsection{Associated Legendre Functions and Spherical Harmonics}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+We return now to the task of solving Legendre's equation when azimuthal
+dependence is present, that is when $ m \neq 0$. Recall that in that case
+one is seeking a solution to:
+\[
+\frac{d}{d x} [(1 - x^2) \frac{d P}{d x} ] - \frac{m^2}{1 - x^2} P = - l
+(l + 1) P,
+\]
+where we have already assumed $l$ integer for this is needed to obtain
+smooth solutions in the whole sphere. 
+
+It can be seen that the following are solutions to this equation:
+
+\[
+P_{l m} (x) := (- 1)^m (1 - x^2)^{m/2} \frac{d^{m}}{d x^{m}} P_{l} (x)
+\;\;\; m \geq 0.
+\]
+
+The coefficient, \((- 1)^m\), appears only for convention and does not
+play any important role.
+
+\ejer{ Show that these are solutions by first proving that 
+\[
+ (1-x^2) \frac{d^{m+2}}{d x^{m+2}} P_{l} (x) -2(m+1) \frac{d^{m+1}}{d x^{m+1}} P_{l} (x) -m(m+1)\frac{d^{m}}{d x^{m}} P_{l} (x) = l(l+1)\frac{d^{m}}{d x^{m}} P_{l} (x)
+\]
+%
+}
+
+\remark{ Note that the solutions are no longer polynomials for $m$ odd.}
+
+\remark{ Note also that \(P_{l m} = 0\) for $m > l$.} 
+
+For fixed $m$ these functions, called generalized Legendre functions,
+satisfy the following orthogonality condition (same $m$):
+
+\[
+\int^{1}_{- 1} P_{l'm} P_{lm}\; d x = \frac{2}{2 l + 1} \frac{(l + m)!}{l -
+m) !} \; \delta_{l l'}.
+\]
+
+In practice it is convenient to work with the whole angular part of the
+solutions to the Laplace's equation, that is to multiply \(P_{l m}\) by
+\(Q_{m} (\varphi) = e^{i m \varphi}\).
+
+Renormalizing them for convenience we define the \underline{spherical
+harmonics} of type $(l, m)$:
+
+\[
+Y_{l m} (\theta, \varphi) := \sqrt{\frac{2 l + 1}{4 \pi} \frac{(l - m)!}{(l
++ m)!}} P_{lm} (\cos \theta) e^{i m \varphi} \;\;\;\;\;,  m \geq 0.
+\]
+
+But we also need solutions with $m$ negative, those we define as:
+
+\[
+Y_{l m} (\theta \varphi) := \sqrt{\frac{2 l + 1}{4 \pi} \frac{(l - \mid m
+\mid)!}{(l + \mid m \mid) !} }P_{l\;\mid m \mid} (\cos \theta) (- 1)^{m}
+e^{i m \varphi}, \;\;\;\; m < 0,
+\]
+
+or in other words:
+\[
+Y_{l - m} (\theta, \varphi) = (- 1)^{m} Y^{\star}_{l m} (\theta, \varphi),
+\]
+where $\star$ means complex conjugation.
+
+\ejer{Compute all the spherical harmonic functions for $l=0,1,2$. Express them also in cartesian coordinates.}
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=0.4\textwidth]{Figure/AbsReY20.eps}
+    \caption{Absolute value of the real part of $Y_{20}(\theta,\phi)$}
+    \label{fig:Y31n}
+  \end{center}
+\end{figure}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=0.4\textwidth]{Figure/AbsReY21.eps}
+    \caption{Absolute value of the real part of $Y_{21}(\theta,\phi)$}
+    \label{fig:Y31np}
+  \end{center}
+\end{figure}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=0.4\textwidth]{Figure/AbsReY30.eps}
+    \caption{Absolute value of the real part of $Y_{30}(\theta,\phi)$}
+    \label{fig:Y31np}
+  \end{center}
+\end{figure}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=0.4\textwidth]{Figure/AbsReY31.eps}
+    \caption{Absolute value of the real part of $Y_{31}(\theta,\phi)$}
+    \label{fig:Y21}
+  \end{center}
+\end{figure}
+
+%\begin{figure}[htbp]
+%  \begin{center}
+%    \includegraphics[width=0.4\textwidth]{Figure/Y31.eps}
+%    \caption{Real part of $Y_{31}(\theta,\phi)$}
+%    \label{fig:Y31}
+%  \end{center}
+%\end{figure}
+%
+
+
+
+They have the following properties: 
+
+
+$\bullet$ {\bf Orthonormality}
+
+
+\[
+\int^{2 \pi}_{0} d \varphi \int_{0}^{\pi} \sin \theta d \theta \;\;\;
+Y^{\star}_{l' m'} (\theta, \varphi) Y_{l m} (\theta, \varphi) =
+\delta_{l l'} \delta_{m m'}
+\]
+
+$\bullet$ {\bf Completeness} They form a complete set of functions to expand
+arbitrary (smooth) functions on the sphere. Note that this means, that
+given any smooth function $f(\theta, \varphi)$ on the sphere, there exist
+constants $C_{lm}$ such that,
+
+\[
+f (\theta, \varphi) = \sum^{\infty}_{l = 0} \sum^{m}_{l =-m} C_{l m} Y_{l
+m} (\theta, \varphi),
+\]
+with
+\[
+C_{l m} = \int_{S^2} f(\theta', \varphi') Y^{\star}_{l m}
+(\theta', \varphi') d \Omega.
+\]
+
+But then,
+\begin{eqnarray*}
+f(\theta, \varphi) & = & \sum^{\infty}_{l = 0} \sum^{m}_{l =- m}
+\int_{S^2} f (\theta', \varphi') Y^{\star}_{l m} (\theta',
+\varphi') d \Omega Y_{l m} (\theta, \varphi) \\
+& = & \int_{S^2} f(\theta', \varphi') \sum^{\infty}_{l = 0}
+\sum^{m}_{l=- m} Y^{\star}_{l m} (\theta', \varphi') Y_{l m}
+(\theta, \varphi) d \Omega,
+\end{eqnarray*}
+
+\noindent
+and so, 
+\[
+\sum^{\infty}_{l = 0} \sum^{l}_{m =-l} Y^{\star}_{l m} (\theta',
+\varphi') Y_{l m} (\theta, \varphi) = \delta (\varphi - \varphi')
+\delta (\cos \theta - \cos \theta').
+\]
+%
+This is a convenient way of writing Dirac's delta on the surface of a
+sphere. It shows also that the conmutation of the integral with the series
+is not an allowed step, and that the last equality is just formal, neither the
+double serie converges nor the integral makes sense, for the integrand is not
+an integrable function. 
+
+%\vspace{1cm}
+
+\ejer{Write down Dirac's delta on $\re3$ but in spherical coordinates.}
+%\vspace{1cm}
+
+What are these spherical harmonic functions on the sphere? Can we
+characterize them in some invariant way? If we take the Laplacian in
+$\re3$ in spherical coordinates, set $r = 1$ and dismiss all ``derivatives"
+along the radial direction, we obtain the Laplacian of the unit sphere,
+
+\[
+\Delta_{S^2} \phi := \frac{1}{\sin \theta} \frac{\partial}{\partial \theta}
+(\sin \theta \frac{\partial \phi}{\partial \theta}) + \frac{1}{\sin^{2}
+\theta} \frac{\partial^{2} \phi}{\partial \varphi^{2}}.
+\]
+
+The spherical harmonics we have defined are a complete, linearly
+independent set of solutions to the following eigenfunction - eigenvalue
+problem:
+\[
+\Delta_{S^{2}} U_{i} = \lambda_{i} U_{i},
+\]
+that is,
+\[
+\Delta_{S^{2}} Y_{l m} (\theta, \varphi) = - l(l + 1) Y_{l m} (\theta,
+\varphi).
+\]
+Note that there are several, $2 l + 1$, solutions for each eigenvalue, as $m$ ranges from $-l$ to $l$. 
+
+\ejer{Check this explicitly.}
+
+So the Laplacian in the sphere splits naturally the space of smooth functions into invariant subspaces of dimension $2l+1$. 
+
+\ejer{Show that, 
+\[
+\int_{S^{2}} \psi \Delta_{S^{2}} \phi \; d \Omega = \int_{S^2} \phi \Delta_{S^{2}}
+\psi \; d \Omega,
+\]
+for $\psi$ and $\phi$ arbitrary smooth functions. }
+
+\ejer{Show the orthogonality property of the spherical harmonics with different $l$ using the previous exercise.}
+\ejer{Use that for each $l$ the spherical harmonic functions satisfy 
+\(\frac{\partial^2}{\partial \varphi^2} Y_{lm} = -m^2 Y_{lm}\) to show their orthogonality.}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\section{Application: Multipole moments of a static configuration}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Let us assume that we have a fixed charge distribution, $\rho$, which is of compact
+support. That is, it is only different from zero in a bounded region  $D \subset \re3$.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Picture of bounded region
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+As we already know, the potential field corresponding to this situation is given by
+
+
+\begin{equation}
+\label{eqn:mm_1}
+ \phi(\vex) = \int_{\re3} \frac{\rho(\vex')}{|\vex -\vex'|} \; d^3\vex'.
+\end{equation}
+%
+This solution is unique and smooth outside $D$.
+
+Outside $D$ the potential $\phi$ satisfies the homogeneous solution, $\Delta \phi(\vex) = 0$,
+so it must be of the form:
+
+\begin{equation}
+ \phi(\vex) = \sum_{l=0}^{\infty} \sum_{m=-l}^l \; \frac{4\pi}{2l+1}\;C_{lm}\; r^{-(l+1)}Y_{lm}(\theta,\varphi),\;\;\;\; \vex \notin D
+\end{equation}
+%
+for some constants $C_{lm}$ (the factor $\frac{4\pi}{2l+1}$ is for compatibility with standard definitions). 
+These constants are called the \textbf{multipole moments} of the electrostatic field. 
+They characterize uniquely the field outside the static sources region. The bigger the $l$ the faster they decay at large
+distances and each one of them has a characteristic angular dependence.
+
+\ejer{Compute the first moments $(l=0,1,2)$ as expressed in cartesian coordinates. Compute the corresponding electric field.}
+
+We shall see now how to compute these constants as functions of the source distribution $\rho$.
+The first one, $C_{00}$ is inmediate by applying Gauss theorem. Indeed if we perform a surface integral of the normal 
+component of the electric field at a surface $r=R$ surrounding the sources, that is, outside $D$, we have:
+ 
+\begin{eqnarray}
+ 4\pi Q &=& \int_{\re3} 4\pi \rho(\vex)\; d^3\vex = -\int_{\re3} \Delta \phi(\vex) \; d^3\vex \nonumber \\
+        &=& - \oint_{S(R)} \grad \phi \cdot d\ves = - \oint_{S^2} \partial_r \phi|_{r=R} R^2\; d\Omega \nonumber \\
+        &=& \oint_{S^2} \sum_{l=0}^{\infty} \sum_{m=-l}^l \; \frac{4\pi}{2l+1} \; C_{lm}\; (l+1)R^{-(l+2)}Y_{lm}(\theta,\varphi)R^2\; d\Omega \nonumber \\
+        &=& \oint_{S^2} \sum_{l=0}^{\infty} \sum_{m=-l}^l \; \frac{{4\pi}^{\frac{3}{2}}}{2l+1} \; C_{lm}\; (l+1)R^{-l}Y_{lm}(\theta,\varphi) Y*_{00}(\theta,\varphi) \; d\Omega \nonumber \\
+        &=& \sqrt{4\pi}\;C_{00}
+\end{eqnarray}
+%
+Where in the last step we have included $Y^*_{00}(\theta,\varphi)=\frac{1}{\sqrt{4\pi}}$ and use the orthogonality relations among spherical harmonics.
+So we see that the first one, the one that decays as $1/r$ at long distances, carries the information about the total mass of the 
+charge system. We use now the same strategy to find the others, recalling that $\psi = r^l Y^*_{lm}$ is a solution to Laplace's equation we get,
+
+\begin{eqnarray}
+\label{eqn:multipole_definition}
+ 4\pi q_{lm} &:=& \int_{\re3} 4\pi \rho(r,\theta,\varphi) r^{l} Y^*_{lm}(\theta,\varphi)\; dV = -\int_{\re3} \Delta \phi(r,\theta,\varphi) r^{l} Y^*_{lm}(\theta,\varphi) \; dV \nonumber \\
+             &=& \int_{\re3} \grad \phi(r,\theta,\varphi) \grad(r^{l} Y^*_{lm}(\theta,\varphi)) \; dV - \oint_{S(R)} \partial_r\phi|_{r=R} R^l Y^*_{lm}(\theta,\varphi) \;R^2d\Omega \nonumber \\
+             &=& - \int_{\re3} \Delta(r^{l} Y*_{lm}(\theta,\varphi)) \phi(r,\theta,\varphi) \; dV + \oint_{S(R)} \phi|_{r=R} \partial_r(r^l Y^*_{lm}(\theta,\varphi))|_{r=R} \;R^2d\Omega \nonumber \\
+             &-& \oint_{S(R)} \partial_r\phi|_{r=R} R^l Y^*_{lm}(\theta,\varphi) \;R^2d\Omega \nonumber \\
+             &=& \oint_{S^2} \sum_{l'=0}^{\infty} \sum_{m'=-l'}^{l'} \; \frac{4\pi}{2l'+1}\; C_{l'm'}\; l\; R^{(l'+1)-(l-1)}\; Y_{l'm'}(\theta,\varphi)Y^*_{lm}(\theta,\varphi)) \; d\Omega \nonumber \\
+             &+&
+                 \oint_{S^2} \sum_{l'=0}^{\infty} \sum_{m'=-l'}^{l'} \; \frac{4\pi}{2l'+1} \; C_{l'm'}\; (l'+1)\; R^{(l'+2)-(l+2)}\; Y_{l'm'}(\theta,\varphi)Y^*_{lm}(\theta,\varphi)) \; d\Omega 
+		\nonumber \\
+             &=& \oint_{S^2} \sum_{l'=0}^{\infty} \sum_{m'=-l'}^{l'} \; \frac{4\pi}{2l'+1} \; C_{l'm'}\; (l+l'+1)\; R^{l'-l}\; Y_{l'm'}(\theta,\varphi)Y^*_{lm}(\theta,\varphi)) \; d\Omega 
+		\nonumber \\
+             &=& 4\pi \;C_{lm}
+\end{eqnarray}
+%
+where in the fourth line we have used that $\psi = r^l Y^*_{lm}$ is a solution to Laplace's equation and in the last one the orthogonality relation among spherical harmonics.
+Notice that the integration by parts used above are a special case of the \textsl{second Green's identity}
+
+\begin{equation}
+ \int_V \;[\psi \Delta \phi\; - \;\phi \Delta \psi]\;dV = \oint_{\partial V}[\psi \partial_n \phi\; - \; \phi \partial_n \psi]\;dS^2
+\end{equation}
+
+\ejer{Show the above identity.}
+
+
+So we see that we have an explicit and simple relation between the multipole moments of the fields and certain integrals over the sources, which are called the multipole moments of the sources. 
+Do this multipole moments of the sources characterize completely the sources, namely, can we recuperate $\rho$ from our knownledge of the $\{q_{lm}\}$'s? Notice that this would
+imply that by knowing the field outside the sources we could know the sources thenselves! This is not so, because it is easy to find different source distributions for which the corresponding fields outside them are identical. The simplest example is to take two different spherically symmetric charge distributions with the same total charge, but it is easy to build many examples.
+Nevertheless the multipole moments are a very important tool to describe the cualitative behaviour of the fields knowing the source distributions and also the other way around, knowing the field distribution obtain information about the source distribution. This is mostly used to perform geological studies, where instead of the electric field potential people look at the gravitational potential, which satisfies the same equation but the matter density as the source.
+
+\ejer{Find two different charge distributions with no symmetry at all but giving the same external field (which can have symmetries). Hint: do not construct them explicitly but just
+start from their potentials and work backwards.}
+
+\ejer{Show that for real charge distributions we have $q_{lm} = (-1)^m q^*_{l,-m}$.}
+
+\ejer{Compute the expressions in cartesian coordinates of the first three source moments.}
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\subsection{The Addition Theorem for Spherical Harmonics}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+In the above section we have shown that outside the sources 
+
+\begin{equation}
+ \phi(\vex) = \sum_{l=0}^{\infty} \sum_{m=-l}^{l} \frac{4\pi}{2l+1} q_{lm}\; r^{-(l+1)}\; Y_{lm}(\theta,\varphi)
+\end{equation}
+%
+using now the expression for $q_{lm}$ we obtained we get,
+
+\begin{eqnarray}
+ \phi(\vex) &=& \sum_{l=0}^{\infty} \sum_{m=-l}^{l} \frac{4\pi}{2l+1} q_{lm}\; r^{-(l+1)}\; Y_{lm}(\theta,\varphi) \nonumber \\
+            &=& \sum_{l=0}^{\infty} \sum_{m=-l}^{l} \frac{4\pi}{2l+1}[\int_V \rho(\vex')\; (r')^l \; Y^*_{lm}(\theta',\varphi')\; d^3\vex']\; r^{-(l+1)}\; Y_{lm}(\theta,\varphi)\nonumber \\
+            &=& \int_V \rho(\vex')\;\sum_{l=0}^{\infty} \sum_{m=-l}^{l} \frac{4\pi}{2l+1}\frac{(r')^l}{r^{(l+1)}} \; Y^*_{lm}(\theta',\varphi')\;Y_{lm}(\theta,\varphi)\; d^3\vex'\nonumber \\
+\end{eqnarray}
+%
+Since we are in the region far from the sources, $r' < r$ and one can show the expression converges (the terms, taking a factor $\frac{4\pi}{r}$ out, are bounded by
+$(\frac{r'}{r})^l$). 
+
+But since (\ref{eqn:mm_1}) holds, and this equations are for arbitrary $\rho(\vex')$, it follows that 
+
+\[
+\frac{1}{\mid \vex - \vex' \mid} = 4 \pi \sum^{\infty}_{l = 0} \frac{1}{2
+l + 1} \frac{(r')^l}{(r)^{l + 1}} \sum^{\infty}_{m = - l}
+Y^{\star}_{ l m} (\theta', \varphi') Y_{l m} (\theta, \varphi),
+\]
+%
+whenever $r' < r$. But this expression clearly diverges for $r'>r$, so can not be true in this case and our claimed identity fails, 
+the reason being that in the previous calculations we conmute some integrals with series and in the present case this is not allowed.
+From the symmetry of the expression on the left, it is clear that the same expression holds when we interchange $\vex$ and $\vex'$, that is
+$r$ and $r'$, and $(\theta, \varphi)$ and $(\theta', \varphi')$. Since only matters the angle difference we must have, 
+\[
+\frac{1}{\mid \vex - \vex' \mid} = 4 \pi \sum^{\infty}_{l = 0} \frac{1}{2
+l + 1} \frac{(r^{<})^l}{(r^{>})^{l + 1}} \sum^{\infty}_{m = - l}
+Y^{\star}_{ l m} (\theta', \varphi') Y_{l m} (\theta, \varphi),
+\]
+%
+where \(r^{<} = min \{r, r'\},\;\; r^{>} = max \{ r, r'\}\). This expression being alwais convergent whenever $\vex \neq \vex'$.
+This usefull relation is known (or rather equivalent to) as the \textbf{addition theorem for spherical harmonics}. 
+A direct proof follows:
+
+
+\subsubsection{Direct proof}
+
+Any smooth function, $f (\theta, \varphi)$, can be expanded in spherical
+harmonics: 
+\[
+f (\theta, \varphi) = \sum^{\infty}_{l = 0} \sum^{l}_{m = l} A_{l m} Y_{l m}
+(\theta, \varphi),
+\]
+with
+\[
+A_{l m} = \int_{S^2} f (\theta, \varphi) Y^{\star}_{l m} (\theta, \varphi) d
+\Omega 
+\]
+
+Note that at \(\theta = 0\), 
+\[ Y_{l m} (\theta = 0, \varphi) =
+\left\{
+\begin{array}{l}
+{\sqrt{\frac{2 l + 1}{4 \pi}} \;\;\;\;\; m = 0}  \\
+{0 \;\;\;\;\;\;\;\;\;\;\;\ m \neq 0},
+\end{array}
+\right.
+\]
+and so,
+\[
+f (\theta, \varphi) \mid_{\theta = 0} = \sum^{\infty}_{l = 0} \sqrt{\frac{2 l
++ 1}{4 \pi}} A_{l 0},
+\]
+with
+\[
+A_{l 0} = \sqrt{\frac{2 l + 1}{4 \pi}} \int_{S^2} f (\theta, \varphi) P_{l}
+(\cos \theta) d \Omega.
+\]
+
+We shall use this property in what follows.
+%
+We now want to see that if we define the angle \(\gamma\) by \(\cos \gamma
+= \hat{n}' \cdot \hat{n}\), then
+\[
+P_{l} (\cos \gamma) = \frac{4 \pi}{2 l + 1} \sum^{l}_{m = - l}
+Y^{\star}_{l m} (\theta', \varphi') Y_{l m} (\theta, \varphi),
+\]
+where $(\theta, \varphi)$ and \((\theta', \varphi')\) are the angular
+coordinates defining $\hat{n}$ and $\hat{n}'$ respectively, see figure.
+
+%\vspace{5cm}
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig5_1.pstex_t}
+    \caption{The relation among angles}
+    \label{fig:5_1}
+  \end{center}
+\end{figure}
+
+
+
+
+Since
+\begin{eqnarray*}
+\hat{n} & = & (\sin \theta \cos \varphi, \sin \theta \sin \varphi, \cos \theta) 
+\\ 
+\hat{n}' & = & (\sin \theta' \cos \varphi', \sin \theta' \sin
+\varphi', \cos \theta'), \\
+\end{eqnarray*}
+%
+we have,
+\begin{eqnarray*}
+\cos \gamma & = & \sin \theta' \cos \varphi \cos \varphi' + \sin \theta \sin
+\theta' \sin \varphi \sin \varphi' + \cos \theta \cos \theta' \\
+& = & \sin \theta \sin \theta' [\cos \varphi \cos \varphi' + \sin \varphi \sin
+\varphi'] + \cos \theta \cos \theta' \\
+& = & \sin \theta \sin \theta' [\hat{n}_{x y} \cdot \hat{n}'_{x y}] + \cos
+\theta \cos \theta'  \\
+& = & \sin \theta \sin \theta' \cos (\varphi - \varphi') + \cos \theta \cos
+\theta',
+\end{eqnarray*}
+
+\noindent
+where \(\hat{n}_{x y}\) is the normalized projection of $\hat{n}$ to the $x
+y$  plane.
+
+Note that in particular the above identity implies 
+\[
+1 = P_l (1) = P_l (\cos 0) = \frac{4 \pi}{2 l + 1} \sum^{l}_{m = - l} \mid
+Y_{l m} (\theta, \varphi) \mid^2
+\]
+
+To get the result we are seeking, we first write the general expression, 
+\[
+P_l (\cos \gamma) = \sum^{\infty}_{l' = 0} \sum^{l'}_{m = - l'} A_{l' m}
+(\theta', \varphi') Y_{l' m} (\theta, \varphi),
+\]
+%
+where we think of \(P_l (\cos \gamma)\) as a function of $(\theta, \varphi)$,
+where $(\theta', \varphi')$ are some fixed parameters, the right hand side is just
+the (true) assumption that any smooth function an the unit sphere can be
+expressed as a linear combination of spherical harmonics. 
+
+But \( P_l (\cos \gamma)\), being just a rotated Legendre polynomial, is a solution to 
+
+\[
+ \Delta_{S^2} U = -l(l+1)U
+\]
+It must be a linear combination of its eigenfunction, thus,
+\[
+P_l (\cos \gamma) = \sum_{m = - l}^{l} A_{m}, Y_{l m}
+(\theta, \varphi),
+\]
+ we see that only the $l' = l$ terms can be different
+from zero on the above expression, that is, $P_l (\cos \gamma)$ can be written by just a linear
+combination of spherical harmonics with the same $l$, 
+\[
+P_l (\cos \gamma) = \sum^{l}_{m = - l} A_{l m} (\theta', \varphi') Y_{l m}
+(\theta, \varphi),
+\]
+with
+\[
+A_{l m} (\theta', \varphi') = \int_{S^2}  P_l (\cos \gamma) Y_{l
+m}^{\star} (\theta, \varphi)\; d \Omega.
+\]
+%
+We now, for fixed $(\theta', \varphi')$, make a coordinate change in the
+integration variables and integrate with respect to $(\gamma, \beta)$
+where $\beta$ is the new angular variable around the axis defined by
+$\hat{n}'$. Thus we interpret \(Y^{\star}_{l m} (\theta, \varphi)\) as a
+function of $(\gamma, \beta)$, i.e. \( \theta = \theta (\gamma, \beta),
+\varphi = \varphi (\gamma, \beta)\). 
+
+It can be shown that this change of variables leaves the surface element
+unchanged. 
+
+\ejer{Give an argument for which this should be true.}
+
+Thus, 
+\[
+A_{l m} = \int_{S^2} P_l (\cos \gamma) Y^{\star}_{l m} (\theta (\gamma,
+\beta), \varphi (\gamma, \beta)) d \Omega (\gamma, \beta).
+\]
+
+But then we can think of this as the computation of the $l$ coefficient of
+\(Y^{\star}_{l m} (\theta (\gamma, \beta), \varphi (\gamma, \beta))\), for
+\begin{eqnarray*}
+A_{l o} & = &  \sqrt{\frac{2l + 1}{4 \pi}} \int_{S^2} P_l (\cos \gamma)
+Y^{\star}_{l m} (\theta (\gamma, \beta), \varphi (\gamma, \beta)) d \Omega
+(\gamma, \beta)  \\
+& = & \sqrt{\frac{2 l + 1}{4 \pi}} A_{l m}
+\end{eqnarray*}
+
+Since there is only one $l$ in the expansion of \(Y^{\star}_{l m} (\theta
+(\gamma, \beta), \varphi (\gamma, \beta))\) [for the same reason that there
+was only one $l$ for the expansion of $P_{l} (\cos \gamma)$.] We have
+\[
+Y^{\star}_{l m} (\theta (\gamma, \beta), \varphi (\gamma, \beta))  
+ \mid_{\gamma = 0} =
+\sum^{\infty}_{l' = 0} \sqrt{\frac{2 l' +1}{4 \pi} } A_{l' 0} =
+\sqrt{\frac{2 l + 1}{4 \pi}} A_{l 0} = \frac{2 l + 1}{4 \pi} A_{l m}
+\]
+
+But when \( \gamma = 0 \;\;\;\; \theta = \theta', \;\; \varphi = \varphi'\),
+so 
+\[
+A_{l m} = \frac{4 \pi}{ 2 l + 1} Y^{\star}_{l m} (\theta', \varphi'),
+\]
+and the result follows.
+
+The above identity allows to expand the function \(\frac{1}{\mid \vex -
+\vex' \mid}\) with respect to arbitrary axis:
+
+
+\[
+\frac{1}{\mid \vex - \vex' \mid} = 4 \pi \sum^{\infty}_{l = 0} \frac{1}{2
+l + 1} \frac{(r^{<})^l}{(r^{>})^{l + 1}} \sum^{\infty}_{m = - l}
+Y^{\star}_{ l m} (\theta', \varphi') Y_{l m} (\theta, \varphi),
+\]
+where $(\theta, \varphi)$ and $(\theta', \varphi')$ are respectively the
+angular coordinates of $\vex$ and $\vex'$ with respect to an arbitrary
+coordinate system.
+
+To show this result, first choose axis so that $\vex'$ points in the $\hat{z}$ direction.
+Thus, the above expression satisfies Laplace's equation away from $\vex'$, and has azimuthal symmetry (think of it as the potential of a
+point charge which is on the $z$ axis (at $\vex'=(0,0,r')$).
+And so it can be written as,
+
+\[
+ \frac{1}{\mid \vex - \vex' \mid} = \sum_{l=0}^{\infty} C_l r^{-(l+1)} P_l(cos(\gamma))
+\]
+%
+where $\gamma$ is the angle between both directions. We shall assume that $r:=|\vex| > r'|$.
+To find the coefficients we take the case where $\vex$ is also on the $z$ axis, namely, $\vex=(0,0,r)$.
+In that case we should have,
+
+\[
+ \frac{1}{\mid r - r' \mid} = \sum_{l=0}^{\infty} C_l r^{-(l+1)} P_l(1)  = \sum_{l=0}^{\infty} C_l r^{-(l+1)}
+\]
+%
+Comparison with the geometric series gives $C_l = (r')^l$ and the result is stablished. The symmetry of the expression
+under interchange of $\vex$ with $\vex'$ implies that if $r' > r$ the result is obtained by interchange of $r$ with $r'$
+in the final expression, that is,
+
+\[
+\frac{1}{\mid \vex - \vex' \mid} = \sum^{\infty}_{l = 0}
+\frac{(r^{<})^{l}}{(r^{>})^{l + 1}} P_l (\cos \gamma),
+\]
+where \(r^{<} = min \{r, r'\},\;\; r^{>} = max \{ r, r'\}\) and $\gamma$ was
+the angle between $\vex$ and $\vex'$. 
+
+
+
+%\end{document}
+
+
+
+
+

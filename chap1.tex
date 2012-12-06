@@ -1,0 +1,1415 @@
+
+% \documentclass{book} \input{extdef} \input{format}\begin{document}
+
+\chapter{Maxwell's Equations: An overview}
+\label{chap:1}
+
+
+In this chapter we shall study general aspects of Maxwell's equations and
+their solutions. In particular we shall concentrate on their dynamical
+properties. For simplicity, but also to stress that the existence of the
+electromagnetic fields is independent of the existence of sources, that is,
+that they are an entity in their own right, we
+shall first consider these equations in vacuum. 
+For them we shall consider their initial value formulation, 
+showing that the prescription of the electric and magnetic field
+vectors at a given time, say
+\( t = 0\), 
+\(\veE(0, \vex) = \veF(\vex)\) 
+and 
+\(\veB(0,\vex) = \veG(\vex)\) 
+determines uniquely a solution for all future and past times. 
+To accomplish this we shall first make a detour into the wave 
+equation and using the time and space translation invariance of that 
+equation, write down the general solution
+for it, as a function of its values at a given initial time. 
+We shall them use
+that formula to obtain the general solution to Maxwell's equations.
+Second we shall define the energy of electromagnetic fields, and use its
+conservation in time to show that the solution obtained is the only
+solution with the prescribed values at $t=0$.
+
+
+In the last part of the chapter we shall consider sources for Maxwell
+equations, - from a microscopical point of view - and depending on the
+nature of them, discuss to what extent the results already found for the
+vacuum are still valid.
+
+\section{Maxwell's equations in vacuum}
+\label{sec:vacuum}
+
+In this case the equation are given by:
+
+
+\beq
+\frac{\partial \veE}{\partial t} = c \grad \wedge \veB
+\label{eq:Edot}
+\eeq
+
+\beq
+\frac{\partial \veB}{\partial t} = - c \grad \wedge \veE
+\label{eq:Bdot}
+\eeq
+
+\beq
+\grad \cdot \veE = 0
+\label{eq:divE}
+\eeq
+
+\beq
+\grad \cdot \veB = 0 
+\label{eq:divB}
+\eeq
+
+There are several remarks to be made:
+
+\begin{enumerate}
+
+\item The first two equations include time derivatives, in fact tell us 
+what is the instantaneous time evolution of \(\veE\) and \(\veB\) as a 
+function of the values of their space derivatives at the present time.
+They shall be called the {\bf evolution equations}. 
+
+\item The other two are
+equations relating different space derivatives of the fields at the same 
+time, that is they constraint the possible value the electric and magnetic 
+fields can have at
+any given time, and so shall be called the {\bf constraint equations}.
+
+\item The equations are linear, that is if $(\veE_1 , \veB_{1})$ and
+$(\veE_{2}, \veB_{2})$ are two solutions, then 
+$(\veE_1 + \alpha \veE_2, \veB_1 + \alpha \veB_2)$, where $\alpha$ 
+is any constant, is also a solution. 
+This property is very useful since it allows  to find
+complicated solutions as sum of simpler ones.
+
+\item There is an asymmetric under interchange of \(\veE\) and \(\veB\) on
+the evolution equations, [a sign difference between \ref{eq:Edot} and \ref{eq:Bdot}].
+This asymmetric on the evolution equations is crucial: Without it the
+equations would be inconsistent, not just because they would give a
+different evolution than the one observed, but because they would -- for
+generic values of \(\veE\) and \(\veB\) at any given initial time -- give no
+evolution  at all! We shall come back to this point later in this chapter.
+This asymmetry between \(\veE\) and \(\veB\) is different from the one
+that appears in the constraint equations when sources are present,
+reflecting the fact that no magnetic charges have been observed in nature.
+
+\item In the equations there is a constant, \(c\), which  
+has the dimensions of a speed. The presence of this constant has deep
+consequences on our present conception of space and time, but we shall
+discuss that problem later in the book. 
+
+\item If we count the unknowns we see we have six, the three components 
+of \(\veE\) and three of \(\veB\).  
+But we have 8 equations, 6 evolutions + 2 constraints. 
+So, in order for the system not to be over-determined two of them should be consequences of 
+the other six. 
+This is indeed the case, but in a very subtle way. We shall
+see this later in the chapter.
+
+\end{enumerate}
+
+
+\subsection{Maxwell's evolution equations}
+\label{subsec:evol}
+
+We shall forget the last remark above and consider, for the moment, just the
+two evolution equations, \ref{eq:Edot} and \ref{eq:Bdot}. 
+
+Fix an initial time \(t = 0\), say~\footnote{The origin of time is
+irrelevant for this discussion as will become apparent in chapter II.}, and
+assume we are given there the values of \(\veE\) and \(\veB \) ; \(\veE (0,
+\vex)= \veF(\vex)\), \(\veB (0, \vex )= \veG(\vex)\). Using the evolution
+equations one could device the following procedure to solve them: 
+we could compute the values of
+\(\veE\) and \(\veB\) an instant later, \(\Delta t\). Indeed, using a
+Taylor expansion in \(t\), and equation (\ref{eq:Edot}) we have, 
+
+\begin{eqnarray*}
+ \veE ( \Delta t, \vex ) & = & 
+\veE (0, \vex ) + \frac{\partial \veE }{\partial
+t} (t, \vex ) \mid_{t = 0} \cdot \Delta t +  O ((\Delta t)^{2}) \\
+& = & 
+\veE (0, \vex) + c \Delta t \grad \wedge \veB (0, \vex) + O((\Delta t)^2),
+\end{eqnarray*}
+
+and correspondingly
+
+\[
+\veB(\Delta t, \vex) = \veB (0, \vex) - c \Delta t \grad \wedge \veE (0,
+\vex) + O ((\Delta t)^2).
+\]
+
+The symbol \(O((\Delta t)^2)\) means the presence of extra terms, which
+are bounded and go to zero as \((\Delta t )^2\) when \(\Delta t \to 0\).
+
+Once we have the values of \(\veE\) and \(\veB\) at \(t = \Delta t\) (to
+that given order) we can take their space derivatives at $t + \Delta t$ and repeat the above
+argument to obtain the values of
+\(\veE\) and \(\veB\) at \(t = 2 \Delta t\) and so on until obtaining a
+``solution" for a given interval of time \(T\).
+
+Of course the solution is only an approximated one, but we could think 
+--in analogy with ordinary differential equations-- of improving on it by
+taking smaller and smaller \(\Delta \)'s and more and more of them as to
+keep reaching \(T\) in the last step. 
+
+One would hope, in the limit \( \Delta t \to 0\), to obtain a unique
+solution to the evolution equations corresponding to the given initial
+data, \(\veE (0, \vex)\) and \(\veB (0, \vex)\) and which depends continuously
+under arbitrary variations on that initial data. This argument is in general
+misleading, for in each step we must take spatial derivatives. 
+If we trace the formulae to the bare dependence on initial data we
+see that if we are taking \(n\) steps to reach \(T\), then the values of
+\(\veE\) and $\veB$ there depend on \(n\) space derivatives of the initial
+data. 
+So in the limit \(\Delta t \to 0\) it would depend on an infinity of derivatives of the
+initial data values. 
+One could have then the situation were very bumpy, but
+tiny variations, in, say, the 1079th. derivative of \(\veE\) would
+significantly 
+affect the value of \(\veE\) at a later time.  One would consider such a
+situation very unphysical and should be prepare to through away any theory
+with such a pathology. It can be shown that for electromagnetism this
+awkward situation does not appear, and that this happens because very
+precise cancellations occur due to the asymmetry already mentioned of the
+evolution equations~\footnote{With the opposite sign on one of Maxwell's
+equations, that is, with the equations symmetric under interchange of
+\(\veE\) 
+and \(\veB\), one can construct examples of initial data for which, one has a
+solution for all times and a nearby {arbitrarily close} has a solution
+only for a limited time span, as small as one wishes. The mathematical
+theory which justify the existence argument given above for
+electromagnetism, and for all other classical theories of physics, is the
+theory of symmetric hyperbolic systems and is one of the greatest
+scientific achievements of this century.}.
+
+For the problem at hand one does not need to use an argument
+along the above lines to show the existence of solutions, for one can find
+the general solution to the problem, which we shall display in the proof
+of the next theorem. 
+
+
+\btheo[The Cauchy Problem for electromagnetism]
+\label{teo:Cauchy}
+Given 
+$(\veF (\vex), \veG(\vex))$, \hfill \\
+smooth~\footnote{``smooth" here means an infinite differentiable function.
+We shall assume - when possible - all our functions to be smooth, not only
+for simplicity, but also because physically we can not distinguish between
+an function say 3 times differentiable and another, say, 7 times
+differentiable.} vectorial functions in space \((\re3)\). There exists a
+unique smooth so\-lu\-tion 
+$(\veE(t, \vex), \veB(t,\vex))$ to Maxwell's
+vacuum evolution equations, \ref{eq:Edot} and \ref{eq:Bdot}, satisfying 
+
+\[
+(\veE (0, \vex), \veB(0, \vex)) = (\veF (\vex), \veG (\vex)) 
+\]
+%
+Furthermore the solution depends continuously on the initial data.
+\eteo
+
+This class of theorem~\footnote{The corresponding type of theorem in
+classical mechanics is the one which asserts the existence and uniqueness
+for all times to certain Lagrangian systems. In this case the mathematical
+theory underneath these results is the one of ordinary differential
+equations.} is without doubt one of the more important and basic 
+results of all physics. 
+It gives ground to our causality conceptions about physical
+phenomena, and so to the experimental method in sciences. It says that if
+we know ``the present", that is the initial data at a given time we can 
+predict the future (the corresponding unique solution to that data) and
+that it is a continuous function of the present, that is, if we change
+things at present by an small amount the change this will in turn produce
+in the future shall be correspondingly small. In particular measurement 
+errors at present, if sufficiently small, would result in small errors on
+our predictions about the future. About the experimental
+method as basic to sciences, it says that if we carefully prepare an
+experiment, we can then predict its outcome.
+
+
+\proof As already mentioned the proof of this theorem will not follow the
+argument given earlier in the chapter, for this would require a fair 
+amount of previous mathematical steps which are
+not the subject of this course and which although very interesting 
+ would take us into a long detour.
+We shall  follow instead a much more direct
+approach, which, although would take us into some detours -but always
+within the main subject of the course-, it would give us also, as a by product,
+the general solution to Maxwell's equations! 
+This method  will have the disadvantage 
+that it  would be only applicable to the vacuum equations and to
+some very particular type of sources, but not to the most general type 
+of problem encountered in electromagnetism, let alone the rest of physics! 
+
+We shall split the proof into two Lemmas. 
+We shall first find a solution to the problem and second show that this is
+{\sl the solution}, e.i. show uniqueness.
+
+\blem{\bf Existence}
+
+Given \((\veF(\vex), \veG(\vex))\) smooth vector functions in \(\re3\),
+then:
+\begin{eqnarray*}
+\veE (t, \vex) & = & \frac{\partial}{\partial t} (t M_{ct} (\veF (\vex))) + 
+ctM_{ct} (\grad \wedge \veG(\vex)) \\
+& - & \grad (\int_{0}^{t} [c\tilde{t} M_{c\tilde{t}} ( \grad \cdot \veF
+(\vex))] cd \tilde{t})
+\end{eqnarray*}
+
+\begin{eqnarray*}
+\veB (t, \vex) & = & \frac{\partial}{\partial t} (t M_{ct} (\veG (\vex))) - 
+ct M_{ct} (\grad \wedge \veF (\vex)) \\
+& - & \grad (\int_{0}^{t} [c\tilde{t} M_{c\tilde{t}} (\grad \cdot \veG
+(\vex))] cd \tilde{t}),
+\end{eqnarray*}
+\noindent
+satisfy Maxwell's evolution equations, \ref{eq:Edot} and \ref{eq:Bdot}
+and furthermore;
+
+\begin{eqnarray*}
+\veE (0, \vex) &  = & \veF(\vex)\\
+\veB (0, \vex) & = & \veG(\vex)
+\end{eqnarray*}
+\elem
+In the above formulae:
+
+\[
+M_{t} (f(\vex)) = \frac{1}{4 \pi} \int_{\Omega} f(\vex + t \hatn) d
+\Omega), 
+\]
+where \(\Omega \)
+is the sphere of unit radius, that is, 
+
+\[
+M_{t}(f(\vex)) = \frac{1}{4\pi} \int_{0}^{\pi} \int_{0}^{2\pi} f (x + t
+\cos \theta \sin \varphi, y + t \cos \theta \cos \varphi, z + t \sin
+\theta) \sin \theta d\theta d\varphi .
+\]
+
+
+\proof This Lemma can be proven by brute force, namely applying directly the equations
+to the proposed solution, but here me propose another method which will teach us some things
+about the wave equation. Taking a time derivative of (1.1) and using (1.2) we obtain,
+
+\begin{eqnarray*}
+\frac{1}{c^{2}} \frac{\partial^{2} \veE}{\partial t^{2}} & = & \frac{1}{c}
+\grad \wedge \frac{\partial \veB}{\partial t} \\
+& = & - \grad \wedge (\grad \wedge \veE) \\
+& = & \Delta \veE - \grad (\grad \cdot \veE),
+\end{eqnarray*}
+\noindent
+where in the third step we have used the vectorial calculus identity:
+
+
+\[
+\grad \wedge (\grad \wedge \veV) = \grad(\grad \cdot \veV) - (\grad \cdot \grad) \veV 
+\]. 
+
+\ejer{Show the above identity.}
+
+At this point we could use equation \ref{eq:divE} to drop the second term in the
+r.h.s. 
+of the above equation, but since at the moment we are only solving for the
+evolution equations, we prefer to eliminate it by taking another time
+derivative. 
+
+Taking it and calling \(\veY = \frac{\partial \veE}{\partial t} \) we obtain,
+
+\begin{eqnarray*}
+\frac{1}{c^{2}} \frac{\partial^{2} \veY}{\partial t^{2}} & = & \Delta \veY -
+\grad (\grad \cdot (c \grad \wedge \veB)) \\
+& = & \Delta \veY
+\end{eqnarray*}
+\noindent
+where in the first step we have use the evolution equation for $\veE$ to 
+substitute in the second term
+on the r.h.s. \(\veY\) by \(c \grad \wedge \veB\), and in the second step
+the vectorial calculus identity 
+\( \grad \cdot (\grad \wedge \veA) = 0\).
+
+\ejer{Show the above identity.}
+
+We see then that \(\veY\) satisfies the {\bf wave equation}, 
+\beq
+(\frac{1}{c^{2}} \frac{\partial^{2}}{\partial t^{2}} - \Delta) \veY = 0.
+\label{eq:wave}
+\eeq   
+
+
+If we express \(\veY\) and the above equation in cartesian coordinates it is
+easy to see that each individual component of \(\veY\), \(Y^{k}\), satisfies
+the scalar wave equation:
+
+\[
+(\frac{1}{c^{2}} \frac{\partial^{2}}{\partial t^{2}} - \delta^{ij}
+\frac{\partial^{2}}{\partial x^{i} \partial x^{j}}) Y^{k} = (\frac{1}{c^2}
+\frac{\partial^{2}}{\partial t^{2}} - \frac{\partial^{2}}{\partial x^{2}} -
+\frac{\partial^{2}}{\partial y^{2}} - \frac{\partial^{2}}{\partial z^{2}})
+Y^{k} = 0,
+\]
+
+\noindent
+where by \(Y^{k}\) we are denoting the cartesian component of \(\veY\)
+along the axis, \(\vex^k\), and 
+
+\[
+ \delta^{ij} =  \left\{ \begin{array}{lr} 
+1 & i = j \\
+0 & i \neq j
+\end{array}
+\right.
+\]
+
+\noindent
+denotes the Euclidean metric of $\re3$ and we are using the Einstein's 
+notation, by which repeated indices, one up one down, imply summation. 
+
+       
+The scalar wave equation is the small brother of Maxwell's equation and we
+shall have the opportunity to encounter it many times during this course,
+so it is convenient to make the following:
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{center}
+{\large \bf Detour into the wave equation}
+\end{center}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The wave equation shares many property with Maxwell's equations. Besides
+having also the constant $c$ appearing on it, and been linear, [that is
+linear combinations of solutions are also solutions], it is invariant under
+time and space translations~\footnote{We shall study this type of invariance
+for Maxwell's equations in the next chapter.}. That is, if \(\varphi (t,
+\vex)\) is a solution, then \(\varphi_{T} (t, \vex) = \varphi (t - T,
+\vex)\) and 
+\(\phi_{\vex_0} (t, \vex) = \phi (t, \vex - \vex_{0})\), where $T$ is a constant number
+and $\vex_0$ a constant vector, are also
+solutions. 
+
+\ejer{Show  that this invariance plus linearity implies that
+if $\phi$ is a smooth solution, then 
+\(\frac{\partial \phi}{\partial t}\) and \(\grad \phi\) also satisfy
+the wave equation. 
+}
+
+To see that the wave equation has these invariances consider the wave
+equation applied to \(\phi_{T} (t, \vex)\).
+To apply it we need to compute \(\frac{\partial \phi_{T}}{\partial t}
+\) in terms of $\phi$,
+
+\[
+\frac{\partial \phi_{T}(t,\vex)}{\partial t} = \frac{\partial
+\phi(u,\vex)}{\partial u} \frac{\partial u}{\partial t} =
+\frac{\partial \phi}{\partial u} (u, \vex)
+\] 
+where we have defined \(u \equiv t - T\).
+Since this change does not affect the space dependences we get,
+
+\[
+( \frac{1}{c^{2}} \frac{\partial^{2}}{\partial t^{2}} - \Delta)
+\phi_{T}(t, \vex) = (\frac{1}{c^{2}} \frac{\partial^{2}}{\partial
+u^{2}} - \Delta ) \phi (u, \vex) = 0,
+\]
+\noindent
+proving that \(\phi_{T}\) is also a solution. The case of space
+translations is similar using the trick of 
+ aligning one of the coordinate
+axis with the space translation under consideration. 
+
+\ejer{Do the space-translation case.}
+
+We shall make use of
+this invariance to find the general solution to the wave equation.
+
+\begin{center}
+{\bf The general solution to the wave equation}
+\end{center}
+
+In spherical coordinates the wave equation becomes:
+
+\[
+\frac{1}{c^{2}} \frac{\partial^{2} \phi}{\partial t^{2}} - \frac{1}{r}
+\frac{\partial^{2}}{\partial r^{2}} (r \phi) + \frac{1}{r^{2} \sin
+\theta} \frac{\partial}{\partial \theta} (\sin \theta \frac{\partial
+\phi}{\partial \theta}) + \frac{1}{r \sin^{2} \theta}
+\frac{\partial^{2} \phi}{\partial \phi^{2}} = 0
+\]
+
+\ejer{Show this by direct calculation using the chain rule.}
+
+So if we look for spherically symmetric solutions, that is solutions which
+only depend on $t$ and $r$ the equation reduces to:
+
+\[
+\frac{1}{c^{2}} \frac{\partial^{2} \phi}{\partial t^{2}} - \frac{1}{r}
+\frac{\partial^{2}(r \phi)}{\partial r^{2}} = 0
+\]
+which can be further simplified, by defining.
+\(
+\psi(t, r) = r \phi(t, r), 
+\)
+to
+
+\[\frac{1}{c^{2}} \frac{\partial^{2} \psi}{\partial t^{2}} -
+\frac{\partial^{2}\psi}{\partial r^{2}} = 0,
+\]
+that is, a one dimensional wave equation. 
+A particular solution to this equation is \( \psi (t, r) := F (ct - r)\),
+where $F$ is {\em any} sufficiently smooth function.
+
+\ejer{ Show that \(\psi (t, r) := G (ct + r)\), with $G$ an arbitrary
+smooth function is also a solution.}
+
+
+Thus we obtain a solution to the three dimensional wave equation, 
+\(\phi (t, r) = \frac{F (ct - r)}{r}\), at all points besides the origin, 
+which represents a spherical wave going away from the coordinate axis and meanwhile decaying
+in intensity as \(\frac{1}{r}\) if $F$ is taken to be of compact support.
+Note that this solution will, in general, be unbounded at the origin.
+This can be arranged by instead choosing alternatively the solution
+$\phi (t, r) = \frac{F (ct - r) - F (ct+r)}{r}$.
+The problem at the origin will not be important for our present application.
+
+Because of the translational invariance we can take any coordinate origin
+we please and get a solution of this type. Of course their sum would also
+be a solution and so we conclude that 
+
+\[
+\phi (t, \vex) = \sum_{j} \tilde{\phi}_{x_{j}} \frac{F (ct - | \vex
+- \vex_{j} |)}{| \vex - \vex_{j}|}
+\]
+\noindent
+is also a solution, where \(\tilde{\phi}_{x_{j}}\) is a weight constant for
+each ``symmetry center". One can picture this type of solutions by throwing
+a hand full of marbles into a lake, roughly, the weight factors there are related
+to the actual weight of each marble. The picture is not totally correct, for
+those waves decay at a different rate with the distance.
+
+There is no reason not to consider a smooth
+distribution of these symmetry centers and so passing from the sum to an 
+integral we conclude that 
+
+\[
+\phi (t, \vex) = \int_{\re3} \frac{\tilde{\phi} (\vex') F (ct
+- | \vex - \vex'|)}{|\vex - \vex'| }\; d^3 \vex',
+\]
+
+\noindent
+is also a solution to the wave equation. 
+
+
+Using spherical coordinates centered at $\vex$, 
+\(\vex' = \vex +   r\hatn \), so that $d^3 \vex' = d\Omega^2 r^2 dr$
+the integral becomes,
+
+\[
+\phi (t, \vex) = \int_{\re3} \frac{\tilde{\phi} (\vex + r\hatn) F (ct -r)}{r} \;d\Omega^2 r^2 dr,
+\]
+
+We now further specialize this solution by first taking as $F$,
+ \[
+F_{\varepsilon} (s) = \left\{ \begin{array}{lr}
+\frac{1}{\varepsilon 4 \pi} & 0 \leq s \leq \varepsilon \\
+0 & s \leq 0, \varepsilon \leq s, 
+\end{array}
+\right.
+\]
+
+\noindent
+noticing that when
+\(\varepsilon \to 0\) 
+the function becomes more and more concentrated at  
+\(s = 0\)
+%
+while its integral remains finite,
+\[
+\int_{0}^{\infty} F_{\varepsilon}(s) ds = \frac{1}{4 \pi}.
+\]
+%
+Thus, in the above integral the values which contribute are more and more concentrated at
+the values of $r$ for which $ct-r$ is near zero, namely $r=ct$. 
+Taking such a limit, we reach the conclusion that the following is also a solution,
+
+
+\begin{eqnarray*}
+\phi (t, \vex) & = & \frac{ct}{4 \pi} \int_{\Omega} \tilde{\phi}
+(\vex + ct \hatn ) d \Omega \\
+& := & ct M_{ct} (\tilde{\phi}).
+\end{eqnarray*}
+
+\noindent
+where now the integral is on the sphere of unit directions \(\Omega\).
+
+So far we have found, using the invariance under space translation, a large set of solutions: 
+
+\blem{}
+\label{lem:sol_wave_eq}
+Given any function $\tilde{\phi}$ on $\Re^{3}$,  
+
+\begin{eqnarray*}
+\phi (t, \vex) & = &  ct M_{ct} (\tilde{\phi}).
+\end{eqnarray*}
+is a  solution to the wave equation.
+\elem
+
+But these are still very particular ones, for at $ t = 0$ they all vanish. 
+To enlarge that set we consider the bigger set obtained by adding to the ones found the sets of
+all its time derivatives. 
+
+\textbf{We now claim:}
+
+Any solution of the wave equation can be written as 
+
+\[
+\phi (t, \vex) = t M_{ct} (\phi_{1} (\vex)) +
+\frac{\partial}{\partial t} ( t M_{ct} (\phi_{0} (\vex))),
+\]
+
+\noindent
+noticing that 
+ \( \frac{\partial \phi}{\partial t} (t,
+\vex) \mid_{t = 0} = \phi_{1} (\vex)  \) and \( \phi (0, \vex) = \phi_{0} (\vex) \).
+
+We have already shown that the first term is a solution. The second term
+is also a solution for time translational invariance plus linearity
+implies that any time derivative of a solution is also a solution.
+
+
+\ejer{ Show the statement about the values of \(\phi_{0} (\vex)\) and \(
+\phi_{1} (\vex)\).} 
+
+But any solution of the wave equation can be expressed in the above form, 
+since any two solutions which coincide and have the same time derivatives at $t=0$,
+necesarily also coincide in the whole space. We shall not proof that this statement, 
+since, although the proof is not difficult, it is very similar to the one we shall give for 
+Maxwell's equations,  and we shall not need it in what follows. 
+Notice that since all solutions have this form we can ``classify" 
+them by listing the values and the values of their time derivatives at a
+$t= const.$ surface. These values constitute the {\bf initial data set} of
+the equation, and we have just asserted that to each element on this set,
+that is, a pair $(\phi_0(\vex),\phi_1(\vex))$, there corresponds a unique
+solution to the equation.
+
+
+The form of the general solution we have found underlines an
+important property of the wave equation which it is also shared by
+Maxwell's equations, namely  that the value of a solution at a point
+$\vex$ at time $t$ depends only on the value of the solution at the points
+$\vex'$ at $t = 0$ such that \(|\vex - \vex'| = ct\),
+that is, {\it the waves travel at the speed c}.
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig1_1.pstex_t}
+    \caption{Set of points which influence the event $(t,\vex)$}
+    \label{fig:1_1}
+  \end{center}
+\end{figure}
+
+
+The diagram above represents points of space and time, usually called 
+events, horizontal displacements mean displacements along space, vertical
+ones along time. The points drawn represent those points in space time 
+which can influence the value of any solution of
+the wave equation at the point \((t, \vex)\). 
+It is clearly a cone, 
+\[
+C^{-} (t, \vex) = \{ (t', \vex') \;\; | \;\; | \vex - \vex'| = c(t - t')\}
+\]
+
+\ejer{Let $(\phi_0(\vex), \phi_1(\vex))$ of compact support, show that given any point $\vex_0$ there exists a time $t_0$ such
+that for all $t>t_0$, $\phi(t,\vex_0)=0$.}
+
+\ejer{Find all the points in space-time which can be influenced from data given at $(t=0,\vex_0)$.}
+
+  
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+We finish this detour into the wave equation giving a direct proof of \textbf{Lemma \ref{lem:sol_wave_eq}:}
+
+
+\noindent Given any smooth function $\tilde{\phi}(\vex):R^3 \to R$, the function $R^3 \times R \to R$,
+\[
+ \phi(t,\vex) := t \; M_t(\tilde{\phi}(\vex))
+\]
+%
+satisfies the wave equation with initial data $(\phi(0,\vex)=0, \partial_t \phi(t,\vex)|_{t=0} = \tilde{\phi}(\vex))$.
+
+\proof
+
+First notice that 
+
+
+\begin{eqnarray}
+  \partial_t M_t(\tilde{\phi}(\vex)) &=& \frac{1}{4\pi} \int_{S^2} \partial_t \tilde{\phi}(\vex + t\hatn) \;  d\Omega \nonumber \\
+                          &=& \frac{1}{4\pi} \int_{S^2} \grad \tilde{\phi}(\vex + t\hatn) \cdot \hatn \; d\Omega \nonumber   \\
+                          &=& \frac{1}{4\pi t^2} \int_{S^2} \grad \tilde{\phi}(\vex + t\hatn) \cdot \hatn \; t^2 d\Omega 
+\end{eqnarray}
+%
+The last term above is just an integral on a sphere of radius $t$ of the gradient of a function normal to the surface, so we can use Gauss theorem to conclude that:
+
+\begin{eqnarray}
+  \partial_t M_t(\tilde{\phi}(\vex)) &=& \frac{1}{4\pi t^2} \int_{B_t(\vex)} \Delta \tilde{\phi}(\vex + t\hatn) \; dV \nonumber \\
+                          &=& \frac{1}{4\pi t^2} \int_{B_t(\vex)} \Delta_x \tilde{\phi}(\vex + t\hatn) \; dV \nonumber \\
+		          &=& \frac{1}{4\pi t^2} \int_0^t \int_{S^2} \Delta_x \tilde{\phi}(\vex + \tau \hatn)\;  d\Omega\;  \tau^2\;  d\tau \nonumber  \\
+                          &=& \frac{1}{t^2} \int_0^t \Delta_x M_\tau(\tilde{\phi}(\vex)\; \tau^2\;  d\tau 
+\end{eqnarray}
+%
+where $B_t(\vex)$ is a ball of radius $t$ centered at $\vex$, in the second line we change to the Laplacian with respect to $\vex$ (just a coordinate change), and   in the tird line we had writen the integral in spherical coordinates. Finally we re-write the expression in terms of spherical means.
+Thus, multiplying by $t^2$ and taking a derivative we get,
+
+\[
+ \partial_t (t^2 \partial_t M_t(\tilde{\phi}(\vex)) = t^2 \Delta M_t(\tilde{\phi}(\vex))
+\]
+
+or, in terms of the solution, $M_t(\tilde{\phi}(\vex)) = \phi(t,\vex)/t$,
+
+\[
+ t \Delta \phi(t,\vex)) = \partial_t (t^2 \partial_t (\phi(t,\vex)/t)),
+\]
+%
+but then, 
+\begin{eqnarray*}
+ t \Delta \phi(t,\vex)) &=& \partial_t (t^2 (\partial_t \phi(t,\vex)/t - \phi(t,\vex)/t^2)\nonumber \\ 
+			&=& \partial_t (t \partial_t \phi(t,\vex) - \phi(t,\vex)) \nonumber \\
+                        &=& t \frac{\partial^2  \phi(t,\vex)}{\partial t^2} 
+\end{eqnarray*}
+%
+from which the proposition follows. 
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{center}
+{\bf End of detour}
+\end{center}
+
+We now continue with the proof of our lemma. Since each Cartesian
+component of \(\veY (t, \vex)\) satisfies the wave equation we can
+readily write down some solutions:
+
+\[
+\veY (t, \vex) = \frac{\partial}{\partial t} (t M_{ct} (\veY_{0} (\vex)))
++ t M_{ct} (\veY_1 (\vex))
+\]
+with \(\veY_0 (\vex) \equiv \veY (0, \vex)\) and \( \veY_1 (\vex) \equiv
+\frac{\partial \veY}{\partial t} (t, \vex) |_{t=0}\)
+
+Using now the evolution equations, \ref{eq:Edot}, \ref{eq:Bdot}, we
+obtain,
+
+\begin{eqnarray*}
+\veY_{0} (\vex) & = & \veY (0, \vex) = \frac{\partial \veE}{\partial t}
+(t, \vex) \mid_{t=0} = c \grad \wedge \veB (t, \vex) \mid_{t=0} \\
+& = & c \grad \wedge \veG (\vex),\\
+%
+\veY_{1} (\vex) & = & \frac{\partial \veY}{\partial t} (t, \vex) \mid_{t=0} =
+\frac{\partial^{2} \veE}{\partial t^{2}} (t, \vex) \mid_{t=0} = c \grad
+\wedge \frac{\partial \veB}{\partial t} (t, \vex) \mid_{t=0} \\
+& = & - c^{2} \grad \wedge \grad \wedge \veE(t, \vex) \mid_{t=0}  =  - c^{2} \grad
+\wedge \grad \wedge \veF (\vex),
+\end{eqnarray*}
+
+\noi
+And so,
+\[
+\veY (t, \vex) = \frac{\partial}{\partial t} (ct M_{ct} (\grad \wedge \veG
+(\vex))) - c^{2} t M_{ct} (\grad \wedge \grad \wedge \veF (\vex)).
+\]
+
+\noindent
+But by definition, 
+\[
+\veE(t, \vex) = \veE(0, \vex) + \int_{0}^{t} \veY (\tilde{t}, \vex) d
+\tilde{t},
+\] 
+and so,
+\begin{eqnarray*}
+\veE (t, \vex) & = & \veF(\vex) + ct M_{ct} (\grad \wedge \veG) (\vex)) \\
+& - & c \int_{0}^{t} c\tilde{t} M_{c\tilde{t}} (\grad \wedge \grad \wedge
+\veF(\vex)) d \tilde{t}.
+\end{eqnarray*}
+
+To obtain \(\veB(t, \vex)\) we integrate in time equation \ref{eq:Bdot},
+
+\begin{eqnarray*}
+\veB(t, \vex) 
+&=& \veG(\vex) - c \int_{0}^{t} \grad \wedge \veE(\tilde{t}, \vex) d \tilde{t} \\
+&=& \veG(\vex) - c \int_{0}^{t} [\grad \wedge \veF(\vex)  -  c\tilde{t}
+M_{c\tilde{t}} (\grad \wedge \grad \wedge \veG (\vex)) \\
+&-& c \int_{0}^{\tilde{t}} c\tilde{\tilde t} M_{c{\tilde{\tilde{t}}} 
+}(\grad \wedge \grad \wedge \grad
+\veF(\vex))d\tilde{\tilde{t}}] d\tilde{t}
+\end{eqnarray*}
+
+The following two exercises complete the proof of the lemma.
+
+\ejer{ Show, using the identity \(\grad \wedge \grad \wedge
+\veF(\vex) = - \Delta \veF(\vex) + \grad (\grad \cdot \veF(\vex)) \)
+that the above formula for \(\veE (t, \vex)\) can be further reduced to:
+\begin{eqnarray}
+\label{chap1:eqn:E(t,x)}
+\veE (t, \vex) & = & \frac{\partial}{\partial t} (t M_{ct} (\veF (\vex))) + ct M_{ct} (\grad \wedge \veG(\vex)) \nonumber \\
+               & - & \grad (\int_{0}^{t} [c\tilde{t} M_{c\tilde{t}} ( \grad \cdot \veF (\vex))] cd\tilde{t})
+\end{eqnarray}
+%
+Hint: Use that $\tilde{t} M_{c\tilde{t}} (\veF (\vex))$ satisfies the wave equation.
+}
+
+
+
+\ejer{ Show, using the identity 
+\(\grad \wedge \grad \wedge \grad \wedge
+\veF(\vex) = - \Delta(\grad \wedge \veF(\vex)) \),
+that the  above formula for \(\veB (t, \vex)\) can be further reduced to:
+\begin{eqnarray}
+\label{chap1:eqn:B(t,x)}
+\veB (t, \vex) & = & \frac{\partial}{\partial t} (t M_{ct} (\veG (\vex))) - ct
+M_{ct} (\grad \wedge \veF(\vex)) \nonumber \\
+& - & \grad (\int_{0}^{t} [c\tilde{t} M_{c\tilde{t}} ( \grad \cdot \veG
+(\vex))] cd\tilde{t}).
+\end{eqnarray}
+%
+Alternatively, run again the above procedure using this time $\veY = \frac{\partial}{\partial t}\veB $.
+}
+
+
+
+
+
+
+To complete the proof of the theorem we must prove now that the general
+solution we have obtained are the only possible. 
+
+\blem{\bf  Uniqueness}
+
+Let \( (\veE_{1} (t, \vex), \veB_{1}, (t, \vex))\) and \((\veE_{2} (t,\vex),
+\veB_{2} (t, \vex)) \) be two smooth solutions of Maxwell's evolution
+\ref{eq:Edot} and \ref{eq:Bdot}, such that: 
+
+\begin{enumerate}
+\item Their initial data coincide at some \(t= t_{0}\), that is 
+
+\((\veE_{1}(t_{0}, \vex), \veB_{1}(t_{0}, \vex)) = (\veE_{2} (t_{0}, \vex),
+\veB_{2}(t_{0}, \vex)) \). 
+
+\item Their difference decay to zero sufficiently fast at large
+distances~\footnote{This last requirement can be lifted away using an
+argument involving the finite velocity of propagation of the
+electromagnetic waves, but the proof would become too complicated.}. 
+\end{enumerate}
+
+\noi Then they are identical.
+\elem
+
+\noindent
+\proof To see this we consider their differences:
+
+\begin{eqnarray*}
+E(t, \vex) & = & \veE_{1}(t,\vex) - \veE_{2}(t, \vex),\\
+B(t, \vex) & = & \veB_{1}(t,\vex) - \veB_{2}(t, \vex).
+\end{eqnarray*}
+Since Maxwell's equations are linear these differences are also a solution,
+and 
+\[
+\veE(t_{0}, \vex) = \veB(t_{0}, \vex) = 0
+\]
+
+\noindent
+So, because the linearity of the equations, the proof reduces to show that the only solution with vanishing initial data is
+the zero solution. 
+If these fields decay sufficiently fast at infinity, then the following
+integral is finite:
+
+\[
+\mbox{{$\cal E$}}(t) := \frac{1}{2} \int_{\re3} \{ \veE(t,\vex) \cdot
+\veE(t,\vex) + 
+\veB(t, \vex) \cdot \veB(t, \vex) \} d^{3} \vex.
+\]
+
+\noindent
+Taking a time derivative and using the evolution equations we find:
+
+\[
+\frac{d}{dt} \mbox{{$\cal E$}} (t) = c\int_{\re3} \{\veE(t, \vex) \cdot \grad
+\wedge 
+\veB(t, \vex) - \veB(t, \vex) \cdot \grad \wedge \veE(t, \vex) \} d^{3}
+\vex. \]
+
+\noindent
+Using now the vectorial calculus identity: 
+\(
+\grad \cdot (\veV \wedge \veW) = \veW \cdot (\grad \wedge \veV) - \veV
+\cdot (\grad \wedge \veW), 
+\)
+
+\noindent
+and Gauss theorem, we see that 
+
+\[
+\frac{d}{dt} \mbox{{$\cal E$}}(t) = \lim_{r \rightarrow \infty}
+\int_{S^{2}(r)} - c (\veE(t, \vex) \wedge \veB(t, \vex)) \cdot \hatn \; dS
+\]
+
+\noindent
+where the integral is over a sphere of radius $r$, and $\hatn$ is the outward
+unit normal to it. The limit is taken after making the integral. 
+
+If the field differences $\veE$ and $\veB$ decay sufficiently fast at
+infinity, then 
+in the limit the surface integral becomes zero and so \({\cal E}(t)\) is
+conserved, \({\cal E}(t) = {\cal E}(t_{0})\). But at \(t = t_0
+\;\;\veE\) and $\veB$ were zero, so  that \({\cal E}(t_0) = 0\) and so 
+we conclude that \({\cal E}(t) = 0 \;\; \forall t\). 
+Since \({\cal E}(t)\) is the integral of a sum of positive definite terms
+we conclude that each one of them must vanish point wise~\footnote{Since we are assuming all fields are smooth.} and so we have 
+\[
+\veE(t, \vex) = \veB(t, \vex) = 0
+\]
+
+This concludes the proof of the lemma and so of the theorem.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\ejer{ Prove a similar Lemma for the wave equation using as the energy functional,
+
+\[
+{\cal E}(t) = \frac{1}{2} \int_{\re3} \{ (\frac{\partial
+\phi}{\partial t})^{2} + \grad \phi \cdot \grad \phi \} d^{3}
+\vex. 
+\]
+}
+
+One asks oneself what is behind such a neat proof of uniqueness? Usually
+simplicity and beauty are correlated with some deep aspect of nature.
+In this case it happens that the integral which so conveniently helped us
+to prove uniqueness is in fact the total energy carried by the
+electromagnetic configuration \((\veE(t, \vex), \veB(t, \vex))\), and the
+fact that it is constant in time is nothing else than energy
+conservation. The surface integral is nothing else but the
+energy by unit of time radiated away from the region, and its integrand, 
+\(\veS = c\veE \wedge \veB\), called the {\bf Poynting vector}, is the flux of
+energy. 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\ejer{Give an argument, using the fact that the solutions propagate at finite
+speed to show,  first the if the initial data vanishes in, say, inside ball of radious R, 
+then after some interval $\delta t $ it vanishes in a ball of radious $R-c\delta t$,
+and second that the requirement of the fields decaying at infinity of the previous result
+is superfluous.}
+
+What have we found so far? Consider the set, $S$, of all pairs of vectors
+\((\veE(t, \vex), \veB(t, \vex))\), defined at all points of space and for
+all times. This set has a subset, $S E$, which consists of all pairs which
+satisfies the evolution Maxwell's equations. If we evaluate those pairs in
+$S E$ at $t=0$, we see that we have a map, $\Phi$, from $S E$ to the
+set of ``free initial data", $FID$, that is the set of all pairs of vector
+\((\veF(\vex), \veG(\vex))\) defined at point of $\re3$, the map given
+by 
+\[
+\Phi((\veE(t, \vex), \veB(t, \vex)))=
+(\veE(0, \vex), \veB(0, \vex))=(\veF(\vex), \veG(\vex)).
+\]
+
+What we have shown so far is that this map is one to one, and so invertible. 
+That is, each free initial data pair \((\veF(\vex), \veG(\vex))\) gives
+rice to a unique solution to the evolution equation. Solutions are
+uniquely characterized by their initial data. To speak of a solution or of
+its initial data is completely equivalent. 
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig1_2.pstex_t}
+    \caption{The map between solutions and initial data sets}
+    \label{fig:1_2}
+  \end{center}
+\end{figure}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{The Constraint Equations}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%\vspace{7cm}
+
+What happens with the other pair of Maxwell's equations, namely the
+constraint equations? 
+In analogy with the picture above the solutions of the constraint
+equations form a subset, $SC$, of $S$, namely the subset of all pairs 
+\((\veE(t, \vex), \veB(t, \vex))\) such that \(\grad \cdot \veE(t, \vex) =
+\grad \cdot \veB(t, \vex) = 0\).
+
+The solution to the whole set of Maxwell's equation is clearly the
+intersection \(P= S E \cap SC\). 
+In this sense the question is now: How big is $P$?~\footnote{$P$ is not
+empty because the zero pair bellow to it.} Can we characterize $P$ as a
+subset of $FID$? Note that the obvious subset of $FID$ for this
+characterization is $ID :=$ \{Set of all pairs \( (F(\vex), \veG(\vex))\)
+such that, \(\grad \cdot \veF(\vex) = \grad \cdot \veG(\vex)=0 \)\}, for at
+least the intersection can not be bigger than this. We express the answer
+to this question in the following theorem:
+
+\btheo
+$P$ is uniquely characterized by $ID$.
+That is, if the initial data satisfies the constraint equations, then the
+solution to the evolution equations they give rise to, automatically
+satisfy the constraint equations for all times. 
+\eteo
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig1_3.pstex_t}
+    \caption{Map between true solutions and constrained initial data sets}
+    \label{fig:1_3}
+  \end{center}
+\end{figure}
+
+
+
+
+\proof Assume we are given any pair in $ID$, that is a pair \((\veF(\vex),
+\veG(\vex))\) such that \(\grad \cdot \veF(\vex) = \grad \cdot \veG(\vex)=0
+\). 
+We want to prove that the solution to the evolution equations this pair
+gives rise to,\footnote{Whose existence and uniqueness has been already
+shown.} \((\veE(t, \vex), \veB(t, \vex))\)
+ satisfies the constraints equations for all times.  
+
+Taking a time derivative to each one of the constraint equations and using
+the evolution equations we have, 
+
+\begin{eqnarray*}
+\frac{\partial}{\partial t} (\grad \cdot \veE(t, \vex)) & = & \grad \cdot
+\frac{\partial}{\partial t} \veE(t, \vex) = c \grad \cdot (\grad \wedge
+\veB(t, \vex)) = 0, \\
+\frac{\partial}{\partial t} (\grad \cdot \veB(t, \vex)) & = & \grad \cdot 
+\frac{\partial}{\partial t} \veB(t, \vex) = - c \grad \cdot (\grad \wedge
+\veE(t, \vex)) = 0,
+\end{eqnarray*}
+where we have used the vector calculus identity, 
+\(\grad \cdot (\grad \wedge \veA) = 0 \). Therefore,
+
+\begin{eqnarray*}
+\grad \cdot \veE(t, \vex) & = & \grad \cdot \veE(0, \vex) = \grad \cdot
+\veF(\vex) = 0, \\
+\grad \cdot \veB(t, \vex) & = & \grad \cdot \veB(0, \vex) = \grad \cdot
+\veG(\vex) = 0
+\end{eqnarray*}
+
+\noi Remark: From this result we see that the name ``constraint equations" is
+justified. 
+These equations relate different components of the initial data, that is,
+it is not possible to prescribe arbitrarily the three components of the
+electric and the three components magnetic field as initial data for
+Maxwell's equations. At most one could prescribe two for each one of them,
+the rest been determined from the ones given. But this counting of freely
+given components is only approximate, as the following exercise shows. 
+
+\ejer{ Let \(\veV(\vex)\) and \(\veW(\vex)\) two arbitrary vector functions
+in $\re3$. Show that the pair 
+\((\grad \wedge \veV(\vex), \grad \wedge \veW(\vex))\) is in $ID$.}
+
+The above example also shows that there are plenty of elements of $P$.
+These solutions represents ``pure radiation fields", since they do not 
+arise from any source whatsoever. 
+
+\ejer{ Show by direct calculation that $(\veE(t,\vex),\veB(t,\vex))$, as given by (\ref{chap1:eqn:E(t,x)},\ref{chap1:eqn:B(t,x)})
+have zero divergence if their initial data satisfies the constraints.
+}
+
+\ejer{Find expressions (\ref{chap1:eqn:E(t,x)},\ref{chap1:eqn:B(t,x)}) again, this time using that the divergences cancell. Hint: Check that now both $\veE$, and $\veB$ satisfy the wave equation and write the general solutions for them from the initial data. You will need to use equations (\ref{eq:Edot},\ref{eq:Bdot}).}
+
+
+
+\section{Initial Value Formulation II: Sources}
+
+What happens with Maxwell's equations when sources are present?
+
+In this case the equations are:
+
+\beq
+\frac{\partial \veE}{\partial t} (t, \vex)  =  c \grad \wedge \veB (t,
+\vex) - 4 \pi \veJ (t, \vex)
+\label{eq:EdotS}
+\eeq
+
+\beq
+\frac{\partial \veB}{\partial t}(t, \vex)  =  - c \grad \wedge \veE (t,
+\vex) 
+\label{eq:BdotS}
+\eeq
+
+\beq
+\grad \cdot \veE(t, \vex)  =  4 \pi \rho(t, \vex) 
+\label{eq:divES}
+\eeq
+
+\beq
+\grad \cdot \veB(t, \vex)  =  0,
+\label{eq:divBS}
+\eeq
+
+where \(\rho(t, \vex)\) represents a charge distribution density and
+\(\veJ(t, \vex)\) its current.
+
+\remark Only a pair of equations, \ref{eq:EdotS}, \ref{eq:divES}, 
+changes, the other two, \ref{eq:BdotS}, and \ref{eq:divBS}, remain unchanged.
+We shall see later that this splitting of the equations is also natural,
+as we shall see later when we study the four dimensional covariance of the
+theory. It can be seen that the two ``unaltered" equations are integrability
+conditions for the existence of a four dimensional vector potential.
+Although such a potential is considered just an ``auxiliary tool" in dealing
+with the equations of classical electromagnetism, it becomes a key 
+ingredient when coupling electromagnetism to quantum fields.
+
+\subsection{Charge Conservation}
+\label{subsec:CC}
+
+The two equations having sources, \ref{eq:EdotS}, and \ref{eq:divES}, imply
+that the total charge must be constant in time, even more, they imply a
+``continuity" equation for the sources, namely 
+$\frac{\partial \rho }{\partial t} + \grad \cdot \veJ = 0$.
+To see this take the divergence of
+\ref{eq:Edot} and substract from it the time derivative of \ref{eq:divES},
+%
+\begin{eqnarray*}
+0 & = & \frac{\partial}{\partial t} (\grad \cdot \veE )- 
+\grad \cdot (\frac{\partial}{\partial t} \veE ) \\
+& = & 4 \pi \frac{\partial \rho}{\partial t} -
+\grad \cdot (c \grad \wedge \veB - 4 \pi \veJ) \\
+& = & 4 \pi (\frac{\partial \rho }{\partial t} + \grad \cdot \veJ),
+\end{eqnarray*}
+where in the second step we have used the vector identity, 
+\(\grad \cdot (\grad \wedge A) \equiv 0\).
+
+Thus if this relation between the charge density and the charge current
+is not satisfied, then there can not be solutions to Maxwell's equations.
+
+The continuity equation has a simple interpretation, it just says that 
+charge can not just disappear from a given volume, if it decreases there it has
+to be because it leaves the boundaries of that volume as a current thought
+it boundaries. Indeed taking a fix volume, $V$, the total charge enclosed on
+it is,
+\[
+Q_V(t) = \int_V \rho(t,\vex) d\vex^3,
+\]
+and so its time derivative is,
+\begin{eqnarray*}
+\frac{d Q_V}{dt}(t) & = & 
+\int_V \frac{\partial \rho(t,\vex)}{\partial t} d\vex^3 \\
+& = &
+- \int_V \grad \cdot \veJ (t,\vex) d\vex^3 \\
+& = & 
+- \int_{\partial V} \veJ \cdot \hatn dS^2.
+\end{eqnarray*}
+where after using the continuity equation we have used Stoke's theorem.
+$\partial V$ denotes the boundary of $V$, and $\hatn$ its outer normal.
+Thus, the sources of Maxwell's equations can not be anything we like,
+they must have a ``material" entity in the sense that if their amount
+change in a given volume then a correlated flux of the quantity must be
+present at the boundary of it. In particular we have global charge 
+conservation:
+
+\blem
+If the sources have compact support along space directions, then the total
+charge is constant.
+\elem
+
+Indeed, defining the total charge as,
+\[
+Q(t) \equiv \int_{\re3} \rho(t,\vex) d\vex^3,
+\]
+which is well defined since $\rho(t,\vex)$ is assumed of compact support,
+we have,
+\[
+\frac{dQ}{dt}(t) = - lim_{r \to \infty} 
+\int_{S(r)} \veJ \cdot \hatn dS^2 = 0,
+\]
+where $r$ is the radial coordinate and we are using that $\veJ (t,\vex)$
+is also of compact support to set the last integral to zero.
+
+Note that if $\veJ (t,\vex)$, and $\rho(0,\vex) = \rho_0(\vex)$ 
+are given then we also have $\rho(t,\vex)$, indeed the continuity equation
+asserts,
+\[
+\rho(t,\vex) = \rho_0(\vex) - \int_0^t \grad \cdot \veJ(\tilde{t},\vex) d\tilde{t}.
+\]
+This fact is sometimes usefull in constructing consistent sources for 
+Maxwell's equations.
+
+
+
+\subsection{Existence and Uniqueness}
+\label{subsec:E&US}
+
+For most physical applications the above system, \ref{eq:EdotS}, 
+\ref{eq:BdotS}, \ref{eq:divES}, and \ref{eq:divBS}, is incomplete 
+and at most it can only be taken as a first approximation. 
+
+The reason for this incompleteness is that the above system assumes that
+\(\rho(t, \vex)\) and \(\veJ(t, \vex)\) are given before hand, that is 
+before solving
+Maxwell's equations, but this is not usually the case, since the electromagnetic
+field influence, and in many cases very strongly, the motion of their sources. 
+Thus the above equations have to be supplemented with extra
+equations for the motion of the sources which would take into account the
+influence on such a motion of the electromagnetic fields been generated. 
+In general one is then left with the task of solving the complete system
+of equations, that is the case of magneto-hydro-dynamics. But there are
+also very important cases where one can solve the source equations for
+very generic electromagnetic fields and so get a pair \((\rho(t, \vex, \veE,
+\veB) , \veJ(t, \vex, \veE, \veB))\) which can then be plugged into
+Maxwell's equations giving now modified equations for $\veE$ and $\veB$.
+This is for instance the case of polarization phenomena.~\footnote{The sources in general depend on the 
+electromagnetic fields at past times, so in general the new equations become
+integro--differential equations. They become local only when Fourier transformed.}
+
+Nevertheless we shall consider now the above system, for it can be thought
+of a valid first approximation for situations where sources are not
+strongly affected by the electromagnetic fields, this is the case in
+magneto hydrodynamics of very heavy particles $\frac{e}{m} \ll 1$, or when
+charges are driven by much stronger forces (which could be also electromagnetic, 
+but not contemplated in the system) as in the case of particles moving in a synchrotron.
+%
+For this ideal case we shall also prove theorems similar to the ones for the
+vacuum case, but now it pays to do it in the reverse order as the one used
+before.
+
+\btheo
+Let \(\rho(t, \vex), \veJ(t, \vex))\) satisfy the continuity
+equation, and let the initial data \((\veF(\vex), \veG(\vex))\)
+satisfies the constraint equations, \(\grad \cdot \veF(\vex) = 4 \pi \rho (0,
+\vex), \grad \cdot \veG(\vex) = 0\). Then the solution to the evolution
+equations it generates (if it exist) satisfies the constraint equations
+for all times. 
+\eteo
+
+\proof Taking a time derivative of the constraint equations, using the
+evolution equations, and the identity, 
+\(\grad \cdot (\grad \wedge \veA) = 0\), 
+we obtain,
+
+\begin{eqnarray*}
+\frac{\partial}{\partial t} (\grad \cdot \veE - 4 \pi \rho) 
+& = & 
+\grad \cdot \frac{\partial \veE}{\partial t} - 4 \pi \frac{\partial \rho}{\partial t}  \\
+& = &
+\grad \cdot (c \grad \wedge \veB - 4 \pi \veJ) - 4 \pi \frac{\partial \rho }{\partial t}\\
+& = & - 4 \pi (\grad \cdot \veJ + \frac{\partial \rho}{\partial t})  \\
+& = & 0\\
+\frac{\partial}{\partial t} (\grad \cdot \veB) 
+& = & \grad \cdot \frac{\partial \veB}{\partial t} \\
+& = & \grad \cdot (- c \grad \wedge \veE) \\
+& = & 0. 
+\end{eqnarray*}
+Thus
+\begin{eqnarray*}
+ \grad \cdot \veE(t, \vex) - 4 \pi \rho(t, \vex) & = & \grad \cdot
+\veE(0, \vex) - 4 \pi \rho(0, \vex) \\
+& = & \grad \cdot \veF(0, \vex) - 4 \pi \rho(0, \vex) \\
+& = & 0,
+\end{eqnarray*}
+and,
+\[
+\grad \cdot \veB(t, \vex) = \grad \cdot \veG(\vex) = 0.
+\]
+
+
+Remarks  
+\begin{enumerate}
+
+\item The equation of continuity is a key ingredient here. If it were not
+satisfied by the sources then Maxwell's equations would be inconsistent,
+namely \(P = \Phi\)
+
+\item The above proof does not use anything about the character of the
+equations for the sources or their nature, so the conclusion of the theorem
+are general, as long as the solution exists, as is the necessity of the
+continuity equation to hold for consistency. 
+
+\end{enumerate}
+
+\begin{theo}[Existence] Given \((\veF(\vex), \veG(\vex))\), 
+and \( (\rho_0(t,\vex),\veJ (t,\vex))\) smooth and
+such that
+\[
+\grad \cdot \veF(\vex) = 4 \pi \rho(0, \vex), \grad \cdot
+\veG(\vex) = 0.
+\] 
+Then
+\begin{eqnarray*} 
+\veE(t, \vex) 
+& = & \frac{\partial}{\partial t} (t M_{ct} (\veF(\vex))) + ct M_{ct} (\grad \wedge \veG(\vex)) \\
+& - & 4 \pi \int_{0}^{t} \tilde{t} M_{c_{\tilde{t}}} (c^2\grad \rho(t-\tilde{t}, \vex) 
+                    + \frac{\partial\veJ(t - \tilde{t}, \vex)}{\partial t}) d\tilde{t}\\
+%
+\veB(t, \vex) 
+& = & \frac{\partial}{\partial t} (t M_{ct} (\veG(\vex))) - ct M_{ct} (\grad \wedge \veF(\vex)) \\
+& + & 4 \pi c \int_{0}^{t} \tilde{t} M_{c_{\tilde{t}}} (\grad \wedge \veJ(t - \tilde{t}, \vex)) d\tilde{t}
+\end{eqnarray*}
+satisfy Maxwell's equations with sources
+%\vspace{.5cm}
+
+\[
+(\rho(t, \vex), \veJ(t, \vex))
+\]
+and initial data 
+\[
+\veE(0, \vex) = \veF(\vex), \;\;\;\;\;\; \veB(0, \vex) = \veG(\vex).
+\]
+
+\end{theo}
+
+\proof Taking another time derivative of the evolution equation for $\veB$
+and using the evolution equation for $\veE$ we get, 
+
+\begin{eqnarray*}
+\frac{\partial^{2}\veB}{\partial t^{2}} & = & - c^{2} \grad \wedge (\grad
+\wedge \veB) + 4 \pi c \grad \wedge \veJ \\
+& = & + c^{2}( {\Delta \veB - \grad(\grad \cdot \veB)}) + 4 \pi c \grad
+\wedge \veJ \\
+& = & + c^{2} \Delta \veB + 4 \pi c \grad \wedge \veJ,
+\end{eqnarray*}
+where in the last step we have used the already shown fact that \(\grad
+\cdot \veB = 0\). Thus we have a wave equation for $\veB$, but this time with
+a source:
+\[
+\frac{1}{c^{2}} \frac{\partial^{2}}{\partial t^{2}} \veB - \Delta \veB =
+\frac{4 \pi}{c} \grad \wedge \veJ
+\]
+The wave equation with sources, 
+
+\[
+\frac{1}{c^{2}} \frac{\partial^{2} \phi(t, \vex)}{\partial t^{2}} -
+\Delta \phi(t, \vex) = 4 \pi f(t, \vex) 
+\]
+has the general solution,
+ 
+\begin{eqnarray*}
+\phi(t, \vex) & = & \frac{\partial}{\partial t} (t M_{ct}
+(\phi_{0}(\vex))) + t M_{ct} (\phi_{1}(\vex))  \\
+& + & 4 \pi c^2 \int_{0}^{t} \tilde{t} M_{c\tilde{t}} (f(t-\tilde{t}, \vex))d\tilde{t},
+\end{eqnarray*}
+%
+with \(\phi(0, \vex) = \phi_{0}(\vex)\), \(\frac{\partial
+\phi}{\partial t}(t, \vex) \mid_{t=0} = \phi_{1}(\vex).\) 
+
+\ejer{Show that the inhomogeneous term can be rewriten, via a change of variables, 
+as 
+
+\begin{equation}
+ 4\pi \int_0^{tc} \int_{\Omega} r f(t-r/c,\vex + r \hatn)dr d\Omega
+\end{equation}
+%
+Draw the integration region.
+}
+
+
+\ejer{Check that in one dimension, the situation is different. Namely that the inhomogeneous solution to the
+corresponding wave equation,
+
+\begin{equation}
+ \frac{1}{c^2} \partial_{tt} \phi - \partial_{rr} \phi = 4\pi f(t,r)
+\end{equation}
+%
+is,
+
+\begin{equation}
+ \phi_I = 2\pi c \int_0^t \int_{r-c\tilde{t}}^{r+c\tilde{t}} f(\tilde{t},\tilde{r})\; d\tilde{r} d\tilde{t}
+\end{equation}
+%
+Draw the integration region.
+}
+
+\ejer{NOT AT ALL EASY! We have seen that the first two terms are solutions to the
+homogeneous (e.i. without sources) equations, with the correct initial
+data. Show that the third term is a solution to the inhomogeneous (e.i.
+with sources) wave equation with zero initial data.}
+
+Thus  using again the evolution equation for \(\veB(t, \vex)\) to express
+its time derivative in terms of \(\veE(t, \vex)\) at $t=0$, and so in
+terms of \(\veF(\vex)\) we get,
+
+\begin{eqnarray*}
+\veB(t, \vex) & = & \frac{\partial}{\partial t} (t M_{ct} (\veG(\vex)) -
+tc M_{ct} (\grad \wedge \veF(\vex)) \\
+& + & 4 \pi c \int_{0}^{t} \tilde{t} M_{c\tilde{t}} (\grad \wedge \veJ(t -
+\tilde{t}, \vex)) \; d\tilde{t}
+\end{eqnarray*}
+
+Using this expression and integrating forward in time the evolution
+equation for \(\veE(t, \vex)\) we obtain the values of the electric field
+for all times. 
+
+\ejer{ Make this last calculation. Redo the calculation getting first a wave
+equation for \(\veE(t, \vex)\), using its constraint equation, and see that
+one arrives to the same results.}
+
+\remark{ We see now that the solution has two different type of terms: One
+type only depends on the initial data, and are vacuum (homogeneous)
+solutions with the sought initial data. The other is a solution to the
+equations with sources (inhomogeneous equation) but with vanishing initial
+data. The validity of this splitting is a generic and very useful
+property of linear systems. }
+
+To summarize we have shown that given a current density everywhere in space
+and time, \(\veJ(t, \vex)\) and an initial charge density, \(\rho(0, \vex)
+= \rho_{0}(\vex)\), (and obtaining \(\rho(t, \vex)\)
+by integration of the continuity equation), we have constructed the set
+\(P_{(\rho_{0}, J)}\) of all solutions to Maxwell's equations, and display its
+explicit dependence on initial data sets, \(ID(\rho_{0})\). Note that the 
+map relating these sets now depends on \(\veJ (t,\vex)\), that is, 
+$\Phi = \Phi_{{\veJ}}$.
+
+Even taking into account the discussion at the beginning of this section
+warning the reader that this type of sources are very special, it would
+seems we have made a big break through into Maxwell's theory and it would
+only remain just to explicitly display the set \(ID(\rho_{0})\), which in
+fact can be done quite easily. 
+This is not so for various reasons:
+
+\begin{itemize}
+
+\item As we have discussed in general the motion of the sources do depend on
+the electromagnetic fields they generate or are acted upon from the
+outside. This includes all macroscopic media discussions. 
+
+\item The presence of sources brings into the problem different time and space
+scales. In general it is necessary to use some extra physical arguments to say in
+which scale the equations are to hold. We shall see this when we study
+continuous media. 
+
+\item Even if we could find all solutions for the case where the interaction
+of the sources, between each other and with the electromagnetic fields
+were taken into account, (something which probably could be done in a few
+years thanks to the ever growing computer power) it is very difficult to
+extract physically relevant information from general solutions, or
+\textsl{``tables of solutions"} as the computers would generate. 
+As we shall see in the following chapters Maxwell's equations have an incredible richness
+which hardly could be extracted by these methods. 
+Such richness is best discovered by studying the equation (rather than the
+specific solutions), and by studying many simple solutions, which in turn
+act as building blocks of general, very complicated ones, and at the same time are suitable
+for displaying all the physical phenomena behind electromagnetism.
+
+\end{itemize}
+
+
+
+
+
+
+%\end{document}
+
+
+

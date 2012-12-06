@@ -1,0 +1,185 @@
+%!PS-Adobe-2.0 EPSF-2.0
+%%Title: fig10_1.fig
+%%Creator: fig2dev Version 3.2 Patchlevel 5
+%%CreationDate: Mon Jun 29 17:57:55 2009
+%%For: reula@surubi (Oscar Reula)
+%%BoundingBox: 0 0 208 209
+%Magnification: 0.6327
+%%EndComments
+/$F2psDict 200 dict def
+$F2psDict begin
+$F2psDict /mtrx matrix put
+/col-1 {0 setgray} bind def
+/col0 {0.000 0.000 0.000 srgb} bind def
+/col1 {0.000 0.000 1.000 srgb} bind def
+/col2 {0.000 1.000 0.000 srgb} bind def
+/col3 {0.000 1.000 1.000 srgb} bind def
+/col4 {1.000 0.000 0.000 srgb} bind def
+/col5 {1.000 0.000 1.000 srgb} bind def
+/col6 {1.000 1.000 0.000 srgb} bind def
+/col7 {1.000 1.000 1.000 srgb} bind def
+/col8 {0.000 0.000 0.560 srgb} bind def
+/col9 {0.000 0.000 0.690 srgb} bind def
+/col10 {0.000 0.000 0.820 srgb} bind def
+/col11 {0.530 0.810 1.000 srgb} bind def
+/col12 {0.000 0.560 0.000 srgb} bind def
+/col13 {0.000 0.690 0.000 srgb} bind def
+/col14 {0.000 0.820 0.000 srgb} bind def
+/col15 {0.000 0.560 0.560 srgb} bind def
+/col16 {0.000 0.690 0.690 srgb} bind def
+/col17 {0.000 0.820 0.820 srgb} bind def
+/col18 {0.560 0.000 0.000 srgb} bind def
+/col19 {0.690 0.000 0.000 srgb} bind def
+/col20 {0.820 0.000 0.000 srgb} bind def
+/col21 {0.560 0.000 0.560 srgb} bind def
+/col22 {0.690 0.000 0.690 srgb} bind def
+/col23 {0.820 0.000 0.820 srgb} bind def
+/col24 {0.500 0.190 0.000 srgb} bind def
+/col25 {0.630 0.250 0.000 srgb} bind def
+/col26 {0.750 0.380 0.000 srgb} bind def
+/col27 {1.000 0.500 0.500 srgb} bind def
+/col28 {1.000 0.630 0.630 srgb} bind def
+/col29 {1.000 0.750 0.750 srgb} bind def
+/col30 {1.000 0.880 0.880 srgb} bind def
+/col31 {1.000 0.840 0.000 srgb} bind def
+/col32 {0.000 0.000 0.000 srgb} bind def
+
+end
+save
+newpath 0 209 moveto 0 0 lineto 208 0 lineto 208 209 lineto closepath clip newpath
+0.4 208.0 translate
+1 -1 scale
+
+/cp {closepath} bind def
+/ef {eofill} bind def
+/gr {grestore} bind def
+/gs {gsave} bind def
+/sa {save} bind def
+/rs {restore} bind def
+/l {lineto} bind def
+/m {moveto} bind def
+/rm {rmoveto} bind def
+/n {newpath} bind def
+/s {stroke} bind def
+/sh {show} bind def
+/slc {setlinecap} bind def
+/slj {setlinejoin} bind def
+/slw {setlinewidth} bind def
+/srgb {setrgbcolor} bind def
+/rot {rotate} bind def
+/sc {scale} bind def
+/sd {setdash} bind def
+/ff {findfont} bind def
+/sf {setfont} bind def
+/scf {scalefont} bind def
+/sw {stringwidth} bind def
+/tr {translate} bind def
+/tnt {dup dup currentrgbcolor
+  4 -2 roll dup 1 exch sub 3 -1 roll mul add
+  4 -2 roll dup 1 exch sub 3 -1 roll mul add
+  4 -2 roll dup 1 exch sub 3 -1 roll mul add srgb}
+  bind def
+/shd {dup dup currentrgbcolor 4 -2 roll mul 4 -2 roll mul
+  4 -2 roll mul srgb} bind def
+ /DrawEllipse {
+	/endangle exch def
+	/startangle exch def
+	/yrad exch def
+	/xrad exch def
+	/y exch def
+	/x exch def
+	/savematrix mtrx currentmatrix def
+	x y tr xrad yrad sc 0 0 1 startangle endangle arc
+	closepath
+	savematrix setmatrix
+	} def
+
+/$F2psBegin {$F2psDict begin /$F2psEnteredState save def} def
+/$F2psEnd {$F2psEnteredState restore end} def
+
+$F2psBegin
+10 setmiterlimit
+0 slj 0 slc
+ 0.03985 0.03985 sc
+%
+% Fig objects follow
+%
+% 
+% here starts figure with depth 55
+% Ellipse
+7.500 slw
+n 1798 3412 1800 1800 0 360 DrawEllipse gs col15 0.50 tnt ef gr gs col15 s gr
+
+% here ends figure;
+% 
+% here starts figure with depth 50
+% Arc
+45.000 slw
+0 slc
+gs  clippath
+1953 4327 m 1803 4316 l 1798 4378 l 1949 4389 l 1949 4388 l 1832 4350 l 1953 4328 l cp
+eoclip
+n 2073.3 1717.9 2643.6 95.5847 67.7097 arcn
+gs col21 s gr
+ gr
+
+% arrowhead
+0 slj
+7.500 slw
+n 1953 4328 m 1832 4350 l 1949 4388 l 1953 4328 l  cp gs col21 1.00 shd ef gr  col21 s
+% Ellipse
+n 1798 3412 1800 675 0 360 DrawEllipse gs col15 0.50 tnt ef gr gs col15 s gr
+
+% Polyline
+15.000 slw
+gs  clippath
+4058 1926 m 4220 1821 l 4171 1746 l 4009 1850 l 4009 1850 l 4160 1807 l 4058 1926 l cp
+eoclip
+n 3281 2374 m
+ 4183 1792 l gs col1 s gr gr
+
+% arrowhead
+n 4058 1926 m 4160 1807 l 4009 1850 l 4058 1926 l  cp gs col1 1.00 shd ef gr  col1 s
+% Polyline
+gs  clippath
+1836 151 m 1836 -1 l 1776 -1 l 1776 151 l 1776 151 l 1806 31 l 1836 151 l cp
+eoclip
+n 1806 1614 m
+ 1806 14 l gs col15 0.50 tnt ef gr gs col1 s gr gr
+
+% arrowhead
+7.500 slw
+n 1836 151 m 1806 31 l 1776 151 l  col1 s
+% Polyline
+2 slj
+gs  clippath
+3727 3255 m 3578 3279 l 3587 3339 l 3737 3314 l 3737 3314 l 3614 3304 l 3727 3255 l cp
+eoclip
+n 5151 2654 m 5149 2655 l 5144 2659 l 5135 2665 l 5122 2674 l 5104 2687 l
+ 5080 2703 l 5052 2722 l 5019 2745 l 4983 2769 l 4945 2795 l
+ 4905 2821 l 4865 2848 l 4825 2874 l 4786 2900 l 4748 2924 l
+ 4712 2948 l 4677 2969 l 4644 2989 l 4612 3008 l 4582 3026 l
+ 4554 3042 l 4526 3057 l 4499 3071 l 4473 3084 l 4448 3096 l
+ 4422 3107 l 4397 3118 l 4371 3129 l 4346 3139 l 4320 3148 l
+ 4293 3157 l 4265 3166 l 4237 3175 l 4207 3184 l 4175 3192 l
+ 4142 3200 l 4107 3209 l 4070 3217 l 4032 3226 l 3991 3234 l
+ 3949 3243 l 3906 3251 l 3863 3260 l 3820 3268 l 3779 3275 l
+ 3740 3282 l 3705 3289 l 3675 3294 l 3649 3298 l 3629 3302 l
+
+ 3598 3307 l gs col14 s gr gr
+
+% arrowhead
+0 slj
+n 3727 3255 m 3614 3304 l 3737 3314 l 3727 3255 l  cp gs col14 1.00 shd ef gr  col14 s
+/Times-Roman ff 180.00 scf sf
+1788 2192 m
+gs 1 -1 sc ($region 1$) col1 sh gr
+/Times-Roman ff 180.00 scf sf
+2718 1522 m
+gs 1 -1 sc ($region 2$) col1 sh gr
+% here ends figure;
+$F2psEnd
+rs
+showpage
+%%Trailer
+%EOF

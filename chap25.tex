@@ -1,0 +1,490 @@
+\chapter{Plane Waves}
+\label{chap:PW}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Definition and Properties}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+In this chapter we shall look for special solutions of vacuum Maxwell equations, in principle they are very particular solutions, but in some sense they form a complete set
+of solutions so we can write any vacuum solution as a (infinite) linear combination of them. Also they represent {\sl light rays} namely electromagnetic radiation flowing in a 
+very particular direction. Thus they are the classical representation of the light we see coming from distant compact objects.
+
+The main assumption we shall make is that they are invariant under translational motion in a space-time plane. That is, there is a coordinate system in which the components of 
+Maxwell's tensor depends on $s:= k_{\mu}x^{\mu} + s_{0}$. Geometrically the level sets of this function are the planes perpendicular to the co-vector $\fve{k}$.
+
+We then have, 
+
+\[
+\partial_{\sigma} F_{\mu\nu} = \partial_{\sigma}s \frac{d}{ds} F_{\mu\nu} = k_{\sigma}\frac{d}{ds} F_{\mu\nu} := k_{\sigma} F_{\mu\nu}' 
+\]
+%
+where we have denoted, for brevity,  by a ${}'$ the derivative with respect to $s$.
+
+The vacuum Maxwell's equations become,
+
+\begin{eqnarray}
+\partial^{\mu} F_{\mu\nu} = 0 \;\;\;\; \Rightarrow \;\;\;\; k^{\mu} F_{\mu\nu}' = 0 \nonumber \\
+\partial_{[\sigma} F_{\mu\nu]} = 0 \;\;\;\; \Rightarrow \;\;\;\; k_{[\sigma} F_{\mu\nu]}' = 0 \nonumber
+\end{eqnarray}
+
+The second equation implies,
+
+\begin{equation}
+F_{\mu\nu}' = 2k_{[\mu} u_{\nu]}
+\end{equation}
+%
+
+\ejer{Convince yourself of this assertion by taking a bases of co-vectors, $\{\fve{e}_{i}\}$, $i=0\ldots 3$ with $\fve{e}_{1}=\fve{k}$, express $F_{\mu\nu}$ in that base and apply
+the equation. All coefficients of tetrads having three different vectors are non-zero, so their coefficients must vanish.
+}
+
+Notice that the vector $u_{\nu}$ is not completely determined, for we can add to it any other vector proportional to $k_{\nu}$ and still obtain the same $F_{\mu\nu}$.
+But obviously can not be just proportional to $k_{\nu}$, otherwise we will get the trivial solution.
+
+The first equation now says,
+
+\begin{equation}
+0 =  2k^{\mu}k_{[\mu} u_{\nu]} = k^{\mu}k_{\mu} u_{\nu} - k^{\mu}u_{\mu} k_{\nu}
+\end{equation}
+%
+since we don't one $k_{\nu}$ proportional to $u_{\nu}$ we must have, 
+
+\[
+k^{\mu}k_{\mu}=0  \;\;\;\; \mbox{and}\;\;\;\; k^{\mu}u_{\mu}=0
+\]
+%
+the first says $k_{\mu}$ is a null vector, the second $u_{\mu}$ is perpendicular to $k_{\mu}$. Notice that we still have the freedom of adding to $\fve{u}$ a vector in the $\fve{k}$ direction for 
+$\fve{k}$ is null.
+
+Thus we see that the general solution depends on two vectors, the vector $\fve{k}$ determining the plane, and we see that the plane has to be null, and another vector, $\fve{u}(s)$ 
+perpendicular to it and which is just defined up to a multiple of $\fve{k}$. So there are just two free functions left.
+
+We can represent the solutions in the following figure, \ref{fig:Planes} the tensor $\fve{F}$ is constant along the null planes and changes along the $s$ function $s$ from plane to plane, representing waves which {\sl move} to the right in the $\fve{k}$ direction.
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_25_plane.pstex_t}
+    \caption{Level surfaces of $s:= k_{\mu}x^{\mu} + s_{0}$  }
+    \label{fig:Planes}
+  \end{center}
+\end{figure}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_25_null_plane.pstex_t}
+    \caption{Null plane waves $s:= k_{\mu}x^{\mu} + s_{0}$  }
+    \label{fig:Null_Planes}
+  \end{center}
+\end{figure}
+
+
+To obtain the tensor $\fve{F}$ we must now integrate $\fve{u}$ along $s$ to obtain another vector, $\fve{v}$, which will also be perpendicular to $\fve{k}$ (appropriately choosing the integrations constants)
+and defined up to a multiple of
+$\fve{k}$.
+So we will have,
+
+\[
+F_{\mu\nu} = 2 k_{[\mu} v_{\nu]}
+\]
+
+\section{Invariants and Energy Momentum Tensor}
+
+We can now compute the invariants of these solutions, we get
+
+\[
+ F_{\mu\nu}F^{\mu\nu} = 4k_{[\mu} v_{\nu]}k^{[\mu} v^{\nu]} =0,
+\]
+%
+for $\fve{k}$ is null and $\fve{v}$ perpendicular to it.
+
+Likewise, 
+
+\[
+ F_{\mu\nu}{}^{\star} F^{\mu\nu} = 2\eps^{\mu\nu\sigma\rho}k_{\mu} v_{\nu}k_{\sigma} v_{\rho} = 0,
+\]
+%
+due to the total antisymmetry of the Levi-Civita tensor.
+So we see that this solutions are very special indeed.
+
+It is interesting to compute the energy-momentum tensor of this solution,
+
+\begin{equation}
+ T^{\mu\nu} = \frac{1}{2\pi}(k^{\mu} v^{\sigma} - k^{\sigma} v^{\mu})k^{\nu} v_{\sigma} = \frac{1}{2\pi}k^{\mu}k^{\nu}v^{\sigma}v_{\sigma}.
+\end{equation}
+%
+Thus, the momentum any observer with 4-velocity $\fve{u}$ would assign to this solution is, 
+
+\[
+ p^{\mu} = \frac{-1}{2\pi}v^{\sigma}v_{\sigma}k^{\nu}u_{\nu}\; k^{\mu}.
+\]
+%
+So it is a null vector, $p^{\mu}p_{\mu}=0$. 
+Furthermore notice that $v^{\sigma}v_{\sigma} \geq 0$, vanishing only if $\fve{v}$ is proportional to $\fve{k}$ in which case $\fve{F}$ vanishes.
+So the waves always carry energy-momentum at it is on the form of a null four-vector.
+
+\ejer{Check that last assertion by choosing a Cartesian base so that $k^{\mu} = \omega(\hat{t}^{\mu} + \hat{x}^{\mu})$ and so we have, 
+$\hat{t}^{\mu}v_{\mu} = - \hat{x}^{\mu}v_{\mu}$. Write now the metric in this base and compute  $v^{\sigma}v_{\sigma}$.
+}
+
+Energy flux, which is proportional to Poynting vector, is given by the space component of $p^{\mu}$, namely, writing $k_{\mu} = \omega(u_{\mu} + \hat{k}_{\mu})$
+
+\[
+  p^{\mu}_{\perp} = \frac{-\omega}{2\pi}v^{\sigma}v_{\sigma}k^{\nu}u_{\nu}\; \hat{k}^{\mu}
+\]
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Gauge Potentials}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Notice that since $\fve{v} = \fve{v}(s)$
+
+\[
+ F_{\mu\nu} = 2 k_{[\mu}v_{\nu]} = 2 \partial_{[\mu} A_{\nu]},
+\]
+%
+where
+
+\[
+ A_{\nu}' = v_{\nu}
+\]
+%
+that is a first integral of the vector $\fve{v}$. Since $\fve{v}$ is perpendicular to $\fve{k}$ we can choose the integration constants so that $\fve{A}$ is also perpendicular
+to it. Notice that 
+
+\[
+ \partial_{\mu}A^{\mu} = k_{\mu} v^{\mu} = 0,
+\]
+%
+so this 4-potential is in Lorentz gauge! The freedom we have in adding to $\fve{v}$ a vector proportional to $\fve{k}$ is just the freedom to add to $\fve{A}$ the differential 
+of a function which depends only on $s$, and those are just (plane) solutions to the wave equation, so just the freedom one has on the choice of Lorentz gauges.~\footnote{
+One can of course choose other gauge functions solutions to the wave equation which do not satisfy the plane symmetry, but we are restricting attention here only to the ones that do.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Helicity}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+We have seen that plane waves are defined by two vectors, $\fve{k}$ and $\fve{v}$, the individual size of them is irrelevant. If we scale one and scale the other with the inverse factor
+the Maxwell tensor they define will not change. The vector $\fve{k}$ determines the symmetry plane of the wave and the propagation direction, so its direction is well defined.
+On the contrary the direction of $\fve{v}$ is not, for we can change it  by  a multiple of $\fve{k}$ and still would produce the same $\fve{F}$. Thus, the object it defines is not
+a direction, but rather a plane, the plane perpendicular to $\fve{k}$ of vectors of the form $\alpha \fve{v} + \beta \fve{k}$, for some vectors $\fve{v}$ and $\fve{k}$.
+This plane is called the \textbf{helicity plane} of the wave. 
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_25_null_flag.pstex_t}
+    \caption{The helicity plane, one dimension suppressed $\fve{u} \equiv \fve{\tilde{u}} := \fve{u} + \alpha \fve{k}$. }
+    \label{fig:helicity_plane}
+  \end{center}
+\end{figure}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Observer dependent expressions}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Here, for completeness will give the expressions for the plane waves for arbitrary observer with 4-velocity $\fve{t}$ in terms of the electric and magnetic fields he sees.
+Notice that since 
+
+\[
+ F_{\mu\nu}F^{\mu\nu} =  - 2 E_{\mu}E^{\mu}  + 2 B_{\mu}B^{\mu} = 0
+\]
+%
+the electric and magnetic vectors have the same magnitude for all observers.
+
+We also have, 
+
+\[
+F_{\mu\nu}{}^{\star}F^{\mu\nu} = 2E^{\mu}B_{\mu}=0,
+\]
+%
+so the vectors are perpendicular. Furthermore, since $\fve{F}$ and $\fve{{}^{\star}F}$ are  perpendicular to $\fve{k}$, both
+electric and magnetic vectors are also perpendicular to it.
+
+Choosing an observer, $\fve{t}$ we have, 
+
+\[
+k_{\mu} = \omega(-t_{\mu} + \hat{k}_{\mu})
+\]
+%
+with $\fve{\hat{k}}$ perpendicular to $\fve{t}$. This is the propagation direction this observer assigns to the wave in his simultaneity surface.
+Since $\veE$ and $\veB$ will be perpendicular to both $\fve{t}$ and $\fve{k}$ they will be also perpendicular to $fve{\hat{k}}$.
+Given any vector $\fve{\tilde{v}}$ we can find another, 
+
+\[
+\fve{v} = \fve{\tilde{v}} - \fve{k}\frac{(\fve{\tilde{v}}\cdot \fve{t})}{\fve{k}\cdot\fve{t}}
+\]
+% 
+which is among the equivalent class and furthermore is perpendicular to $\fve{t}$.
+This vector is proportional to $\veE$, indeed,
+
+\[
+E_{\mu} := F_{\mu\nu}t^{\nu} = 2k_{[\mu} v_{\nu]}t^{\nu} = - v_{\mu} k_{\nu}t^{\nu} = \omega v_{\mu}
+\]
+%
+the magnetic field is perpendicular to it and to $\fve{\hat{k}}$, and of the same magnitude, $-(\fve{t}\cdot\fve{k})\sqrt{\fve{v}\cdot\fve{v}}$, so is
+completely defined by this conditions, indeed,
+
+\[
+B_{\mu} = -\eps_{\mu\nu\sigma\rho}t^{\nu}k^{\sigma}v^{\rho} = \tilde{\eps}_{\mu\sigma\rho}k^{\sigma}v^{\rho} = \omega \tilde{\eps}_{\mu\sigma\rho}\hat{k}^{\sigma}v^{\rho}.
+\]
+
+We see that the direction of $\veE$ can be associated to the helicity or polarization plane of the wave, which for any given observer acquires a very concrete sense.
+Indeed the electric field points in the direction along line at which the helicity plane intersects the simultaneity hyperplane.
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_25_space_view.pstex_t}
+    \caption{Space view of plane waves. }
+    \label{fig:space_view}
+  \end{center}
+\end{figure}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Covariant Boundary Conditions for Superconductors and Total Reflexion}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Consider a time-like hypersurface $\mathcal{S}$  with normal vector (space-like) $\hat{n}$. On one side of it we shall consider a perfect superconductor, that is
+on its surface the tangential  electric field and the normal magnetic field must both vanish. Since we can take any time direction to split Maxwell's
+tensor into its electric and magnetic parts there must be a covariant equation to express this boundary condition. Indeed, choosing any time direction
+perpendicular to $\hat{n}$, one can see that the condition is, 
+
+\beq
+0={}^{\star}F_{\mu\nu}n^{\nu}:= (2B_{[\mu}t_{\nu]} - \eps_{\mu\nu\sigma\rho}E^{\sigma}t^{\rho})n^{\nu} = -t{\mu}B_{\nu}n^{\nu} + t^{\rho}\eps_{\rho\mu\nu\sigma}E^{\sigma}n^{\nu}
+\eeq
+%
+The first term is along the time direction while the second is perpendicular to it, so both must be zero independently, and they are just the usual expressions for the boundary conditions on superconductors.
+
+We shall apply this to study total reflexion of plane waves on a superconductor plane, that is (for visible light frequencies) a mirror.
+
+For a plane wave the above condition is:
+
+\beq
+0={}^{\star}F_{\mu\nu}n^{\nu}|_{\mathcal{S}} = \eps_{\mu\nu \sigma \rho}k^{\sigma}u^{\rho}n^{\nu}|_{\mathcal{S}},
+\eeq 
+%
+geometrically this condition means that the vectors $\fve{k}$, $\fve{u}$, and $\fve{n}$ are in a same two-plane.
+Considering that we have fixed the wave propagation direction $\fve{k}$ and the normal to the plane, $\fve{n}$, this
+condition means that $\fve{u}$ must be in the two-plane generated by these two vectors (this is indeed a two-plane for these vectors can not be proportional to each other,
+$\fve{k}$ is a null vector, while $\fve{n}$ is a space-like one). 
+Since we can add to $\fve{u}$ any vector proportional to $\fve{k}$, there will be one of this vectors, $\fve{\tilde{u}}$ which is parallel to $\fve{n}$.
+For any time-like direction for which $\fve{n}$ is perpendicular to it, the vector  $\fve{\tilde{u}}$ represents the electric field direction.
+More importantly, since $\fve{u}$ is perpendicular to $\fve{k}$ this last one must be tangent to the superconductor hypersurface.
+Thus we see that we have a wave traveling along a null direction tangent to the superconductor.
+
+What happens to a wave which is incident at a given angle with respect to this hypersurface?
+The above calculation means we can not have a unique plane wave and still satisfy the boundary conditions. Physically we know that there will be an outgoing wave bouncing from the superconductor, so we expect that with two plane waves chosen appropriately we will be able to satisfy the conditions.
+Thus we try with a Maxwell solution of the following type:
+
+\beq
+F_{\mu\nu} = 2k^{in}_{[\mu}u^{in}_{\nu]} + 2k^{out}_{[\mu}u^{out}_{\nu]}
+\eeq
+
+Here $\fve{u}^{in}$ depends on $s^{in} := k^{in}_{\mu}x^{\mu}$, and $\fve{u}^{out}$ on $s^{out} := k^{out}_{\mu}x^{\mu}$.
+Since we want some cancellation to occur at the boundary $x^{\mu}n_{\mu}=0$ we need both waves to have the same space-time dependence at it, namely the level surfaces of $s^{in}$ intersection $\mathcal{S}$ must coincide with the level surfaces of that is we need the wave vectors to coincide $s^{out}$ intersection $\mathcal{S}$. That is, 
+
+\[
+0 = k^{in}_{\mu}x^{\mu} - k^{out}_{\mu}x^{\mu} = (k^{in}_{\mu} - k^{out}_{\mu}) x^{\mu} \;\;\;\; \forall x^{\mu} \;\; \mbox{such that} \;\; s_{\mu}x^{\mu}=0.
+\]
+%
+So the condition becomes, 
+
+\beq
+ \fve{k}^{in}_{||} =  \fve{k}^{out}_{||}.
+\eeq
+%
+Since both vectors must be null it is easy to see that their normal components either coincide or are the opposite of each other,
+
+\beqarr
+ 0 &=& \fve{k}^{in} \cdot \fve{k}^{in} \nonumber \\ 
+   &=& \fve{k}^{in}_{||} \cdot \fve{k}^{in}_{||} + \fve{k}^{in}_{\perp} \cdot \fve{k}^{in}_{\perp} \nonumber \\
+   &=& \fve{k}^{out}_{||} \cdot \fve{k}^{out}_{||} + \fve{k}^{in}_{\perp} \cdot \fve{k}^{in}_{\perp} \nonumber \\
+   &=& -\fve{k}^{out}_{\perp} \cdot \fve{k}^{out}_{\perp} + \fve{k}^{in}_{\perp} \cdot \fve{k}^{in}_{\perp}. \nonumber 
+\eeqarr
+%
+If they coincide then we know there is no solution unless the wave is tangent to the superconductor. 
+So the general solution must have two wave vector whose tangent components coincide and whose 
+normal components are opposite. 
+
+\beq 
+ \fve{k}^{in}_{\perp} =  -\fve{k}^{out}_{\perp},
+\eeq
+%
+Therefore, 
+
+\beq 
+ \fve{k}^{out} = \fve{k}^{in}_{||} - \fve{k}^{in}_{\perp}
+\eeq
+
+
+\ejer{Choose a time direction and coordinates adapted to it and to the hypersurface and recuperate Snell's reflexion law.}  
+
+\ejer{Show that the planes generated by $\fve{n}$, and $\fve{k}^{in}$,  coincides with the one generated by $\fve{n}$, and $\fve{k}^{out}$, that is, $span\{\fve{n},\fve{k}^{in}\} = span\{\fve{n},\fve{k}^{out}\} $.
+}
+ 
+The boundary condition then becomes, 
+
+
+\beq
+0 = \eps^{\mu\nu \sigma \rho}(k^{in}_{\mu}u^{in}_{\nu} + k^{out}_{\mu}u^{out}_{\nu})n_{\rho} = \eps^{\mu\nu \sigma \rho}k^{in}_{\mu}(u^{in}_{\nu} + u^{out}_{\nu})n_{\rho}
+\eeq 
+%
+since both tangent projections to the boundary wave vectors coincide.
+Thus we see that in this case we need, that 
+$\fve{u}^{in} +  \fve{u}^{out}$ 
+must be in the plane spanned by the vectors $\fve{k}^{in}$ and $\fve{n}$ which, as we mention above, is actually the same as the plane spanned by $\fve{k}^{in}$ and $\fve{n}$. Once one chooses an observer, the intersection of its simultaneity hypersurface with this plane is a 2-plane usually called the incidence plane.
+Adding to  $\fve{u}^{in} + \fve{u}^{out}$ a vector proportional to $\fve{k}^{in}$ we can make it to be proportional to $\fve{n}$.
+Therefore, the tangent component to the boundary of it, $(\fve{u}^{in} +  \fve{u}^{out})_{||}$, vanish.
+
+The perpendicularity conditions imply,
+
+\beqarr 
+0&=& \fve{k}^{in}\cdot \fve{u}^{in} \nonumber \\
+ &=& \fve{k}^{in}_{||}\cdot \fve{u}^{in}_{||} + \fve{k}^{in}_{\perp} \cdot \fve{u}^{in}_{\perp}  \nonumber \\
+ &=& -\fve{k}^{in}_{||}\cdot \fve{u}^{out}_{||} + \fve{k}^{in}_{\perp} \cdot \fve{u}^{in}_{\perp}  \nonumber \\
+ &=& -\fve{k}^{out}_{||}\cdot \fve{u}^{out}_{||} - \fve{k}^{out}_{\perp} \cdot \fve{u}^{in}_{\perp}  \nonumber \\
+ &=& \fve{k}^{out}_{\perp}\cdot \fve{u}^{out}_{\perp} - \fve{k}^{out}_{\perp} \cdot \fve{u}^{in}_{\perp}  \nonumber \\
+ &=& \fve{k}^{out}_{\perp}\cdot (\fve{u}^{out}_{\perp} - \fve{u}^{in}_{\perp})  \nonumber 
+\eeqarr 
+%
+where in the third line we have used the above condition, in the fouth the relation between $\fve{k}^{in}_{||}$ and $\fve{k}^{out}_{||}$, in the fifth other perpendicularity condition $\fve{k}^{out}\cdot \fve{u}^{out}=0$, and in the sixth the relation between $\fve{k}^{in}_{\perp}$ and $\fve{k}^{out}_{\perp}$.
+We see then that the relation between the incoming and outgoing field strength is:
+
+\beq
+\label{eqn:total_reflexion_amplitudes}
+\fve{u}^{out} = -\fve{u}^{in}{||} + \fve{u}^{in}_{\perp}.
+\eeq
+
+\ejer{Check that the above condition is invariant under the addition to $\fve{u}^{in}$ of a vector proportional to $\fve{k}^{in}$ and a corresponding vector $\fve{k}^{out}$ to $\fve{u}^{out}$.
+}
+  
+\ejer{Choose an observer and adapted coordinates and express the above result in terms of the incoming        $\veE$ and $\veB$ fields.
+}
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_25_reflexion.pstex_t}
+    \caption{Plane wave reflexion. }
+    \label{fig:reflexion}
+  \end{center}
+\end{figure}
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Monochromatic Waves and Fourier Decomposition}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+We call monochromatic waves whose dependence of the vector $\fve{v}$ on $s$ is harmonic.
+
+\[
+\fve{v}(s) = \fve{v}_{0} e^{i s}
+\]
+%
+Since $s=k_{\mu}x^{\mu}+ s_{0}$ we see that an observer for which $k_{\mu} = \omega(t_{\mu} + \hat{k}_{\mu})$
+will see a wave oscillating with frequency $\omega = -\fve{k}\cdot \fve{t}$.
+When considering plane waves moving along different directions it is customary then to label the coefficients of them with the wave vector $\fve{k}$,
+
+\[
+ \fve{v}(s) = \fve{v}_{k} e^{i s}
+\]
+%
+and in general consider them as complex, so after a sum over different modes one takes the real part of it.
+
+We shall show now that any vacuum solution to Maxwell's equations can be written as a liner combination of monochromatic plane waves.
+To see this we shall pick a time direction $\fve{t}$ and a cartesian coordinate system compatible with it.
+
+We recall that any smooth function $f$  in $R^{3}$ which suitable decay at infinity can be decomposed in Fourier modes, namely,
+
+\[
+f(\vex) = \frac{1}{(2\pi)^{\frac{3}{2}}} \int_{R^{3}} \hat{f}(\vek)e^{i\vek \cdot \vex} \; d^{3}k
+\]
+%
+where $\hat{f}(\vek)$ is given by,
+
+\[
+\hat{f}(\vek) = \frac{1}{(2\pi)^{\frac{3}{2}}} \int_{R^{3}}  f(\vex) e^{-i\vek \cdot \vex} \; d^{3}x.
+\]
+%
+Notice that if $f(\vex)$ is a real function then we have, $\bar{\hat{f}}(\vek) = \hat{f}(-\vek)$, thus a real function is represented by a complex one, but within the class having the above 
+property.
+
+The same hold for vectors, as long as we write them in Cartesian coordinates, so that integrals can be taken, that is so that we can add vectors at different points in space.
+Thus, given a vector $v_{\mu}(\vex)$ we have its Fourier components, $\hat{v}_{\mu}(\vek)$. Now, and arbitrary linear combination of solutions to the wave equation will have
+an expression,
+
+
+\[
+F_{\mu\nu}(x^{\sigma}) = \frac{1}{(2\pi)^{\frac{3}{2}}} \int_{R^{3}} [2k^{+}_{[\mu}\hat{v}^{+}_{\nu]}(\vek) e^{i(|\vek| t + \vek \cdot \vex)}  
+                                                 + 2k^{-}_{[\mu} \hat{v}^{-}_{\nu]}(\vek) e^{i( -|\vek| t + \vek \cdot \vex)} ]\; d^{3}k
+\]
+%
+where we now label the waves by its 3-dimensional wave number vector $\vek$, and since there are two null planes with the same 3-vector, namely $k^{+}_{\mu} = (|\vek|, \vek)$, and 
+$k^{-}_{\mu}=(-|\vek|,\vek)$, we have taken care of that by labeling those contributions $\hat{v}^{+}_{\mu}(\vek) $ and $\hat{v}^{-}_{\mu}(\vek) $. 
+Notice that this contributions must satisfy,
+$\hat{v}^{\pm\mu}(\vek) k^{\pm}_{\mu}=0 $, and since they can be chosen such that they are perpendicular to the time direction, they result to be perpendicular to $\vek$.
+
+To see that we can expand solutions in terms of these to vectors in Fourier space we recall that if we know the electric and magnetic fields at a $t=const.$ hypersurface, then 
+we know the solution for all times for it is determined by that initial data. Since the information on these vectors is the same as the content of Maxwell's tensor we see that knowing 
+$\fve{F}$ at a $t=const.$ hypersurface implies we know it for all times. But
+
+\[
+F_{\mu\nu}(t=0,\vex) = \frac{1}{(2\pi)^{\frac{3}{2}}} \int_{R^{3}} [2k^{+}_{[\mu}\hat{v}^{+}_{\nu]}(\vek)  
+                                                                  + 2k^{-}_{[\mu} \hat{v}^{-}_{\nu]}(\vek)] e^{-i \vek \cdot \vex} \; d^{3}k.
+\]
+%
+In particular, 
+
+\begin{eqnarray}
+E_{j}(t=0,\vex) &=& \frac{1}{(2\pi)^{\frac{3}{2}}} \int_{R^{3}} [|\vek|\hat{v}^{+}_{j}(\vek) + |\vek| \hat{v}^{-}_{j}(\vek)] e^{i \vek \cdot \vex} \; d^{3}k \nonumber \\
+                             &=& \frac{1}{(2\pi)^{\frac{3}{2}}} \int_{R^{3}} [\hat{v}^{+}_{j}(\vek)   + \hat{v}^{-}_{j}(-\vek)]|\vek| e^{i \vek \cdot \vex} \; d^{3}k \nonumber \\
+                             &=& \frac{1}{(2\pi)^{\frac{3}{2}}} \int_{R^{3}} [\hat{v}^{+}_{j}(\vek)   + \bar{\hat{v}}^{-}_{j}(\vek)]|\vek| e^{i \vek \cdot \vex} \; d^{3}k \nonumber 
+\end{eqnarray}
+%
+and for the space components we get,
+
+\begin{eqnarray}
+F_{lm}(t=0,\vex) &=& \frac{1}{(2\pi)^{\frac{3}{2}}} \int_{R^{3}} [2k^{+}_{[l}\hat{v}^{+}_{m]}(\vek) e^{i \vek \cdot \vex}  
+                                                                                                     + 2k^{-}_{[l} \hat{v}^{-}_{m]}(\vek) e^{-i \vek \cdot \vex} ]\; d^{3}k \nonumber \\
+                         &=& \frac{1}{(2\pi)^{\frac{3}{2}}} \int_{R^{3}} 2k_{[l} [\hat{v}^{+}_{m]}(\vek) -  \hat{v}^{-}_{m]}(-\vek)] e^{i \vek \cdot \vex } \; d^{3}k \nonumber \\
+                         &=& \frac{1}{(2\pi)^{\frac{3}{2}}} \int_{R^{3}} 2k_{[l}[\hat{v}^{+}_{m]}(\vek) - \bar{\hat{v}}^{-}_{m]}(-\vek) ]e^{i \vek \cdot \vex } \; d^{3}k \nonumber
+\end{eqnarray}
+
+Thus, provided that $\hat{E}_{j}(\vek)$ and $\hat{F}_{lm}(\vek)$ vanish sufficiently fast when $|\vek| \to 0$ we can invert the above relations and find the
+$\hat{v}^{\pm}_{j}(\vek)$, corresponding to this initial data. Thus we get the whole solution in terms of an integral over plane waves.
+
+\ejer{Complete the above argument by finding the explicit formulae for $\hat{v}^{\pm}_{j}(\vek)$ in terms of $\hat{F}_{\mu\nu}$.}
+
+
+For computing energy fluxes and other physical quantities some time it is useful to take time averages of harmonic functions, in that case, it
+we are given two functions $A(t)= \frac{1}{2}(A_{0}e^{i \omega t} + \bar{A}_{0}e^{-i \omega t})$ and $B(t)=\frac{1}{2}(B_{0}e^{i \omega t} + \bar{B}_{0}e^{-i \omega t})$, then
+
+
+\begin{eqnarray}
+<A(t)B(t)> &:=& lim_{T \to \infty} \frac{1}{T} \int_{0}^{T}A(t)B(t) dt \nonumber \\
+                 &=& lim_{T \to \infty} \frac{1}{T} \int_{0}^{T} \frac{1}{4}(A_{0}e^{i \omega t} + \bar{A}_{0}e^{-i \omega t})(B_{0}e^{i \omega t} + \bar{B}_{0}e^{-i \omega t})dt \nonumber \\
+                 &=& lim_{T \to \infty} \frac{1}{T} \int_{0}^{T} \frac{1}{4}(A_{0}\bar{B}_{0} + \bar{A}_{0} B_{0} + A_{0}B_{0}e^{i 2\omega t}+ \bar{A}_{0}\bar{B}_{0}e^{-i2 \omega t})dt \nonumber \\
+                 &=& lim_{T \to \infty} \frac{1}{T} \int_{0}^{T} \frac{1}{4}(A_{0}\bar{B}_{0} + \bar{A}_{0} B_{0} + A_{0}B_{0}e^{i 2\omega t}+ \bar{A}_{0}\bar{B}_{0}e^{-i2 \omega t})dt \nonumber \\
+                 &=& \frac{1}{2} \Re (A_{0}\bar{B}_{0}).
+\end{eqnarray}                 
+
+
+
+
+
+
+

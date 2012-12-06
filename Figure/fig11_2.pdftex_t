@@ -1,0 +1,27 @@
+\begin{picture}(0,0)%
+\includegraphics{Figure/fig11_2.pdf}%
+\end{picture}%
+\setlength{\unitlength}{1163sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(11781,9315)(373,-8641)
+\put(8281,-4201){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.69,0}$B=\mu H$}%
+}}}}
+\put(11234,-5429){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}$H$}%
+}}}}
+\put(6093,-205){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}$B$}%
+}}}}
+\put(8911,-6226){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.82,0,.82}$B=B_0 - 2 H$}%
+}}}}
+\put(2971,-4021){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,.56}$B=B(H)$}%
+}}}}
+\put(3961,-736){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.82,0,.82}$B_0=0$}%
+}}}}
+\put(5166,-312){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.82,0,.82}$B_0$}%
+}}}}
+\end{picture}%

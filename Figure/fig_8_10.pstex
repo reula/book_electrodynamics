@@ -1,0 +1,184 @@
+%!PS-Adobe-2.0 EPSF-2.0
+%%Title: fig_8_10.fig
+%%Creator: fig2dev Version 3.2 Patchlevel 5
+%%CreationDate: Fri Jun  5 20:18:58 2009
+%%For: reula@pati (Oscar Reula)
+%%BoundingBox: 0 0 200 209
+%Magnification: 1.1547
+%%EndComments
+%%BeginProlog
+/$F2psDict 200 dict def
+$F2psDict begin
+$F2psDict /mtrx matrix put
+/col-1 {0 setgray} bind def
+/col0 {0.000 0.000 0.000 srgb} bind def
+/col1 {0.000 0.000 1.000 srgb} bind def
+/col2 {0.000 1.000 0.000 srgb} bind def
+/col3 {0.000 1.000 1.000 srgb} bind def
+/col4 {1.000 0.000 0.000 srgb} bind def
+/col5 {1.000 0.000 1.000 srgb} bind def
+/col6 {1.000 1.000 0.000 srgb} bind def
+/col7 {1.000 1.000 1.000 srgb} bind def
+/col8 {0.000 0.000 0.560 srgb} bind def
+/col9 {0.000 0.000 0.690 srgb} bind def
+/col10 {0.000 0.000 0.820 srgb} bind def
+/col11 {0.530 0.810 1.000 srgb} bind def
+/col12 {0.000 0.560 0.000 srgb} bind def
+/col13 {0.000 0.690 0.000 srgb} bind def
+/col14 {0.000 0.820 0.000 srgb} bind def
+/col15 {0.000 0.560 0.560 srgb} bind def
+/col16 {0.000 0.690 0.690 srgb} bind def
+/col17 {0.000 0.820 0.820 srgb} bind def
+/col18 {0.560 0.000 0.000 srgb} bind def
+/col19 {0.690 0.000 0.000 srgb} bind def
+/col20 {0.820 0.000 0.000 srgb} bind def
+/col21 {0.560 0.000 0.560 srgb} bind def
+/col22 {0.690 0.000 0.690 srgb} bind def
+/col23 {0.820 0.000 0.820 srgb} bind def
+/col24 {0.500 0.190 0.000 srgb} bind def
+/col25 {0.630 0.250 0.000 srgb} bind def
+/col26 {0.750 0.380 0.000 srgb} bind def
+/col27 {1.000 0.500 0.500 srgb} bind def
+/col28 {1.000 0.630 0.630 srgb} bind def
+/col29 {1.000 0.750 0.750 srgb} bind def
+/col30 {1.000 0.880 0.880 srgb} bind def
+/col31 {1.000 0.840 0.000 srgb} bind def
+
+end
+save
+newpath 0 209 moveto 0 0 lineto 200 0 lineto 200 209 lineto closepath clip newpath
+-22.3 208.9 translate
+1 -1 scale
+
+/cp {closepath} bind def
+/ef {eofill} bind def
+/gr {grestore} bind def
+/gs {gsave} bind def
+/sa {save} bind def
+/rs {restore} bind def
+/l {lineto} bind def
+/m {moveto} bind def
+/rm {rmoveto} bind def
+/n {newpath} bind def
+/s {stroke} bind def
+/sh {show} bind def
+/slc {setlinecap} bind def
+/slj {setlinejoin} bind def
+/slw {setlinewidth} bind def
+/srgb {setrgbcolor} bind def
+/rot {rotate} bind def
+/sc {scale} bind def
+/sd {setdash} bind def
+/ff {findfont} bind def
+/sf {setfont} bind def
+/scf {scalefont} bind def
+/sw {stringwidth} bind def
+/tr {translate} bind def
+/tnt {dup dup currentrgbcolor
+  4 -2 roll dup 1 exch sub 3 -1 roll mul add
+  4 -2 roll dup 1 exch sub 3 -1 roll mul add
+  4 -2 roll dup 1 exch sub 3 -1 roll mul add srgb}
+  bind def
+/shd {dup dup currentrgbcolor 4 -2 roll mul 4 -2 roll mul
+  4 -2 roll mul srgb} bind def
+/$F2psBegin {$F2psDict begin /$F2psEnteredState save def} def
+/$F2psEnd {$F2psEnteredState restore end} def
+
+$F2psBegin
+10 setmiterlimit
+0 slj 0 slc
+ 0.07274 0.07274 sc
+%%EndProlog
+%
+% Fig objects follow
+%
+% 
+% here starts figure with depth 50
+% Polyline
+0 slj
+0 slc
+7.500 slw
+gs  clippath
+2637 596 m 2728 475 l 2680 439 l 2589 560 l 2589 560 l 2685 482 l 2637 596 l cp
+eoclip
+n 1345 2269 m
+ 2695 469 l gs col1 s gr gr
+
+% arrowhead
+n 2637 596 m 2685 482 l 2589 560 l 2637 596 l  cp gs col1 1.00 shd ef gr  col1 s
+% Polyline
+gs  clippath
+2766 596 m 2731 449 l 2673 463 l 2708 610 l 2708 610 l 2710 487 l 2766 596 l cp
+eoclip
+n 2931 1416 m
+ 2706 471 l gs col0 s gr gr
+
+% arrowhead
+n 2766 596 m 2710 487 l 2708 610 l 2766 596 l  cp gs 0.00 setgray ef gr  col0 s
+% Polyline
+ [60] 0 sd
+n 2926 1410 m
+ 2325 968 l gs col0 s gr  [] 0 sd
+% Polyline
+gs  clippath
+2819 1501 m 2952 1429 l 2923 1376 l 2791 1448 l 2791 1448 l 2911 1418 l 2819 1501 l cp
+eoclip
+n 1350 2265 m
+ 2925 1410 l gs col1 s gr gr
+
+% arrowhead
+n 2819 1501 m 2911 1418 l 2791 1448 l 2819 1501 l  cp gs col1 1.00 shd ef gr  col1 s
+% Polyline
+gs  clippath
+1299 553 m 1389 431 l 1340 396 l 1250 517 l 1250 517 l 1346 439 l 1299 553 l cp
+eoclip
+n 914 1027 m
+ 1356 426 l gs col31 s gr gr
+
+% arrowhead
+n 1299 553 m 1346 439 l 1250 517 l 1299 553 l  cp gs col31 1.00 shd ef gr  col31 s
+% Polyline
+gs  clippath
+446 644 m 324 554 l 289 603 l 410 693 l 410 693 l 332 598 l 446 644 l cp
+eoclip
+n 920 1030 m
+ 319 588 l gs col31 s gr gr
+
+% arrowhead
+n 446 644 m 332 598 l 410 693 l 446 644 l  cp gs col31 1.00 shd ef gr  col31 s
+% Polyline
+2 slj
+15.000 slw
+n 2275 30 m 2277 32 l 2282 36 l 2290 44 l 2302 55 l 2318 70 l
+ 2337 88 l 2359 109 l 2383 132 l 2407 155 l 2431 178 l
+ 2454 201 l 2476 224 l 2496 245 l 2515 265 l 2533 284 l
+ 2549 302 l 2564 319 l 2577 336 l 2590 353 l 2602 370 l
+ 2614 387 l 2626 404 l 2637 422 l 2648 440 l 2659 459 l
+ 2669 479 l 2680 499 l 2691 520 l 2701 542 l 2711 564 l
+ 2721 587 l 2731 610 l 2741 634 l 2750 657 l 2759 681 l
+ 2767 704 l 2775 727 l 2783 750 l 2790 773 l 2797 795 l
+ 2804 817 l 2810 839 l 2816 861 l 2822 883 l 2828 905 l
+ 2833 928 l 2839 951 l 2845 975 l 2850 999 l 2856 1024 l
+ 2862 1050 l 2867 1077 l 2872 1103 l 2878 1131 l 2883 1158 l
+ 2888 1185 l 2893 1212 l 2897 1239 l 2902 1265 l 2906 1291 l
+ 2910 1317 l 2914 1342 l 2918 1367 l 2921 1391 l 2925 1416 l
+ 2928 1438 l 2931 1461 l 2934 1484 l 2937 1508 l 2940 1532 l
+ 2943 1557 l 2946 1582 l 2949 1608 l 2951 1634 l 2954 1661 l
+ 2957 1687 l 2959 1714 l 2961 1741 l 2963 1768 l 2965 1794 l
+ 2967 1820 l 2968 1846 l 2969 1871 l 2970 1895 l 2971 1919 l
+ 2972 1942 l 2972 1965 l 2972 1987 l 2972 2009 l 2971 2033 l
+ 2971 2057 l 2970 2081 l 2969 2105 l 2967 2130 l 2966 2154 l
+ 2964 2179 l 2962 2205 l 2959 2230 l 2957 2255 l 2954 2280 l
+ 2951 2305 l 2948 2329 l 2945 2353 l 2941 2375 l 2938 2397 l
+ 2935 2419 l 2931 2439 l 2928 2458 l 2924 2477 l 2921 2495 l
+ 2918 2513 l 2913 2533 l 2909 2554 l 2904 2574 l 2900 2594 l
+ 2894 2616 l 2889 2638 l 2883 2662 l 2876 2687 l 2869 2713 l
+ 2861 2739 l 2854 2766 l 2847 2790 l 2841 2812 l 2836 2828 l
+ 2833 2840 l 2831 2847 l
+ 2830 2850 l gs col21 s gr 
+% here ends figure;
+$F2psEnd
+rs
+showpage
+%%Trailer
+%EOF

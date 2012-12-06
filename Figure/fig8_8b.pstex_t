@@ -1,0 +1,19 @@
+\begin{picture}(0,0)%
+\includegraphics{Figure/fig8_8b.pstex}%
+\end{picture}%
+\setlength{\unitlength}{2186sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(6270,3615)(519,-3698)
+\put(1253,-3383){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}$\vex(s)$}%
+}}}}
+\put(1883,-1898){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{1,0,1}$\frac{d\vex(s)}{ds}$}%
+}}}}
+\put(6113,-233){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.56,0,.56}wire}%
+}}}}
+\end{picture}%

@@ -1,0 +1,13 @@
+\begin{picture}(0,0)%
+\includegraphics{Figure/fig_21_null_planes.pstex}%
+\end{picture}%
+\setlength{\unitlength}{3522sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(3194,3194)(-21,-1433)
+\end{picture}%

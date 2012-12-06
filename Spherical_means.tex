@@ -1,0 +1,90 @@
+\documentclass[a4paper,10pt]{scrreprt}
+
+\usepackage{latexsym,graphics,pictex,epsfig,colordvi}
+
+
+\input{format}
+
+
+
+% Title Page
+\title{}
+\author{}
+
+
+\begin{document}
+%\maketitle
+\input{extdef}
+
+
+The spherical mean of a function $f(\vex):R^3 \to R$ is defined by
+
+\[
+ M_t(f)(\vex) := \frac{1}{4\pi} \int_{S^2} f(\vex + t\ven) \; d\Omega
+\]
+%
+Where $\ven$ is a unit vector which runs over the unit sphere. 
+So this is the average of the function $f$ on a sphere of radius $t$ centered at $\vex$.
+Notice that $M_0(f)(\vex) = f(\vex)$. This average has very usefull properties and play a role in understanding solutions to the Poisson equation and to the wave equation as we shall see now.
+
+Proposition:
+Given any smooth function $g(\vex):R^3 \to R$,
+\[
+ \phi(t,\vex) := t \; M_t(g(\vex))
+\]
+%
+satisfies the wave equation with initial data $(\phi(0,\vex)=0, \partial_t \phi(t,\vex)|_{t=0} = g(\vex))$.
+
+\proof
+
+First notice that 
+
+
+\begin{eqnarray}
+  \partial_t M_t(g(\vex)) &=& \frac{1}{4\pi} \int_{S^2} \partial_t g(\vex + t\ven) \;  d\Omega \nonumber \\
+                          &=& \frac{1}{4\pi} \int_{S^2} \grad g(\vex + t\ven) \cdot \ven \; d\Omega \nonumber   \\
+                          &=& \frac{1}{4\pi t^2} \int_{S^2} \grad g(\vex + t\ven) \cdot \ven \; t^2 d\Omega 
+\end{eqnarray}
+%
+The last term above is just an integral on a sphere of radius $t$ of the gradient of a function normal to the surface, so we can use Gauss theorem to conclude that:
+
+\begin{eqnarray}
+  \partial_t M_t(g(\vex)) &=& \frac{1}{4\pi t^2} \int_{B_t(\vex)} \Delta g(\vex + t\ven) \; dV \nonumber \\
+                          &=& \frac{1}{4\pi t^2} \int_{B_t(\vex)} \Delta_x g(\vex + t\ven) \; dV \nonumber \\
+		          &=& \frac{1}{4\pi t^2} \int_0^t \int_{S^2} \Delta_x g(\vex + t\ven)\;  d\Omega\;  \tau^2\;  d\tau \nonumber  \\
+                          &=& \frac{1}{t^2} \int_0^t \Delta_x M_t(g(\vex)\; \tau^2\;  d\tau 
+\end{eqnarray}
+%
+where $B_t(\vex)$ is a ball of radius $t$ centered at $\vex$, in the second line we change to the Laplacian with respect to $\vex$ (just a coordinate change), and   in the tird line we had writen the integral in spherical coordinates. Finally we re-write the expression in terms of spherical means.
+Thus, multiplying by $t^2$ and taking a derivative we get,
+
+\[
+ \partial_t (t^2 \partial_t M_t(g(\vex)) = t^2 \Delta M_t(g(\vex))
+\]
+
+Using now that $M_t(g(\vex)) = \phi(t,\vex)/t$ in the expression above we get, 
+
+\begin{eqnarray}
+ \partial_t (t^2 \partial_t M_t(g(\vex)) &=& t^2 \Delta M_t(g(\vex)) \nonumber \\
+ \partial_t (t^2 \partial_t (\phi(t,\vex)/t)) &=& t \Delta M_t(\phi(t,\vex)) \nonumber \\
+ \partial_t (t^2 (\partial_t \phi(t,\vex)/t - \phi(t,\vex)/t^2) &=& t \Delta M_t(\phi(t,\vex)) \nonumber \\
+ \partial_t (t \partial_t \phi(t,\vex) - \phi(t,\vex)) &=& t \Delta M_t(\phi(t,\vex)) \nonumber \\
+ t \frac{\partial^2  \phi(t,\vex)}{\partial t^2} &=& t \Delta M_t(\phi(t,\vex)),
+\end{eqnarray}
+%
+from which the proposition follows. 
+
+
+
+
+
+
+
+
+
+
+
+\begin{abstract}
+\end{abstract}
+
+\end{document}          

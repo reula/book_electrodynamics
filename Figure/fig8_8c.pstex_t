@@ -1,0 +1,23 @@
+\begin{picture}(0,0)%
+\includegraphics{Figure/fig8_8c.pstex}%
+\end{picture}%
+\setlength{\unitlength}{4387sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(3124,2396)(949,-3540)
+\put(2581,-3286){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}$\vex(s)$}%
+}}}}
+\put(3878,-2071){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}$\frac{d\vex(s)}{ds}$}%
+}}}}
+\put(1478,-2566){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}$\vex$}%
+}}}}
+\put(1163,-1403){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,0}$d\veA(\vex)$}%
+}}}}
+\put(2003,-1943){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}$\vex-\vex(s)$}%
+}}}}
+\end{picture}%

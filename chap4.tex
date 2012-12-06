@@ -1,0 +1,916 @@
+%\documentstyle{book} \input{extdef} \input{format} \begin{document}
+
+\chapter{Stationary Solutions: Electrostatics}
+
+\section{Stationary and Static Solutions}
+
+Definition: We   call a solution {\bf Stationary} if it is
+invariant under time translation, that is
+\begin{eqnarray*} 
+\veE_{T} (t, \vex) & := & \veE (t - T, \vex) = \veE(t, \vex), \;\;\mbox{and}\\
+\veB_{T} (t, \vex) & := & \veB (t - T, \vex) = \veB(t, \vex), \;\; \forall T,
+\end{eqnarray*}
+\noindent
+that is, they are independent of time. Naturally for this to happens the
+sources must also be  time independent. For these solutions all time
+derivative vanish and so the equations becomes, 
+
+\begin{eqnarray*}
+c \grad \wedge \veB(\vex) & = & 4 \pi \veJ(\vex)  \\
+c \grad \wedge \veE(\vex) & = & 0 \\
+\grad \cdot \veE(\vex) & = & 4 \pi \rho(\vex)\\
+\grad \cdot \veB(\vex) & = & 0 .
+\end{eqnarray*}
+
+Note that the equations are now decoupled, we have two equations for
+$\veE(\vex)$ and two equations for $\veB(\vex)$. Note also that since
+\(\frac{\partial \rho}{\partial t} = 0\), the continuity equation implies
+\(\grad \cdot \veJ(\vex) = 0\), a necessary condition for the first
+equation above to have a solution. If furthermore we require the solutions
+to be invariant under time inversion, that is, 
+\begin{eqnarray*}
+\veE_{I}(t, \vex) & := & \veE(- t, \vex)  =  \veE(t, \vex), \\
+\veB_{I}(t, \vex) & := & -\veB(-t, \vex) = \veB(t, \vex), \\
+\rho_{I}(t, \vex) & := & \rho(t, \vex)   = \rho(t, \vex), \\
+ \veJ_{I}(t,  \vex) &  := & - \veJ(- t, \vex) = +\veJ(t, \vex),
+\end{eqnarray*}
+
+\noindent
+we see that the independence of the solution on the time variable imply
+\(\veB(\vex) = \veJ(\vex) = 0\), and so only the two equations for $\veE$
+remain. 
+%
+We shall call this solutions \textbf{static} solutions, and their study
+\textbf{electrostatics}.
+%
+The study of the stationary solution is completed by studying the
+remaining two equations (for \(\veB(\vex))\) and is called
+\textbf{magnetostatics}.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Electrostatics}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+The equations of electrostatics are:
+
+\[
+\grad \wedge \veE(\vex) = 0 \;\; , \;\; \grad \cdot \veE(\vex) = 4 \pi
+\rho(\vex).
+\]
+
+To solve them we make the ansatz, \(\veE = - \grad \phi\).  Then it is
+ease to see that the first equation is trivially satisfied, \(\grad \wedge
+\veE = - \grad \wedge \grad \phi \equiv 0\), while the second becomes
+Poison's equation:
+\[
+\Delta \phi(\vex) = - 4 \pi \rho(\vex).
+\]
+
+We shall discuss this equation during the rest of the chapter.
+ 
+
+How general is the ansatz we have used? Or in other words, are all
+solutions of the electrostatic equations gradients of some functions? 
+
+The answer to this problem is completely known and there are precise
+conditions which guarantee uniqueness. When these conditions 
+are not meet, there are other solutions. In most cases in
+electrostatics the ansatz suffices, but we shall see in
+magnetostatics an example where it fails. 
+
+\subsection{The General Solution for Isolates Systems}
+
+An isolated system in physics means a system on which  no 
+external force acts, that is a system left on its own. In electrostatics
+means 
+a system of charges that has finite extension and which generates its own
+electric field. This last condition is imposed requiring the electric
+field generated to decay sufficiently fast \((\mid \veE \mid = 0
+(\frac{1}{r^{2}}))\) at large distances~\footnote{Since \(\veE = - \grad
+\phi\) we see that \(\phi (\vex) \to \phi_{0}, as, r \to \infty\),
+and we choose without loss of generality this constant to be zero, thus,
+\(\phi(\vex) \to 0\) as \(r \to \infty\).}. This is supposed to incorporate the
+common experience that the influence of a system into another decreases
+when the distance between them increases. 
+
+We now look to the general solution with this asymptotic condition. To do
+that we observe that Poison's equation can be considered the limit when
+\(c \to \infty\) of the inhomogeneous wave equation, 
+\[
+\frac{1}{c^{2}} \frac{\partial^{2} \phi}{\partial t^{2}} - \Delta \phi = 4
+\pi \rho.
+\]
+
+But we saw that the inhomogeneous wave equation had as general solution,
+\begin{eqnarray*}
+\phi (t, \vex) & = & \frac{\partial}{\partial t} (t M_{ct}(\varphi(0, \vex)))
++ t M_{ct} (\frac{\partial \varphi(t, \vex)}{\partial t} \mid_{t=0})\\
+& & +\; 4 \pi \int_{0}^{t} c^2 \tilde{t} M_{c\tilde{t}} (\rho(t - \tilde{t},
+\vex))\; d\tilde{t}.
+\end{eqnarray*}
+
+Taking $t\neq 0$,~\footnote{We need $t\neq 0$ so that we can get rid of the initial data, which in the limit propagates with faster and faster speed and so goes away.} 
+replacing in the last integral $c\tilde{t}$ by $r$, and taking the limit \(c \to \infty\) we get, 
+
+\[
+\phi (t, \vex) = \lim_{c \to \infty} \int_{0}^{tc} 4 \pi \frac{M_{r}(\rho(t - r/c, \vex))}{r} \;r^2 \;dr;
+\]
+%
+where we have used the condition 
+\(\varphi(0, \vex) \to 0,\), 
+and 
+\(\frac{\partial \varphi}{\partial t}(t, \vex)\)
+ as 
+\(\mid\vex \mid \to \infty \) 
+to eliminate the first two terms. 
+Using the definition of \(M_{r}\), a time independent
+$\rho$, and a new variable \(\vex' = \vex - r\ven\), we get, 
+\begin{eqnarray}
+\phi (t, \vex) = \phi (\vex) &=& \lim_{c \to \infty} \int_{0}^{tc} 4 \pi \frac{\rho(t - r/c, \vex - r\ven)}{r} \;r^2 \;dr\; d\Omega \nonumber \\
+                             &=& \lim_{c \to \infty} \int_{0}^{tc} 4 \pi \frac{\rho(t - r/c, \vex - \vey)}{|\vey|} \;d^3\vey \nonumber \\
+                             &=& \int_{\re3} 4 \pi \frac{\rho(\vex - \vey)}{|\vey|} \;d^3\vey \label{Poisson_other} \\
+                             &=& \int_{\re3} \frac{\rho (\vex')}{\mid \vex - \vex' \mid} \;\; d^3 \vex' \nonumber
+\end{eqnarray}
+and this, we claim, is the general solution to Poison's equation in
+$\re3$. It is instructive to check this directly, we do that next:
+\[
+\Delta \phi (\vex) = \int_{\re3} \Delta (\frac{\rho(\vex')}{\mid \vex - \vex'\mid})\; d^3 \vex' 
+                   = \int_{\re3} \Delta (\frac{1}{\mid \vex - \vex'\mid}) \rho(\vex') \; d^3 \vex' 
+\]
+%
+But
+\[
+\Delta(\frac{1}{\mid \vex - \vex'\mid}) 
+= 
+- \grad \cdot (\frac{\vex - \vex'}{\mid \vex - \vex' \mid^3}) 
+= 
+- \frac{3}{\mid \vex - \vex'\mid^3}
++ 3 \frac{(\vex - \vex') \cdot (\vex - \vex')}{\mid \vex - \vex'\mid^{5}} = 0
+\]
+if \(\vex \neq \vex'\).
+
+Therefore, if 
+\(\Delta \frac{1}{\mid \vex - \vex' \mid}\) 
+were a function of $\vex'$, as is for \(\vex \neq \vex'\), then the integral above would
+give zero~\footnote{The integral of a function which zero everywhere except at a point vanishes.}
+ and we would have, \(\Delta \phi (\vex) = 0\)! Thus we conclude
+that \(\Delta \frac{1}{\mid \vex - \vex'\mid}\) is not a function, this
+is because we are trying to take derivatives of a functions
+\((\frac{1}{\mid \vex - \vex'\mid})\) where it is not differentiable.
+
+Thus we must proceed with certain care and treat the equation in the sense of distributions.
+That is, we think on it as applied to a smooth compactly supported test funcion $\psi(\vex)$.
+We define 
+
+\begin{equation}
+ T_{K\rho}(\psi):= \int_{\re3} \int_{\re3} \frac{\rho(\vex') \psi(\vex)}{|\vex - \vex'|}\; d^3\vex'\; d^3\vex
+\end{equation}
+
+We want to show now that,
+
+\begin{equation}
+ \Delta T_{K\rho}(\psi) = -4\pi T_{\rho}(\psi) := -4\pi \int_{\re3} \rho(\vex)\psi(\vex)\; d^3\vex.
+\end{equation}
+%
+But by definition,
+
+\begin{eqnarray}
+ \Delta T_{K\rho}(\psi) &:=&  T_{K\rho}(\Delta \psi) \nonumber \\
+                       &=&  \int_{\re3} \int_{\re3} \frac{\rho(\vex') \Delta \psi(\vex)}{|\vex - \vex'|}\; d^3\vex'\; d^3\vex  \nonumber \\
+                       &=& - \int_{\re3} \int_{\re3} \rho(\vex') \grad \frac{1}{|\vex - \vex'|}\cdot \grad \psi(\vex)\; d^3\vex'\; d^3\vex \nonumber \\
+                       &=& \int_{\re3} \int_{\re3} \rho(\vex') \frac{(\vex - \vex')\cdot \grad \psi(\vex)}{|\vex - \vex'|^3} \; d^3\vex'\; d^3\vex 
+\end{eqnarray}
+%
+where in the third line the integration by parts is valid because the gradient of $\frac{1}{|\vex - \vex'|}$ is integrable,
+and the boundary term vanishes because $\psi(\vex)$ is of compact support.
+We now perform a change of variables to $\vey = \vex - \vex'$, $d^3\vey = d^3\vex$ and then a change to spherical coordinates in the new variable $\vey$, to we obtain:
+
+\begin{eqnarray}
+ \Delta T_{K\rho}(\psi) &=& \int_{\re3} \int_{\re3} \rho(\vex') \frac{\vey\cdot \grad \psi(\vey + \vex')}{|\vey|^3} \;                               d^3\vex'\; d^3\vey \nonumber \\
+                       &=& \int_{\re3} \int_0^{\infty} \int_{S^2} \rho(\vex') \partial_{r} \psi(r\ven + \vex') \;dr d\Omega \; d^3\vex' \nonumber \\
+		       &=& \int_{\re3} \int_{S^2} \rho(\vex')[-\psi(\vex')] \; d\Omega \; d^3\vex' \nonumber \\
+                       &=& -4\pi \int_{\re3} \rho(\vex')\psi(\vex') \; d^3\vex' \nonumber \\
+\end{eqnarray}
+%
+where we have used that $\ven\cdot \grad \psi = \partial_r \psi$, and again that $\psi$ is compactly supported to elliminate one term in performing the radial integration. We finally have used that the solid angle integral gives $4\pi$.
+
+
+Even when it is clear that \(\Delta (\frac{1}{\mid \vex - \vex'\mid})\) is
+not a function, it is often treated like one to make formal calculations,
+and a multiple of it is called the  
+\textbf{Dirac's Delta} {\it function}, \( \delta(\vex - \vex')\), 
+
+\begin{equation}
+\label{eqn:Poisson_delta}
+\Delta(\frac{1}{\mid \vex - \vex'\mid}) := - 4 \pi \delta(\vex - \vex')
+\end{equation}
+
+
+Notice that the calculation done would imply (if the Dirac's Delta were a function),
+\[
+\int_{\re3} \delta(\vex - \vex') \rho(\vex') \; d^3 \vex' = \rho(\vex),
+\]
+for $\rho(\vex)$ sufficiently smooth. This is a convenient abuse of notation for doing
+some calculations, but many times leads to nonsense.
+
+\ejer{Show directly (\ref{eqn:Poisson_delta}).}
+
+%\ejer{Use eqn. (\ref{Poisson_other}) to reach the same conclusion without using distributions.}
+
+
+So far we have found a solution corresponding to an isolated system of
+charges, how unique is that solution? Are there more? The answer is that
+clearly there are lot of solutions, any solution to Laplace's equation
+(the homogeneous, i.e. vacuum, Poison's equation) can be also added to the
+one already found and the result will also be a solution. For instance we
+could add: 
+\begin{eqnarray*}
+\phi_{0} (\vex) & = & \phi_{0} = cnst ,\\
+\phi_{1} (\vex) & = & a x + by + cz, \\
+\phi_{2} (\vex) & = & a_{1} yz + a_2 x z + a_3 x y + \tilde{a}_{1} (y^2 -
+z^2) + \tilde{a}_{2} (x^2 - z^2) + \tilde{a}_{3}(x^2 - y^2),
+\end{eqnarray*}
+where, \( \phi_{0}, a, b, c, a_1, a_2, a_3, \tilde{a}_{1},
+\tilde{a}_{2} \) and \(\tilde{a}_{3}\) are arbitrary constants. 
+
+\ejer{ Show that in the class \(\phi_{2}(\vex)\) there are only five
+linearly independent terms.}
+
+\ejer{ Find all (linearly independent) solutions which are cubic in the
+combination \(x, y, z,\) that is terms with $x^{\alpha},
+y^{\beta}, z^{\gamma}$ and 
+\(\alpha + \beta + \gamma = 3,\) with \(\alpha, \beta, \gamma \) positive
+or null integers.} 
+
+Thus, to single out a unique solution one must impose \textbf{boundary
+conditions}, in this case asymptotic conditions, which are given by the
+physics of the problem. As we already saw, the condition in this case
+should be: $\phi(\vex) \to 0$ as $\mid \vex \mid \to \infty$. If we impose
+it we do get uniqueness.
+
+\btheo
+\label{teo:uniqueness_Poisson}
+
+If $\phi(\vex)$ decays sufficiently fast at infinity, and satisfies
+Poisons equation~\footnote{ Some conditions are needed on $\rho(\vex)$ to
+ensure this, basically the source must be smooth enough and decay at
+infinity fast enough so that the solution behaves in such a way that all
+integrals in the proof that follows are well defined. The decay condition,
+\(\mid \rho(\vex) \mid < \frac{c}{\mid \vex \mid^{3}}\), is sufficient.}, 
+\[
+\Delta \phi(\vex) = 4 \pi \rho(\vex).
+\]
+
+Then $\phi(\vex)$ is unique and therefore  given by 
+\[
+\phi(\vex) = \int \frac{\rho(\vex')}{\mid \vex - \vex' \mid} \; d^3 \vex'.
+\]
+\eteo
+
+{\bf Proof:} Assume that there are two solutions with the required decay
+properties, \(\phi_{1} (\vex)\) and \(\phi_{2} (\vex)\). Then their
+difference, \(\varphi(\vex) = \phi_{1} (\vex) - \phi_{2} (\vex)\) also has
+the required decay properties and satisfies Laplace's equation, 
+\[
+\Delta \varphi (\vex) = 0 
+\]
+
+Multiply this equation by $- \varphi$ and integrate over all space, 
+\begin{eqnarray*}
+0 & = & \int_{\re3} - \varphi \Delta \varphi \; d^3 \vex  \\
+  & = & \int_{\re3} - \varphi \grad \cdot \grad \varphi \; d^3 \vex \\ 
+  & = & \int_{\re3} [\grad \cdot (- \varphi \grad \varphi) + \grad \varphi \cdot \grad \varphi] \; d^3 \vex \\
+  & = & \int_{\re3} \grad \varphi \cdot \grad\varphi \; d^3 \vex - \lim_{r \to
+\infty} \int_{s(r)} - \varphi \; \ven \cdot \grad \varphi \; d^2 S,
+\end{eqnarray*}
+
+\noindent
+where in the last steep we have used Gauss theorem.
+
+If \(\mid \varphi(\vex) \mid < \frac{c}{\mid \vex \mid}\) and \(\mid \grad
+\varphi(\vex) \mid < \frac{c}{\mid \vex \mid^{2}}\) for sufficiently big
+\(\mid \vex \mid\), then the surface integral tends to zero as $r \to
+\infty$, and we get 
+\[
+\int_{\re3} \grad \varphi \cdot \grad \varphi \; d^3 \vex = 0.
+\]
+
+Thus, \(\grad \varphi(\vex) = 0\) and since \(\varphi (\vex) \to 0\) as $r \to
+\infty$ we have \(\varphi (\vex) \equiv 0\), everywhere and uniqueness is established.
+
+\remark{ The application of Gauss theorem above is called {\sl first Green
+Identity.}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Conductors}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+So far we have shown that given a system or distribution of charges in an
+isolated region of space we have a unique solution and we have an explicit
+formula for it. One could think that now it is a question of just doing
+the integral for the given source. Unfortunately this is not so for in
+most cases we do not know where the charges are, for charges, if not
+completely fixed, are going to move and accommodate until an equilibrium
+configuration is found, and that equilibrium configuration depends on the
+electric field. 
+
+To see an example of the type of problem we envision consider any
+object, of copper say, of which you know its shape and which you know it
+has a given amount of charge, $q$. One does not know before finding
+the solution where the charges will be, for since the object is a conductor,
+the charges would move in its interior until all electric field inside
+vanishes, that is, until all forces upon them vanish, which is in this case
+the equilibrium configuration. 
+
+So this problem can not be solved using the formulae we gave. Although it
+will satisfy the equations! 
+
+
+How do we solve it? Let us see what we know about the solution. First we
+know that whatever the solution is, it should go to zero at infinity.
+Second that inside the conductor there should no be electric fields, that
+is \(\grad \phi = 0\) or \(\phi(\vex) = \phi_{0}\) inside $V$, where $V$
+is the volume occupied by it. 
+But since the charges are in the conductor
+and since \(\Delta \phi = - 4 \pi \rho\), we see that they must be at the
+surface of it.
+This implies, in the mathematical approximation
+we are making of a conductor, that $\grad \phi$ must be discontinuous
+across the surface of the conductor, for $\rho $ is discontinuous there, but
+it is only discontinuous along the normal to the conductor, so one expects
+that at the conductor's surface
+ only the normal component of \(\grad \phi \) will be discontinuous.
+%
+To see this we consider the following line integral along $\gamma $,
+see figure.
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig4_1.pstex_t}
+    \caption{A loop with zero circulation}
+    \label{fig:4_1}
+  \end{center}
+\end{figure}
+
+%\vspace{5cm}
+
+\[
+L = \int_{\gamma} \vel \cdot \grad \phi ds,
+\]
+where \(\gamma = \gamma(s), l = \frac{d \vex}{ds}\), that is ``the
+velocity at which we circulate along $\gamma$ if the parameter $s$ were
+the time".
+
+The value of that integral is the difference of the value of $\phi$ at the
+end of the curve and the value of $\phi$ at the beginning of the curve, so,
+since in this case the curve is closed we have, $L = 0$. That is 
+\[
+0 = \int_{\gamma} \vel \cdot \grad \phi \; dS = \int_{\gamma_{1}} \vel \cdot
+\grad \phi \; dS + \int_{\gamma_{2}} \vel \cdot \grad \phi \; dS +
+\int_{\gamma_{3}} \vel \cdot \grad \phi \; dS + \int_{\gamma_{4}} \vel \cdot
+\grad \phi \; dS,
+\]
+where we have split the integral into four ones, we now consider the limit
+when the curve approaches more and more the boundary of the conductor, in
+that case, $\gamma_{1} \to \gamma_{3}$ and $\gamma_{2} \to 0, \gamma_{4}
+\to 0$. Since we are assuming $\grad \phi$ discontinuous for finite we see
+that the integrals along $\gamma_{2}$ and $\gamma_{4}$ go to zero, for
+$\gamma_{2}$ and $\gamma_{4}$ go to zero and so, 
+\[
+0 = \int_{\gamma_{3}} \vel \cdot (\grad \phi_{i} - \grad \phi_{e})\; dS,
+\]
+where \((\grad \phi_{i}), (\grad \phi_{e})\) are the limiting value of
+\(\grad \phi\) from the inside and outside respectively. 
+Since the loop we
+were considering was arbitrary we conclude that \(\vel \cdot \grad
+\phi_{i} (\vex) = \vel \cdot \grad \phi_{e} (\vex)\), where $\vel$ is
+any tangential vector to the boundary and so that the tangential components
+of \(\grad \phi\) are continuous across the boundary of a conductor. Thus
+since inside \(\veE_{i} = - (\grad \phi)_{i} = 0\), we see that at the
+boundary \((\grad \phi)_{e}\) can not have any tangential component. 
+This implies that $\phi_e$ at the boundary of the conductor is constant.
+This implies $\phi|_S = \phi_0$.
+
+What about the normal component? 
+%
+To study its discontinuity --it clearly must
+have one-- we consider now the following ``pill box" integral, see figure.
+That is, a flat box with one face inside the conductor and one outside,
+just the thin  sides go across the boundary.
+
+%\vspace{4cm}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig4_2.new.pstex_t}
+    \caption{A pill box}
+    \label{fig:4_2}
+  \end{center}
+\end{figure}
+
+
+\[
+ \int_{S} \ven \cdot \grad \phi \; d^2 s
+\]
+%
+where $\ven$ is the unit normal to the surface of the box, denoted by $S$, pointing
+towards the outside of the box.
+
+Using Gauss theorem we see that its value is
+ 
+\[
+\int_{box}  \grad \cdot (\grad \phi) \; d^3 \vex = -
+4 \pi \int_{box} \rho (\vex) \; d^3 
+\vex  
+\]
+%
+Taking now the limit when the faces of the box go flat on the boundary
+we see that the rim of the box in that limit does not contribute. 
+%
+Thus, 
+\[
+\int_{S} \hat{n}_i \cdot ((\grad \phi)_{i} + \int_{S} \hat{n}_e (\grad \phi)_{e}) \; d^2 s 
+= 
+\int_{S} \hat{n}_e \cdot ((\grad \phi)_{i} - (\grad \phi)_{e}) \; d^2 S 
+= 
+- 4\pi \int_{S} \sigma (\vex_{s}) \; d^2 S,
+\]
+where \(\sigma(\vex_{s})\) is now the \textbf{surface charge density},
+that is 
+\(\rho (\vex) = \delta (\vex - \vex_{s}) \cdot \sigma(\vex_{s})\).~\footnote{That is, \(T_{\rho}(\phi) = \int_S \sigma(x)\phi|_{S} \;dS\)}
+
+In the present case, \((\grad \phi)_{i} = 0 \) and so we have,
+\[
+ \int_{S} \hat{n}_e \cdot (\grad \phi)_{e} \; d^2 S = -\int_{S} \hat{n} \cdot
+\veE \; d^2 S = -4 \pi \int_{S} \sigma (\vex_{s}) \; d^2 S.
+\]
+
+Since the box was arbitrary we see that 
+\(\hat{n} \cdot \veE \mid_{S} = 4 \pi \sigma \mid_{S}\). 
+Thus, the normal component of $\veE$, and so of
+$\grad \phi$, at the boundary of the box is given by the charge density
+there, but we do not a priori know that charge density, so we do not
+a priori know the value of that component. Notice that we do know for this
+problem the total charge, which was assumed to be given. So we only know 
+\[
+\int_{S} \hat{n} \cdot \grad \phi \; d^2 S = 4\pi q,
+\]
+where $S$ is the conductor surface. 
+
+To summarize then, we only know that:
+
+\begin{enumerate}
+ \item \((\grad \phi)^{T} \mid_{s} = 0 \) that is \(\phi \mid_{s} = \phi_{0} \;\; \leftarrow \;\;\) unknown constant. 
+ \item \(\int_{S} \hat{n} \cdot \grad \phi \; d^2 S = -4 \pi q. \)
+ \item \(\phi(\vex) \to 0\) when \(\mid \vex \mid \to \infty\).
+\end{enumerate}
+
+Are these three conditions enough to determine $\phi(\vex)$ everywhere? The
+answer is in the following theorem:
+
+\btheo
+\label{teo:uniqueness_cond}
+Given a surface $S$ and knowing that 
+
+\begin{enumerate}
+ \item \(\phi \mid_{S} = cnst.\) (not   given)
+ \item  \(\int_{S} \hat{n} \cdot \grad \phi \; d^2 S = -4\pi q\)
+ \item \(\phi(\vex) \to 0 \;\;\;\ \mid \vex \mid \to \infty\) 
+\end{enumerate}
+
+Then there is a unique solution to the problem:
+
+\(\Delta \phi = 0\) inside and outside $S$.
+\eteo
+
+{\bf Proof:} We shall only prove uniqueness, to show existence amounts to know the core of the theory of elliptic equations,  Let $\phi_{1}$ and $\phi_{2}$ two solutions to \(\Delta
+\phi_{i} = 0\) in \(D = \re3 - V\), where $V$ is the volume occupied by
+conductor.
+
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig4_4.pstex_t}
+    \caption{Geometrical setting for theorem \ref{teo:uniqueness_cond} }
+    \label{fig:4_4}
+  \end{center}
+\end{figure}
+
+Then \(\phi_{1} \mid_{s} = c_{1}\) and \(\phi_{2} \mid_{s} = c_{2},\) with
+$c_{1}$ and $c_{2}$ two constants, and 
+
+\[
+\int_{S} \hat{n} \cdot \grad \phi_{i} \; d^2 S = -4\pi q.
+\]
+% 
+Thus \(\varphi = \phi_{1} - \phi_{2}\)
+satisfies \(\varphi \mid_{s} = c = c_{1} - c_{2} , \int_{s} \hat{n} \cdot
+\grad \varphi = 0\) and \(\varphi(\vex) \to 0\) as \(\mid \vex \mid \to
+\infty\), and furthermore~\footnote{ Note that
+the same proof of uniqueness holds if there are (fixed) charges in the
+region $D$, for the difference, $\varphi$, also satisfies Laplace's
+equation.} \(\Delta \varphi = 0\) in $D$.  
+
+Multiplying $\Delta \varphi$ by $ - \varphi$ and integrating over $D$ we get, 
+
+\begin{eqnarray*}
+0 & = & \int_{D} [- \varphi \Delta \varphi] \; d^3 \vex \\
+& = & \int_{D} [ - \grad \cdot (\varphi \grad \varphi) + \grad \varphi
+\cdot \grad \varphi] \; d^3 \vex \\
+& = & \int_{D} [\grad \varphi \cdot \grad \varphi] \; d^3 \vex - \int_{S(\infty)}
+\varphi \; \hat{n} \cdot \grad \varphi \; d^2 S + \int_{S} \varphi \; \hat{n} \cdot \grad
+\varphi \; d^2 S.
+\end{eqnarray*}
+
+Where in the second step we have used Gauss theorem, and in the integral
+over $S$ we use as $\ven$ the outer normal. From the decay assumptions we
+have that the first surface integral (at infinity) vanishes, while the
+second gives, 
+
+\[
+\int_{S} \varphi \hat{n} \cdot \grad \varphi \; d^2 S = c \int_{s} \hat{n} \cdot \grad \varphi \; d^2 S = 0 
+\]
+
+Thus, 
+
+\[ 
+\int_{D} [\grad \varphi \cdot \grad \varphi] \; d^3 \vex = 0
+\] 
+%
+and so
+\(\grad \varphi = 0\) in $D$, and \(\varphi(\vex) = cnst\) in $D$. But
+\(\varphi(\vex) \to 0\) as \( \mid \vex \mid \to \infty\) and so \(\varphi(\vex)
+= 0\) in $D$. 
+
+
+\ejem{Conducting ball with charge Q}
+
+
+
+
+We are given a ball of radious $a$, say, and charge $Q$ and ask to find the potential 
+outside it. 
+
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig4_3.pstex_t}
+    \caption{Point like charge outside a conducting sphere }
+    \label{fig:4_3}
+  \end{center}
+\end{figure}
+
+
+We know that at the surface's ball the electric field must be must be normal to it.
+That is, taking the coordinates's origin at the center of the ball, it must be radial so, 
+$\phi(\vex)|_{|\vex|=a} = \phi_0$, a constant.
+
+Thus the exterior problem is:
+
+\begin{enumerate}
+ \item \(\Delta \phi = 0 \) on $\re3 - B(r=a)$. 
+ \item \(\phi \mid_{S} = cnst.\) (not   given)
+ \item  \(\int_{S} \hat{n} \cdot \grad \phi \; d^2 S = -4\pi Q\)
+ \item \(\phi(\vex) \to 0 \;\;\;\ \mid \vex \mid \to \infty\), 
+\end{enumerate}
+%
+and it has a unique solution.
+
+The uniqueness of the solution and the symmetry of the problem imply the electric field
+is radial everywhere. Indeed, assume for contradiction that at some point $\vex_0$ it would
+not be radially pointing. Then performing a rotation which keeps $\vex_0$ fixed we would find another solution
+[for $R\veE(\vex_0)$ will then be different than $\veE(\vex_0)$]. But since the boundary conditions are not changed
+by a rotation the solution should not change and we  reach a contradiction.
+
+Thus, everywhere we must have $\phi(\vex) = \phi(r)$. But the only solution to Laplace's equation which only depend on the 
+radial coordinate are any linear combination of $\phi(r) = \phi_0$, a constant solution, and $\phi(r) = \frac{1}{r}$
+Since the solution must go to zero at infinity the constant contribution is ruled out and so 
+$\phi(r) = \frac{c}{r}$.
+To find the value for $c$ we must impose the condition on the total charge, namely,
+
+\[
+ 4\pi Q = -\int_{S} \hat{n} \cdot \grad \phi \; d^2 S = -\int_{S} \partial_r(\frac{c}{r})|_{r=a} r^2 d^2 \Omega = 4\pi c
+\]
+%
+Thus the solution is $\phi(\vex) = \frac{Q}{r}$. and the value of the potential at the boundary is $\phi_0=\frac{Q}{a}$.
+Notice that the relation among the potential and the charge is $Q\;=\;a \phi_0$ so the sphere capacity is $C=a$.
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+\ejer{ Show uniqueness in a region surrounded by a conductor.}
+
+\ejer{ Show that \(\phi \mid_{s} = f\), a given function at $S$, \(\Delta
+\phi = 4 \pi \rho\) outside $S$, and \(\phi(\vex) \to 0\) as \(\mid \vex
+\mid \to \infty\), implies \(\phi(\vex)\) is uniquely determined outside
+$S$.}
+
+
+\ejer{ Find an example that shows that, even if $\phi$ is known everywhere
+outside a surface $S$, we do not know its value inside, nor can determine
+$\rho$ inside. This is particularly strange because if $\rho$ were an
+analytic function, then $\phi$ would be analytic also, and so the
+knowledge of $\phi$ in an arbitrary open neighborhood of any point would
+determine completely $\phi$ everywhere.}
+
+\ejer{ Show that nevertheless some knowledge about $\rho$ inside $S$ we can
+obtain from the knowledge of $\phi$ at $S$, although indirectly. Hint: Use
+Coulomb's Law.}
+
+
+
+
+
+
+
+
+
+\subsection{The principle of superposition}
+
+Since Maxwell's equations are linear to any solution to the system one can add
+a homogeneous solution and obtain a new one (in general with different initial and
+boundary conditions). This is very helpfull! We illustrate this here:
+
+Supose we have the following configuration (see figure) of fixed charge density $\rho$, and
+conductors $\{S_i\}$, $i=1..N$, each with charges $\{Q_i\}$.
+Thus we are looking for a solution satisfying:
+
+\begin{enumerate}
+ \item $\phi|_{S_i}=\phi_0^i$, $i=1..N$ at the conductor surfaces.
+ \item $\Delta \phi = -4\pi \rho$ in the space outside de conductors.
+\end{enumerate}
+
+This seems to be complicated, but we can reduce it to simpler problems: We look for $N+1$
+solutions. The first one satisfying,
+
+\begin{enumerate}
+ \item $\phi|_{S_i}=0$, $i=1..N$
+ \item $\Delta \phi = -4\pi \rho$ 
+\end{enumerate}
+%
+This problem has a unique solution which we call $\phi_I$.
+
+We then solve the following set of equations:
+
+\begin{enumerate}
+ \item $\phi_j|_{S_j}=1$
+ \item $\phi_j|_{S_i}=0$, $j\neq i$
+ \item $\Delta \phi_j = 0$ 
+\end{enumerate}
+%
+They also have unique solutions, $\phi(\vex)_i$. We now scale them by the constants $\phi_0^i$ so that they satisfy the required boundary conditions. Then
+
+\[
+ \phi(\vex) = \phi_I(\vex) + \sum_i \phi_0^i \phi_i(\vex) 
+\]
+%
+satisfy the required boundary conditions for the first problem.
+Shortly we shall see how to do it when the total charges at each conductor is given.
+
+We could have also splitted the sources in simpler ones and solve a problem for each one of them
+and then sum all of them together. This is also very handy in solving some problems.
+
+\ejer{Show using these techniques, and Gauss theorem the solution to the following situation: There are two infinite
+flat conducting slabs held parallel to each other at a distance $L$. 
+Each one of thickness $l_1$ and $l_2$ respectible and charges $q_1$ and $q_2$. 
+Show:
+
+\begin{itemize}
+ \item The charge densities on each of the faces of each slab are equal and of opposite sign.
+ \item The charge densities on each of the two external faces are equal.
+ \item The value of the fields and charge densities are independent of the length.
+ \item What happens when the two charges are equal but opposite?
+\end{itemize}
+
+Hint: Think on the charge densities and forget about the conductors, except to impose the conditions that the field is
+zero inside them.
+}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{Example: [Method of Images]}
+
+Let us try to compute the potential field of a charge $q$ outside a
+conducting sphere at zero potential. We choose coordinate axis with
+origin at the center of the conducting sphere, which we assume has a
+radius $r = a$, and such that the point-like charge is located at
+coordinates \(\vex_{q} = (r, 0, 0)\). We notice that the problem has
+azimuthal symmetry around de x-axis, that is, symmetry under rotations
+along that axis, so the solution we are seeking should also have that
+symmetry. 
+Indeed, assume that this is not the case, then there would exist a
+solution without that symmetry, which nevertheless vanishes at the surface
+of the sphere of radius $a$ and has a source at \(\vex = (r, 0, 0)\). If
+we rotate that solution along the symmetry axis, the resulting function
+would also be a solution to Poison's equations with a charge at \(\vex =
+(r, 0, 0)\) and would also vanish at the surface $r = a$. But there could
+be at most one solution with those characteristics, so the rotated
+solution must be the same as the original, thus it must have the required
+symmetry. 
+If we pretend to continue the solution inside the sphere, then at the symmetry axis
+the equipotential surfaces can only become points or cross orthonormal to it.
+This suggest that we look there for a
+solution with point-like sources along the symmetry axis. We try with just
+one charge there, say at the point \(\vex_{q'} (r', 0, 0)\). Then, the
+potential due to these two charges is:
+\[
+\phi (\vex) = \frac{q}{\mid \vex - r \hat{x} \mid} + \frac{q'}{\mid \vex -
+r' \hat{x} \mid}.
+\]
+
+At the surface of the sphere $r = a$ we have $\vex = a \hat{n}$ and so, 
+
+\begin{eqnarray}
+\label{eqn:green_sphere}
+\phi (\vex) & = & 
+      \frac{q}{\mid a \hat{n} - r \hat{x} \mid} + \frac{q'}{\mid a \hat{n} - r' \hat{x} \mid} \nonumber \\
+& = & 
+      \frac{q}{\sqrt{a^2 + r^2 - 2 a \; r \hat{n} \cdot \hat{x}}} + \frac{q'}{\sqrt{a^2 + r'^2 - 2 a \;\; r' \hat{n} \cdot \hat{x}}} \nonumber \\
+& = & 
+      \frac{q}{a \sqrt{1 + r^2/a^2 - 2r \frac{\hat{n} \cdot \hat{x}}{a}}} + \frac{q'}{r' \sqrt{1 + a^2/r'{}^2 - 2a \frac{\hat{n} \cdot \hat{x}}{r'}}}.
+\end{eqnarray}
+
+The potential would then vanish at $|\vex|= a$ if we choose:
+\[
+\frac{q'}{r'} = - \frac{q}{a},
+\]
+and
+\[
+\frac{a}{r'} = \frac{r}{a},
+\]
+that is \(q' = - \frac{q r'}{a} = - \frac{q a}{r}\), and \(r' =
+\frac{a^2}{r} < a\). See figure (\ref{fig:4_6}) with the contour plots in the $z=0$ plane.
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=0.4\textwidth]{Figure/images_method_sphere.eps}
+    \caption{Contour plot on the $z=0$ plane of the potential of two charges as in the problem.}
+    \label{fig:4_6}
+  \end{center}
+\end{figure}
+
+What have we done? We have constructed a solution to
+Poison's equation which vanishes at \(\mid \vex \mid = a\) and which
+outside the sphere of radius $a$ has just a single point-like source at
+\(\vex_{q} = (r, 0, 0)\). But this is what we were looking for! For the
+solution to the problem outside the sphere is unique.
+
+What we have done is to mimic the effect of the surface charge density
+at the surface of the conducting sphere with a point-like source in its
+interior, by giving to it a special location and strength. 
+Indeed we can now use the formula \(+ 4 \pi \sigma = - \hat{n} \cdot \grad
+\phi \mid_{S}\) to compute such distribution. 
+
+\ejer{Compute $\sigma$ using the formula above and check that 
+\(\int_{r =a} 4 \pi \sigma \; d^2 S = q' = \frac{q a}{r}\).}
+
+\ejer{How would you find a solution for the same problem but assuming now that
+the sphere is at potential $\phi \neq V$? Compute the total charge that would 
+have to be at the sphere.
+}
+
+Note that it is easy to compute the total force the sphere exerts on the
+charge $q$, it is just the force $q'$ would exert on $q$ would it exist,
+namely 
+\[
+\veF = (F, 0, 0),
+\]
+
+\[
+F = \frac{- q^2 a}{ r \mid r - a^2/r \mid^2} = \frac{- q^2 r a }{(r^2 - a^2)^2} 
+\]
+
+\ejer{Use the principle of action-reaction to compute the total force
+exerted by the charge $q$ on the conducting sphere. 
+Compare with the result obtained using Maxwell stress tensor.}
+
+
+An interesting limiting situation is the limit $a \to \infty$ but $\Delta
+x := r - a$ finite. In this case 
+\begin{eqnarray*}
+q' &  = & \frac{- q  a}{a + \Delta x} \to  - q\\
+\Delta x' & := & a - r' = a - \frac{a^2}{a + \Delta x} = \frac{a^2 + a
+\Delta x - a^2}{a + \Delta x} = \frac{a \Delta x}{a + \Delta x} \to \Delta
+x 
+\end{eqnarray*}
+and
+\[
+F  =  \frac{-q^2 a (a + \Delta x)}{((a + \Delta x)^2 - a^2)^2} = \frac{-
+q^2 a (a+ \Delta x)}{(2 a \Delta x + (\Delta x)^2)^2} \to \frac{- q^2}{4
+(\Delta x)^2}, 
+\]
+
+\noindent
+that is the force exerted by $a$ charge of strength $q$ at a distance of $2
+\Delta x$ of the charge $q$. This is in fact the force exerted by an
+infinite conducting plane at distance \(\Delta x\) of $q$.
+
+The general strategy of this method is as follows. Let us assume we have a
+region $V$ where we want to solve \(\Delta \phi = - 4 \pi \rho\), with
+$\rho$ given and subject to a boundary condition \(\phi|_{\partial V}=f$. 
+If the charge distribution, $\rho$, and the boundary value, $f$, are 
+sufficiently simple
+it is possible to find a distribution $\tilde{\rho}$ in $\re3 - V$ such
+that the solution to \(\Delta \phi = - 4 \pi (\rho + \tilde{\rho})$,
+$\phi(\vex) \to 0$, as $\mid \vex \mid \to \infty$ satisfies \(\phi
+\mid_{\partial V} = f\). Notice that we already know the solution to this
+other problem, namely 
+
+\[
+\phi (\vex) = \int_{\re3} \frac{\rho (\vex') + \tilde{\rho}(\vex')}{\mid
+\vex - \vex' \mid} \; d^3 \vex'.
+\]
+
+But this solution, when restricted to $V$ must be the sough solution, for there 
+\((\rho + \tilde{\rho}) \mid_{V} = \rho\) and it satisfies the required
+boundary condition.
+
+
+Note that $\tilde{\rho}$ has no physical meaning on what counts for the
+problem inside region $V$. In fact it is by no means unique. Indeed suppose
+we have found a $\phi$ in $\re3$ corresponding to a 
+$\rho_T = \rho + \tilde{\rho}$.
+Then we can take a second smooth potential $\phi'$ which is identical to the first
+inside $V$ and outside a region surrounding $V$, but different in the
+region in between, this would satisfy everything we want, but would result
+(computing its Laplacian) in a different $\tilde{\rho}$.
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Capacities}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Consider a configuration of conductors as shown in the figure (\ref{fig:4_5}) below, on an otherwise empty space.
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig4_5.pstex_t}
+    \caption{A configuration of conductors }
+    \label{fig:4_5}
+  \end{center}
+\end{figure}
+
+
+Imagine that to get to this distribution we fixed the potentials, $V^i$, $i=1...n$ on each conductor and solved,
+
+\begin{eqnarray}
+\Delta \phi & = & 0 \;\;\; \mbox{in} \;\; \re3 - \{ \mbox{conductor's volume} \} \\
+\phi|_{\partial S_i} &=& V^i
+\end{eqnarray}
+%
+Correspondingly there would be fixed ammount of charges on the surface of each conductor, given by, 
+
+\begin{equation}
+\label{eq:charge_def}
+ Q_i = \frac{1}{4\pi} \int_{\partial S_i} \hat{n} \cdot \grad \phi \; dS^2
+\end{equation}
+
+If we had fixed another set of potentials, $\tilde{V}^i$, then we would have obtained another potential, $\tilde{\phi}$ and 
+correspondingly another set of charges $\tilde{Q}_i$.
+Now, if we consider the configuration where the potentials at the conductors are given by $\hat{V}^i = V^i + c \tilde{V}^i$
+where $c$ is any constant,  
+then the the potential field would be $\hat{\phi} = \phi + c \tilde{\phi}$. Indeed, it follows from the linearity of the equations and
+of the boundary conditions that $\hat{\phi}(\vex)$ satisfies the equation and the boundary conditions, but uniqueness of the solutions
+implies this is the right one.
+But then, from the linear dependence of the charges on the potential field, (\ref{eq:charge_def}), the total charge would be,
+$\hat{Q}_i = Q_i + c \tilde{Q}_i$. That is, there exists a linear relation between potentials at conductors and their charges!
+Thus, there must exist a matrix, $C_{ij}$ such that,
+
+\begin{equation}
+\label{eqn:Capacities}
+ Q_i = C_{ij} V^i
+\end{equation}
+%
+This matrix, called the \index{capacities} \textbf{capacities} matrix, can only depend on the geometrical configuration of the conductors
+distribution.
+
+\ejer{Show that this matrix in invertible by setting the problem of fixing the charges and finding the potentials.}
+
+
+
+%\end{document}
+
+

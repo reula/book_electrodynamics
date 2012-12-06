@@ -1,0 +1,19 @@
+\begin{picture}(0,0)%
+\includegraphics{Figure/fig7_2.pdf}%
+\end{picture}%
+\setlength{\unitlength}{1544sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(8256,8874)(2818,-8032)
+\put(10898,-4291){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{1,0,0}$\veE$}%
+}}}}
+\put(5386,-4306){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.53,.81,1}$a$}%
+}}}}
+\put(8656,-6661){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.56,0,.56}$Q$}%
+}}}}
+\end{picture}%

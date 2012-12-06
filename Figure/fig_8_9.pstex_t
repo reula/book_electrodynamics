@@ -1,0 +1,21 @@
+\begin{picture}(0,0)%
+\includegraphics{Figure/fig_8_9.pstex}%
+\end{picture}%
+\setlength{\unitlength}{4167sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(3289,2488)(261,-1876)
+\put(3441,-112){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}$d\vel$}%
+}}}}
+\put(2218,-399){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}$\vex+d\vel$}%
+}}}}
+\put(2788,-1185){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}$\vex$}%
+}}}}
+\put(676,-1566){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.56,0,.56}$\gamma$}%
+}}}}
+\end{picture}%

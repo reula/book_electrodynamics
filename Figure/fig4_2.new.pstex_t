@@ -1,0 +1,13 @@
+\begin{picture}(0,0)%
+\includegraphics{Figure/fig4_2.new.pstex}%
+\end{picture}%
+\setlength{\unitlength}{2438sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(5620,4727)(225,-4022)
+\end{picture}%

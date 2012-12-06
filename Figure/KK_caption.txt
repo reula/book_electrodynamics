@@ -1,0 +1,1 @@
+Figure 1: Measured extinction curves of F and M color centers in a KBr crystal at different temperatures (a); the corresponding changes of the refractive index are computed via Kramers-Kronig relation (b). The curves correspond to 1–250 K, 2–170 K, 3–100 K, and 4–35 K, with peaks becoming sharper at low temperature. Adapted from Peiponen et al. (1984).

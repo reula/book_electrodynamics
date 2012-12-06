@@ -1,0 +1,189 @@
+%\documentstyle{book} \input{extdef} \input{format} \begin{document}
+%\setcounter{chapter}{8}
+
+\section{Non-Simply Connected Super-Conductors}
+
+The use of a magnetic potential allows to quickly conclude that,
+in the absence of an external field, for the superconducting sphere
+the only possible solution is $\veB \equiv 0$.
+Indeed, in this case the potential is well defined everywhere outside
+the sphere and so we have the problem,
+
+\begin{eqnarray}
+  \label{eq:mag_pot_sphere}
+  \Delta \phi_m & = & 0 \;\;\;\;\; \mbox{outside the sphere} \\
+  \hat{n}\cdot\grad \phi_m & = & 0 \;\;\;\;\; \mbox{at the sphere.}
+\end{eqnarray}
+%
+Multiplying by $\phi_m$ the first equation, integrating on the
+whole
+space outside the sphere, and assuming the fields decay at infinity we
+find
+that $\phi_m = cons$, and so that $\veB \equiv 0$.
+The same argument follows for any superconductor body whose topology
+implies that $\phi_m$ is well defined everywhere outside it.
+But this is true provided any closed loop outside the body can be
+continuously deformed to zero. Bodies with this property are called
+\index{simply connected}. What happens in the case of bodies which are
+not
+simply connected? As is the case of a superconducting ring?
+
+Physically it is reasonable that we can have configurations where a
+current of arbitrary total intensity flows along the ring. In fact we
+shall show latter how to build such a configuration. Thus we expect in
+this case to have many non-trivial solutions.
+
+Mathematically we can look for these solutions in the following way:
+Since the magnetic potential will necessarily have discontinuities 
+--but we can choose where they are going to be-- we set the following
+boundary value problem (see figure):
+
+
+
+
+
+
+
+
+
+%\figure{5cm}{Superconducting ring.}
+
+\begin{eqnarray}
+  \label{eq:super_cond_ring}
+  \Delta \phi_m & 0 & \;\; \mbox{in} \;\;  Y = \re3 - \{\mbox{Ring}\} 
+                      - \{\mbox{Disk closing the Ring}\} \\
+  \hat{n}\cdot \grad \phi_m & = & 0 \;\; \mbox{in} \;\; S_R \\
+  (\phi_m^+ - phi_m^-) & = & \frac{4 \pi I}{C} \;\; \mbox{At Disk} \\
+  \phi_m & \to & 0 \;\; \mbox{as}\;\; |\vex| \to \infty.
+\end{eqnarray}
+%
+where I is the total current we have flowing along the ring.
+
+\begin{lem}
+The above problem has a unique solution.
+\end{lem}
+
+\proof{We only prove uniqueness and not existence.
+First notice that at the disk inside the ring, $D$, we must have
+$\hat{n}\cdot\grad \phi_m^+ = \hat{n}\cdot\grad \phi_m^-$. 
+Indeed, applying Gauss theorem to $\grad \cdot \veB=0$ in a pill-box
+containing a piece of the disk and taking the limit on which the
+pill-box flattens over the disk the assertion follows.
+Assume now we have two solutions, $\phi_1$ and $\phi_2$ satisfying the
+above problem, then $\delta \phi \equiv \phi_1 - \phi_2$
+satisfies,
+
+\begin{eqnarray}
+  \label{eq:super_cond_ring_delta}
+  \Delta \delta \phi & = & 0 \;\; \mbox{in} \;\;  Y = \re3 - \{\mbox{Ring}\} 
+                      - \{\mbox{Disk closing the Ring}\} \\
+  \hat{n}\cdot \grad \delta \phi & = & 0 \;\; \mbox{in} \;\; S_R \\
+  (\delta\phi^+ - \delta \phi^-) & = & 0 \;\; \mbox{At
+    Disk} \\
+  (\hat{n}\cdot \grad \delta \phi^+ - \hat{n}\cdot \grad \delta
+  \phi^-) & = & 0 \;\; \mbox{At
+    Disk} \\
+  \delta \phi & \to & 0 \;\; \mbox{as}\;\; |\vex| \to \infty.
+\end{eqnarray}
+%
+
+But then,
+
+\begin{eqnarray}
+  \label{eq:uniqueness_B}
+  0 & = & - \int_V \delta \phi \Delta \delta \phi d^3\vex \\
+    & = & \int_V \grad \delta \phi \cdot \grad \delta \phi d^3\vex 
+          - \int_{S_R} \delta \phi \hat{n}\cdot \grad \delta \phi
+    d^2\veS \\
+    & - & \int_{S_+} \delta \phi^+ \hat{n}\cdot \grad \delta \phi^+
+    d^2\veS
+          - \int_{S_-} \delta \phi^- \hat{n}\cdot \grad \delta \phi^-
+    d^2\veS  \\
+    & = & \int_V |\grad \delta \phi|^2 d^3\vex \\
+    & - & \int_D \delta \phi^+ (\hat{n} \cdot \grad \delta \phi^+ 
+                               - \hat{n} \cdot \grad \delta \phi^-)
+    d^2\veS, \\
+    & = & \int_V |\grad \delta \phi|^2 d^3\vex.
+\end{eqnarray}
+where in the third equality it was used that at the disk,
+$\delta \phi^+ = \delta \phi^-$, and in the fourth that at the disk
+both gradients were also the same. This shows that 
+$\grad \delta \phi = 0$, and since
+$\delta \phi \to 0$ as $|\vex| \to \infty$,
+we conclude $\delta \phi = 0$ everywhere. Thus the total current flow
+suffices to determine uniquely the solution.}
+
+In electrostatics we saw that we could give either the potential $V$
+or the total charge $Q$ on a conductor (or the corresponding arrays
+of potential or charges in the case of an array of conductors) and
+that --together with the geometry of the bodies-- would determine a
+unique solution. Does there exists in the case of superconductors
+another quantity  that one could specify and so determine a unique
+solution? 
+The answer is affirmative and the other quantity is the total 
+\index{magnetic flux},
+\begin{equation}
+  \label{eq:magnetic_flux}
+  \Phi \equiv \int_S \veB \cdot \hat{n} d^2S,
+\end{equation}
+%
+where $S$ is any surface whose boundary, $\gamma$, meets the body.
+In the case of the ring one could take, for instance, the disk $D$.
+
+Using that $\veB = \grad \wedge \veA$, and Stokes theorem we get,
+
+\begin{equation}
+  \label{eq:magnetic_flux_potential}
+  \Phi = \oint_{\gamma} \veA \cdot d\vel.
+\end{equation}
+
+\ejer{Check that this alternative definition is gauge independent.}
+
+Notice that this can be take as an integral condition on the magnetic
+field, and so it is, in some sense, like the condition that the integral
+of the normal to the electric field on the surface of a conductor is
+the total charge it contains. In fact, it is the total flux which is
+the analog to the total charge and not the total current, for if we
+have an array of conductors with potentials and charges, $(V^i,Q_i)$,
+and move them around changing their geometrical configurations, then
+their potentials $V^i$ will change values, but not their total charges
+$Q_i$. On the other hand, if we have an array of superconducting
+bodies and move them around, then their currents $I^i$ will change,
+but not their fluxes $\Phi_i$, as follows from the following
+calculation,
+\begin{eqnarray}
+  \label{eq:flux_derivative}
+  \frac{d\Phi}{dt} & = & \int_S \frac{\pa}{\pa t} \veB \cdot \hat{n} d^2S \\
+                   & = & - C\int_S (\grad \wedge \veE)\cdot \hat{n} d^2S
+                   \\
+                   & = & - C\oint_{\gamma} \veE \cdot d\vel \\
+                   & = & 0.
+\end{eqnarray}
+%
+Since the last integral is along the border of the superconductor and
+there $\veE$ can only have normal component. Since this calculation is
+valid for any one of the bodies it shows that the flux on each one of
+them is constant in time and so they will not change if we change the
+superconductors configuration.
+
+This constancy is used to induce currents in superconductors, in
+particular in superconducting electromagnets: One takes a ring in its
+normal (non-superconducting) phase and place it in an external
+magnetic field. This field generates on it the desired flux. One then
+cools it down to the superconducting phase and then takes it away from
+the external field. Since the flux remains constant it has to be now
+due to an internal current.
+
+The uniqueness proven above implies that 
+\begin{equation}
+  \label{eq:flux_current}
+  \Phi_i = \tilde{L}_{ij}I^j,
+\end{equation}
+for some matrix $\tilde{L}_{ij}$, that is, the flux is a function of
+the currents, and it is a linear function. We claim, without proving
+it, that this relation is also invertible.
+The coefficients $L_{ij} \equiv C\tilde{L}_{ij}$ are called
+\index{inductances} and, as the capacities, do only depend on the
+geometrical configuration of the system.
+
+ 

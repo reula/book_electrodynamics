@@ -1,0 +1,176 @@
+\chapter{Variational Formalisms}
+\label{chap:VF}
+
+\section{Introduction}
+
+Variational formalisms, that is the treatment of equations as coming from a variational principle, are central in physics for it allows a different view point
+to understand them and in many case to apply powerful mathematical techniques to solve them or to find out how do they behave.
+We start with a mechanical system, namely the variational principle ruling the motion of a charged particle in the presence of an electromagnetic field.
+We then present the variational principle leading to Maxwell's equations interacting with charged matter.
+What we present here is just a glimpse of the beauty of these theories and for a problem of the purpose of this book we don't discuss the many interesting
+properties and ramifications these approach renders. But we hope the reader will get interested to return to these topics at future points of his/her formation. 
+
+
+\section{Variational Dynamics of a Charged Particle}
+
+We have already seen that the time interval along a trajectory, \ref{eqn:time-interval}, namely the integral, 
+
+\begin{equation}
+\label{eqn:time-interval-1}
+ T_{AB} := \int_{0}^{1} \sqrt{-\eta_{\mu\nu} \frac{dx^{\mu}}{d\tau} \frac{dx^{\nu}}{d\tau}} \; d\tau.
+\end{equation}
+%
+is maximal for a straight one, namely the trajectories of free particles.
+So we now ask the question whether one can describe the interaction of a charged particle as coming from some variational principle, so 
+as being the consequence of the maximizations (or more generally and extreme) of some quantity.
+From our experience in non-relativistic mechanics we have some reasonable expectation  this can be accomplished, for after all most 
+classical dynamical systems allow for such principles. On the other hand, the integral we used above was a bit strange, in the sense that was not
+just the square of the velocities expression we are used to in the non-relativistic setting, and recall, we had the constraint in the possible 
+equations of motion that the 4-velocity of particles was determined only up to a local scale. A scale which we took care by normalizing the velocities
+to $-1$ and requiring the forces to be perpendicular to the velocities.
+
+The simplest expression which we can build out of the four velocity and the electromagnetic field which is re-parametrization invariant is,
+
+     
+\begin{equation}
+\label{eqn:charge-particle-action}
+ I_{AB} := \int_{0}^{1} [m_0c^2\sqrt{-\eta_{\mu\nu} \frac{dx^{\mu}}{d\tau} \frac{dx^{\nu}}{d\tau}} - e A_{\mu}(x^{\nu}(\tau)) \frac{dx^{\mu}}{d\tau}] \;d\tau.
+\end{equation}
+%
+This expression depends on the potential and so the first question we must ask is whether it is gauge invariant, otherwise any conclusion we could obtain from it would not be physical. We have included the mass coefficient in the first term, $m_0c^2$ so that the function has the dimensions of an action, and have included another coefficient, $e$, which would be the definition of charge. Since the equations will appear as a result of a extremal principle they can not depend on the over all magnitude of this integral. Thus the interaction will only depend on the ratio $\frac{e}{m_0 c^2}$.
+
+Changing the 4-potential by the gradient of a, $A_{\mu} \to A_{\mu} + \partial_{\mu}\lambda$, function we obtain,  
+
+
+\begin{eqnarray}
+\label{eqn:charge-particle-action-gauge}
+ \delta I_{AB} &=& I_{AB}(A_{\mu} + \partial_{\mu}\lambda) - I_{AB}(A_{\mu}) \nonumber \\
+               &=& -e \int_{0}^{1} \partial_{\mu} \lambda \frac{dx^{\mu}}{d\tau} \;d\tau.\nonumber \\
+               &=& -e \int_{0}^{1} \frac{d\lambda}{d\tau} \;d\tau \nonumber \\
+               &=& -e [\lambda(B) - \lambda(A)]
+\end{eqnarray}
+%
+Thus we see that this quantity is not gauge invariant, so is not a physical quantity. Nevertheless, the gauge dependence is only through the values of the field
+at the extremes of the integration curve, and so variations which vanish at the extreme will still give gauge independent equations.
+Indeed looking at a one parameter families of curves of the form, $x_{\eps}^{\mu} := x_0^{\mu} + \eps x_1^{\mu}$, we obtain,
+
+\begin{equation}
+\label{eqn:charge-particle-action-variation}
+ \frac{dI_{AB}}{d\eps}|_{\eps=0} = \int_{0}^{1}[ \frac{-m_0c^2 \frac{dx_0^{\mu}}{d\tau} \eta_{\mu\nu}\frac{dx_1^{\nu}}{d\tau} }{\sqrt{-\eta_{\mu\nu} \frac{dx_0^{\mu}}{d\tau} \frac{dx_0^{\nu}}{d\tau}}} 
+                                 - e (x_1^{\nu} \partial_{\nu}A_{\mu} \frac{dx_0^{\mu}}{d\tau} + A_{\mu} \frac{dx_1^{\mu}}{d\tau})
+                                 ]\;d\tau,
+\end{equation}
+%
+where we have used that,
+
+\[
+ \frac{dA_{\mu}}{d\eps}|_{\eps=0} = \frac{dx^{\nu}}{d\eps}|_{\eps=0} \frac{\partial A_{\mu}}{\partial x^{\nu}}|_{\eps=0}  = x_1^{\nu} \partial_{\nu}A_{\mu}(x_0^{\sigma}).
+\]
+
+As for the case of a free particle we now take a parametrization on which the norm of $\frac{dx_0^{\mu}}{d\tau}$ is constant and integrate by parts to obtain, 
+
+\begin{eqnarray}
+\label{eqn:charge-particle-action-variation-1}
+ \frac{dI_{AB}}{d\eps}|_{\eps=0} &=& \int_{0}^{1}[ \frac{m_0c^2 \frac{d^2 x_0^{\mu}}{d\tau^2} \eta_{\mu\nu} x_1^{\nu} }{\sqrt{-\eta_{\mu\nu} \frac{d_0x^{\mu}}{d\tau} \frac{dx_0^{\nu}}{d\tau}}} 
+                                  - e (x_1^{\nu} \partial_{\nu}A_{\mu} \frac{dx_0^{\mu}}{d\tau} - \frac{dA_{\mu}}{d\tau} x_1^{\mu})] \;d\tau - eA_{\mu}x_1^{\mu}|_0^1 \nonumber \\
+                                 &=& \int_{0}^{1}[ \frac{m_0c^2 \frac{d^2 x_0^{\mu}}{d\tau^2} \eta_{\mu\nu} x_1^{\nu} }{\sqrt{-\eta_{\mu\nu} \frac{dx_0^{\mu}}{d\tau} \frac{dx_0^{\nu}}{d\tau}}} 
+                                  - e (x_1^{\nu} \partial_{\nu}A_{\mu} \frac{dx_0^{\mu}}{d\tau} - \frac{\partial A_{\mu}}{\partial x^{\nu}}\frac{dx_0^{\nu}}{d\tau} x_1^{\mu} )]\;d\tau \nonumber \\
+                                 &=& \int_{0}^{1}[ \frac{m_0c^2 \frac{d^2 x_0^{\mu}}{d\tau^2} \eta_{\mu\nu} x_1^{\nu} }{\sqrt{-\eta_{\mu\nu} \frac{dx_0^{\mu}}{d\tau} \frac{dx_0^{\nu}}{d\tau}}} 
+                                  - e (\partial_{\nu}A_{\mu} - \partial_{\mu} A_{\nu})\frac{dx_0^{\mu}}{d\tau} x_1^{\nu} ]\;d\tau \nonumber \\
+                                 &=& \int_{0}^{1}[ \frac{m_0c^2 \frac{d^2 x_0^{\mu}}{d\tau^2} \eta_{\mu\nu}}{\sqrt{-\eta_{\mu\nu} \frac{dx_0^{\mu}}{d\tau} \frac{dx_0^{\nu}}{d\tau}}} 
+                                  - e (\partial_{\nu}A_{\mu} - \partial_{\mu} A_{\nu})\frac{dx_0^{\mu}}{d\tau}] x_1^{\nu} \;d\tau \nonumber \\
+                                 &=& \int_{0}^{1}[ \frac{m_0c^2 \frac{d^2 x_0^{\mu}}{d\tau^2} \eta_{\mu\nu}}{\sqrt{-\eta_{\mu\nu} \frac{dx_0^{\mu}}{d\tau} \frac{dx_0^{\nu}}{d\tau}}} 
+                                  - e F_{\nu\mu} \frac{dx_0^{\mu}}{d\tau}] x_1^{\nu} \;d\tau \nonumber 
+\end{eqnarray}
+%
+So the condition for the curve $x_0^{\mu}(\tau)$ to be an extremal for the above quantity under arbitrary perturbation curves with fixed extrema  implies it must satisfy,
+
+\[
+m_0 \frac{d^2 x_0^{\nu}}{d\tau^2}  = e F^{\nu}{}_{\mu} \frac{dx_0^{\mu}}{d\tau} = F^{\nu}{}_{\mu} j^{\mu},
+\]
+%
+where we have already chosen  the proper time parametrization for the extremal curve. We see that indeed we get the Lorentz force expression on the right hand side.
+
+Notice that the expression for the action, \ref{eqn:charge-particle-action},  depends on the potential $\fve{A}$ instead of the Maxwell tensor $\fve{F}$.
+So we see that variational principles need the potential as a basic component of the theory and here it is no longer a helpful way of getting rid of an
+equation, acquiring a more foundational character. It is interesting that defining the Lagrangian for this theory as,
+
+\[
+ \mathcal{L} := -m_0c^2\sqrt{-\eta_{\mu\nu} \frac{dx^{\mu}}{d\tau} \frac{dx^{\nu}}{d\tau}} + e A_{\mu}(x^{\nu}(\tau)) \frac{dx^{\mu}}{d\tau},
+\]
+%
+namely minus the action's integrand, we get as associated momentum, 
+
+\[
+ p_{\mu} := \frac{\partial \mathcal{L}}{\partial \frac{dx^{\mu}}{d\tau}} = m_0\frac{dx_{\mu}}{d\tau} + e A_{\mu}
+\]
+%
+and we see that now the momentum is no longer a property of the particle itself, but also depends on the electromagnetic field present at the particle position. 
+This property is related to the gauge character of the theory and has a natural extension to other theories where particles are seen as fields.
+
+
+\section{Variational Dynamics of Maxwell's Fields}
+
+We now turn to Maxwell's fields and their dynamics as deduced by a variational principle. So the question is now, thus there exists an action integral such that 
+its variation will result in Maxwell's equations?
+
+Notice that we want to vary an object with respect to some tensorial fields and obtain equations, another tensorial objects. But this equations are partial differential 
+equations, so the object we vary can not be a line integral as was conventional in classical mechanics, that would only give us ordinary differential equations, namely 
+equations where the derivatives are with respect to the parameters involved in the integration. So for this case the integral should be over space-time.
+The integrand should then be a scalar function over the basic fields of the theory, $\fve{F}$, or the vector potential associated to it, $\fve{A}$.
+But we have already seen that there are at most two scalars one can construct out of the tensor $ \fve{F}$, $F_{\mu\nu}F^{\mu\nu}$ and $F_{\mu\nu}{}^{\star}F^{\mu\nu}$.
+The same result holds if we use $\fve{A}$ and furthermore require gauge invariance. Furthermore we want the action to be only up to second order in powers of $\fve{F}$,
+since otherwise the variation would give non-linear equations.
+
+Thus, no much room is left and the action integral has to be of the form, 
+
+\begin{equation}
+ I:= \int_{space-time} [\frac{1}{16\pi}(F_{\mu\nu}F^{\mu\nu} + R F_{\mu\nu}{}^{\star}F^{\mu\nu}) - j^{\mu}A_{\mu}]\; d^4 x.
+\end{equation}
+%
+We have also added the same factor we had for the charged particle, it is the same factor, but now to represent the interaction between charge matter and 
+the electromagnetic field from the side of the electromagnetic source terms. 
+Again this is the only scalar term we can make which is both linear in the field and in the sources, notice that we need to use the 4-vector potential, we can not 
+get a scalar out of $\fve{j}$ and $\fve{F}$ alone.  
+The factor $\frac{1}{16\pi}$ is to get the correct equations when coupled to the 
+sources, the other factor is arbitrary and we shall see that its value is irrelevant for that part of the action does not contribute to the variation.
+
+Again we have to check whether this term is gauge invariant, we get, under a gauge transformation $A_{\mu} \to A_{\mu} + \partial_{\mu}\lambda$, we get,
+
+
+\begin{eqnarray}
+ \delta I &=& \int_{space-time}  -j^{\mu} \partial_{\mu} \lambda  \; d^4 x \nonumber \\
+          &=& \int_{space-time}  [-\partial_{\mu}(j^{\mu} \lambda ) + \lambda \partial_{\mu} j^{\mu}] \; d^4 x \nonumber \\
+          &=& \int_{\partial (space-time)}  -N_{\mu} j^{\mu} \lambda  \; d^3 x, \nonumber 
+\end{eqnarray}
+%
+where we have used charge conservation in the second line. The integral of the last line has to be understood as the limit $r \to \infty$ of an integral over the surface $r=\sqrt{t^{2}+x^{2}+y^{2}+z^{2}}$. So, again, for gauge transformations which are of compact support, or which vanish sufficiently fast at both, 
+space {\sl and} time directions the action is gauge invariant.~\footnote{It is difficult to make these formalisms to be mathematically correct in the sense that some of these 
+space-time integrals might be infinite at the extreme points, for there are many solutions which are of compact support on space directions, but can not be so along time
+directions (basically by uniqueness or energy conservation). So they usually are {\sl formal} in more than one sense.}
+
+We shall perform variations over a region $\mathcal{D}$ of space-time bounded by two space-like hyperplanes, $\Sigma_1$ and $\Sigma_2$, one to the future of the other, both going like parallel planes towards infinity. We imagine now we have some field $\fve{A}_0$ which we assume are a extrema of the action and look at variations along arbitrary
+one parameter families of fields of the form $\fve{A}_{\eps} :=  \fve{A}_0 + \eps \fve{A}_1$, and consequently $\fve{F}_{\eps} :=  \fve{F}_0 + \eps \fve{F}_1$. We shall request the variations to vanish at both hyperplanes, $\fve{A}_1|_{\Sigma_1} =  \fve{A}_1|_{\Sigma_2} = 0$, and to decay sufficiently fast at infinity.
+
+We then get, 
+
+\begin{eqnarray}
+\frac{dI}{d\eps}|_{\eps=0} &=& \int_{\mathcal{D}} [\frac{1}{8\pi}(F^{\mu\nu}_{0} 2\partial_{\mu}A_{1\nu} + 2R\; {}^{\star}F^{\mu\nu}_{0} \partial_{\mu}A_{1\nu}) 
+                                                                             - j^{\nu}A_{1\nu}]\; d^4 x \nonumber \\
+                                         &=& \int_{\mathcal{D}} [\frac{1}{4\pi} \partial_{\mu}(F^{\mu\nu}_{0} A_{1\nu} + R\; {}^{\star}F^{\mu\nu}_{0} A_{1\nu}) 
+                                                                           - \frac{1}{4\pi} \partial_{\mu}(F^{\mu\nu}_{0} + R\; {}^{\star}F^{\mu\nu}_{0}) A_{1\nu})
+                                                                             - j^{\nu}A_{1\nu}]\; d^4 x \nonumber \\
+                                         &=& \int_{\mathcal{D}} [- \frac{1}{4\pi} \partial_{\mu}F^{\mu\nu}_{0} - j^{\nu}]A_{1\nu} \; d^4 x
+                                           + \frac{1}{4\pi}  \int_{\partial\mathcal{D}} N_{\mu}(F^{\mu\nu}_{0} A_{1\nu} + R\; {}^{\star}F^{\mu\nu}_{0} A_{1\nu}) \; d^{3}x \nonumber 
+\end{eqnarray}
+%
+where in the last line we have used that 
+$\partial_{\mu}{}^{\star}F^{\mu\nu}_{0} = \frac{1}{2}\partial_{\mu}\eps^{\mu\nu\sigma\rho}F_{\sigma\rho} = \partial_{\mu}\eps^{\mu\nu\sigma\rho}\partial_{\sigma}A_{\rho} = 0$ .
+Thus, for the field $A_{0\mu}$ to be an action extrema under arbitrary variations of compact support we need,
+
+\[
+ \partial_{\mu}F^{\mu\nu}_{0} = -4\pi j^{\nu}
+ \]
+ %
+ and so Maxwell's equations are satisfied.
+

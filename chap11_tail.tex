@@ -1,0 +1,151 @@
+To do that notice that for any $f(\vex)$f, and divergence-free $\veJ$ we have,
+$\grad \cdot (\veJ f) = f \grad \cdot \veJ + \veJ \cdot \grad f = \veJ
+\cdot \grad f $.
+To treat the first term we used, $f = \vex \cdot \vek$.
+For the second we use a vector (or rather its components), namely
+$f = (\vex \cdot \vek_1) (\vex \cdot \vek)$,
+and so
+
+\begin{equation}
+  \veJ \cdot \grad f = (\vek_1 \cdot \veJ) (\vex \cdot \vek) + 
+                       (\vek_1 \cdot \vex) (\veJ \cdot \vek).
+\end{equation}
+%
+Therefore,
+
+\begin{eqnarray}
+  \int_{\re3}  (\vek_1 \cdot \vex)(\vek \cdot \veJ) d^3\vex 
+              &=& 
+              -\int_{\re3}  (\vek_1 \cdot \veJ)(\vex \cdot
+              \vek)d^3\vex \nn \\
+              &=&
+              \frac12 \int_{\re3}[
+              (\vek_1 \cdot \vex)(\vek \cdot \veJ)
+              - (\vek_1 \cdot \veJ)(\vek \cdot \vex)]
+              d^3\vex \nn \\
+              &=&
+              \frac12 \int_{\re3}
+              \vek_1 \cdot (\vek \wedge (\vex \wedge \veJ))
+              d^3\vex \nn \\
+              &=&
+              \vek_1 \cdot (\vek \wedge \frac12 \int_{\re3}
+              (\vex \wedge \veJ))
+              d^3\vex \nn \\
+              &\equiv&
+              \vek_1 \cdot (\vek \wedge C \vem),
+\end{eqnarray}
+%
+where we have defined the \index{magnetic momentum},
+
+\begin{equation}
+  \label{eq:magnetic_momentum}
+  \vem \equiv \frac{-1}{2C} \int_{\re3} \veJ \cdot \vex \;d^3 \vex,
+\end{equation}
+%
+and its density,
+
+\begin{equation}
+  \label{eq:magnetization}
+  \vec{\cal{M}} \equiv \frac{-1}{2C} \veJ \cdot \vex,
+\end{equation}
+%
+ussually called \index{magnetization}.
+
+The first not identically null term in the series is then,
+
+\begin{equation}
+  \frac{-1}{C} (\grad (\frac{1}{|\vex|})) \cdot 
+      \int_{\re3} \vex' (\veJ \cdot \vek) d^3\vex' =
+     \frac{1}{|\vex|^3} (\vex \wedge \vem) \cdot \vek,
+\end{equation}
+%
+that is,
+
+\begin{equation}
+  \veA(\vex) \approx \frac{\vex \wedge \vem}{|\vex|^3},
+\end{equation}
+%
+and correspondingly,
+
+\begin{equation}
+  \veB(\vex) \approx \frac{3 \hat{n}(\hat{n} \cdot \vem) - \vem}{|\vex|^3}.
+\end{equation}
+%
+
+\ejem{Magnetic Momentum of a Line Current}{
+
+For a line current we have,
+
+\begin{eqnarray}
+  \vem &=& \frac{-1}{2C} \int_{\re3} (\veJ \wedge \vex) d^3\vex \nn \\
+       &=& \frac{-I}{2C} \oint (d\vel \wedge \vex).
+\end{eqnarray}
+%
+If the current loop is contained in a plane, then 
+$|\frac{\vex \wedge d\vel}{2}|$ is the area of the infinitesimal
+triangle of the figure bellow, and so 
+$|\vem| = \frac{I}{C}\mbox{Area of circuit}$,
+while the direction of $\vem$ is perpendicular to the plane where the
+circuit is.
+
+\figure{5cm}{Area of circuit}
+
+$\mbox{Area} = \frac{b(l_1 + l_2)}{2}$, choosing the $\hat{x}$ axis
+along the vector $\vex + d\vel$, we have, 
+$b = -d\vel \cdot \hat{j} = \vex \cdot \hat{j}$,
+$l_1 = d\vel \cdot \hat{i}$,
+$l_2 = \vex \cdot \hat{i}$.
+Thus, 
+$b l_1 = \vex \cdot \hat{j} d\vel \cdot \hat{i}$, 
+and
+$b l_2 = -d\vel \cdot \hat{j} \vex \cdot \hat{i}$,
+and so, 
+$\frac{b(l_1 + l_2)}{2} = \frac{|d\vel \wedge \vex|}{2}$.
+}
+
+If the current is due to point like charges in motion, then
+
+\begin{equation}
+  \veJ = \sum_i q_i \vev_i \delta(\vex - \vex_i),
+\end{equation}
+%
+and so,
+
+\begin{equation}
+  \vem = \frac{1}{2C} \sum_i q_i (\vex_i \wedge \vev_i).
+\end{equation}
+%
+If the charges have mass $m_i$ and therefore angular momentum
+$\veL_i = m_i (\vex_i \wedge \vev_i)$,
+then,
+
+\begin{equation}
+  \vem = \frac{1}{2C} \sum_i \frac{q_i}{m_i} \veL_i.
+\end{equation}
+%
+In the case of identical particles with the same charge to mass ratio
+we have,
+
+\begin{equation}
+  \vem = \frac{q}{2Cm} \veL,
+\end{equation}
+%
+where $\veL$ is the total angular momentum of hte system.
+This relation is called the \index{giromagnetic momenta}. It works
+well for even orbital electrons, if we do not take into account their
+intrinsic angular momentum or spin. 
+For their intrinsic angular momentum this relation fails in the sense
+that the numerical factor, (in the above case $\frac{1}{2}$) has
+another value.
+
+
+
+
+
+
+
+
+
+
+
+

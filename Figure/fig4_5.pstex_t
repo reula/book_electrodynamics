@@ -1,0 +1,23 @@
+\begin{picture}(0,0)%
+\includegraphics{Figure/fig4_5.pstex}%
+\end{picture}%
+\setlength{\unitlength}{1794sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(7637,4802)(17,-4010)
+\put(3510,177){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,.56}$D=\re3 - \bigcup_i V_i$}%
+}}}}
+\put(1945,-452){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,.56}$V_1$}%
+}}}}
+\put(4536,-735){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,.56}$V_2$}%
+}}}}
+\put(2746,-2779){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,.56}$V_3$}%
+}}}}
+\put(121,-1573){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,.56}$S_1=\partial V_1$}%
+}}}}
+\end{picture}%

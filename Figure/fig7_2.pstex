@@ -1,0 +1,456 @@
+%!PS-Adobe-2.0 EPSF-2.0
+%%Title: fig7_2.fig
+%%Creator: fig2dev Version 3.2 Patchlevel 5
+%%CreationDate: Mon Jun  8 12:57:45 2009
+%%For: reula@surubi (Oscar Reula)
+%%BoundingBox: 0 0 194 209
+%Magnification: 0.3727
+%%EndComments
+/MyAppDict 100 dict dup begin def
+/$F2psDict 200 dict def
+$F2psDict begin
+$F2psDict /mtrx matrix put
+/col-1 {0 setgray} bind def
+/col0 {0.000 0.000 0.000 srgb} bind def
+/col1 {0.000 0.000 1.000 srgb} bind def
+/col2 {0.000 1.000 0.000 srgb} bind def
+/col3 {0.000 1.000 1.000 srgb} bind def
+/col4 {1.000 0.000 0.000 srgb} bind def
+/col5 {1.000 0.000 1.000 srgb} bind def
+/col6 {1.000 1.000 0.000 srgb} bind def
+/col7 {1.000 1.000 1.000 srgb} bind def
+/col8 {0.000 0.000 0.560 srgb} bind def
+/col9 {0.000 0.000 0.690 srgb} bind def
+/col10 {0.000 0.000 0.820 srgb} bind def
+/col11 {0.530 0.810 1.000 srgb} bind def
+/col12 {0.000 0.560 0.000 srgb} bind def
+/col13 {0.000 0.690 0.000 srgb} bind def
+/col14 {0.000 0.820 0.000 srgb} bind def
+/col15 {0.000 0.560 0.560 srgb} bind def
+/col16 {0.000 0.690 0.690 srgb} bind def
+/col17 {0.000 0.820 0.820 srgb} bind def
+/col18 {0.560 0.000 0.000 srgb} bind def
+/col19 {0.690 0.000 0.000 srgb} bind def
+/col20 {0.820 0.000 0.000 srgb} bind def
+/col21 {0.560 0.000 0.560 srgb} bind def
+/col22 {0.690 0.000 0.690 srgb} bind def
+/col23 {0.820 0.000 0.820 srgb} bind def
+/col24 {0.500 0.190 0.000 srgb} bind def
+/col25 {0.630 0.250 0.000 srgb} bind def
+/col26 {0.750 0.380 0.000 srgb} bind def
+/col27 {1.000 0.500 0.500 srgb} bind def
+/col28 {1.000 0.630 0.630 srgb} bind def
+/col29 {1.000 0.750 0.750 srgb} bind def
+/col30 {1.000 0.880 0.880 srgb} bind def
+/col31 {1.000 0.840 0.000 srgb} bind def
+
+end
+save
+newpath 0 209 moveto 0 0 lineto 194 0 lineto 194 209 lineto closepath clip newpath
+-66.1 208.2 translate
+1 -1 scale
+
+% left30
+<<
+ /PatternType 1
+ /PaintType 2
+ /TilingType 2
+ /BBox [-2 -4 10 5]
+ /XStep 8
+ /YStep 4
+ /PaintProc
+ {
+  pop
+  newpath
+  .7 setlinewidth
+  -2 -1 moveto
+  12 6 rlineto
+  stroke
+ } bind
+
+>>
+
+matrix
+makepattern
+/P1 exch def
+
+/cp {closepath} bind def
+/ef {eofill} bind def
+/gr {grestore} bind def
+/gs {gsave} bind def
+/sa {save} bind def
+/rs {restore} bind def
+/l {lineto} bind def
+/m {moveto} bind def
+/rm {rmoveto} bind def
+/n {newpath} bind def
+/s {stroke} bind def
+/sh {show} bind def
+/slc {setlinecap} bind def
+/slj {setlinejoin} bind def
+/slw {setlinewidth} bind def
+/srgb {setrgbcolor} bind def
+/rot {rotate} bind def
+/sc {scale} bind def
+/sd {setdash} bind def
+/ff {findfont} bind def
+/sf {setfont} bind def
+/scf {scalefont} bind def
+/sw {stringwidth} bind def
+/tr {translate} bind def
+/tnt {dup dup currentrgbcolor
+  4 -2 roll dup 1 exch sub 3 -1 roll mul add
+  4 -2 roll dup 1 exch sub 3 -1 roll mul add
+  4 -2 roll dup 1 exch sub 3 -1 roll mul add srgb}
+  bind def
+/shd {dup dup currentrgbcolor 4 -2 roll mul 4 -2 roll mul
+  4 -2 roll mul srgb} bind def
+ /DrawEllipse {
+	/endangle exch def
+	/startangle exch def
+	/yrad exch def
+	/xrad exch def
+	/y exch def
+	/x exch def
+	/savematrix mtrx currentmatrix def
+	x y tr xrad yrad sc 0 0 1 startangle endangle arc
+	closepath
+	savematrix setmatrix
+	} def
+
+/$F2psBegin {$F2psDict begin /$F2psEnteredState save def} def
+/$F2psEnd {$F2psEnteredState restore end} def
+
+$F2psBegin
+10 setmiterlimit
+0 slj 0 slc
+ 0.02348 0.02348 sc
+%
+% Fig objects follow
+%
+% 
+% here starts figure with depth 50
+% Polyline
+0 slj
+0 slc
+15.000 slw
+n 3078 3723 m
+ 3242 3723 l gs col21 s gr 
+% Polyline
+n 3158 3638 m
+ 3159 3809 l gs col21 s gr 
+% Polyline
+n 4563 5050 m
+ 4727 5050 l gs col21 s gr 
+% Polyline
+n 4643 4965 m
+ 4644 5136 l gs col21 s gr 
+% Polyline
+n 4794 4795 m
+ 4958 4795 l gs col21 s gr 
+% Polyline
+n 4874 4710 m
+ 4875 4881 l gs col21 s gr 
+% Polyline
+n 5064 4600 m
+ 5228 4600 l gs col21 s gr 
+% Polyline
+n 5144 4515 m
+ 5145 4686 l gs col21 s gr 
+% Polyline
+n 5379 4435 m
+ 5543 4435 l gs col21 s gr 
+% Polyline
+n 5459 4350 m
+ 5460 4521 l gs col21 s gr 
+% Polyline
+n 5604 4270 m
+ 5768 4270 l gs col21 s gr 
+% Polyline
+n 5684 4185 m
+ 5685 4356 l gs col21 s gr 
+% Polyline
+n 5829 4315 m
+ 5993 4315 l gs col21 s gr 
+% Polyline
+n 5909 4230 m
+ 5910 4401 l gs col21 s gr 
+% Polyline
+n 6024 4165 m
+ 6188 4165 l gs col21 s gr 
+% Polyline
+n 6104 4080 m
+ 6105 4251 l gs col21 s gr 
+% Polyline
+n 6234 4225 m
+ 6398 4225 l gs col21 s gr 
+% Polyline
+n 6314 4140 m
+ 6315 4311 l gs col21 s gr 
+% Polyline
+n 6515 4112 m
+ 6679 4112 l gs col21 s gr 
+% Polyline
+n 6595 4027 m
+ 6596 4198 l gs col21 s gr 
+% Polyline
+n 6641 4246 m
+ 6805 4246 l gs col21 s gr 
+% Polyline
+n 6721 4161 m
+ 6722 4332 l gs col21 s gr 
+% Polyline
+n 6841 4152 m
+ 7005 4152 l gs col21 s gr 
+% Polyline
+n 6921 4067 m
+ 6922 4238 l gs col21 s gr 
+% Polyline
+n 6968 4319 m
+ 7132 4319 l gs col21 s gr 
+% Polyline
+n 7048 4234 m
+ 7049 4405 l gs col21 s gr 
+% Polyline
+n 7201 4292 m
+ 7365 4292 l gs col21 s gr 
+% Polyline
+n 7281 4207 m
+ 7282 4378 l gs col21 s gr 
+% Polyline
+n 7261 4419 m
+ 7425 4419 l gs col21 s gr 
+% Polyline
+n 7341 4334 m
+ 7342 4505 l gs col21 s gr 
+% Polyline
+n 7481 4452 m
+ 7645 4452 l gs col21 s gr 
+% Polyline
+n 7561 4367 m
+ 7562 4538 l gs col21 s gr 
+% Polyline
+n 7648 4619 m
+ 7812 4619 l gs col21 s gr 
+% Polyline
+n 7728 4534 m
+ 7729 4705 l gs col21 s gr 
+% Polyline
+n 7868 4738 m
+ 8032 4738 l gs col21 s gr 
+% Polyline
+n 7948 4653 m
+ 7949 4824 l gs col21 s gr 
+% Polyline
+n 8001 4924 m
+ 8165 4924 l gs col21 s gr 
+% Polyline
+n 8081 4839 m
+ 8082 5010 l gs col21 s gr 
+% Polyline
+n 8175 5131 m
+ 8339 5131 l gs col21 s gr 
+% Polyline
+n 8255 5046 m
+ 8256 5217 l gs col21 s gr 
+% Ellipse
+30.000 slw
+n 6450 6196 2234 2234 0 360 DrawEllipse gs col15 s gr
+
+% Ellipse
+ [120] 0 sd
+n 6450 6241 2250 540 0 360 DrawEllipse gs col15 s gr
+ [] 0 sd
+% Ellipse
+n 6418 6615 2234 2234 0 360 DrawEllipse gs col15 s gr
+
+% Ellipse
+ [120] 0 sd
+n 6444 6681 2250 540 0 360 DrawEllipse gs col15 s gr
+ [] 0 sd
+% Polyline
+n 2850 30 m 11040 30 l 11040 1500 l 2850 1500 l
+ cp 
+% Fill with pattern background color
+gs /DeviceRGB setcolorspace 1.00 1.00 1.00 setcolor fill gr
+
+% Fill with pattern pen color
+gs /DeviceRGB setcolorspace 0.00 0.56 0.56 P1 setpattern fill gr
+
+gs col15 s gr 
+% Polyline
+n 6645 3471 m
+ 6297 3162 l gs col8 s gr 
+% Polyline
+n 6291 3183 m
+ 6654 2913 l gs col8 s gr 
+% Polyline
+n 6660 2930 m
+ 6327 2670 l gs col8 s gr 
+% Polyline
+n 6315 2691 m
+ 6702 2406 l gs col8 s gr 
+% Polyline
+n 6705 2433 m
+ 6351 2187 l gs col8 s gr 
+% Polyline
+n 6339 2199 m
+ 6720 1929 l gs col8 s gr 
+% Polyline
+n 6713 1950 m
+ 6339 1701 l gs col8 s gr 
+% Polyline
+n 6342 1701 m
+ 6585 1525 l gs col8 s gr 
+% Polyline
+n 6450 3945 m
+ 6450 3742 l gs col8 s gr 
+% Polyline
+n 6630 3465 m
+ 6276 3711 l gs col8 s gr 
+% Polyline
+gs  clippath
+3314 7419 m 3035 7534 l 3086 7659 l 3365 7544 l 3365 7544 l 3146 7562 l 3314 7419 l cp
+eoclip
+n 6450 6196 m
+ 3075 7591 l gs col11 s gr gr
+
+% arrowhead
+45.000 slw
+n 3314 7419 m 3146 7562 l 3365 7544 l 3314 7419 l  cp gs col11 1.00 shd ef gr  col11 s
+% Polyline
+30.000 slw
+gs  clippath
+9943 6263 m 10245 6263 l 10245 6128 l 9943 6128 l 9943 6128 l 10153 6196 l 9943 6263 l cp
+eoclip
+n 6450 6196 m
+ 10230 6196 l gs col11 s gr gr
+
+% arrowhead
+45.000 slw
+n 9943 6263 m 10153 6196 l 9943 6128 l 9943 6263 l  cp gs col11 1.00 shd ef gr  col11 s
+% Polyline
+30.000 slw
+gs  clippath
+6517 3468 m 6517 3166 l 6382 3166 l 6382 3468 l 6382 3468 l 6450 3258 l 6517 3468 l cp
+eoclip
+n 6450 6196 m 6450 3721 l 6450 3496 l
+ 6450 3181 l gs col11 s gr gr
+
+% arrowhead
+45.000 slw
+n 6517 3468 m 6450 3258 l 6382 3468 l 6517 3468 l  cp gs col11 1.00 shd ef gr  col11 s
+% Polyline
+30.000 slw
+gs  clippath
+10649 3459 m 10649 3157 l 10514 3157 l 10514 3459 l 10514 3459 l 10582 3249 l 10649 3459 l cp
+eoclip
+n 10582 5610 m
+ 10582 3172 l gs col4 s gr gr
+
+% arrowhead
+45.000 slw
+n 10649 3459 m 10582 3249 l 10514 3459 l 10649 3459 l  cp gs col4 1.00 shd ef gr  col4 s
+% Polyline
+30.000 slw
+n 6285 3705 m
+ 6450 3951 l gs col8 s gr 
+% Polyline
+7.500 slw
+n 4710 4770 m
+ 6420 6165 l gs col11 s gr 
+% Polyline
+15.000 slw
+n 3078 3928 m
+ 3242 3929 l gs col21 s gr 
+% Polyline
+n 4344 7404 m
+ 4508 7405 l gs col21 s gr 
+% Polyline
+n 4451 7558 m
+ 4615 7559 l gs col21 s gr 
+% Polyline
+n 4617 7784 m
+ 4781 7785 l gs col21 s gr 
+% Polyline
+n 4751 7971 m
+ 4915 7972 l gs col21 s gr 
+% Polyline
+n 5024 8124 m
+ 5188 8125 l gs col21 s gr 
+% Polyline
+n 4971 8258 m
+ 5135 8259 l gs col21 s gr 
+% Polyline
+n 5251 8284 m
+ 5415 8285 l gs col21 s gr 
+% Polyline
+n 5257 8444 m
+ 5421 8445 l gs col21 s gr 
+% Polyline
+n 5497 8384 m
+ 5661 8385 l gs col21 s gr 
+% Polyline
+n 5551 8558 m
+ 5715 8559 l gs col21 s gr 
+% Polyline
+n 5711 8471 m
+ 5875 8472 l gs col21 s gr 
+% Polyline
+n 5764 8684 m
+ 5928 8685 l gs col21 s gr 
+% Polyline
+n 5971 8618 m
+ 6135 8619 l gs col21 s gr 
+% Polyline
+n 6057 8504 m
+ 6221 8505 l gs col21 s gr 
+% Polyline
+n 6144 8758 m
+ 6308 8759 l gs col21 s gr 
+% Polyline
+n 6437 8758 m
+ 6601 8759 l gs col21 s gr 
+% Polyline
+n 6744 8724 m
+ 6908 8725 l gs col21 s gr 
+% Polyline
+n 6856 8604 m
+ 7020 8605 l gs col21 s gr 
+% Polyline
+n 6500 8652 m
+ 6664 8653 l gs col21 s gr 
+% Polyline
+n 6354 8552 m
+ 6518 8553 l gs col21 s gr 
+% Polyline
+n 6947 8439 m
+ 7111 8440 l gs col21 s gr 
+% Polyline
+n 7234 8545 m
+ 7398 8546 l gs col21 s gr 
+% Polyline
+n 7420 8392 m
+ 7584 8393 l gs col21 s gr 
+% Polyline
+n 7587 8239 m
+ 7751 8240 l gs col21 s gr 
+% Polyline
+n 7803 8131 m
+ 7967 8132 l gs col21 s gr 
+% Polyline
+n 7943 7951 m
+ 8107 7952 l gs col21 s gr 
+% Polyline
+n 8103 7738 m
+ 8267 7739 l gs col21 s gr 
+% Polyline
+n 8283 7464 m
+ 8447 7465 l gs col21 s gr 
+% here ends figure;
+$F2psEnd
+rs
+end
+showpage
+%%Trailer
+%EOF

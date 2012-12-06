@@ -1,0 +1,748 @@
+%\documentstyle{book} \input{extdef} \input{format} \begin{document}
+
+%\setcounter{chapter}{7}
+
+\chapter{Dielectrics}
+
+\section{The Nature of the Problem}
+
+So far we have solved two types of electrostatic problems and its linear
+combinations: 
+
+1.) Fixed charges problems.
+
+2.) Completely free charges inside conductors.
+
+For the first case, we know some distribution $\rho (\vex)$ and look for
+solutions to Poisson's equation for that distribution, which can be done,
+for instance using appropriate Green functions. For the second, the
+property of charges to move freely translate into conditions the potential must 
+satisfy at the boundary of the conductor. 
+
+We want to discuss now a case in between these two, which allows to treat
+many situations of practical interest. It is the case where the sources
+are almost fixed and only react weakly to the presence of an external
+field. We 
+want to find the extra electric field that this small reaction produces.
+
+
+To fix ideas we consider the following simple case: the ones we shall be
+considering as external. 
+
+\underline{Example:} Uniformly charged sphere hanging from a spring in an
+external electric field.
+
+We consider a uniformly charged sphere of radius a hanging from a spring
+in an external field which is also along the vertical direction.
+
+Before applying the external field, and choosing the equilibrium position
+as the coordinate origin the initial electric field is:
+
+\[
+\veE_{i} = \left\{ \begin{array}{ll}
+\frac{Q }{r^{2}}\hat{n}, & r > a \\
+\frac{Q r}{a^3} \hat{n}, & r < a
+\end{array}
+\right.
+\]
+where $Q$ is the total Charge of the sphere. 
+
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig7_1.pstex_t}
+    \caption{Charged sphere hanging form a spring }
+    \label{fig:7_1}
+  \end{center}
+\end{figure}
+
+
+When we apply the external field $\veE_0$ we exert a net force on the sphere of
+strength \(\veF_1 = Q \veE_0\), and correspondingly there will be a displacement
+of the sphere a distance \(d = \frac{Q E_{0}}{k}\), where $k$ is the
+spring constant. That displacement means that if the initial charge
+density was \(\rho_{0} (\vex)\) it is now \(\rho (\vex) = \rho_{0} (\vex -
+\ved)\). We want to know the field configuration after this displacement.
+
+Of course the answer is simple, the new configuration is the sum of the
+external field and of the field corresponding to the sphere of uniform
+charge in the new position, $\ved = \frac{Q \veE_{0}}{k}$. But we want to
+find it as a departure from the original one, and just in first
+approximation. To do that we notice that the difference between the final
+configuration and the initial one,
+ \(\delta \veE = \veE_{f} - \veE_{i}\), satisfies: 
+
+\begin{eqnarray*}
+\grad \cdot \delta \veE(\vex) & = & 4 \pi [\rho_{0} (\vex - \ved) -
+\rho_{0} (\vex)] \\
+& \simeq & - 4 \pi \ved \cdot \grad \rho_{0} (\vex) \\
+& \simeq & - 4 \pi \grad \cdot (\ved \rho_{0} (\vex)), 
+\end{eqnarray*}
+or
+\begin{eqnarray*}
+\Delta \delta \phi (\vex) 
+& = & 4 \pi \ved \cdot \grad \rho_{0} (\vex) \\
+& = & \frac{ - 3Q}{a^3} \delta (r - a) \ved \cdot \hat{n} \\
+& = & - 4 \pi \sigma (\vex) \delta ( r - a), \\
+\mbox{with} \;\;\;\; \sigma (\vex) & := & \frac{+ 3 Q}{4 \pi a^3} \ved
+\cdot \hat{n}.
+\end{eqnarray*}
+
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig7_2.pstex_t}
+    \caption{Charged sphere hanging form a spring }
+    \label{fig:7_2}
+  \end{center}
+\end{figure}
+
+
+Thus our problem is to solve \(\Delta \delta \phi = 0\) inside and
+outside the sphere, with the boundary conditions: 
+\begin{eqnarray*}
+\hat{n} \cdot \grad (\delta \phi_{out} - \delta \phi_{in}) |_{r = a} & = &
+- 4 \pi \sigma \\
+(\delta \phi_{out} - \delta \phi_{in} |_{r = a} = 0.
+\end{eqnarray*}
+%
+Since the solution must depend linearly on $\ved$, the only possible
+combinations of the Laplace's equation solutions which are allowed are: 
+\begin{eqnarray*}
+\delta \phi_{out} (\vex) & = &  B \frac{\ved \cdot
+\vex}{r^3}, \\
+\delta \phi_{in} (\vex) & = & C \ved \cdot \vex.
+\end{eqnarray*}
+
+The matching conditions then imply: 
+
+\begin{eqnarray*}
+\hat{n} \cdot \grad (\delta \phi_{out} - \delta \phi_{in}) |_{r = a} 
+& = &
+\frac{\partial}{\partial r} (\frac{B}{r^{2}}
+\ved \cdot \hat{n} - C r \ved \cdot \hat{n})|_{r = a} \\
+& = & \ved \cdot \hat{n} (C + \frac{2 B}{a^3}) = \frac{ 3 Q}{a^3}
+\ved \cdot \hat{n} \\
+\mbox{and} \;\;\;\;\; (\delta \phi_{out} - \delta \phi_{in})|_{r = a} & = &
+a(- C + \frac{B}{a^3}) \ved \cdot \hat{n} + 0 
+\end{eqnarray*}
+
+Thus, \(B = Q, \;\;\; C = \frac{Q}{a^3}\), or in terms of
+$\veE_{0}$, 
+\[
+\delta \phi = \left\{ \begin{array}{ll}
+\frac{Q^2}{k} \frac{\veE_{0} \cdot \vex}{r^3} & r > a    \\
+\frac{Q^2}{k a^3} \veE_{0} \cdot \vex & r < a
+\end{array}
+\right.
+\]
+or
+
+\[
+\phi = \left\{ \begin{array}{ll}
+- \veE_{0} \cdot \vex + \frac{Q^2}{k} \frac{\veE_{0} \cdot \vex}{r^3} & r
+> a    \\
+(- 1 + \frac{Q^2}{k a^3}) \veE_{0} \cdot \vex & r < a
+\end{array}
+\right.
+\]
+
+We see that outside the sphere the electric field difference, besides the
+constant field, a dipolar field corresponding to a dipole \( \veP =
+\frac{- Q^2 \veE_{0}}{k}\), while inside the constant field has
+diminished its strength due to the presence of an extra constant field
+\(\frac{- Q^2 }{k a^3} \veE_{0}\). 
+
+\remark{ 
+
+1.) If we  define 
+
+\begin{eqnarray*}
+\veP (\vex) & = & \ved \rho_{0} (\vex) \\
+& = & \frac{Q}{k} \rho_{0} (\vex) \veE_{0}, \\
+& = & \frac{3 Q^2}{4 \pi k a^3} \veE_{0} \theta (a - r)
+\end{eqnarray*}
+then \(\veD = \veE (\vex) + 4 \pi \veP (\vex)\) satisfies,
+\[
+\grad \cdot \veD = 4 \pi \rho_{0} (\vex).
+\]
+
+This field, called the \underline{electric displacement vector} has a
+continuous radial component, but the angular components have jumps across
+\(r = a\). 
+
+2.) Note that $\veE$ and $\veP$ are linear in $\veE_{0}$, to the
+approximation we are working with, and so $\veP$ is linear in $\veE$. We
+define the electric susceptibility $\chi_{e}$ by the relation:
+\[
+\veP = \chi_{e} \veE
+\]
+
+For this case: \(\chi_{e} = \frac{3 Q^2}{4 \pi (k a^3 - Q^2)}.\)
+
+Defining, $\varepsilon$, \underline{the electric ~permittivity} by the
+relation, \(\veD = \varepsilon \veE\), in this case we have, 
+\[
+\varepsilon = 1 + 4 \pi \chi_{e} = \frac{k a^3 + 2 Q^2}{k a^3 - Q^2}
+\]
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{A Microscopic Model}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+With the above example in mind we want to discuss now how real materials
+behave when electric fields act upon them. Matter is made out of groups of
+molecules, each one of these molecules can be modeled as a set of spheres
+hold in some equilibrium positions due to springs connecting them. Of
+course for this case we can not compute all displacements due to some
+external field and compute the resulting fields. Instead we content
+ourselves by looking to some averaged fields and, after finding equations
+for them, impose certain phenomenological relations between them. 
+
+To fix ideas we consider a solid with a charge density given by
+
+\[
+\rho (\vex) = \rho_{free} (\vex) + \sum_{m} \sum_{j(m)} q_{j(m)} \delta
+(\vex - \vex_{m} - \vex_{j(m)}),
+\]
+where, \(\rho_{free}(\vex)\), is the charge density of freely  moving charges, \(\vex_{m}\) is the center of mass coordinate of the present,
+fixed molecules, and  \(\vex_{j(m)}\) is the, relative to the center of
+mass, displacement of the ``$j$ - sphere" in the molecule $m$. These last
+displacements are supposed to change when external fields are applied. 
+
+
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig7_4.pstex_t}
+    \caption{Individual molecule }
+    \label{fig:7_4}
+  \end{center}
+\end{figure}
+
+
+The free charge contribution to the solution is dealt with as in
+conductors and so will not be discussed further. Notice that if that
+free charge is present in any reazonable ammount, then the material would behave as
+a conductor and so no polarization effect would be present in the bulk of the material. 
+It basically ammounts to have an infinite value for $\varepsilon$. 
+
+We shall consider now
+space averages over distances which are big compared with the size of
+individual molecules, but still very small in comparison with the smallest
+regions on which we  measure macroscopic electric fields.
+A typical distance in solids is $L = 10^{- 6}$cm, in the corresponding
+volume are housed typically about $10^6$ molecules.
+
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig7_3.pstex_t}
+    \caption{Molecules in a solid }
+    \label{fig:7_3}
+  \end{center}
+\end{figure}
+
+Given smooth, compactly supported function in \(\real^{+}, \varphi(s)\),
+such that \(\varphi (0) = 1,\)   
+
+\noindent
+\(
+4 \pi \int^{\infty}_{0} \varphi (s)
+s^2 ds = 1\), we define for each function \(f : \re3 \to \real\)
+ 
+\[
+f_{\varphi} (\vex) = \int_{\re3} \varphi (| \vex - \vey|) f (\vey) d^3
+\vey 
+\]
+
+The most important property of this averages is:
+
+\begin{eqnarray*}
+\grad f_{\varphi} (\vex) & = & \int_{\re3} \grad_{x} \varphi (| \vex -
+\vey|) f (\vey) d^3 \vey\\
+& = & - \int_{\re3} \grad_{y} \varphi (|\vex - \vey|) f (\vey) d^3
+\vey \\
+& = & \int_{\re3} \varphi (|\vex - \vey|) \grad_{y} f (\vey) d^3
+\vey \\
+& = & (\grad_{x} f (\vex))_{\varphi}.
+\end{eqnarray*}
+
+Since the surface integral at infinity that results from the
+application of Gauss theorem in the third step vanishes, for $\varphi$ is
+compactly supported. If we apply these averages to the static Maxwell's
+equations we obtain, 
+
+\begin{eqnarray*}
+\grad \wedge \veE_{\varphi} & = & 0 \\
+\grad \cdot \veE_{\varphi} & = & 4 \pi \rho_{\varphi}.
+\end{eqnarray*}
+
+This are now equations for averaged quantities over much larger scales than those 
+characteristics of the matter scales.~\footnote{The fact that we get the same averaged equations
+for \textsl{any} average is due to the linear character of the equations, which we shall also
+assume in the way the electrostatic field affects the matter.} This field is not the field which is
+felt by individual molecules, but rather the averaged field produced by other molecules and external
+fields, the own molecular field can be much bigger, but mostly participate in creating the initial molecular
+equilibrium configuration.
+
+The task now is to accurately enough describe $\rho_{\varphi}$ in terms of
+known quantities. Taking the molecular charge distribution we had defined
+above we find:
+
+\begin{eqnarray*}
+(\rho_m)_{ \varphi} (\vex) & = & \int_{\re3} \varphi (|\vex - \vey|)
+\rho_{m} (\vey) d^3 \vey \\
+& = & \sum_{j(m)} q_{j(m)} \varphi (|\vex - \vex_{m} - \vex_{j(m)}|).
+\end{eqnarray*}
+
+Expanding \(\varphi (|\vex - \vex_{m} - \vex_{j(m)}|)\) in ~Taylor series
+around \(\vex - \vex_{m}\) we obtain
+\begin{eqnarray*}
+(\rho_{m})_{\varphi} (\vex) & = & \sum_{j(m)} q_{j(m)} [ \varphi (| \vex -
+\vex_{m}|) - \vex_{j(m)} \cdot \grad \varphi (|\vex - \vex_{m}|) + \\
+& & \frac{1}{2} x^{i}_{j(m)} x^{k}_{j(m)} \frac{\partial^{2}}{\partial
+x^{i} \partial x^{k}} \varphi (|\vex - \vex_{m}|) + \ldots \\
+& = & q_{m} \varphi (|\vex - \vex_{m}|) - \vep_{m} \cdot \grad \varphi
+(|\vex - \vex_{m}|)  \\
+& & + \frac{1}{2} S^{ik}_{m} \frac{\partial^2}{\partial x^{i} \partial
+k^{k}} \varphi (|\vex - \vex_{m}|) + \cdots ,
+\end{eqnarray*}
+with 
+\begin{eqnarray*}
+q_{m} & := & \sum_{j(m)} q_{j(m)}  \\
+\vep_{m} & := & \sum_{j(m)} q_{j(m)}
+\vex_{j(m)} \\ 
+S^{i k}_{m} & := & \sum_{j(m)} q_{j(m)} x^{i}_{j(m)} x^{k}_{j(m)}.
+\end{eqnarray*}
+This in turn can be written as,  
+\[
+(\rho_{m})_{\varphi} (\vex) = \rho_{m \varphi} - \grad \cdot \vep_{m
+\varphi} (\vex) + \frac{1}{2} \frac{\partial^{2} S^{i k}_{m
+\varphi}}{\partial x^{i} \partial x^{k}} (\vex) + \cdots
+\]
+%\end{document}
+
+
+where,
+\begin{eqnarray*}
+\rho_{m \varphi} (\vex) & = & q_m \varphi(|\vex - \vex_m|) = \int_{\re3} \varphi (|\vex - \vey|) q_{m}
+\delta (\vey - \vex_{m}) d^3 \vey,\\
+\vep_{m \varphi} (\vex) & = & p_m \varphi(|\vex - \vex_m|) = \int_{\re3} \varphi (|\vex - \vey|)
+\vep_{m} \delta (\vey - \vex_{m}) d^3 \vey,
+\end{eqnarray*}
+etc. are smooth out (with $\varphi$) molecular averages, and where we have used, 
+
+\[
+- \vep_{m} \cdot \grad \varphi (|\vex - \vex_{m}|) = 
+\int_{\re3} - \vep_{m}\cdot \grad \varphi (|\vex - \vey|) \delta (\vex_m - \vey) \; d^3 \vey 
+= - \grad \cdot \int _{\re3}\vep_{m} \varphi (|\vex - \vey|) \delta (\vex_{m} - \vey)
+d^3 \vey. 
+\]
+
+~Summing now over all molecules we get, 
+\[
+\rho_{\varphi} = \bar{\rho}_{\varphi} - \grad \cdot \veP_{\varphi} +
+\frac{1}{2} \grad \cdot (\grad \cdot \veS_{\varphi}) + \cdots
+\]
+
+Since all except the first term are divergences we could write:
+
+\[
+\grad \cdot \veD = 4 \pi (\bar{\rho} + \rho_{free})
+\]
+with \(\veD_{\varphi} = \veE_{\varphi} + 4 \pi \veP_{\varphi} - 2 \pi
+\grad \cdot \veS_{\varphi} + \cdots \)
+
+The above, plus the equation \(\grad \wedge \veE_{\varphi} = 0\) are the two equations
+we shall now be  interested in. But they can not be solved until we relate
+\(\veD_{\varphi}\) and $\veE_{\varphi}$.
+
+The fundamental assumption is that $\veP, \veS$, and all other similar averaged quantities are caused because of the applied external electric field, and that their relation are local, we assume:
+\[
+\veD (\vex) = \veD (\veE (\vex))
+\]
+
+Expanding this relation in Taylor series,
+\[
+[\veD (\vex)]^{i} = [\veD_{0} (\vex)]^{i} + {\varepsilon}^{i}_{1j} (\vex)[\veE (\vex)]^{j} + {\varepsilon}^{i}_{2 j k} (\vex) [\veE (\vex)]^j [\veE (\vex)]^k +
+\cdots 
+\]
+Usually the averaged interior fields vanish, and so \(\veD_{0} (\vex) = 0
+\). This is for sure the case for isotropic media, for there is no
+privileged directions and so necessarily \(\veD_{0} (\vex) = 0\). In
+general the first term in the series suffices to treat most materials with
+weak external fields, and so
+\[
+[\veD (\vex)]^{i} = {\varepsilon}^{i}_{1 j} (\vex) [\veE (\vex)]^{j}.
+\]
+
+On isotropic media ${\varepsilon}^{i}_{1 j}$, as a linear map, can not have any ~preferred subspaces and so \({\varepsilon}^{i}_{1 j} = {\varepsilon} \delta^{i} j\), thus 
+\[
+\veD (\vex) = \varepsilon (\vex) \veE (\vex).
+\]
+
+Thus, the equations to solve now are:
+
+\begin{eqnarray*}
+\grad \wedge \veE & = & 0 \\
+\grad \cdot (\varepsilon \veE) & = & 4 \pi (\rho_{free} + \bar{\rho}),
+\end{eqnarray*}
+or with the ansatz \(\veE = - \grad \phi\),
+\[
+\grad \cdot (\varepsilon \grad \phi) = \varepsilon \Delta \phi + \grad \varepsilon
+\cdot \grad \phi = - 4 \pi (\rho_{free} + \bar{\rho}).
+\]
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\ejem{A point like charge $q$ in a medium with permittivity $\varepsilon > 1$,
+constant.}{ 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+In this case \(\rho_{free} = q \delta (\vex)\) and \(\bar{\rho} = 0\)~\footnote{Actually this is not a free charge, in the sense that we have fixed it
+to stay in a point, but we call it free to distinguish it from the averaged charges, for here it is used just to create an external field}.  
+We have chose the coordinate origin at the position of the point like
+particle. Gauss law is now valid for $\veD$ and since the problem has
+spherical symmetry $\veD$ can only have radial component, \(\veD = D (r)
+\hat{n}\). Therefore
+
+\[
+4 \pi q = \int_{S^2 (r)} D (r) r^2 d \Omega = 4 \pi D(r) r^2,
+\]
+that is, 
+\[
+D (r) = \frac{q}{r^2},
+\]
+and
+\[
+\veE = \frac{1}{\varepsilon} \veD = \frac{q}{\varepsilon}
+\frac{\hat{n}}{r^2}.
+\]
+
+Since $\varepsilon > 1$ we see that the electric field the charge generates
+is in this case smaller than if the charge would have been in vacuum. This
+phenomena is called screening and is due to the microscopic dipole
+alignment along the electric field direction and so any sphere centered at
+the point-like source has a real charge given by $\frac{q}{\varepsilon}$.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%\vspace{3cm}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\ejem{Point like charge at the center of dielectric sphere of radius $a$.}{
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig7_5.pstex_t}
+    \caption{Charge at the center of a dielectric sphere }
+    \label{fig:7_5}
+  \end{center}
+\end{figure}
+
+
+Inside the sphere the result must be identical to the one of the prior
+example, that is:
+\noindent
+\(
+\veD = \frac{q \hat{n}}{r^2}, \;\;\; \veE = \frac{q \hat{n}}{\varepsilon
+r^2}. \) Outside \(\veD = \veE (\varepsilon = 1)\) and \(\veE = \frac{q
+\hat{n}}{r^2}\). We see that $\veD$ is ~continuous across the surface
+delimiting the dielectric, that is, where $\varepsilon$ jumps, while $\veE$
+is not. The jump in $\veE$ corresponds to a surface charge density given
+by: 
+\[
+4 \pi \sigma = \hat{n} \cdot (\veE_{out} - \veE_{in}) |_{r = a} =
+\frac{q}{a^2} (1 - \frac{1}{\varepsilon}).
+\] 
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{Matching conditions for dielectrics}
+\label{sub:Matching conditions for dielectrics}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Most of the problems one has to deal with when dielectrics are present
+consists of bodies with constant permittivity in their interiors, thus we
+depart from Poisson or Laplace's equation only at their boundaries. That
+is, in most cases the presence of dielectrics manifests itself only
+through boundary conditions.
+
+
+
+ 
+In general, given a surface $S$ where $\varepsilon$ has a discontinuity we
+have:
+\[
+\veD_{1} \cdot \hat{n} = \veD_{2} \cdot \hat{n},
+\]
+or
+\[
+\varepsilon_{1} \hat{n} \cdot \grad \phi_{1} = \varepsilon_{2} \hat{n} \cdot
+\grad \phi_{2},
+\]
+and consequently, a surface charge density,
+\[
+4 \pi \sigma = (\veE_{1} - \veE_{2}) \cdot \hat{n} = (\frac{1}{\varepsilon_{1}}-\frac{1}{\varepsilon_{2}}) \veD \cdot \hat{n}.
+\]
+
+This can be seen applying Gauss theorem to an infinitely thin pillbox
+surface enclosing a section of the discontinuity surface.
+
+
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig7_11.pstex_t}
+    \caption{Pill box in a dielectric material}
+    \label{fig:7_11}
+  \end{center}
+\end{figure}
+
+
+
+Since \(\grad \wedge \veE = 0\), the same argument as the one used in the
+vacuum case can be applied and integration along a very thin loop at the
+surface implies:
+\[
+(\veE_{1} - \veE_{2})\wedge \hat{n} |_{S} = 0 
+\]
+or
+\[
+(\grad \phi_{1} - \grad \phi_{2})\wedge \hat{n}|_{S} = 0.
+\]
+%
+Thus all derivatives tangential to the interface $S$ of $\phi_1 - \phi_2$ vanish
+and so $(\phi_1 - \phi_2)|_S = c$ for some constant $c$.
+Therefore if we can arrange for $\phi_1 - \phi_2 = 0$ at some point of $S$,
+\[
+(\phi_{1} - \phi_{2} )|_{S} = 0
+\]
+% 
+This in general can be done, for it is just the requeriment that there will be no discontinous
+increase of energy when bringing a test charge from infinity through the interface.
+Thus we find that the potential must be continuous along the boundary.
+
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig7_10.pstex_t}
+    \caption{Loop in a dielectric material}
+    \label{fig:7_10}
+  \end{center}
+\end{figure}
+
+
+
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\ejem{Dielectric sphere in a homogeneous external field.}{
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%\vspace{5cm}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Since there are no free charges present in absence of a external field, $\veE_{0}$, both, $\veD$ and $\veE$ should vanish. 
+Thus the solution should depend linearly on $\veE_{0}$.
+
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig7_6.pstex_t}
+    \caption{Dielectric sphere on a constant external field}
+    \label{fig:7_6}
+  \end{center}
+\end{figure}
+
+
+But then,
+\begin{eqnarray*}
+\phi_{in} & = & \alpha \veE_{0} \cdot \vex \\
+\phi_{out} & = & \beta \veE_{0} \cdot \vex + \gamma \frac{\veE_{0} \cdot
+\vex}{r^3} 
+\end{eqnarray*}
+
+\noindent
+for these are the only regular solutions to Laplace's equations that can
+be build out of just a radial coordinate and a constant vector, and are
+linear on that constant vector~\footnote{Recall that Laplace's equation
+solutions which are regular at the origin are of the form \(S^{i j \ldots
+n} x_{i} x_{j} \ldots x_{n}\),   with \(S^{i j \ldots k}\) 
+symmetric and without trace. Thus, in our case \(S^{i j \ldots k}\) 
+ can only be build out of $\veE_{0}$, and linearity implies that only the dipolar field survives.
+Without imposing linearity we would have also, for instance \(S^{i j}
+= E_{0}^{i} E_{0}^{j} - \frac{1}{3} \delta^{i j} \veE_{0} \cdot
+\veE_{0}\).} 
+
+Since \(\phi (\vex) \to - \veE_{0} \cdot \vex\) when \(| \vex | \to \infty\),
+to recuperate the constant field away from the influence of the sphere, we
+have, \(\beta = -1\).
+The boundary conditions at the surface of the sphere should give us the
+two other constants. 
+They are
+\begin{eqnarray*}
+\phi_{in} (r = a) & = & \phi_{out} (r = a) \\
+\varepsilon_{in} \frac{\partial \phi_{in}}{\partial r} |_{r = a} 
+& = & 
+\varepsilon_{out} \frac{\partial \phi_{out}}{\partial r} |_{r = a}.
+\end{eqnarray*}
+
+Since all terms have the same angular dependence \((\hat{n} \cdot
+\veE_{0})\) we can factor it out. The first condition give us, 
+
+\[
+\alpha = - 1 + \frac{\gamma}{a^3}
+\]
+while the second,
+\[
+\varepsilon_{in} \alpha = \varepsilon_{out} ( - 1 - \frac{2 \gamma}{a^3})
+\]
+
+Solving this system we obtain 
+\[
+\alpha = \frac{- 3 \varepsilon_{out}}{2 \varepsilon_{out} +
+\varepsilon_{in}} \;\; ; \;\; \frac{\gamma}{a^3} = \frac{\varepsilon_{in}
+- \varepsilon_{out}}{\varepsilon_{in} + 2 \varepsilon_{out}},
+\]
+therefore,
+\begin{eqnarray}
+ \veE_{in} &=& \frac{3 \varepsilon_{out}}{2 \varepsilon_{out} + \varepsilon_{in}} \veE_{0} \nonumber \\
+\veE_{out} &=& \veE_{0} (1 + \frac{a^3}{r^3} \frac{\varepsilon_{in}  - \varepsilon_{out}}{\varepsilon_{in} + 2 \varepsilon_{out}}) 
+	     - \frac{3a^3}{r^3}  \frac{\varepsilon_{in} - \varepsilon_{out}}{\varepsilon_{in} + 2 \varepsilon_{out}}  (\veE_{0} \cdot \hat{n}) \hat{n} 
+\end{eqnarray}
+
+When \(\varepsilon_{out} = \varepsilon_{in} \) we just get the external field everywhere.
+When \(\varepsilon_{out} = 1\) and \(\varepsilon_{in} \to \infty\) (uncharged
+conductor), $\veE_{in} \to 0$ and $\veE_{out} \to \veE_{0} +
+\frac{a^3}{r^3} (\veE_{0} - 3 (\veE_{0} \cdot \hat{n}) \hat{n})$.
+
+Notice also that if \(\varepsilon_{out} < \varepsilon_{in}\), as is the
+case if outside the sphere we are in vacuum, them \(\frac{3
+\varepsilon_{out}}{2 \varepsilon_{out} + \varepsilon_{in}} < 1\) and again
+we have screening.
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{The Electrostatic Energy of Dielectrics}
+\label{sec:The Electrostatic Energy of Dielectrics}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+We want to study now the energetics of a system as the one on the figure
+bellow, that is a dielectrics body between an array of conductors.
+
+\vspace{5cm}
+
+If we bring from infinity to the surface of, say, a conductor $C_1$ a
+charge $\delta q$, then we would be giving to the system an energy given
+by 
+\[
+\delta {\cal{E}} = V^1 \delta q = \frac{- V^1}{4 \pi} \oint_{\partial C_1}
+\delta \veD \cdot \hat{n}\; d S,
+\]
+where we have used that, since $C_{1}$ is a conductor, $\delta q$ would
+distribute in its surface creating an increment in the surface charge
+distribution, $\delta \sigma$, which in turn can be expressed as an
+increment in $\veD$, \(\delta \sigma = - \frac{1}{4 \pi} (\delta \veD
+\cdot \hat{n}) |_{\partial C_1}\), where we have taken the normal towards
+the inside of the conductor. 
+
+Since the potential \(\phi |_{\partial C^1} = V^1\) we have,
+\begin{eqnarray*}
+\delta {\cal{E}} 
+& = & - \frac{1}{4 \pi} \oint_{\partial C_{1}} \phi \delta \veD \cdot \hat{n}\; dS \\
+& = & - \frac{1}{4 \pi} \int_{V} \grad \cdot (\phi \delta \veD)\; d^3 \vex  \\
+& = & \frac{ - 1}{4 \pi} \int_{V} [\delta \veD \cdot \grad \phi + \phi \grad \cdot \delta \veD] \; d^3 \vex,
+\end{eqnarray*}
+
+\noindent
+where $V$ is the space outside the conductors.
+
+Using now that \(\veE = - \grad \phi\) and \(\grad \cdot \veD = 0\) 
+-- we are assuming there are no free charges outside the conductors -- we have,
+
+\[
+\delta {\cal{E}} = \frac{1}{4 \pi} \int_V \veE \cdot \delta \veD \; d^3 \vex.
+\]
+
+Thus we have an expression for the infinitesimal change in energy in the
+above configuration of dielectric and conductors in terms of $\veE$ and
+$\veD$. 
+
+If we assume a linear between $\veE$ and $\veD$, \(\veD = \varepsilon
+\veE\), then, 
+
+\[
+\delta {\cal{E}} = \frac{1}{4 \pi} \int_V \varepsilon \veE \cdot \delta \veE \; d^3 \vex.
+\]
+
+This variation corresponds to an energy given by,
+
+\[
+ {\cal{E}} = \frac{1}{8 \pi} \int_{V} \varepsilon \veE \cdot \veE \; d^3 \vex 
+= \frac{1}{8 \pi} \int_{V} \veE \cdot \veD \; d^3 \vex.
+\]
+
+To see this in some detail, consider reaching the final configuration of conductors and dielectrics by slowly increasing the
+potential of all conductors simultaneously and at the same rate, thus the change in the electric potential at the conductors surface will be of the form,
+\(V^i(\lambda) = \lambda V^i\), 
+thus, 
+\(\veE(\lambda) = \lambda \; \veE \)
+and correspondingly we will have 
+\(\delta \veE = \veE d \lambda\). 
+That is, the field will increase from zero to a final value without changing its direction nor their
+respective magnitudes from point to point. We then have, 
+
+
+\begin{eqnarray}
+ {\cal{E}} 
+ &=& \frac{1}{4 \pi} \int_{V} [\int^{1}_{0} \lambda \varepsilon \veE \cdot \veE \; d\lambda] \; d^3 \vex  \nn
+ &=& \frac{1}{4 \pi} [\int^{1}_{0} \lambda \; d\lambda]  \int_{V}  \varepsilon \veE \cdot \veE \; d^3 \vex  \nn
+ &=& \frac{1}{8 \pi} \int_{V} \varepsilon \veE \cdot \veE \; d^3 \vex  \nn
+ &=& \frac{1}{8 \pi} \int_{V} \veE \cdot \veD \; d^3 \vex.
+\end{eqnarray}
+
+
+
+
+
+
+
+
+
+ 
+
+
+%\end{document}
+
+
+
+

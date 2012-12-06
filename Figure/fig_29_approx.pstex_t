@@ -1,0 +1,23 @@
+\begin{picture}(0,0)%
+\includegraphics{Figure/fig_29_approx.pstex}%
+\end{picture}%
+\setlength{\unitlength}{2901sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(8931,6783)(885,-5013)
+\put(6468,1587){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,.56}$(t,\vex)$}%
+}}}}
+\put(4103,-4143){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,.56}$|\vex - \vex'| = ct$}%
+}}}}
+\put(3241,-2926){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.69,0,0}$t=t-\frac{|\vex|}{c}$}%
+}}}}
+\put(2130,-2988){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,.82}$\vex'$}%
+}}}}
+\put(6106,-2339){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,0,.82}$\vex$}%
+}}}}
+\end{picture}%

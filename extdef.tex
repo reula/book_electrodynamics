@@ -1,0 +1,229 @@
+
+%\typeout{**********************************************************}
+%\typeout{***************** Loading PICHU's Macros *****************}
+%\typeout{**********************************************************}
+\newcommand{\nc}{\newcommand}
+\newcommand{\rnc}{\renewcommand}
+
+%\message{acents, }
+
+\def\ii{\'\i}
+\def\a{\'a}
+\def\e{\'e}
+\def\o{\'o}
+\def\u{\'u}
+
+%\message{greek letters, }
+
+\def\alf{\mbox{$\alpha$}}
+\def\fit{\mbox{$\varphi (t)$}}
+\def\fito{\mbox{$\varphi(t_0)$}}
+\nc\fip{\mbox{$\varphi$}}
+\def\fin{\mbox{$\varphi_n$}}
+\nc{\fii}[1]{\mbox{$\varphi{#1}$}}
+\def\gat{\mbox{ $\gamma (t)$}}
+\def\gato{\mbox{ $\gamma(t_0)$}}
+\def\gap{\mbox{ $\gamma$}}
+\nc{\gay}[2]{\gamma_{#1}(#2)}
+\def\lap{\mbox{$\lambda$}}
+\def\lam{\mbox{$\lambda$}}
+\def\eps{\mbox{$\varepsilon$}}
+\def\del{\mbox{$\delta$}}
+\nc{\tita}{\mbox{$\theta$}}
+\nc{\ro}{\mbox{ $\rho$}}
+\nc{\muu}{\mbox{ $\mu$}}
+\nc{\Omeg}{\mbox{ $\Omega$}}
+\nc{\tauu}{\mbox{ $\tau$}}
+\nc{\psii}{\mbox{ $\psi$}}
+\def\na{\nabla}
+\def\Del{\Delta}
+\newcommand{\bo}{\raise-1mm\hbox{\Large$\Box$}} 
+
+% four dimensional vectors
+\nc{\fve}[1]{\mbox{\boldmath ${#1}$}}
+
+\nc{\veE}{\mbox{$\vec{E}$}}
+\nc{\veB}{\mbox{$\vec{B}$}}
+\nc{\veF}{\mbox{$\vec{F}$}}
+\nc{\veG}{\mbox{$\vec{G}$}}
+\nc{\veJ}{\mbox{$\vec{J}$}}
+\nc{\veY}{\mbox{$\vec{Y}$}}
+\nc{\veV}{\mbox{$\vec{V}$}}
+\nc{\veW}{\mbox{$\vec{W}$}}
+\nc{\veA}{\mbox{$\vec{A}$}}
+\nc{\ven}{\mbox{$\vec{n}$}}
+\nc{\grad}{\mbox{$\vec{\nabla}$}}
+\nc{\vex}{\mbox{$\vec{x}$}}
+\nc{\veS}{\mbox{$\vec{S}$}}
+\nc{\veH}{\mbox{$\vec{H}$}}
+\nc{\veh}{\mbox{$\vec{h}$}}
+\nc{\vel}{\mbox{$\vec{l}$}}
+\nc{\veL}{\mbox{$\vec{L}$}}
+\nc{\vev}{\mbox{$\vec{v}$}}
+\nc{\ves}{\mbox{$\vec{s}$}}
+\nc{\vef}{\mbox{$\vec{f}$}}
+\nc{\vep}{\mbox{$\vec{p}$}}
+\nc{\veP}{\mbox{$\vec{P}$}}
+\nc{\vek}{\mbox{$\vec{k}$}}
+\nc{\veK}{\mbox{$\vec{K}$}}
+\nc{\veT}{\mbox{$\vec{T}$}}
+\nc{\veo}{\mbox{$\vec{o}$}}
+\nc{\vey}{\mbox{$\vec{y}$}}
+\nc{\veU}{\mbox{$\vec{U}$}}
+\nc{\ved}{\mbox{$\vec{d}$}}
+\nc{\veD}{\mbox{$\vec{D}$}}
+\nc{\veM}{\mbox{$\vec{M}$}}
+\nc{\vem}{\mbox{$\vec{m}$}}
+\nc{\ver}{\mbox{$\vec{r}$}}
+\nc{\vea}{\mbox{$\vec{a}$}}
+
+\nc{\hatn}{\mbox{$\hat{n}$}}
+
+
+
+%\message{The "real" symbol,}
+
+\def\re{\mbox{\sl {l$\!\!\!\;\:\!$R}}}
+\def\real{\mbox{\sl {l$\!\!\!\;\:\!$R}}}
+\def\ren{\mbox{\sl {l$\!\!\!\;\:\!$R}$^n$}}
+\def\re3{\mbox{\sl {l$\!\!\!\;\:\!$R}${}^3$}}
+\def\refour{\mbox{\sl {l$\!\!\!\;\:\!$R}${}^4$}}
+
+%\message{The napprox symbol,}
+
+\newcommand{\napprox}{\mbox{ $\approx \!\!\!\!\! / $}}
+
+
+%\message{utilities,}
+
+\def\ti{\tilde}
+\def\ifi{\infty}
+\def\dip{\displaystyle}
+\def\espa{\vskip \baselineskip}
+\def\espc{\vskip 1in}
+\nc{\hs}{\hspace{15mm}}
+\nc{\noi}{\noindent}
+\nc{\su}{\subset}
+\nc{\ve}[1]{\mbox{\boldmath ${#1}$}}
+\nc{\yaya}[1]{\underbar{#1}}
+
+%\nc{\r}[1]{~\ref{#1}}
+\nc{\ron}[1]{ (\ref{#1})}
+\nc{\rtw}[2]{ (\ref{#1},\ref{#2})}
+\nc{\rth}[3]{ (\ref{#1},\ref{#2},\ref{#3})}
+\nc{\rfo}[4]{ (\ref{#1},\ref{#2},\ref{#3},\ref{#4})}
+
+\nc{\cb}[1]{\bf \cite{#1}}
+
+
+\nc{\beq}{\begin{equation}}
+\nc{\eeq}{\end{equation}}
+\nc{\barr}{\begin{array}}
+\nc{\earr}{\end{array}}
+\nc{\beqarr}{\begin{eqnarray}}
+\nc{\eeqarr}{\end{eqnarray}}
+
+\newtheorem{theo}{Theorem}[chapter]
+\newtheorem{cor}{Corolary}[chapter]
+\newtheorem{lem}{Lemma}[chapter]
+\newtheorem{pro}{Problem}[chapter]
+\newtheorem{problema}{Problem}
+
+\nc{\btheo}{\begin{theo}}
+\nc{\bteo}{\begin{theo}}
+\nc{\eteo}{\end{theo}}
+\nc{\bcor}{\begin{cor}}
+\nc{\ecor}{\end{cor}}
+\nc{\blem}{\begin{lem}}
+\nc{\elem}{\end{lem}}
+
+\nc{\ejem}[2]{\vspace{5mm}\noi {\bf Example: }{\bf #1}{\sl #2}\vspace{5mm}}
+\nc{\ejer}[1]{\vspace{5mm} \noi {\bf Exercise: }{\sl #1}\vspace{5mm}}
+\nc{\answer}[1]{\vspace{5mm} \noi {\bf Answer: }{\it #1}\vspace{5mm}}
+\nc{\remark}[1]{\noi {\bf Remark: }{\sl #1}}
+\nc{\pru}{\noi {\bf Prueba: }}
+
+\nc{\proof}{\noi {\bf Proof: }}
+\nc{\defi}{\noi {\bf Definici\'on: }}
+\nc{\recu}[1]{\fbox{\parbox{14.cm}{\noi \small #1}}}
+
+%\message{math definitions,}
+
+
+\nc{\derp}[2]{\frac{\partial #1}{\partial #2}}
+\nc{\dersp}[2]{\frac{\partial^2 #1}{\partial #2^2}}
+\nc{\derssp}[3]{\frac{\partial^2 #1}{\partial #2 \partial #3}}
+\nc{\derc}[2]{\frac{d #1}{d #2}}
+\nc{\dersc}[2]{\frac{d^2 #1}{d #2^2}}
+\nc{\der}[1]{\frac{d}{d #1}}
+\nc{\lapl}[1]{\dersp{#1}{x}+\dersp{#1}{y}+\dersp{#1}{z}}
+\nc{\pa}{\partial}
+
+\nc{\nro}{$^{\mbox{o}}$}
+
+\nc{\vA}{\mbox{$\ve A$}}
+\nc{\vB}{\mbox{$\ve B$}}
+\nc{\vL}{\mbox{$\ve L$}}
+
+\nc{\xto}{\ve X_{t_0}^t}
+\nc{\xot}{\ve X_t^{t_0}}
+\nc{\xoti}{\ve X_{\tilde t}^{t_0}}
+\nc{\x}{\mbox{$\ve X$}}
+\nc{\cif}{\mbox{$C_0^{\ifi}(\re)$}}
+
+
+%\message{more math utilities,}
+
+
+\nc{\sr}[2]{\mbox{$\stackrel{#1}{#2}$}}
+\nc{\fn}{\footnote}
+\nc{\lme}{\lefteqn}
+\nc{\nn}{\nonumber \\}
+\nc{\fr}[2]{\mbox{$\frac{#1}{#2}$}}
+\nc{\rpi}{\right|}
+\nc{\lpi}{\left|}
+\nc{\rp}{\right)}
+\nc{\rdot}{\right.}
+\nc{\ldot}{\left.}
+\nc{\rb}{\right\}}
+\nc{\lb}{\left\{}
+\nc{\rc}{\right]}
+\nc{\lc}{\left[}
+\nc{\lp}{\left(}
+\nc{\bb}{\bibitem}
+
+\nc{\ex}{\mbox{$\exists$}}
+\nc{\Ra}{\mbox{$\Rightarrow$}}
+\nc{\Sii}{\mbox{$\Leftrightarrow$}}
+\nc{\sii}{\mbox{$\leftrightarrow$}}
+\nc{\fig}[2]{\begin{figure}\vspace{#1}\caption{#2}\end{figure}}
+\nc{\mb}{\mbox}
+\nc{\mt}{\mapsto}
+
+\nc{\cL}{\mbox{$\cal L$}}
+\nc{\cD}{\mbox{$\cal D$}}
+\nc{\cP}{\mbox{$\cal P$}}
+\nc{\cJ}{\mbox{$\cal J$}}
+\nc{\scri}{\mbox{ {$\cal J$}}}
+\nc{\cT}{\mbox{$\cal T$}}
+\nc{\cC}{\mbox{$\cal C$}}
+\nc{\cF}{\mbox{$\cal F$}}
+\nc{\cS}{\mbox{$\cal S$}}
+
+
+\nc{\LR}{\mbox{$L^2(\ren)$}}
+\nc{\cifrn}{\mbox{$C^{\infty}(\ren)$}}
+\nc{\cifo}{\mbox{$C^{\infty}_0$}}
+
+
+
+
+
+
+
+
+
+%%% Local Variables: 
+%%% mode: latex
+%%% TeX-master: "part1"
+%%% End: 

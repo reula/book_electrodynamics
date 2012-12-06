@@ -1,0 +1,484 @@
+%\documentstyle{book} \input{extdef} \input{format} \begin{document}
+%\setcounter{chapter}{10}
+
+\chapter{Constant Magnetization}
+\label{Constant_Magnetization}
+
+Within all possible relations between $\veB$, and $\veH$, or between
+$\veB$ and $\veM$, we have one in which $\veM$ does not depend upon
+$\veB$, that is, when the magnetization is constant. We shall look now
+at problems of this sort.
+
+In this case we have, if no free current is present,
+
+\begin{eqnarray}
+  \label{eq:const_mag}
+  \grad \wedge \veH & = & 0, \\
+  \grad \cdot \veB & = & \grad \cdot (\veH + 4\pi \veM) = 0,
+\end{eqnarray}
+%
+and --for simply connected bodies-- we can use a magnetic potential 
+$\phi_M$ such that
+$\veH = -\grad \phi_M$. 
+Thus we obtain,
+\begin{equation}
+  \label{eq:Mag_pot}
+  \Delta \phi_M = 4\pi \grad \cdot \veM \equiv - 4 \pi \rho_M,
+\end{equation}
+%
+with $\rho_M \equiv -\grad \cdot \veM$.
+Thus, if $\veM$ is smooth,
+
+\begin{equation}
+  \phi_M(\vex) = - \int_{\re3} \frac{\grad_{\vex '}\cdot \veM(\vex')}{
+                                    |\vex - \vex '|} d^3\vex',
+\end{equation}
+%
+which, integrating by part can be transformed into,
+
+\begin{eqnarray}
+  \phi_M(\vex) & = & \int{\re3} \veM(\vex') \cdot 
+                     \grad_{\vex'} (\frac{1}{|\vex -\vex'|}) d^3\vex'
+                     \\
+               & = & -\int{\re3} \veM(\vex') \cdot 
+                     \grad_{\vex} (\frac{1}{|\vex -\vex'|}) d^3\vex'
+                     \\ 
+               & = & -\grad (\int{\re3} \veM(\vex') \cdot 
+                     (\frac{1}{|\vex -\vex'|}) d^3\vex').
+\end{eqnarray}
+%
+In particular, far away from the source,
+
+\begin{eqnarray}
+  \phi_M(\vex) & \approx & - \grad(\frac{1}{|\vex|}) 
+                           \int_{\re3} \veM(\vex') d^3\vex', \\
+               & \approx & \frac{\vem \cdot \vex}{r^3},
+\end{eqnarray}
+%
+where $\vem \equiv \int_{\re3} \veM(\vex') d^3\vex'$ is the 
+\index{total magnetic moment} of the magnetic source.
+
+If $\veM$ is discontinuous, as is the case if the material ends
+abruptly at a surface $S$, some of the formulae above is incorrect and
+we have to proceed with care, for in this case $\grad \cdot \veM$ is
+only a distribution. In this case we interpret equation
+(\ref{eq:Mag_pot})
+as a distributional equation in the following sense:
+If $\phi_M$ and $\veM$ were smooth, then equation (\ref{eq:Mag_pot})
+would be equivalent to the following infinite set of relations:
+
+\begin{equation}
+  \label{eq:Mag_pot_distr}
+  \int_{\re3} u(\vex) [\Delta \phi_M(\vex) - 4 \pi \grad \cdot
+                       \veM(\vex)] d^3 \vex = 0, 
+                       \mbox{for all smooth $u(\vex)$ of compact support.}
+\end{equation}
+%
+But this set of equations in turn are equivalent to:
+
+\begin{equation}
+  \label{eq:Mag_pot_distr}
+  \int_{\re3} [\Delta u(\vex) \phi_M(\vex) + 4 \pi \grad u(\vex) \cdot
+                       \veM(\vex)] d^3 \vex = 0, 
+                       \mbox{for all smooth $u(\vex)$ of compact support.}
+\end{equation}
+%
+Where we have just integrated by parts. But these expressions make
+sense even when $\veM$, and $\phi_M$ are discontinuous, so we
+interpret the above equation for discontinuous $\veM$'s as these set
+of relations. 
+
+In the case that we have a continuous medium which ends abruptly in a
+2-surface $S$, then $\veM$ is only piece-wise continuous and it can be
+seen that in that case, $\phi_M$ is continuous but not differentiable
+at $S$. Thus, using now that
+
+\begin{equation}
+  \Delta_{\vex}(\frac{1}{|\vex - \vex'|}) = -4 \pi \delta(\vex -\vex'),
+\end{equation}
+%
+the following expressions are valid,
+
+\begin{eqnarray}
+  0 & = &
+\int_{\re3}\int_{\re3} [\Delta u(\vex) \phi_M(\vex') 
+  \delta(\vex - \vex') 
+  - \Delta_{\vex}(\frac{1}{|\vex - \vex'|}) \veM(\vex') \cdot \grad
+  u(\vex)]
+  d^3\vex d^3\vex' \\
+& = &
+\int_{\re3}\int_{\re3} [\Delta u(\vex) \phi_M(\vex') 
+  \delta(\vex - \vex') 
+  - \frac{1}{|\vex - \vex'|} \veM(\vex') \cdot \grad
+  (\Delta u(\vex))]
+  d^3\vex d^3\vex' \\
+& = &
+\int_{\re3}\int_{\re3} [\Delta u(\vex) \phi_M(\vex') 
+  \delta(\vex - \vex') 
+  + \grad_{\vex}(\frac{1}{|\vex - \vex'|})\cdot \veM(\vex')
+  \Delta u(\vex)]
+  d^3\vex d^3\vex',
+\end{eqnarray}
+%
+where in all steps the integral over the primed variable must be done
+first. 
+
+Since $u(\vex)$ is arbitrary, and we require that $\phi_M$ vanish at
+infinity we have, 
+
+\begin{eqnarray}
+  \phi_M(\vex) & = & -\int_{\re3} \veM(\vex') \cdot \grad_{\vex} 
+                     \frac{1}{|\vex - \vex'|} d^3 \vex' \\
+               & = & \int_{\re3} \veM(\vex') \cdot \grad_{\vex'} 
+                     \frac{1}{|\vex - \vex'|} d^3 \vex' \\
+               & = & - \grad \cdot (\int_{\re3} \frac{\veM(\vex')}{
+                       |\vex - \vex'|} d^3 \vex') \\
+\end{eqnarray}
+%
+which are all valid expressions, even when $\veM$ is only piece-wise
+continuous. Using Gauss theorem for the second equality in both sides 
+of the discontinuity surface $S$ we get,
+
+\begin{equation}
+  \phi_M(\vex) = - \int_{\re3 - S} \grad_{\vex'} \cdot \veM(\vex')
+                 \frac{1}{|\vex - \vex'|} d^3 \vex' 
+                 + \int_{S} \frac{\hat{n} \cdot [\veM]}{|\vex -
+                 \vex'|} d^2 S,
+\end{equation}
+%
+
+where $[\veM] \equiv \veM_{in} - \veM_{out}$ measures the jump of the
+magnetization across the discontinuity and $\hat{n}$ is the outward
+normal to $S$.
+
+Had we chosen to solve the above problem using the vector potential, 
+$\veA$, such that $\veB = \grad \wedge \veA$, then,
+
+\begin{equation}
+  \grad \wedge \veH = \grad \wedge (\veB - 4 \pi \veM) = 0,
+\end{equation}
+%
+and so, 
+
+\begin{equation}
+  \Delta \veA = - \frac{4 \pi}{C} \veJ_M,
+\end{equation}
+%
+with $\veJ_M = C \grad \wedge \veM$. 
+Thus, if $\veM$ is smooth,
+
+\begin{equation}
+  \veA(\vex) = \int_{\re3} \frac{\grad_{\vex'} \wedge \veM(\vex')}{
+               |\vex - \vex'|} d^3\vex'.
+\end{equation}
+%
+If the magnetization is not smooth, then an argument parallel to the
+one given above shows that the correct expression for the vector
+potential is,
+
+\begin{equation}
+  \veA(\vex) = \int_{\re3} \veM(\vex') \wedge \grad_{\vex}(
+               \frac{1}{|\vex - \vex'|}) d^3 \vex',
+\end{equation}
+%
+and, in the presense of a surface discontinuity,
+
+\begin{equation}
+  \veA(\vex) = \int_{\re3 - S} \frac{\grad \wedge \veM(\vex')}{
+                    |\vex - \vex'|} d^3 \vex' 
+                  + \int_S \frac{[\veM] \wedge \hat{n}}{
+                    |\vex - \vex'|} d^2 S.
+\end{equation}
+
+\ejem{Uniformly Magnetized Sphere}{
+
+Let be a uniformly magnetized sphere of radius $a$, and let choose the
+$z$ axis in the direction of that magnetization. In this case the
+contribution to the magnetic potential (or vector potential) just
+comes from the surface $S$ give by $r = a$. 
+Thus, we are merely solving Laplace equation in and outside the sphere
+subject to some boundary conditions, namely,
+
+\begin{equation}
+  (\veH_{out} - \veH_{in})|_{r=a} \cdot \hat{n} = 4 \pi \veM \cdot \hat{n},
+\end{equation}
+%
+that is,
+
+\begin{equation}
+  \hat{n} \grad(\phi_M^{out} - \phi_M^{in})|_{r=a} \cdot \hat{n} = 
+                         4 \pi \veM \cdot \hat{n},
+\end{equation}
+%
+and the continuity of the tangential component,
+
+\begin{equation}
+  (\phi_M^{out} - \phi_M^{in})|_{r=a}  = 0.
+\end{equation}
+%
+Since the solution can only depend on $\hat{k}$, the magnetization
+direction, ($\veM = \hat{k} M$), and only linearly, we must have,
+
+\begin{eqnarray}
+  \phi_M^{in} & = & A^{in} r \hat{k} \cdot \hat{n}, \\
+  \phi_M^{out} & = & A^{out} \frac{\hat{k} \cdot \hat{n}}{r^2}.
+\end{eqnarray}
+
+Therefore continuity implies,
+
+\begin{equation}
+  \label{eq:first_eq}
+  A^{in} = \frac{A^{out}}{a^3},
+\end{equation}
+%
+and the jump on the normal derivatives,
+
+\begin{equation}
+  \label{eq:secnd_eq}
+  A^{in} + 2\frac{A^{out}}{a^3} = 4 \pi M.
+\end{equation}
+%
+Therefore $A^{in} = \frac{4\pi}{3} M$, and 
+$A^{out} = \frac{4 \pi M}{3 a^3}$.
+
+Outside the sphere, $\veB = \veH$, is a magnetic dipole with magnetic
+moment given by,
+$\vem = \frac{4 \pi}{3} a^3 \veM$. 
+
+\begin{equation}
+  \vem = \frac{4 \pi}{3} a^3 \veM.
+\end{equation}
+%
+Inside the sphere,
+\begin{eqnarray}
+  \veH & = & -\frac{4\pi}{3} \veM, \\
+  \veB & = & \veH + 4 \pi \veM = \frac{8 \pi}{3} \veM.
+\end{eqnarray}
+
+\figure{5cm}{Magnetic fields of a magnetized sphere.}
+
+}
+
+
+\ejer{Use the previously found formulae for $\phi_m$, and $\veA$ to
+  solve this problem.}
+
+\section{Permanent Magnets}
+
+If we would place a sphere in a constant magnetic field we know that the
+material out of which it is made would react to it creating some
+magnetization vector field, $\veM$, which, like the external field is
+constant inside the sphere.~\footnote{This is a property of the sphere
+  and does not hold for bodies of other shapes.}
+Thus, from the calculation done in the previous section we have,
+
+\begin{eqnarray}
+  B_{in} & = & B_0 + \frac{8 \pi}{3} M, \\
+  H_{in} & = & B_0 - \frac{4 \pi}{3} M,
+\end{eqnarray}
+%
+where we have just used the norms of the vectors for all of them point
+along the same direction. To solve this system we need to specify some
+relation between the three unknowns. In practice the following to
+cases are of interest:
+
+{\bf Case 1:} If $\veB = \mu \veH$, then, since 
+$B_{in} + 2 H_{in} = 3B_0$,
+we have, 
+$(\mu + 2)H_{in} = 3 B_0$, and so,
+
+\begin{eqnarray}
+  H_{in} & = & \frac{3B_0}{\mu + 2}, \\
+  B_{in} & = & \frac{3\mu B_0}{\mu + 2}, \\
+  M & = & \frac{3(\mu - 1) B_0}{4 \pi (\mu + 2)}.
+\end{eqnarray}
+%
+We see that for linear relations between the fields both fields,
+$\veH_{in}$, and $\veB_{in}$ vanish when the external field is not
+present.
+
+{\bf Case 2:} If we have a nonlinear relation like the one in the
+figure bellow --called \index{hysteresis curve}--, 
+$B_{in} = B_{in} (H_{in})$,
+then the solution would be the intersection of that graph and the
+above linear relation, $B_{in} + 2H_{in} = 3B_0$.
+
+%\figure{7cm}{Hysteresis curve}
+
+We see that there could be one solution, or two solutions, depending
+on the value of $B_0$. 
+
+Here is a way to make a permanent magnet: We heat the material with
+the above hysteresis curve above its \index{Curie temperature}, $T_c$,
+so that the material responds to the magnetic field with a linear
+relation as in {\bf Case 2}. We then apply an external field $B_0$
+and get internal fields 
+$B_{in} = \frac{3\mu}{\mu + 2}B_0$, and
+$H_{in} = \frac{3}{\mu + 2}B_0$. 
+We tune $B_0$ so that $B_{in} = B_{in}(H_{in})$ at some point, $P_0$,
+of the hysteresis curve the material acquire when bellow its Curie
+temperature.
+We then lower the temperature so that the material would recuperate
+its hysteresis behavior, and then turn off the external magnetic
+field. If we directly lower it down to zero we would end up at the
+point $P_-$ in the hysteresis curve. If we first increment $B_0$ to
+the saturation point and then take it to zero we would then end up at
+$P_+$. 
+This of course corresponds to do just the first procedure but with the
+external field of the opposite direction.
+
+\section{Generalized Forces  on Charged Conductors and Circuits}
+
+In this section we want to find expressions for the forces needed to
+keep a set of charged conductors or a set of circuits in place, that
+is the force needed to compensate the electric or magnetic forces
+acting between different components to these sets.
+
+To obtain such expressions we imagine we make an infinitesimal
+displacement, $\Delta \vex$ of one of the elements. This would cause a
+change on the total energy of the configuration which would be equal
+to the work done when making the displacement, thus,
+
+\begin{equation}
+  \veF \cdot \Delta \vex = - \Delta {\cal{E}}_T,
+\end{equation}
+%
+or
+
+\begin{equation}
+  \veF = - \frac{\pa {\cal{E}}_T}{\pa \vex},
+\end{equation}
+%
+where $\cal{E}_T$ is the total energy of the system, and not just the
+electromagnetic energy. Let us see an example.
+
+\ejem{Forces between the parallel plates of a capacitor.}{
+
+Let us assume we have a pair of infinite parallel plates separated a
+distance $L$ apart, with potential difference $V$.
+We want to compute the force by unit area between them, that is, the
+pressure on one of the plates.
+
+To do this we assume the displacement is done keeping the plates
+isolated, that is, their charges by unit area $\sigma$, is constant,
+and compute the change in its total energy, which in this case is just
+the change in its electromagnetic energy,
+
+\begin{equation}
+  \frac{{\cal{E}}_T}{Area} = {\cal{E}}{Area} =
+                                     \frac{1}{8 \pi} \int_0^L \veE
+                                     \cdot \veE \; dx.
+\end{equation}
+%
+Now, $\veE = \hat{k} E$, $E = \frac{V}{L} = 4 \pi \sigma$,
+therefore,
+
+\begin{equation}
+  \frac{\cal{E}}{Area} = 2 \pi \sigma^2 L,
+\end{equation}
+%
+and
+
+\begin{equation}
+  \Delta(\frac{\cal{E}}{Area})  = 2 \pi \sigma^2 \Delta L
+                                        = \frac{1}{8 \pi}
+                                        \frac{V^2}{L^2} \Delta L.
+\end{equation}
+
+Thus,
+
+\begin{equation}
+  P = \frac{1}{8\pi} \veE \cdot \veE = \frac{V^2}{L^2}.
+\end{equation}
+
+}
+
+Notice that to compute the change in the total energy we first have to
+decide how to do the displacement. We choose to make it keeping the
+charges constant. Since in that case the only energy change is in the
+electrostatic energy, we just did,
+
+\begin{equation}
+  \frac{{\cal{E}}_T}{\pa \vex} = \frac{{\cal{E}}}{\pa \vex}|_Q. 
+\end{equation}
+%
+The force, and so the change in the total energy is independent on how we 
+do the displacement. Either keeping the charge constant, or keeping the voltage
+difference constant. 
+The instantaneos force between the capacitor plates is independent on whether we 
+choose to have them isolated or connected to a battery with the correct potential
+difference $V$, for in both cases there won't be any current flowing through the 
+wire. 
+This is so because the force depends just on the present state  of the system,
+and in this case the state is stationary, so it depends just on the configuration state
+of the system.
+We could have done the displacement in another way. We could have
+connected a battery with a potential difference $V$ to the plates and
+then make the displacement. In that case the change in the total
+energy would have to include the change in the energy stored in the
+battery, because in this case there would certainly have been a
+current across the circuit. So even if we could compute
+
+\begin{equation}
+  \frac{{\cal{E}}}{\pa \vex}|_V,
+\end{equation}
+%
+this would not had help us much, for it is different from 
+$\frac{{\cal{E}}_T}{\pa \vex}$.~\footnote{Notice that since we are
+  computing the force at the given configuration, the result is
+  independent on the way we choose to make the displacement. It is
+  just a virtual displacement.}
+
+Nevertheless, notice that, since
+
+\begin{eqnarray}
+  {\cal{E}} & = & \frac{1}{2} Q_i V^i \\
+            & = & \frac{1}{2} C_{ij} V^i V^j \\
+            & = & \frac{1}{2} (C^{-1})^{ij} Q_i Q_j,
+\end{eqnarray}
+%
+where $(C^{-1})^{ij} C_{jk} = \delta^i{}_j$,
+and summation over repeated indices is assumed. 
+Thus,
+
+\begin{eqnarray}
+  \frac{{\cal{E}}}{\pa \vex}|_V & = & \frac{1}{2}(\frac{\pa C_{ij}}{\pa
+                                  \vex})V^i V^j \\
+                            & = & \frac{-1}{2} C_{ik} \frac{\pa
+                                  (C^{-1})^{kl}}{\pa \vex} C_{lj} V^i
+                                  V^j\\
+                            & = & - \frac{\pa (C^{-1})^{kl}}{\pa \vex}
+                                  Q_k Q_l \\
+                            & = & - \frac{{\cal{E}}}{\pa \vex}|_Q,
+\end{eqnarray}
+%
+where we have used that 
+$0 = \Delta \delta^i{}_k = \Delta(C^{-1})^{ij}C_{jk} +
+(C^{-1})^{ij} \Delta C_{jk}$, 
+and
+$Q_k = C_{kj} V^j$.
+
+
+Thus we see that if, under some circumstances, it is simpler to compute
+$\frac{{\cal{E}}}{\pa \vex}|_V$
+than to compute
+$\frac{{\cal{E}}}{\pa \vex}|_Q$
+we can go ahead and compute it, and then use the relation above to
+compute $\frac{{\cal{E}}_T}{\pa \vex}$ using 
+$\frac{{\cal{E}}}{\pa  \vex}|_Q$.
+This is ussually formalized by introducing the free energy,
+${\cal{F}} = {\cal{E}} - Q_i V^i = \frac{-1}{2}C_{ij}V^i V^j$.
+For then $\frac{\partial{\cal{F}}}{\partial x)|_V = \frac{{\cal{E}}_T}{\partial x}$.
+
+We consider now the case of circuits. Here we have a similar situation
+with currents and vector potentials (or fluxes) instead of charges and
+potentials, and inductances instead of capacities. Thus the following
+relation must also hold,
+
+\begin{equation}
+  \frac{{\cal{E}}}{\pa \vex}|_{\veA} = -\frac{{\cal{E}}}{\pa \vex}|{\veJ}.
+\end{equation}
+%
+But in contrast with electrostatics here the adiabatic displacement,
+that is the displacement where no external energy sources are needed,
+is at constant vector potential.

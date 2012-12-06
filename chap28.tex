@@ -1,0 +1,618 @@
+\chapter{Wave Packets and Causality}
+\label{chap:WP_C}
+
+\section{Introduction}
+
+So far we have considered single plane waves, that is waves oscillation at a given frequency, and therefore at a given wave number, $k$, or at most
+at a finite number of them, given by the dispersion relation, 
+
+\[
+  k = \frac{\omega n(\omega)}{c} \;\;\;\; or \;\;\;\; \omega(k) = \frac{kc}{n(k)},
+\]
+%
+this last being the way we are going to use it. We shall assume $n(\omega)$ real, that is a transparent medium, otherwise the wave dissipate and the effects get confused.   
+This relation provides the information from the evolution equation we are solving, and, in the case of electromagnetism, information about the medium across which the wave moves.
+We shall consider now a wave packet, that is a solution made out from contributions from many monochromatic plane waves. 
+For simplicity we shall consider plane waves along a single
+direction, $\hat{x}$, we shall comment on the fact that when waves have finite extent this is no longer the case and further dispersion occurs.
+A generic Cartesian component of the electric and magnetic field have then the form,
+
+\[
+ u(t,\vex) = \frac{1}{\sqrt{2}\pi} \int_{-\infty}^{\infty} \hat{u}(k)e^{-i(\omega(k)t - kx)} \; dk,
+\]
+ %
+where $\hat{uu}(k)$ is the number density of waves between wave number $k$ and wave number $k=k+dk$.
+For simplicity we just integrate over the whole k-space although we are thinking in adding contributions from a narrow frequency band, this will be evident from the form of $\hat{uu}(k)$, which we shall assume smooth and of compact support.
+
+For Maxwell equations, and in fact for all second order systems, frequencies come into pairs, or alternatively we can think that for each frequency there are two wave numbers for each wave propagation direction,
+
+\[
+  k = \frac{\pm \omega n(\omega)}{c} \;\;\;\; or \;\;\;\; \omega(k) = \frac{\pm kc}{n(k)},
+\]
+%
+so the solution actually looks like, 
+
+\[
+ u(t,\vex) = \frac{1}{\sqrt{2}\pi} \int_{-\infty}^{\infty} \{ \hat{u}(k)_- e^{-ik(ct/n - x)} + \hat{u}(k)_+ e^{ik(ct/n + x)} \}\; dk,
+\]
+ %
+And we need to determine two functions from the initial data.
+
+\ejer{From the expressions, 
+
+\beqarr
+u(0,\vex) &=& \frac{1}{\sqrt{2}\pi} \int_{-\infty}^{\infty} \{ \hat{u}(k)_-  + \hat{u}(k)_+ \}e^{ikx} \; dk, \nonumber \\
+\frac{\partial u(t,\vex) }{\partial t}|_{t=0} &=& \frac{ic}{\sqrt{2}\pi} \int_{-\infty}^{\infty} k \{ -\hat{u}(k)_-  + \hat{u}(k)_+ \}e^{ikx} \; dk, \nonumber
+\eeqarr
+%
+determine $\hat{u}(k)_+ $ and $ \hat{u}(k)_-$ in terms of the initial data.
+
+}
+
+\subsection{Non-dispersive Waves}
+
+Let first consider the case 
+\[
+ \omega(k) = \frac{\pm k}{c}.
+\]
+%
+in this case, corresponding in Maxwell theory to the vacuum case, $\mu\eps=1$, or the hight frequency limit of generic materials, all phase speeds are the same, $v_p:=\frac{\omega}{k}=c$ and so we expect the wave packet to move undistorted, indeed, the solution is in this case,
+
+\[
+ u(t,\vex) = \frac{1}{\sqrt{2}\pi} \int_{-\infty}^{\infty} \{ \hat{u}(k)_- e^{-ik(ct - x)} + \hat{u}(k)_+ e^{ik(ct + x)} \}\; dk,
+\]
+%
+and we see that the solution will be of the form, 
+
+\[
+ u(t,\vex) = u_-(0,x-ct) + u_+(0,x+ct),
+\]
+%
+representing two wave packets, one moving (undistorted) to the right, other, (also undistorted) to the left. Although the original packet spreads out into two packets moving in opposite directions these waves are considered non-dispersive, for this is just and effect of taking different propagation directions in space.
+
+\subsection{Dispersive Waves}
+
+If the dispersion relation is non-linear then we should have dispersion, that is, each wave would travel at a different speed and the original packet would distort and spread.
+To see this we shall first consider an example that can be solved explicitly.
+Let us assume,
+
+\[
+ \omega{k} = \omega_0 + vk + \frac{a^2 k^2}{2},
+\]
+%
+and take as initial data,
+\beqarr
+ u(0,\vex) &=& e^{\frac{-x^2}{2L^2}}cos(k_0 x) \nonumber \\
+\frac{\partial u(t,\vex) }{\partial t}|_{t=0} &=& 0.
+\eeqarr
+%
+So the wave has initially a large peak at $x=0$ and oscillates at $k=k_0$. Since the time derivative is zero we expect to have two wave packets moving initially in opposite directions, indeed, since $u(k)_- = u(k)_+ = u(k)$ we get, 
+
+\beqarr
+\hat{u}(k) &=& \frac{1}{2\sqrt{2}\pi}\int_{-\infty}^{\infty} e^{-ikx}e^{\frac{-x^2}{2L^2}} \cos(k_0 x) \; dx \nonumber \\
+           &=& \frac{1}{4\sqrt{2}\pi}\int_{-\infty}^{\infty} [e^{-i(k-k_0)x} + e^{-i(k+k_0)x}]e^{\frac{-x^2}{2L^2}} \; dx \nonumber \\
+           &=& \frac{1}{4\sqrt{2}\pi}\int_{-\infty}^{\infty} [e^{-(k-k_0)^2L^2/2 - [-i(k-k_0)\frac{L}{\sqrt{2}} + \frac{x}{L\sqrt{2}}]^2} + (k_0 \to -k_0)] \; dx
+\eeqarr
+%
+where in the last line we have indicated the other term as obtained from the one written by substituting $k_0 \to -k_0$.
+Taking as variable $y := \frac{-i(k-k_0)L}{\sqrt{2}} + \frac{x}{L\sqrt{2}}$, $dy = \frac{dx}{\sqrt{2} L}$ the integral becomes, 
+
+\beqarr
+\hat{u}(k) &=& \frac{\sqrt{2}L}{4\sqrt{2}\pi}\int_{-\infty}^{\infty} [e^{-(k-k_0)^2L^2/2} + e^{-(k+k_0)^2L^2/2}] e^{-y^2}  \; dy \nonumber \\
+           &=& \frac{\sqrt{2}L\sqrt{\pi}}{4\sqrt{2}\pi} [e^{-(k-k_0)^2L^2/2} + e^{-(k+k_0)^2L^2/2}] \nonumber \\
+           &=& \frac{L}{4}[e^{-(k-k_0)^2L^2/2} + e^{-(k+k_0)^2L^2/2}]
+\eeqarr
+%
+So $\hat{u}(k)$ has two peaks, one at $k_0$ and the other at $-k_0$, both have with $\delta k = \frac{\sqrt{2}}{L}$. We shall compute the time evolution of this data.
+For simplicity we shall concentrate in the term corresponding to the peak at $k=k_0$, which we shall call $u_-(t,\vex)$, the other is obtained by substituting $k_0 \to -k_0$ on the expressions we shall derive.
+
+We have, 
+
+\beqarr
+u_-(t,\vex) &=& \frac{L}{4\sqrt{2\pi}} \int_{-\infty}^{\infty} e^{-(k-k_0)^2L^2/2} e^{-i(\omega t - kx)} \; dk \nonumber \\
+            &=& \frac{L}{4\sqrt{2\pi}} \int_{-\infty}^{\infty} e^{-i[(\omega_0 + vk + \frac{a^2k^2}{2})t - kx] - (k-k_0)^2L^2/2} \; dk \nonumber 
+\eeqarr
+%
+to compute this integral we also use the same trick as before and complete squares.
+Calling $R$ the exponent inside the integral we have, 
+
+\[
+ R = A + 2kB -K^2 C = (A+\frac{B^2}{C}) - (\frac{B}{\sqrt{C}} + \sqrt{C}k)^2 
+\]
+%
+which we use with 
+
+\[
+ A = -i\omega_0 t - k_0^2L^2/2 \;\;\;\;\;\; B = \frac{-1}{2}(i(vt-k) + k_0L^2 \;\;\;\;\;\; C=\frac{L^2}{2}(1+\frac{1a^2t}{L^2}),
+\]
+%
+Defining $l:=\frac{B}{\sqrt{C}} + \sqrt{C}k$, $dl = \sqrt{C}dk$, we get,
+
+\beqarr
+u_-(t,\vex) &=& \frac{L}{4\sqrt{2\pi}} \frac{1}{\sqrt{C}}  e^{A+B^2/C} \int_{-\infty}^{\infty} e^{-l^2} \; dl \nonumber \\
+            &=& \frac{L}{4\sqrt{2\pi}} \frac{\sqrt{\pi}}{\sqrt{C}} e^{A+B^2/C} \nonumber \\
+            &=& \frac{e^{-\frac{(vt + a^2k_0t-x)^2}{2 L^2(1+\frac{a^4t^2}{L^4})}}}{\sqrt{1+\frac{ia^2t}{L^2}}} e^{-i\gamma} \nonumber \\
+            &=& \frac{e^{-(\frac{v_g t -x}{2L(t)})^2}}{\sqrt{1+\frac{ia^2t}{L^2}}} e^{-i\gamma} \nonumber \\
+\eeqarr
+%
+where we have defined $v_g := \frac{d\omega}{dk}|_{k=k_0} :=v+a^2k_0 $, $L(t):=L\sqrt{1+\frac{a^4t^2}{L^4}}$, and
+\[
+ \gamma := \frac{(v+\omega_0/k_0-x)k_0 + \frac{a^2t}{2L^2}(\frac{2a^2t^2\omega_0}{L^2} + k_0^2L^2 + \frac{(tv-x)^2}{L^2})}{1+\frac{a^4t^2}{L^4}}
+\]
+%
+is an unimportant phase factor.
+We see from this example that:
+
+\begin{itemize}
+
+\item The peak moves as a whole with speed $v_g$. This is called the group velocity of the packet. 
+In general is defined as $v_g:=\frac{d\omega}{dk}|_{k=k_0}$, where $k_0$ is some point considered as the dominant wave number of the given packet.
+Note that the more spread is the initial packet in physical space the more peaked is in Fourier space, and therefore the better defined is the group velocity.
+
+ \item The initial peak had width $L$ and its Fourier transform one of width $\frac{1}{L}$. 
+This is a general effect and it is phrased saying that the product of both widths is constant, $\Delta x \Delta k \geq 1$.
+
+ \item In Fourier space the width of the peak does not change under evolution, $\Delta k = \frac{1}{L}$. But in physical space it does gets enlarged, 
+$\Delta x(t) = L(t)=   L\sqrt{1+\frac{a^4t^2}{L^4}}$. The peak gets smaller in hight as the square root of $L(t)$. So that peak squared (intensity) times its area keeps about constant. The solution disperses as its components move with different speeds (no dissipation is present in this model). 
+
+\item For long times, $t >> \frac{L^2}{a^2}$, $L(t) \approx \frac{a^2 t}{L}$ so a dispersion speed can be defines by  $\frac{a^2}{L}$.
+
+\end{itemize}
+
+
+\section{Group Velocity}
+
+To see how the group velocity appears in a generic case let us assume we have an initial data, $u(x)$, whose Fourier transform, $\hat{u}(k)$ has a peak at $k_0$, with a width $\Delta k_0$. 
+Expanding in Taylor series the dispersion relation,
+
+\[
+ \omega(k) = \omega(k_0) + \frac{d\omega}{dk}|_{k=k_0}(k-k_0) + \frac{1}{2}\frac{d^2\omega}{d^2k}|_{k=\tilde{k}}(k-k_0)^2
+\]
+ %
+where the last term represents the error, we can approximate the solution as,
+
+\beqarr
+u(t,x)&=&\frac{1}{\sqrt{2\pi}} \int_{-\infty}^{\infty} \hat{u}(k) e^{-i([\omega(k_0) + \frac{d\omega}{dk}|_{k=k_0}(k-k_0) + \frac{1}{2}\frac{d^2\omega}{d^2k}|_{k=\tilde{k}}(k-k_0)^2]t - kx)} \; dk \nonumber \\
+&=&\frac{e^{-i(\omega(k_0) - \frac{d\omega}{dk}|_{k=k_0}k_0)t }}{\sqrt{2\pi}} 
+\int_{-\infty}^{\infty} \hat{u}(k) e^{-i(v_g t  - x)k} e^{-i(\frac{1}{2}\frac{d^2\omega}{d^2k}|_{k=\tilde{k}}(k-k_0)^2)t} \; dk. \nonumber \\
+\eeqarr
+%
+Thus, for short times such that 
+
+\[
+ max_{k \in [k_0 - \Delta k_0,k_0 + \Delta k_0]} | \frac{d^2\omega}{d^2k}\Delta k_0^2 t << 1,
+\]
+%
+\[
+ u(t,x) = e^{-i(\omega(k_0) - \frac{d\omega}{dk}|_{k=k_0}k_0)t } u(x-v_g t),
+\]
+%
+and we see that apart from a phase factor the peak propagates initially with the group speed at the main frequency. At longer times scales we start to see dispersion as we did in the example above. In it, $\frac{1}{2}\frac{d^2\omega}{d^2k}=a^2$, $\Delta k_0 = \frac{1}{L}$ and so the dispersion start to be important when $\frac{a^2 t}{L^2} \approx 1$.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Kramers--Kroning Relations}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+We have studied a simple model of matter to obtain a specific relation between the displacement vector and the electric field in Fourier space,
+
+\[
+ \veD_{\omega}(\vex) = \eps(\omega, \vex)\veE_{\omega}(\vex),
+\]
+%
+in particular for the simplest model we had,
+
+\begin{equation}
+\label{eqn:simple_model}
+ \eps_{\omega} = 1 + \frac{\omega_p^2}{\omega_0^2 - \omega^2 - i \gamma \omega}
+\end{equation}
+%
+
+From this expression we can compute the actual temporal dependence between the fields in time, 
+as we already saw, 
+
+\[
+\label{eqn:linear_causal_relation}
+ \veD(t,\vex) = \int_{-\infty}^{\infty} \eps(\tilde{t},\vex)\veE(t-\tilde{t},\vex) \; d\tilde{t},
+\]
+%
+with 
+\[
+ \eps(\tilde{t}) = \int_{-\infty}^{\infty}\eps_{\omega} e^{-i\omega \tilde{t}} \; d\omega 
+\]
+%
+where we omit the spatial dependence from now on.
+
+For the case at hand now 
+\[
+ \eps(\tilde{t}) = \delta(\tilde{t}) + \omega^2_p \int_{-\infty}^{\infty}\frac{ e^{-i\omega \tilde{t}}}{(\omega_+-\omega)(\omega_- - \omega)} \; d\omega ,
+\]
+%
+with,
+\[
+ \omega_{\pm} := \frac{-i\gamma \mp \sqrt{4\omega_0^2 - \gamma^2}}{2} = -\frac{i\gamma}{2} \mp \nu_0 \;\;\;\;\;\;\; \nu_0:=\sqrt{\omega_0^2 - \gamma^2/4}
+\]
+%
+the two roots of the denominator in \ref{eqn:simple_model}. Notice that both roots are complex (recall that $\gamma \geq 0$). 
+If $\omega_0^2 > \gamma^2/4$ both are equidistant from the $\Re[\omega]=0$ axis and have $\Im[\omega_{\pm}]=-i\gamma/2$. 
+If $\omega_0^2 < \gamma^2/4$ $\nu_0$ becomes pure imaginary and both roots are in the $\Re[\omega]=0$, in the limit $\omega_0 \to 0$ one of them goes to $i\gamma$ while the
+other goes to zero.
+
+Since $\eps(\omega)$ is a meromorphyc function on the complex plane we can compute the above integral using techniques from complex analysis: 
+Since $\Re[-i\omega \tilde{t}] = Im[\omega]\tilde{t}$ we have that $\Re[-i\omega \tilde{t}]<0$ whenever $\tilde{t}<0$ and $Im[\omega]>0$. So for $\tilde{t}<0$ we can deform
+the integration along the $\Im[\omega]=0$ axis into the path $C_+(\rho)$ shown in the figure \ref{fig:28:sup_integral}, since no pole is encounter along the deformation the value of the 
+integral along the deformed path does not change. But when $\rho \to \infty$ the argument on the exponent has real part going to $-\infty$ and so the integral goes to zero.
+Thus it must vanish at all paths and so at the original one.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_28_intsup.pstex_t}
+    \caption{Integration path for $\tilde{t}<0$. }
+    \label{fig:28:sup_integral}
+  \end{center}
+\end{figure}
+
+We reach the conclusion that $\eps(\tilde{t}) = 0 \;\;\;\; \forall  \tilde{t} < 0$. Thus, 
+
+\[
+ \veD(t,\vex) = \int_{0}^{\infty} \eps(\tilde{t},\vex)\veE(t-\tilde{t},\vex) \; d\tilde{t},
+\]
+%
+and the relation is \textbf{causal}.
+
+If $\tilde{t}>0$ then $\Re[-i\omega \tilde{t}]<0$ whenever $Im[\omega]<0$ so we can deform the integral along the path $C_-(\rho)$ shown in the figure \ref{fig:28:inf_integral}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_28_intinf.pstex_t}
+    \caption{Integration path for $\tilde{t}>0$. }
+    \label{fig:28:inf_integral}
+  \end{center}
+\end{figure}
+
+This time the path crossed the two points where the $\eps(\omega)$ has poles and so we pick these contributions. Noticing that the limiting path ($\rho \to \infty$) does not
+contribute we get,
+
+\beqarr
+\eps(\tilde{t}) &=& \delta(\tilde{t}) + \omega_p^2(-i2\pi)[\frac{e^{-i\omega_+\tilde{t}}}{\omega_- - \omega_+} + \frac{e^{-i\omega_-\tilde{t}}}{\omega_+ - \omega_-}] \nonumber \\
+                &=& \delta(\tilde{t}) + \frac{i2\pi\omega_p^2 }{\nu_0}[e^{-i\omega_+\tilde{t}} + e^{-i\omega_-\tilde{t}}] \;\;\;\; \tilde{t}\geq 0 \nonumber \\
+\eeqarr
+%
+In particular if $\omega_0^2 > \gamma^2/4$,
+
+\[
+ \eps(\tilde{t}) = \delta(\tilde{t}) +  \frac{i2\pi\omega_p^2}{\nu_0} \theta(\tilde{t}) e^{-\frac{i\gamma\tilde{t}a}{2}} \sin(\nu_0 \tilde{t}),
+\]
+%
+and so,
+
+\[
+  \veD(t,\vex) = \veE(t,\vex) \int_{0}^{\infty} G(\tilde{t},\vex)\veE(t-\tilde{t},\vex) \; d\tilde{t},
+\]
+%
+with,
+
+\[
+ G(\tilde{t},\vex) = \frac{i2\omega_p(\vex)^2 \pi}{\nu_0} \theta(\tilde{t}) e^{-\frac{i\gamma\tilde{t}a}{2}} \sin(\nu_0 \tilde{t}).
+\]
+
+Thus, we not only see that the relation is causal, but also that it depends on the past behavior on a time intervals of the order of $\gamma^{-1}$, which in normal materials is of the order of $10^{-10}$ seconds.
+
+From the above calculation it is clear that always that the poles of $\eps(\omega)$ are in the lower half plane we shall have a causal relation between $\veD$, and $\veE$.
+
+We shall explore now the reverse, namely what are all the implications and restrictions that the causality conditions imposes on $\eps(\omega)$. They are called the Kramers-Kroning relations. They appear in many places in physics and more generally in information theory, every time we have a relation between two quantities which is causal, and linear,
+
+\[
+ \veD(t) = \veE(t) + \int_{0}^{\infty} G(\tilde{t})\veE(t-\tilde{t}) \; d\tilde{t},
+\]
+%
+with $ G(\tilde{t}) $ smooth and bounded in $\tilde{t}$, or
+
+\[
+ \label{eqn:EG}
+\eps(\omega) = 1 + \int_{0}^{\infty} G(t) e^{i\omega t}\; dt.
+\]
+
+We have seen that it is useful to extend the above definition for complex values of $\omega$. 
+Since $t\geq 0$ in the integral, and $G(t)$ is bounded, we conclude that $\eps(\omega)$ is analytic for $\Im[\omega]>0$. 
+This is so because all derivatives of $\eps(\omega)$ are bounded as follows, $|\frac{d^n \eps(\omega)}{d\omega^n}| \leq |\omega|^n$ and
+so its Taylor series converges.
+\textbf{JUSTIFY THIS BETTER}
+If we assume $G(t) \to 0$ as $t \to \infty$ sufficiently fast then the integral, and its derivatives are also finite and bounded for $\Im[\omega]=0$
+and analyticity also follows there. 
+But there are cases of physical interest for which this last assumption can not be made. This is the case of metals, where the presence of free electrons 
+imply in our simple model that $\omega_{0}=0$. In that limit $\omega_{-} \to -i\gamma$ while $\omega_{+} \to 0$, so we have a simple pole at the origin.
+In terms of $G(t)$ this indicates $G(t) \to 4\pi \sigma$ as $t\to \infty$. Indeed, in the case $G(t) = 4\pi \sigma$, 
+
+\[
+\veD(t) = \veE(t) + 4\pi \sigma \int_{0}^{\infty} \veE(t-\tilde{t}) \; d\tilde{t},
+\]
+%
+and so
+
+\beqarr
+\partial_{t} \veD(t) &=& \partial_{t} \veE(t) + 4\pi \sigma \int_{0}^{\infty} \partial_{t}\veE(t-\tilde{t}) \; d\tilde{t} \nonumber \\
+                             &=& \partial_{t} \veE(t) - 4\pi \sigma \int_{0}^{\infty} \partial_{\tilde{t}}\veE(t-\tilde{t}) \; d\tilde{t} \nonumber \\
+                             &=& \partial_{t} \veE(t) - 4\pi \sigma [\veE(-\infty) - \veE(t)] \; d\tilde{t} \nonumber \\
+                             &=& \partial_{t} \veE(t) + 4\pi \sigma \veE(t) \nonumber 
+\eeqarr
+%
+where in the last step we have assumed no initial electric field is present ($\veE(-\infty)=0$). We see that this way recuperate Maxwell's vacuum equations
+with an Ohmic current given by
+
+\[
+\veJ = \frac{4\pi \sigma}{c}\veE.
+\]
+%
+If we start with a  $G(t)$ and assume goes to a constant value, (and if we assume $\veE(t)$ goes to zero sufficiently fast when $t \to -\infty$), the integral converges for 
+$\omega \neq 0$, real, but not for $\omega=0$, generating the simple pole found above.  Thus we can only assume $\eps(\omega)$ to be analytic on the upper half
+complex plane, including the real axis, except at zero.
+
+From \ref{eqn:EG} we see that 
+
+\[
+\bar{\eps(\omega)} = \eps(-\bar{\omega}),
+\] 
+%
+we shall use this to find some interesting properties of $\eps(\omega)$. 
+
+We get,
+
+\[
+2\Re[\eps(\omega)] = \eps(\omega) + \bar{\eps(\omega)} = \eps(\omega)  +  \eps(-\bar{\omega})
+\]
+%
+while,
+
+\[
+2\Re[\eps(-\bar{\omega})] = \eps(-\bar{\omega}) + \bar{\eps(-\bar{\omega})} = \eps(-\bar{\omega}) + \eps(\omega). 
+\]
+%
+So
+\[
+\Re[\eps(\omega)]  = \Re[\eps(-\bar{\omega})] .
+\]
+%
+In particular, for $\omega$ real we see that the real part of $\eps(\omega)$ is an even function of $\omega$.
+Thus, taking into account possible poles, $\Re[\eps(\omega)]$, admits a Laurent power series expansion in term of $\omega^{2}$.
+But since the pole of $\eps(\omega)$ at $\omega=0$ could only be simple, it must be then that $\Re[\eps(\omega)]$ is analytic on the
+real axis and so by causality for $\Im[\omega] \geq 0$.
+
+On the other hand, 
+
+\[
+2i \Im[\eps(\omega)] = \eps(\omega) - \bar{\eps(\omega)} = \eps(\omega)  -  \eps(-\bar{\omega})
+\]
+%
+and,
+
+\[
+2i \Im[\eps(-\bar{\omega})] = \eps(-\bar{\omega}) - \bar{\eps(-\bar{\omega})} = \eps(-\bar{\omega}) - \eps(\omega). 
+\]
+%
+So, 
+
+\[
+ \Im[\eps(\omega)] = - \Im[\eps(-\bar{\omega})],
+\]
+%
+and odd function of $\Re[\omega]$. The analytic extension then has a Laurent power series with only odd powers of $\omega$. 
+For dielectrics , (no poles at the real axis), it is analytic, for $\Im[\omega] \geq 0$, for metals it has a simple pole at the origin.
+
+We shall now look for relations between the real and imaginary parts of $\eps$.
+To do that we compute now, 
+
+\[
+\int_{C[\rho]} \frac{\eps(\omega) - 1}{\omega - \omega_{0}} \; d\omega
+\]
+%
+where the path $C[\rho]$ is given in the figure \ref{fig:28:closed_integral}.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_28_intclosed.pstex_t}
+    \caption{Integration path for Kramers--Kroning relations. }
+    \label{fig:28:closed_integral}
+  \end{center}
+\end{figure}
+
+Since $\eps(\omega)$ is analytic in the region enclosed by $C[\rho]$ this integral vanishes. On the other hand, since for all reasonable materials
+$\eps(\omega) \to 1$ as $|\omega| \to \infty$ something we shall assume from now on, in the limit $\rho \to \infty$ the contribution to the outer side of the 
+path does not contribute and so we have, 
+
+\beqarr
+0 &=& \int_{C[\rho]} \frac{\eps(\omega) - 1}{\omega - \omega_{0}} \; d\omega \nonumber \\
+  &=& -i\pi[\eps(\omega_{0}) - 1] -i\pi[\frac{4\pi i \sigma}{-\omega_{0}}]  \nonumber \\
+  &+& \int_{-\infty}^{-\delta}  \frac{\eps(\omega) - 1}{\omega - \omega_{0}} \; d\omega 
+  + \int_{+\delta}^{\omega_{0}-\delta} \frac{\eps(\omega) - 1}{\omega - \omega_{0}} \; d\omega 
+  + \int_{\omega_{0}+\delta}^{\infty} \frac{\eps(\omega) - 1}{\omega - \omega_{0}} \; d\omega \nonumber
+\eeqarr
+%
+where we have assumed $\eps(\omega) \approx \frac{4\pi i \sigma}{\omega}$ near zero, and used the residues formula.
+Letting $\delta \to 0$ and changing variables, $\omega \to x$, $\omega_{0} \to \omega$, we get,
+
+
+\[
+\eps(\omega) - 1 = \frac{4\pi i \sigma}{\omega} - \frac{i}{\pi}\mathcal{PV}\int_{-\infty}^{\infty} \frac{\eps(x) - 1}{x - \omega} \; dx
+\]
+%
+where $\mathcal{PV}$ indicates the principal value of the integral. This is the relation we were seeking a relation among the imaginary and real part
+of the function $\eps(\omega)$. More explicitly, splitting into real and imaginary parts, 
+
+
+\[
+\Re[\eps(\omega)] = 1 + \frac{\mathcal{PV}}{\pi}\int_{-\infty}^{\infty} \frac{\Im[\eps(x)]}{x - \omega} \; dx
+\]
+
+\[
+\Im[\eps(\omega)] = \frac{4\pi  \sigma}{\omega} - \frac{\mathcal{PV}}{\pi}\int_{-\infty}^{\infty} \frac{\Re[\eps(x)] - 1}{x - \omega} \; dx
+\]
+
+Since $\Re[\eps(\omega)]$ is even and $\Im[\eps(\omega)]$ odd we can further simplify to,
+
+\[
+ \int_{-\infty}^{\infty} \frac{\Im[\eps(x)]}{x - \omega} \; dx 
+= \int_{0}^{\infty} \frac{\Im[\eps(x)]}{x - \omega} \; dx - \int_{0}^{\infty} \frac{\Im[\eps(x)]}{-x - \omega} \; dx = \int_{0}^{\infty} \frac{2x\Im[\eps(x)]}{x^2 - \omega^2} \; dx
+\]
+
+\[
+ \int_{-\infty}^{\infty} \frac{\Re[\eps(x)]-1}{x - \omega} \; dx 
+= \int_{0}^{\infty} \frac{\Re[\eps(x)]-1}{x - \omega} \; dx + \int_{0}^{\infty} \frac{\Re[\eps(x)]-1}{-x - \omega} \; dx = \int_{0}^{\infty} \frac{2\omega\Re[\eps(x)]-1}{x^2 - \omega^2} \; dx
+\]
+%
+and we arrive at the final form of the Kramers--Kroning relations, 
+
+
+\[
+ \Re[\eps(\omega) -1] = \frac{2\mathcal{PV}}{\pi}\int_{0}^{\infty} \frac{x\Im[\eps(x)]}{x^2 - \omega^2} \; dx
+\]
+
+\[
+ \Im[\eps(\omega)] = \frac{4\pi  \sigma}{\omega} - \frac{2\omega\mathcal{PV}}{\pi}\int_{0}^{\infty} \frac{\Re[\eps(x)]-1}{x^2 - \omega^2} \; dx
+\]
+%
+It is easy to see that,
+
+\[
+ \mathcal{PV}\int_{0}^{\infty} \frac{1}{x^2 - \omega^2} \; dx = 0,
+\]
+%
+and so,
+
+\[
+ \eps(\omega) = 1 + \frac{4\pi i \sigma}{\omega} 
+\]
+%
+is a solution to the above relations.
+
+\ejer{Check the assertion above.}
+
+Furthermore, one can check that if we choose any $\Im[\eps(\omega)]$ defined in $\omega \in [0,+\infty]$, odd and analytic, then the first relation defines a $\Re[\eps(\omega)]$
+even and analytic. If we plug this function in the second relation we get the original $\Im[\eps(\omega)]$, but corrected with a possible pole at the origin, that is a different $\sigma$. We can think of these relations as one being the inverse of the other, except that each one of them have a non-zero kernel and so they are not strict inverses. So they are linear transforms in the same sense as the Fourier one.
+
+From the experimental point of view these relations are very important for, for example the knowledge of $\Im [\eps(\omega)]$ from absorption experiments (energy losses) allows to infer $\Re[\eps(\omega)]$, and so $\eps(\omega)$. Or vise-versa, some times it is difficult to perform absorption experiments because the media is too opaque but reflexion experiments are easy and so one obtains the information that way.
+
+Consider the extreme (limiting) case of a line absorption,
+
+\[
+ \Im[\eps(\omega)] = K\delta(\omega - \omega_0) + \Im[\tilde{\eps}(\omega)]
+\]
+%
+with $\tilde{\eps}(\omega) $ some analytic extra part. In this case we get, 
+
+
+\[
+ \Re[\eps(\omega)] = 1 + \frac{2K}{\pi} \frac{\omega_0}{\omega_0^2 - \omega^2} + \Re[\tilde{\eps}(\omega)]
+\]
+%
+This effect can be easily seen in the following experimental result, \ref{fig:28:KK}
+
+
+
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=0.4\textwidth]{Figure/KK.eps}
+    \caption{Measured extinction curves of F and M color centers in a KBr crystal at different temperatures (a); the corresponding changes of the refractive index are computed via Kramers-Kronig relation (b). The curves correspond to 1) 250 K, 2) 170 K, 3) 100 K, and 4) 35 K, with peaks becoming sharper at low temperature. Adapted from Peiponen et al. (1984).}
+    \label{fig:28:KK}
+  \end{center}
+\end{figure}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\section{Einstein's Causality}
+
+We have seen that there are two kinds of velocities in wave propagation, the phase velocity, 
+
+\[
+v_{p} := \frac{\omega(\vek)}{k} = \frac{c}{n(k)},
+\]
+%
+the speed at which individual waves of wave number $\vek$ moves, and the group velocity,
+
+\[
+\vev_{g} :=\frac{\partial \omega}{\partial \vek} = \frac{d}{d\vek}(\frac{ck}{n(k)} = v_{p}(\hat{k} - \frac{k}{n}\frac{\partial n}{\partial \vek}
+\]
+%
+the velocity at which a peaked wave packet moves in first approximation. For many substances $n(\vek)>1$ and $|\frac{\partial n}{\partial \vek}|$, and both velocities are smaller than the speed of light. But there are cases in which this is not so, nevertheless, under very generic conditions, which we spell in detail below, and which have clear physical meaning the systems remains Einstein causal, that is, no propagation speed exceeds $c$. The scope of this proof is not so wide, as is stands only works for wave packets where all the waves have the same propagation direction, but it is simple and adds a lot of understanding on the subject.
+
+\begin{theo}
+Let $n(\omega)$ be real analytic in $\omega$, so it admits  a unique extension to the complex plane which we also denote with $n(\omega)$. Let such an extension satisfies:
+\begin{itemize}
+\item $n(\omega)^{-1}$ is analytic for $\Im[\omega] \geq 0$.
+\item  $n(\omega) \to 1$ as $|\omega| \to \infty$ in all directions with $\Im[\omega] >0$.
+\end{itemize}
+
+Then the propagation is Einstein causal.
+
+\end{theo}
+
+\ejer{Show that the $\eps(\omega)$ of our model satisfies this conditions.}
+
+\answer{In our simple model,
+
+\[
+ \eps(\omega) = 1 + 4\pi\frac{e^2 N}{m} \frac{1}{\omega_0^2 - \omega^2 - i\gamma \omega}, \;\;\;\; \gamma \geq 0.
+\]
+%
+so it is real analytic. $n^{-1}(\omega)$ could have singularities only at points where $\eps(\omega)$ vanishes, for that we need the denominator to be real.
+That is,
+
+\[
+ \Im[\omega_0^2 - \omega^2 - i\gamma \omega] = -2\Im[\omega]\Re[\omega] - \gamma \Re[\omega] = 0,
+\]
+%
+that is, 
+
+\[
+ \Re[\omega]=0 \;\;\;\; \mbox{or} \;\;\;\; \Im[\omega]= \frac{-\gamma}{2}.
+\]
+%
+At $\Re[\omega]=0$ the denominator is positive ($\Re[\omega_0^2 - \omega^2 - i\gamma \omega]= \omega_0^2 - \Re[\omega]^2 + \Im[\omega]^2 + \gamma \Im[\omega]$)
+and so $\eps(\omega)$ can not vanish. Therefore we could only have poles at $\Im[\omega]<0$.
+}
+
+We now prove the theorem.
+
+Let $\u(0,x)$ be a smooth but otherwise arbitrary function with support on $x<0$. Thus, its Fourier transform, 
+
+\[
+ \hat{u}(k) := \frac{1}{2\pi} \int_{-\infty}^{\infty} u(0,x) e^{-ikx}\; dx,
+\]
+%
+is analytic for $\Im[k]>0$.
+
+The solution then is, 
+
+\beqarr
+u(t,x) &=& \frac{1}{2\pi} \int_{-\infty}^{\infty} \hat{u}(k) e^{-i(\omega(k) t -kx)}\; dk \nonumber \\
+       &=& \frac{1}{2\pi} \int_{-\infty}^{\infty} \hat{u}(k) e^{-ik(ct/n - x)}\; dk \nonumber
+\eeqarr
+%
+Since $\hat{u}(k)$ and $n(k)^{-1}$ are analytic on the upper half of the plane we could deform the integration path as shown in the figure \ref{fig:28:intsupEC}.
+Then,
+
+\[
+ u(t,x)= \lim_{\rho \to \infty} \int_{C_+(\rho)} \hat{u}(k) e^{-ik(ct/n - x)}\;dl.
+\]
+%
+But since $n(k) \to 1$ as $k\to \infty$, then the argument of the exponential has real negative part for $ct-x<0$ and goes to $-\infty$ as $k\to \infty$.
+Thus the integral vanishes and we have Einstein Causality. 
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_28_intsup-EC.pstex_t}
+    \caption{Path deformation for Einstein Causality argument.}
+    \label{fig:28:intsupEC}
+  \end{center}
+\end{figure}

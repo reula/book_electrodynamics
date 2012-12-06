@@ -1,0 +1,778 @@
+
+\chapter{Relativistic Electrodynamics}
+\label{chap:RE}
+
+\section{Maxwell's tensor}
+
+Following our description of physics in space-time we turn now to electromagnetism.
+
+So far we have considered Maxwell's equations as a set of coupled equations for two vector quantities, $\veE$ and $\veB$ 
+describing the electromagnetic fields and a scalar and a vector field, $\rho$ and $\veJ$, representing charge and current distributions respectively.
+But we know that this can not be the whole story, for we know that Lorentz transformations mix time and space and what were space for one observer
+no longer is for some other, so spatial vectors, (3-vectors) do not make much sense. We must search them for truly four dimensional objects.
+For matter fields this was easy, we saw that densities must be part of a 4-vector, so we have,
+\[
+j^{\mu} := \rho_{0} u^{\mu}
+\]
+% 
+the charge density measured by an observer for which the charges are momentarily at rest, times its 4-velocity.
+An observer with 4-velocity $t^{\mu}$ will see a charge density given by 
+$\rho = -t^{\mu}j_{\mu}=\rho_{0}\gamma$, 
+and a charge current given by 
+$\veJ = c(\fve{j} - \fve{t}\rho) = \rho \vev$.
+
+The objects we are seeking for describing the electromagnetic fields can not be a couple of 4-vectors, this is because a Lorentz transformation mixes both components.
+This can be seen from the following simple observation:
+
+Consider a infinite conducting flat plate with constant surface charge density $\sigma$, say at $x=0$. 
+Then we know it will generate a constant electric field perpendicular to it, $\veE = (4\pi \sigma , 0,0)$. 
+But an observer moving in, say the $y$ direction, $\vev = (0,v,0)$,  not only will see a bigger field, 
+$\veE' = (4\pi \sigma' , 0,0) = (4\pi \sigma \gamma , 0,0)$, but also a magnetic field, for he will see the charge
+density moving and so generating a current in the opposite direction, namely, $\veJ' = (0,-\sigma \gamma v,0)$,
+which in turn will generate a constant magnetic field given by 
+$\veB' = (0,0,-4\pi \sigma \gamma \frac{v}{c}) = \frac{\gamma}{c} \vev \wedge \veE$.
+Thus both vectors must be part of a single four dimensional geometrical object. 
+
+Since at every point of space-time we have six independent components we must ask ourselves which kind of tensor have that many independent components.
+Since a single 4-vector would not do we try next with tensors of type ${1 \choose 1}$, or ${0 \choose 2}$ or ${2 \choose 0}$. Since we can transform any of these kind of tensors
+in any other of them by contracting with the metric or its inverse, to consider just one of them is enough. But they have $4\times 4 = 16$ components! 
+So for this to work we must impose some conditions among components so as to get only $6$ independent ones. These conditions must be valid for the components in
+any coordinate system, (in particular Lorentz transformations), that is they must be geometrically invariant. There are only three type of conditions which satisfy this, 
+namely to ask for the tensor to be symmetric: $t_{\mu\nu}=t_{\nu\mu}$, antisymmetric: $t_{\mu\nu}=-t_{\nu\mu}$, and/or trace free: $\eta^{\mu\nu}t_{\mu\nu}=0$.
+Symmetric four-dimensional bi-tensors, like the metric, have $10$ independent components, while the trace free condition only imposes $1$ condition, so 
+even if we require both conditions we are left with $9$ components. They are no good.
+But anti-symmetric four-dimensional bi-tensors have precisely $6$ components.
+So it seems that Maxwell's fields must have a four-dimensional existence as an antisymmetric bi-tensor, $F_{\mu\nu}=-F_{\nu\mu}$.
+How do we relate it to our old friends, $\veE$, and $\veB$? Given an observer $\fve{t}$ we can make,
+\[
+E_{\mu} := F_{\mu\nu}t^{\nu}
+\]
+%
+notice that this is a vector in the space perpendicular to $\fve{t}$, indeed from the antisymmetry of $\fve{F}$ we see that 
+$E_{\mu} t^{\mu}:= F_{\mu\nu}t^{\nu}t^{\mu}=0$.
+So we assert that this will be our electric field for this observer.
+How do we obtain $\veB$ now? Out of $\fve{t}$ and $\fve{F}$ we  need to obtain another space vector, this can be done with the help of the completely antisymmetric tensor
+$\eps^{\mu\nu\sigma\rho}$ with $\eps^{0123}=-1$ in one of our Minkowskian Cartesian systems.~\footnote{
+One could choose the opposite sign, this corresponds to a change in the direction of one of the coordinate axis, that is to a parity transformation. 
+With this sign it $t^{\rho}\eps_{\rho,\mu\nu\sigma}$ is the conventional volume 3-form} This is the Levi-Civita tensor in four dimensions. Once we have fixed the value of this component all other components are fixed because the antisymmetry of it.
+With the help of this tensor we define,
+
+\[
+{}^{\star}F^{\mu\nu} := \frac{1}{2}\eps^{\mu\nu\sigma\rho} F_{\sigma\rho},
+\]
+%
+This new tensor is also antisymmetric and so,
+
+\[
+B_{\mu}:= -{}^{\star}F_{\mu\nu}t^{\nu}
+\]
+% 
+is also a spatial, this one is $\veB$! 
+
+\ejer{Check that in a coordinate system where $t^{\mu}=(1,0,0,0)$,
+
+\begin{equation}
+F_{\mu\nu}=\left(
+			\begin{array}{cccc}
+			 F_{00} & F_{01} & F_{02} & F_{03} \\
+			 F_{10} & F_{11} & F_{12} & F_{13} \\
+			 F_{20} & F_{21} & F_{22} & F_{23} \\
+			 F_{30} & F_{31} & F_{32} & F_{33}
+			\end{array}
+		\right)
+          =\left(
+			\begin{array}{cccc}
+			0 & -E_{1} & -E_{2} & -E_{3} \\
+			E_{1} & 0 &  B_{3} & -B_{2} \\
+			E_{2} & -B_{3} & 0 &  B_{1} \\
+			E_{3} &  B_{2} & -B_{1} & 0
+			\end{array}
+		\right)
+\end{equation}
+%
+That is, $E_{i} = F_{i0}$, $B^{i} = \frac{1}{2}\eps^{ijk}F_{jk}$, $i,j,k=1\ldots 3$. 
+}
+
+\ejer{ Check that $F_{ij}= \eps_{ijk}B^{k}$}
+
+\ejer{What are these components ${}^{\star}F_{i0}$? And these $\frac{1}{2}\eps^{ijk}{}^{\star}F_{jk}$?}
+
+\ejer{Check that,
+
+\begin{eqnarray}
+{}^{\star}F^{\mu\nu}&=&\left(
+			\begin{array}{cccc}
+			 {}^{\star}F^{00} & {}^{\star}F^{01} & {}^{\star}F^{02} & {}^{\star}F^{03} \\
+			 {}^{\star}F^{10} & {}^{\star}F^{11} & {}^{\star}F^{12} & {}^{\star}F^{13} \\
+			 {}^{\star}F^{20} & {}^{\star}F^{21} & {}^{\star}F^{22} & {}^{\star}F^{23} \\
+			 {}^{\star}F^{30} & {}^{\star}F^{31} & {}^{\star}F^{32} & {}^{\star}F^{33}
+			\end{array}
+		\right)
+                    =\left(
+			\begin{array}{cccc}
+			 0 & -F_{23} & F_{13} & -F_{12} \\
+			 F_{23} & 0 & F_{30} & -F_{02} \\
+			 -F_{13} & -F_{30} & 0 & F_{10} \\
+			 F_{12} & F_{02} & -F_{10} & 0
+			\end{array}
+		\right) \nonumber \\
+                    &=&\left(
+			\begin{array}{cccc}
+			0 & -B_{1} & -B_{2} & -B_{3} \\
+			B_{1} & 0 &  E_{3} & -E_{2} \\
+			B_{2} & -E_{3} & 0 &  E_{1} \\
+			B_{3} &  E_{2} & -E_{1} & 0
+			\end{array}
+		\right)
+\end{eqnarray}
+}
+%
+ 
+\section{Maxwell's equations}
+
+We now look at the covariant four-dimensional version of Maxwell's equations. The fields we have at our disposal are, the geometrical ones, the 4-metric, $\eta_{\mu\nu}$, 
+and the Levi-Civita tensor, $\eps^{\mu\nu\sigma\rho}$, and Maxwell's tensor. We need to find $4+4=8$ equations, $3+3=6$ evolution equations and $1+1$ constraints equations,
+that last description in terms of evolution and constraints depends on the choice of time direction, it is not covariant. 
+Since Maxwell's equations are linear in the fields and first order (only one derivative), we expect they would only include one derivative operator and be also linear en $\fve{F}$.
+As mention we also expect a total of $8$ equations, that is, two vector equations.
+
+There are just two candidates,
+
+\begin{equation}
+ \eta^{\mu\nu} \partial_{\mu} F_{\nu\sigma},
+\end{equation}
+%
+and 
+\begin{equation}
+ \frac{-1}{2} \eps^{\mu\nu\sigma\rho} \partial_{\nu} F_{\sigma\rho} = \partial_{\nu} {}^{\star}F^{\nu\mu}.
+\end{equation}
+%
+The first expression is a vector, while the second is a pseudo-vector, since it is built out of $F_{\mu\nu}$, and $\eps^{\mu\nu\sigma\rho} $, 
+the Levi-Civita tensor, a pseudo-tensor since it changes sign when we perform time or space inversion. 
+Thus, since matter is vectorial in nature, we must have, 
+
+\begin{equation}
+\label{eqn:Max-source}
+  \partial^{\mu} F_{\mu\nu} = -4\pi j_{\nu}
+\end{equation}
+%
+and
+
+\begin{equation}
+\label{eqn:Max_dd}
+ \partial_{\nu} {}^{\star}F^{\nu\mu} = 0.
+\end{equation}
+
+\ejer{Show that $ \partial_{\nu} {}^{\star}F^{\nu\mu} = 0 $ is equivalent to
+
+\begin{equation}
+\label{eqn:Max_dd-expanded}
+ \partial_{[\mu} F_{\nu \sigma]} := \frac{1}{3}[\partial_{\mu} F_{\nu\sigma} + \partial_{\sigma} F_{\mu\nu} + \partial_{\nu} F_{\sigma\mu}] = 0.
+\end{equation}
+}
+
+\ejer{Show that if 
+\[
+ F_{\nu\sigma} = \partial_{[\nu} A_{\sigma]} := \frac{1}{2}[\partial_{\nu}A_{\sigma} - \partial_{\sigma} A_{\nu}], 
+\]
+%
+then
+\begin{equation}
+\label{eqn:Max_dd_alt}
+ \partial_{[\mu} F_{\nu \sigma]} = 0.
+\end{equation}
+}
+
+\ejer{Use \ref{eqn:Max_dd-expanded} and \ref{eqn:Max-source} to show that 
+\[
+\bo F_{\mu\nu} = 8\pi \partial_{[\mu} j_{\nu]}.
+\]
+}
+
+To see that they are indeed Maxwell's equations we write them in Cartesian coordinates, $x^{\mu}=(ct,x,y,z)$ (so that the metric is now
+$\eta_{\mu\nu} = diag(-1,1,1,1)$). Then $t^{\mu} = (1,0,0,0)$, is unitary, and we can write a 4-velocity vector as 
+$u_{\mu} = c\gamma(t_{\mu} + \frac{v_{\mu}}{c})$ (recalling that $t_{\mu} = (-1,0,0,0)$)
+
+The zero component, $\nu=0$, of \ref{eqn:Max-source} is,
+
+\[
+ -\partial_0 F_{00} + \partial^{i} F_{i0} = 0 + \partial_i E^i =  4\pi \rho \;\;\;\; \Rightarrow \;\;\;\; \partial_iE^i = 4\pi\rho,
+\]
+
+So we regain the constraint equation corresponding to Gauss law for this frame. 
+For $\nu=1$ we get,
+
+\[
+ -\partial_0 F_{01} + \partial_1 F_{11} + \partial_2 F_{21} + \partial_3 F_{31} = \partial_0 E^1 + 0 - \partial_2 B_3 + \partial_3 B_2 = \frac{-4\pi}{c} \rho v^{1}  
+\]
+%
+so it is the $1$ component of the equation
+
+\[
+\frac{1}{c} \partial_{t} E^{i} - \eps^{ijk}\partial_{j}B_{k} = \frac{-4\pi}{c} J^{i}.
+\]
+
+Equation \ref{eqn:Max_dd} is the vacuum version of the previous analyzed case, but with $\veE \to \veB$ and $\veB \to -\veE$ see exercise in the previous section.
+So we reach the other set of Maxwell's equations,
+
+\[
+\partial_{t} B^{i} + c\eps^{ijk}\partial_{j}E_{k} = 0 \;\;\;\; \partial_{i}B^{i}=0
+\]
+%
+and again we see that the separations between constraint and evolution equations is observer dependent.
+
+Otherwise, for simplicity, we can take the alternative version of \ref{eqn:Max_dd}, \ref{eqn:Max_dd_alt} and compute some of its components to see that they correspond to the above expression.
+Indeed computing,
+
+\[
+0=\partial_{0}F_{ij} + \partial_{j}F_{0i} + \partial_{i}F_{j0} = \partial_{0}F_{ij} - \partial_{j}E_{i} + \partial_{i}E_{j}
+\]
+and choosing $i=1$, and $j=2$ we see that we get the third component of the first of the above equations.
+
+\ejer{Compute $\partial_{[i}F_{jk]}$, how many equations are these? To what do they correspond?}
+
+So we see that the tensor $F_{\mu\nu}$ has all the information of Maxwell fields and also can encode in a very simple manner Maxwell's equations. It is called the Maxwell tensor, and
+it is the real four dimensional object behind the electromagnetic phenomena. It unifies in one entity all magnetic and electric phenomena in a natural way.
+ 
+\section{Invariants of Maxwell Tensor}
+
+Given, $F_{\mu\nu}$, $\eta_{\mu\nu}$, and $\eps^{\mu\nu\sigma\rho}$, how many independent scalars quantities can we make? They are important for, since they are
+coordinate independent can tell us quickly whether we are in presence of some type of solution or another. The quick answer is that there are just two basic invariants,
+all others are functions of them, 
+$F_{\mu\nu}F^{\mu\nu}=\eta^{\mu\rho}\eta^{\nu\sigma}{\mu\nu}F_{\mu\nu}F_{\sigma\rho}$, and 
+$F_{\mu\nu}{}^{\star}F^{\mu\nu}=\frac{1}{2}\eps^{\mu\nu\sigma\rho}F_{\mu\nu}F_{\sigma\rho}$.
+It is instructive, and we shall use this latter, to see their expression in terms of electric and magnetic fields a given observer sees.
+
+To get the expressions we first show that given a future-directed, unit time-like vector $\fve{t}$ there exist two vectors perpendicular to it such that the Maxwell tensor can be decomposed as follows, 
+
+\begin{equation}
+F^{\mu\nu} = -2 E^{[\mu} t^{\nu ]} - \eps^{\mu\nu}{}_{\sigma\rho} B^{\sigma} t^{\rho}
+\end{equation}
+%
+Indeed, defining $E_{\mu} = F_{\mu\nu} t^{\nu}$ we see that $F^{\mu\nu}  + 2 E^{[\mu} t^{\nu]}$ is antisymmetric and perpendicular to $\fve{t}$, so it can be though to be an antisymmetric
+tensor in a three dimensional space. But then we know that it is equivalent to a vector, namely that in this three dimensional space there exists a vector $B^{\mu}$ such that,
+
+\[
+\label{eqn:F}
+F^{\mu\nu}  + 2 E^{[\mu} t^{\nu ]} = \tilde{\eps}^{\mu\nu}{}_{\sigma} B^{\sigma} = t_{\rho} \eps^{\rho\mu\nu}{}_{\sigma} B^{\sigma}  
+\]
+%
+from which the above expression follows. Notice that here we have used the fact that $\tilde{\eps}^{\mu\nu\sigma} = t_{\rho} \eps^{\rho\mu\nu\sigma}$ is the Levi-Civita tensor in the three dimensional space perpendicular to $\fve{t}$.
+
+\ejer{Use the above expression of $\fve{F}$ to show that $B^{\mu} = -{}^{\star}F^{\mu\nu}t_{\nu}$. For that prove first that 
+\[
+\eps_{\mu\nu\sigma\rho}\eps^{\kappa\chi\sigma\rho} = -2(\delta_{\mu}{}^{\kappa} \delta_{\nu}{}^{\chi} -  \delta_{\nu}{}^{\kappa} \delta_{\mu}{}^{\chi}),
+\]
+%
+(Hint: the above expression is coordinate independent, so choose any easy coordinate basis and compute it.)
+}
+
+\ejer{Show that 
+\begin{equation}
+\label{eqn:star-F}
+{}^{\star}F^{\mu\nu} = 2 B^{[\mu} t^{\nu ]} - \eps^{\mu\nu}{}_{\sigma\rho} E^{\sigma} t^{\rho}
+\end{equation}
+}
+%
+With the above expression, \ref{eqn:F}, we compute now,
+
+\begin{eqnarray}
+F_{\mu\nu}F^{\mu\nu} &=& 2 E_{\mu}E^{\mu} t_{\nu} t^{\nu} + \eps_{\mu\nu\sigma\rho}\eps^{\mu\nu}{}_{\kappa\chi} B^{\sigma} t^{\rho} B^{\kappa} t^{\chi} \nonumber \\
+                                    &=& - 2 E_{\mu}E^{\mu}  + 2 B_{\mu}B^{\mu}.
+\end{eqnarray}                                    
+%
+and using now \ref{eqn:star-F} we get,
+
+\[
+F_{\mu\nu}{}^{\star}F^{\mu\nu} = 2E^{\mu}B_{\mu}.
+\]
+
+How do we know there are no more invariants? What about, for instance, $F_{\mu\nu}F^{\mu\sigma} F_{\sigma\kappa}F^{\kappa\nu}$?
+Notice that since, given any $\fve{t}$, unit time-like, $\fve{F}$, is equivalent to two vectors perpendicular to it, then it follows, since vectors are not invariant under
+rotations on the space perpendicular to $\fve{t}$ that all invariants must be also invariant under rotations and so can only depend on $E^{\mu}E_{\mu}$, $B^{\mu}B_{\mu}$,
+or $E^{\mu}B_{\mu}$. We already saw that the combinations $E_{\mu}E^{\mu}  - B_{\mu}B^{\mu}$, and $E^{\mu}B_{\mu} $ are invariants. 
+We shall see later that the remaining combination, namely $E_{\mu}E^{\mu}  + B_{\mu}B^{\mu}$, is not an invariant (it changes values for different observers), but rather the a component of a tensor.
+So there are just two invariants.
+
+\ejer{Show that if at some point of space-time $F_{\mu\nu}F^{\mu\nu} > 0$ and $F_{\mu\nu}{}^{\star}F^{\mu\nu}=0$, that is, if for any observer at that point the electric and magnetic fields are perpendicular and the magnetic field is bigger in norm than the electric field, then there is an observer for which the electric field vanishes.}
+
+\proof{ For some observer $\fve{t}$ we have, 
+
+\[
+E_{\mu} = F_{\mu\nu} t^{\nu} \;\;\;\;\; B_{\mu} = -{}^{\star}F_{\mu\nu} t^{\nu}
+\]
+%
+while for another, $\tilde{\fve{t}}$, $\tilde{t}^{\mu} = \gamma(t^{\mu} + \beta^{\mu})$ with $t^{\mu} \beta_{\mu}=0$, $t^{\mu} t_{\mu}=-1$,
+
+\begin{eqnarray}
+\tilde{E}_{\mu} &=& F_{\mu\nu} \tilde{t}^{\nu}  \nonumber \\
+                        &=& F_{\mu\nu}   \gamma(t^{\nu} + \beta^{\nu}) \nonumber \\
+                        &=&    (-2 E_{[\mu} t_{\nu ]} - \eps_{\mu\nu\sigma\rho} B^{\sigma} t^{\rho}) \gamma(t^{\nu} + \beta^{\nu}) \nonumber \\
+                        &=& \gamma E_{\mu} + (-2 E_{[\mu} t_{\nu ]} - \eps_{\mu\nu\sigma\rho} B^{\sigma} t^{\rho}) \gamma \beta^{\nu}  \nonumber \\
+                        &=& \gamma(E_{\mu} + t_{\mu} E_{\nu} \beta^{\nu}) + \gamma  t^{\rho} \eps_{\rho\mu\nu\sigma} \beta^{\nu} B^{\sigma}.
+\end{eqnarray}                        
+%
+Since $E^{\mu}B_{\mu}=0$, we can choose the space coordinate axis so that $E^{\mu}=(0,E,0,0)$, $B^{\mu}=(0,0,B,0)$, we further choose a velocity in the perpendicular direction, $\beta^{\mu} = (0,0,0,\beta)$,
+we get, $\tilde{E}_{0}=\tilde{E}_{2}=\tilde{E}_{3}=0$ and $\tilde{E}_{1} = \gamma(E - \beta B)$. So, since $|B|>|E|$, taking  $\beta = \frac{E}{B}<1$ we obtain $\tilde{E}_{1}=0$. 
+}
+
+In this frame there is no electric force, this is the case when studying electromagnetic fields in a plasma. There the high mobility of electrons implies that there are no electrical forces present, that is, the plasma acts like a perfect conductor for time scales larger that those for which the electrons re-accommodate. 
+Nevertheless, in this situation, magnetic fields are important and the resulting theory is magnetohydrodynamics.
+
+\ejer{Show that if for some time-like vector $u^{\mu}$, $F_{\mu\nu}u^{\nu}=0$ then ${}^{\star}F_{\mu\nu} = 2b_{[\mu} u_{\nu]}$ for some space-like vector $b_{\mu}$.
+Show that it also follows that $F^{\mu\nu}{}^{\star}F_{\mu\nu}=0$ and $F^{\mu\nu}F_{\mu\nu}\leq 0$
+}
+
+\section{The Energy-Momentum tensor}
+
+Besides the invariants discussed in the previous section there is another important object, a tensor, that can be built out of Maxwell's tensor,
+
+\begin{equation}
+ T^{\mu\nu} := \frac{-1}{4\pi}(F^{\mu\sigma}F^{\nu\rho} \eta_{\sigma\rho} - \frac{1}{4} \eta^{\mu\nu} F^{\sigma\rho}F_{\sigma\rho})
+\end{equation}
+%
+Note that it is symmetric and its trace vanishes, $T:=T^{\mu\nu}\eta_{\mu\nu}=0$.
+
+If we contract it twice with a unit, time-like vector $t^{\mu}$ we get,
+
+\[
+e:= T^{\mu\nu}t_{\mu}t_{\nu} = \frac{1}{4\pi} (E^2 + \frac{1}{4}(2(-E^2+B^2))) = \frac{1}{8\pi}(E^2+B^2),
+\]
+%
+which we recognize as the energy density of the electromagnetic field that the observer with 4-velocity $\fve{t}$ sees.
+Thus, the vector 
+
+\begin{equation}
+ p^{\mu}:= -T^{\mu\nu}t_{\nu}
+\end{equation}
+%
+must be the 4-momentum of the electromagnetic field as seen by that observer. Thus, we see that for the electromagnetic field the 4-momentum is not a
+basic object, but it depends on the observer. Aside for particles all other physical objects have energy momentum tensors from which observer dependent 
+4-momenta can be built.
+
+\ejer{Check that $p^{\mu}$ in terms of $\veE$ and $\veB$ is given by,
+\[
+ p^{\mu} := et^{\mu} + \frac{\vec{P}}{c} = \frac{1}{8\pi}((E^2+B^2)t^{\mu} - 2t_{\rho}\eps^{\rho\mu\sigma\nu}E_{\sigma}B_{\nu}),
+\]
+%
+that is, the 3-momentum is $\vec{P}=\frac{c}{4\pi}(\veE \wedge \veB)= \veS$, where $\veS$ is Poynting's vector.
+}
+
+\ejer{Check that $p^{\mu}$ is time-like or null and future directed.}
+
+\proof{
+We have seen that its time component is positive, so it remains to see whether the vector is time-like or null.
+That is $p^{\mu}p_{\mu} \leq 0$.
+So we compute 
+$p^{\mu}p_{\mu} = -e^2 + \frac{\veP\cdot \veP}{c^2} = \frac{-1}{(8\pi)^2}(E^2+B^2)^2 + 4 |\veE \wedge \veB|^2)$.
+But $|\veE \wedge \veB| \leq |\veE||\veB|$, so $(E^2 + B^2) \geq 2 |\veE||\veB| \geq 2|\veE \wedge \veB|$ and $p^{\mu}p_{\mu} \leq 0$.
+}
+
+
+\ejer{Check that if $p^{\mu}t_{\nu}=0$ for any future directed vector $\fve{t}$, then at that point, $F_{\mu\nu}=0$. Hint, split the Maxwell tensor in terms of its electric and magnetic parts 
+with respect to $t^{\mu}$.}
+
+\ejer{Show that if a given time-like or null future directed vector when contracted with another time-like future directed vector vanishes, then the given vector itself vanishes.}
+
+\ejer{Write down all components of $T^{\mu\nu}$ in terms of $\veE$ and $\veB$.}
+
+\subsection{Energy conservation}
+
+The energy momentum tensor we have defined have the following important property:
+
+\begin{equation}
+ \partial_{\mu} T^{\mu}{}_{\nu} = j^{\mu}F_{\mu\nu}
+\end{equation}
+%
+by virtue of Maxwell's equations. 
+%
+Indeed,
+
+\begin{eqnarray}
+\label{eqn:div_T}
+ \partial_{\mu} T^{\mu}{}_{\nu} &=& \frac{-1}{4\pi}((\partial_{\mu}F^{\mu\sigma})F_{\nu\sigma} + F^{\mu\sigma} \partial_{\mu}F_{\nu\sigma} 
+                                  - \frac{1}{4} \partial_{\nu}(F^{\sigma\rho}F_{\sigma\rho})) \nonumber \\
+                                &=& \frac{-1}{4\pi}(-4\pi j^{\sigma} F_{\nu\sigma} + F^{\mu\sigma}(\partial_{\mu} F_{\nu\sigma} - \frac{1}{2}\partial_{\nu}F_{\mu\sigma})) \nonumber \\
+                                &=& -j^{\sigma} F_{\sigma \nu} - \frac{1}{8\pi}F^{\mu\sigma}(\partial_{\mu} F_{\nu\sigma} - \partial_{\mu} F_{\sigma \nu} - \partial_{\nu}F_{\mu\sigma}) \nonumber \\
+                                &=& -j^{\sigma} F_{\sigma \nu} - \frac{1}{8\pi}F^{\mu\sigma}(\partial_{\mu} F_{\nu\sigma} + \partial_{\sigma} F_{\mu \nu} + \partial_{\nu}F_{\sigma\nu}) \nonumber \\
+                                &=& -j^{\sigma} F_{\sigma \nu} - \frac{3}{8\pi}F^{\mu\sigma}(\partial_{[\mu} F_{\nu\sigma]}) \nonumber \\
+                                &=& -j^{\sigma} F_{\sigma \nu}
+\end{eqnarray}
+%
+where in the second line we have used one of Maxwell's equations, in the third and fourth the antisymmetry of $\fve{F}$ and in the fifth the other Maxwell equation.
+
+To see the relevance of the above formula take a constant unit time-like vector $\fve{t}$, (so in some Cartesian coordinate system it has components $t^{\mu}=(1,0,0,0)$,
+when writing coordinate components we shall refer to them), and define $p^{\mu}:= -T^{\mu\nu}t_{\nu}$, the 4-momentum that this observer assigns to the electromagnetic field. 
+We have,
+
+\begin{eqnarray}
+ \partial_{\mu} p^{\mu} &=& -\partial_{\mu}(T^{\mu\nu}t_{\nu})  \nonumber \\
+                        &=& -(\partial_{\mu} T^{\mu\nu}) t_{\nu} - T^{\mu\nu} \partial_{\mu}t_{\nu}   \nonumber \\
+                        &=& j^{\sigma} F_{\sigma}{}^{\nu} t_{\nu} \nonumber \\
+                        &=&  \frac{\veJ}{c}\cdot \veE, 
+\end{eqnarray}
+%
+where we have used the constancy of $\fve{t}$, namely $\partial_{\mu} t_{\nu}=0$.
+So we see that locally the energy momentum loss is just the work done by the electric force $\rho \veE$ in the times the velocity of the particles, $\vec{v}$.
+
+We shall consider what happens with this result when considering a finite region, as the one in the figure \ref{fig:22_energy_1}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_22_energy_1.pstex_t}
+    \caption{Energy conservation}
+    \label{fig:22_energy_1}
+  \end{center}
+\end{figure}
+
+Using the divergence theorem in four dimensions we have,
+
+
+\begin{equation}
+ \int_{V} \partial_{\mu} p^{\mu} \; d^4x = \int_{\Sigma_0} p^{\mu}n^0_{\mu} \; d^3 x + \int_{\Sigma_T}p^{\mu}n^T_{\mu} \; d^3 x + \int_{\mathcal{T}} p^{\mu}N_{\mu} \;d^3x
+\end{equation}
+%
+where the integral on the left is over a volume in space-time, and the others are over three dimensional hypersurfaces as shown in the figure.
+The normals outwards normals to the hypersurfaces at $t=0$ and $t=T$ are respectively, $n^0_{\mu}=(-1,0,0,0)=t_{\mu}$, and $n^T_{\mu}=(1,0,0,0)=-t_{\mu}$.~\footnote{
+To see that these are the correct signs for the integrals over the $t=0$ and $t=T$ hypersurfaces assume $p^{\mu}$ has only time component and perform the integral of
+$\partial_0 p^0$ along $x^0$.} 
+Using the above result we then have, 
+
+\begin{equation}
+\int_{\Sigma_T} -p^{\mu}t_{\mu} \; d^3 x = \int_{\Sigma_0} -p^{\mu} t_{\mu} \; d^3 x - \int_{\mathcal{T}} p^{\mu}N_{\mu} \; d^3x - \int_{V} \veJ \cdot \veE \; d^4x. 
+\end{equation}
+%
+That is, 
+
+\begin{equation}
+\int_{\Sigma_T} p^0 \; d^3 x = \int_{\Sigma_0} p^0 \; d^3 x - \int_{\mathcal{T}} p^{\mu}N_{\mu} \; d^3x - \int_{V} \veJ \cdot \veE \; d^4x,
+\end{equation}
+%
+the energy at $\Sigma_T$ is the energy at $\Sigma_0$ minus the integral over the side-boundary and the work done by the field to the charges, if any is present.
+
+So we now examine the side-boundary term, taking any vector $\fve{n}$ perpendicular to $\fve{t}$, that is spatial, one sees that,
+
+\begin{eqnarray}
+ p^{\mu}n_{\mu} &=& \frac{1}{4\pi}[F^{\mu\sigma} F_{\nu\sigma} t^{\nu} - \frac{1}{4}t^{\mu} F^{\sigma\rho} F_{\sigma\rho}]n_{\mu} \nonumber \\
+                &=& \frac{-1}{4\pi}E_{\sigma}F^{\mu\sigma}n_{\mu} \nonumber \\
+                &=& \frac{-1}{4\pi}E_{\nu}n_{\mu} (-2 E^{[\mu} t^{\nu ]} - \eps^{\mu\nu}{}_{\sigma\rho} B^{\sigma} t^{\rho}) \nonumber \\
+                &=& \frac{1}{4\pi}E_{\nu}n_{\mu} \eps^{\mu\nu}{}_{\sigma\rho} B^{\sigma} t^{\rho} \nonumber \\
+                &=& \frac{-1}{4\pi} t^{\rho}\eps_{\rho\mu\nu\sigma} n^{\mu} E^{\nu} B^{\sigma}  \nonumber \\
+                &=& \frac{-1}{4\pi} \vec{n}\cdot (\veE \wedge \veB),  \nonumber \\
+                &=& \frac{-1}{c} \vec{n}\cdot \veS
+\end{eqnarray}
+is Poynting's vector,   $\veS = \frac{c}{4\pi} \veE \wedge \veB$~\footnote{The factor $\frac{1}{c}$ in the expression above is due to the fact that on the right hand side we integrate power in units of $ct$.}
+Thus, we conclude that the change in energy form hypersurface $\Sigma_0$ to hypersurface $\Sigma_T$ due to volumetric work done upon the charges integrated over time and 
+energy flux losses, the (time$\times$2-surface) integral along the boundary of the region. 
+In the case the boundary is tangent to the time direction (so its normal is perpendicular to $\fve{t}$) that is the space integration region is {\sl the same at all times} 
+for this observer, the energy flux is just Poynting's vector.  
+
+
+
+\ejer{Assume the region under consideration is moving with four velocity $u^{\mu} = \gamma(t^{\mu} + \beta_{\mu})$ with respect to the observer $\fve{t}$ 
+with respect to which we measure energy. See figure \ref{fig:22_energy_2}. What is the energy flux in this case?}
+
+
+ 
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_22_energy_2.pstex_t}
+    \caption{Moving region}
+    \label{fig:22_energy_2}
+  \end{center}
+\end{figure}
+%
+
+\ejer{Show that $-p^{\mu}u_{\mu} = T^{\mu\nu} t_{\nu}u_{\mu} > 0$ if both $\fve{t}$, and $\fve{u}$ are time-like and future directed.}
+
+
+
+\proof{
+This follows from the fact that $\fve{p}$ is time-like or null and future directed, but it is instructive to do the following calculation,
+ taking, for simplicity, both vectors to have norm one we and so $u^{\mu} = \gamma(t^{\mu} + \beta^{\mu})$, with $\eta(\fve{t}, \fve{\beta})=0$, 
+we have, 
+
+\begin{eqnarray}
+ -p^{\mu}u_{\mu} &=& -\gamma(p^{\mu}t_{\mu} + p^{\mu}\beta_{\mu}) \nonumber \\
+                 &=& \frac{\gamma}{8\pi}(E^2+B^2 - 2 \vec{\beta}\cdot (\veE \wedge \veB)) \nonumber \\
+                 &\geq& \frac{\gamma}{8\pi}(E^2+B^2 - 2\beta EB) \nonumber \\
+                 &\geq& \frac{\gamma}{8\pi}(E^2+B^2)(1-\beta) \nonumber \\
+                 &\geq& 0,\nonumber 
+\end{eqnarray}
+%
+since $\beta < 1$, $|(\veE \wedge \veB)| \leq |\veE||\veB|$, and $E^2+B^2 \geq EB$. Notice that this quantity is zero only when both electric and magnetic fields vanishes.
+}
+
+
+\ejer{Use the above result to show, that if two solutions to Maxwell equations coincide at $\Sigma_0$ then they must coincide inside a region like the one
+shown in figure \ref{fig:22_energy_3} as long as the normal to $\Sigma_T$ is time-like.}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_22_energy_3.pstex_t}
+    \caption{Unicity of solutions}
+    \label{fig:22_energy_3}
+  \end{center}
+\end{figure}
+%
+
+\subsection{Momentum Conservation}
+
+Let us consider now a constant, unit, space-like vector, $\fve{k}$. And, for simplicity we take a constant time-like vector perpendicular to it, $\fve{t}$, 
+$\fve{t}\cdot \fve{k}=0$.
+From \ref{eqn:div-T}, we see the vector $T_{\fve{k}}:=T^{\mu\nu}k_{\nu}$ satisfies,
+
+\[
+ \partial_{\mu} T_{\fve{k}}^{\mu} = \partial_{\mu}(T^{\mu\nu}k_{\nu}) = j^{\sigma}F_{\sigma}{}^{\nu}k_{\nu}
+\]
+
+
+Performing the same integral as before  over a surface perpendicular to $\fve{t}$, we get,
+
+\begin{eqnarray}
+- \int_{V} \partial_{\mu} T_{\fve{k}}^{\mu} \; d^4x &=& \int_{\Sigma_0}  T^{\mu\nu}k_{\nu} n^0_{\mu} \; d^3 x + \int_{\Sigma_T} T^{\mu\nu}k_{\nu} n^T_{\mu} \; d^3 x 
+                                                      + \int_{\mathcal{T}} T^{\mu\nu}k_{\nu}  N_{\mu} \;d^3x \nonumber \\
+                                                    &=&\int_{\Sigma_0}  T^{\mu\nu}k_{\nu} t_{\mu} \; d^3 x - \int_{\Sigma_T} T^{\mu\nu}k_{\nu} t_{\mu} \; d^3 x 
+                                                      + \int_{\mathcal{T}} T^{\mu\nu}k_{\nu}  N_{\mu} \;d^3x \nonumber \\
+                                                    &=&\int_{\Sigma_0}  -p^{\nu}k_{\nu} \; d^3 x - \int_{\Sigma_T} -p^{\nu}k_{\nu} \; d^3 x 
+                                                      + \int_{\mathcal{T}} T^{\mu\nu}k_{\nu}  N_{\mu} \;d^3x \nonumber \\
+\end{eqnarray}
+%
+So we see that from this equation we can get the change in the space components of the energy-momentum 4-vector. Re-arranging this expression we get,
+
+\begin{equation}
+ \int_{\Sigma_T} p^{\nu}k_{\nu} \; d^3 x = \int_{\Sigma_0}  p^{\nu}k_{\nu} \; d^3 x + \int_{\mathcal{T}} T^{\mu\nu}k_{\nu}  N_{\mu} \;d^3x 
+                                          - \int_{V} j^{\sigma}F_{\sigma}{}^{\nu}k_{\nu} \; d^4x 
+\end{equation}
+%
+Again we see that the change in momentum has a volumetric term and a flux term. 
+Notice that $p^{\mu}k_{\mu} = -T^{\mu\nu}t_{\nu}k_{\mu} = \frac{1}{c}\veS \cdot \vek = \frac{1}{4\pi}(\veE \wedge \veB)\cdot \vek $, 
+so that the 3-momentum density that the observer with 4-velocity $\fve{t}$ sees is the Poynting vector.
+
+We now compute the momentum flux along $\fve{k}$, $-T^{\mu\nu}N_{\mu}k_{\nu}$, and the volumetric source, $-j_{\mu} F^{\mu\nu} k_{\nu}$.
+
+We first compute, 
+
+\[
+ F^{\mu\nu} k_{\nu} = -(E^{\mu} t^{\nu} - E^{\nu} t^{\mu})k_{\nu} - \eps^{\mu\nu\sigma\rho} B_{\sigma}t_{\rho}k_{\nu} 
+                    = t^{\mu}\veE \cdot \vek - t_{\rho}\eps^{\rho \mu \sigma \nu} B_{\sigma}k_{\nu}
+\]
+%
+So the momentum source becomes, 
+
+\[
+ -j_{\mu} F^{\mu\nu} k_{\nu} = j_{\mu}t^{\mu} \veE \cdot \vek - \veJ \cdot (\veB \wedge \vek) = -\rho \veE \cdot \vek - (\veJ \wedge \veB)\cdot \vek = -(\rho \veE + (\veJ \wedge \veB))\cdot \vek
+\]
+%
+So we see that the source of 3-momentum change is the Lorentz force.
+We turn now to momentum flux,
+
+\begin{eqnarray}
+ T^{\mu\nu} N_{\mu}k_{\nu} &=& \frac{1}{4\pi}[F^{\mu\sigma}F^{\nu}{}_{\sigma} N_{\mu} k_{\nu} - \frac{1}{4} \vek \cdot \vec{N} F^{\mu\nu}F_{\mu\nu}] \nonumber \\
+                         &=& \frac{1}{4\pi}[(-t^{\sigma} \veE \cdot \vec{N} - t^{\rho}\eps^{\rho\sigma\mu\nu}B_{\mu}N_{\nu})
+                             (-t_{\sigma} \veE \cdot \vek - t^{\rho}\eps^{\rho}{}^{\sigma}{}_{\mu\nu}B_{\mu} k_{\nu}) + \frac{1}{4}(\vek\cdot \vec{N})F^{\mu\nu}F_{\mu\nu} ]\nonumber \\
+                         &=& \frac{1}{4\pi}[-(\veE \cdot \vec{N})(\veE \cdot \vek) + (\veB \wedge \vec{N})\cdot(\veB \wedge \vek) + \frac{1}{2}(\veE\cdot \veE - \veB \cdot \veB) (\vek\cdot \vec{N})]\nonumber \\
+                         &=& \frac{1}{4\pi}[-(\veE \cdot \vec{N})(\veE \cdot \vek) + \veB \cdot \veB (\vek\cdot \vec{N}) - (\veB \cdot \vec{N})(\veB \cdot \vek) + \frac{1}{2}(\veE\cdot \veE - \veB \cdot \veB) (\vek\cdot \vec{N})]\nonumber \\
+                         &=& \frac{1}{8\pi}[(\veE\cdot \veE + \veB \cdot \veB) (\vek\cdot \vec{N}) -2(\veE \cdot \vec{N})(\veE \cdot \vek) - 2(\veB \cdot \vec{N})(\veB \cdot \vek)]
+\end{eqnarray}
+%
+which we recognize as Maxwell Stress tensor, \ref{eqn:Max_Stress_T}.
+
+Thus we see that:
+
+\begin{enumerate}
+ \item Momentum density is proportional to the energy flux, i.e. the Poynting vector.
+ \item The volumetric source of momenta is the densitized Lorentz force.
+ \item The momentum flux is Maxwell's stress tensor, so in a static situations, when no momentum change occur, the total electromagnetic force over an object is proportional to the surface integral of Maxwell stress tensor.  $T^{ij} = \frac{-1}{4\pi}[E^iE^j + B^iB^j -\frac{1}{2}e^{ij}(E^2+B^2)] $
+\end{enumerate}
+
+\subsection{Angular Momentum conservation}
+
+The conservation theorems we have presented above used constant vectors to define, when contracted with the energy-momentum tensor, other vectors whose four divergence 
+was know in term of sources and $\fve{F}$. But constancy was a sufficient condition but it is not necessary to define 4-vectors with known divergences.
+Indeed, contracting $T^{\mu\nu}$ with $k_{\mu}$ and taking the divergence in the index left we get,
+
+\[
+ \partial_{\mu}(T^{\mu\nu}k_{\nu}) = (\partial_{\mu}T^{\mu\nu}) k_{\nu}) + T^{\mu\nu}\partial_{\mu}k_{\nu}.
+\]
+%
+Thus to have a conservation law we only need a vector $k_{\mu}$ such that $T^{\mu\nu}\partial_{\mu}k_{\nu}=0$, in particular, since $T^{\mu\nu}$ is symmetric, $T^{\mu\nu}=T^{\nu\mu}$,
+it follows that there are conservation laws for all vectors such that $\partial_{(\mu} k_{\nu)} := \frac{1}{2}(\partial_{\mu} k_{\nu} + \partial_{\nu} k_{\mu})=0$.
+They are called Killing vectors.
+It can be shown that in Minkowski space-time there are 10 linearly independent vectors with this property. We have already seen four of them, one time translation and three space translations.
+The rest can be constructed taking arbitrary constant antisymmetric tensors $A_{\mu\nu}$ and defining,
+
+\[
+ k^{\mu} = \eps^{\mu\nu\rho\sigma} x_{\nu}A_{\rho\sigma},
+\]
+%
+where $x_{\mu} = \eta_{\mu\nu}x^{\nu}$, are Cartesian coordinate functions.
+
+\ejer{Check that $\partial_{(\mu} k_{\nu)} =0$ for the above vectors. }
+
+Notice, in particular, that 
+
+\[
+ k^{\mu} = \eps^{\mu\nu\rho\sigma} x_{\nu}\hat{t}_{\rho} \hat{z}_{\sigma},
+\]
+%
+with $\hat{t}_{\rho}=(-1,0,0,0)$, and $\hat{z}_{\sigma}=(0,0,0,1)$ corresponds to
+
+\[
+ k^{\mu} = (0,y,-x,0),
+\]
+%
+and the conserved quantity is angular momentum along the $\hat{z}$ axis.
+
+
+
+\ejer{Using a constant vectors base construct the remaining five quantities. Interpret them as motions in space-time.}
+
+\ejer{The above definitions depend on the coordinate origin, show that if one change origin then the above vectors change by a translation.}
+
+The formulae used to express the conserved quantities, fluxes and sources for space and time translations can be used also for angular momentum,
+making the appropriate substitutions, of course. They shall be used latter in an example.
+
+
+\ejer{Express in terms of $\veE$ and $\veB$ the angular momentum along the $\hat{z}$ axis.}
+
+\ejer{Find the angular momentum flux. Find the total torque an electromagnetic field exerts over a static source in terms of a surface integral.}
+
+\section{Killing Vector Fields in Minkowski space-time.}
+
+
+A \textbf{killing vector field}~\index{killing vector field} in Minkowski space-time is a vector field, $\fve{k}$, which satisfies,
+
+\[
+ \partial_{(\mu} k_{\nu)} = 0.
+\]
+
+In the presiding section we have seen that there is at least ten (10) of them which are linearly independent, four (4), are just constant vectors, taking a constant time-like vector $\fve{t}$, we can split the remaining six into three (3) infinitesimal rotations, given by $A^{\mu\nu} = t^{\mu}e_i^{\nu}$ where the vectors $\fve{e}_i$ represent the rotation axis, which for simplicity we take to be three ortonormal space-like vectors perpendicular to $\fve{t}$, and three (3) \textbf{boosts}~\index{boosts}, which we take to be, those vectors obtained from $A^{\mu\nu} = e_i^{\mu}e_j^{\nu}$, $i\neq j$. They are just proper infinitesimal Lorentz transformations. 
+
+These vectors represent symmetries of the space-time and so are related to conserved quantities. So it is important to know how many of them there are, for we wil have as many conserved quantities as Killing vectors. 
+
+To see this, we shall the following argument \cite{Geroch-KD}: note that if we define
+
+\[
+ L_{\mu\nu} := \partial_{[\mu}k_{\nu]} = \partial_{\mu}k_{\nu},
+\]
+%
+where in the last equality we have used Killing's equations. 
+
+We have, as for the vector potential integrability condition, 
+
+\[
+ \partial_{[\sigma}L_{\mu\nu]} = 0.
+\]
+
+Thus, 
+
+\[
+ \partial_{\sigma}L_{\mu\nu} = - 2\partial_{[\mu} L_{\nu]\sigma} = -2 \partial_{[\mu} \partial_{\nu]}k_{\sigma} = 0,
+\]
+%
+since partial derivatives conmute.
+
+Thus we see that the anti-symmetric derivatives of $\fve{k}$ must be constants. Taken these constant to zero we obtain the  four constant Killing vector fields.
+Taking different constant anti-symmetric matrices $L_{\mu\nu}$ (there are six linearly independent) we obtain the other six Killling vector fields.
+So we see that these are all possible (up to linear constant combinations) infinitesimal symmetries of space-time. 
+
+\ejer{
+Prove that if a Killing vector field vanishes at a point together with its first derivatives then it is the trivial vector field.
+}
+
+
+\subsection{Conformal Killing Vector Fields.}
+
+Electrodynamics has further symmetries that come from the fact that the energy momentum tensor is trace free ($T^{\mu\nu}\eta_{\mu\nu}=0$).
+Indeed, computing
+
+\[
+ \partial_{\mu}(T^{\mu\nu}k_{\nu}) = (\partial_{\mu}T{\mu\nu})k_{\nu} + T^{\mu\nu}\partial_{\mu}k_{\nu},
+\]
+we see that not only the last term vanishes when $\partial_{(\mu}k_{\nu)}$ vanishes, but also if it is proportional to $\eta_{\mu\nu}$, that is
+
+\[
+ \partial_{(\mu}k_{\nu)} = \phi \eta_{\mu\nu}.
+\]
+%
+this is called a \textbf{conformal Killing vector field}~\index{conformal Killing vector field}. Obviously $\phi = \partial_{\mu}k^{\mu}/4$.
+How many of these vector fields there are in Minkowski space-time? We already have the previous ten, $\phi=0$. Are there more?
+
+To see this we use the same argument as before, but now taking into account the fact that the trace does not vanishes.
+
+For this case, we define, 
+
+\[
+ L_{\mu\nu} := \partial_{[\mu}k_{\nu]} = \partial_{\mu}k_{\nu} - \phi \eta_{\mu\nu},
+\]
+%
+and obtain, 
+
+\[
+ \partial_{\sigma}L_{\mu\nu} = - 2\partial_{[\mu} L_{\nu]\sigma} = -2 \partial_{[\mu} ( \partial_{\nu]}k_{\sigma}  - \phi \eta_{\nu\sigma}) = 2\eta_{\sigma[\nu}L_{\mu]},
+\]
+%
+where we have defined $L_{\mu}:= \partial_{\mu}\phi$.
+
+Taking another derivative and antisymetrizing we get, 
+
+\[
+ 0=\partial_{[\rho}\partial_{\sigma]} = \frac{1}{2}[\eta_{\sigma\nu} \partial_{\rho}L_{\mu} - \eta_{\sigma\mu}\partial_{\rho}L_{\nu} - \eta_{\rho\nu}\partial_{\sigma}L_{\mu} + \eta_{\rho\mu}\partial_{\sigma}L_{\nu}].
+\]
+%
+Contracting with $\eta^{\sigma\rho}$ we get, 
+
+\[
+0 = \partial_{\rho}L_{\mu} + \frac{1}{2} \eta_{\rho\mu}\partial^{\nu}L_{\nu},
+\]
+%
+from which it follows that 
+
+\[
+  \partial_{\rho}L_{\mu} = 0.
+\]
+%
+Thus we have another five posibilities, namely we can give the value of $\phi$ at some point and the constants $L_{\mu}$ and obtain 5 extra conformal killing vector fields.
+
+If we take $\phi=4$, and $L_{\mu}=0$ we get, $\partial_{\mu}k_{\nu} = \eta_{\mu\nu}$ which can be integrated to give, 
+
+\[
+ k_{\mu} = \eta_{\mu\nu}x^{\nu} \;\;\; \mbox{or} \;\;\;\; k^{\mu}=x^{\mu},
+\]
+%
+this corresponds to a infinitesimal \textbf{dilation}~\index{dilation} or scale symmetry, namely a transformation which changes the units of time and space in the same way.
+
+If we choose at a point $\phi=0$, and some value for $L_{\mu}$, then we have, 
+
+\[
+\partial_{\sigma} L_{\mu\nu} = \eta_{\sigma \nu} L_{\mu} - \eta_{\sigma \mu} L_{\nu} 
+\]
+%
+which implies, 
+
+\[
+ \phi = L_{\mu}x^{\mu},
+\]
+%
+and
+
+\[
+ L_{\mu\nu} = 2L_{[\mu} x_{\nu]},
+\]
+%
+and so, 
+
+\[
+ \partial_{\mu}k_{\nu} = L_{\mu\nu} + \phi \eta_{\mu\nu}  = 2L_{[\mu} x_{\nu]} + \eta_{\mu\nu}L_{\sigma}x^{\sigma}. 
+\]
+%
+which can be integrated to, 
+
+\[
+ k_{\nu} = L_{\sigma}x^{\sigma}x_{\nu} - \frac{1}{2}x_{\sigma}x^{\sigma}L_{\nu}.
+\]
+
+
+
+
