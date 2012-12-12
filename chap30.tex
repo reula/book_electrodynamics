@@ -5,8 +5,8 @@
 
 In many situations in electromagnetism, in particular when we want to study fields near sources, we have to different time scales: 
 the time that takes a wave to transverse the sources, that is $\tau_c = L/c$, where $L$ is the sources length, and some other time scales coming from the sources.
-In particular there appears one which is related to the adjustment of the sources to the effect of electromagnetic fields through Ohmic effects, that is a 
-time scale $\tau_o=1/\sigma$, where $\sigma$ is the medium conductivity. If the first time scale is very short compared with the second, then we can consider the fields as
+In particular there appears one which is related to the adjustment of the sources to the effect of electromagnetic fields through Ohmic effects. 
+If the first time scale is very short compared with the second, then we can consider the fields as
 statics at each instant of time. If they are comparable, then radiation effects must be taken into account.
 If we want to study the limit in which $\tau_c \to 0$, so as to get the effect of the other time scale, we can look at the equations in the limit of $c\to \infty$.
 Defining $\eps = \frac{1}{c}$. We have, 
@@ -79,10 +79,16 @@ and we have,
 %
 and we get a parabolic equation for the magnetic field to this order. Thus the magnetic field will diffuse itself in a time scale given by
 \[
- T = \frac{4\pi \sigma L^2}{c^2} = \tau_c \frac{\tau_c}{\tau_o}
+ \tau_{\sigma} = \frac{4\pi \sigma L^2}{c^2}
 \]
 %
-where $L$ is the system size.
+where $L$ is the system size. This time scale is in general much larger than the radiation time scale, related to the time the light spend in 
+transversing the object, $\tau_c=L/c$. For instance, if we consider the earth core, then $L\approx 10^3 Km$, $\sigma \approx 10^{17}s^{-1}$ and so, 
+$\tau_{\sigma} \approx 10^{12}s$ which is of the order of tens of thousand years.
+
+\ejer{
+Find the length for which both time scales coincide for the case of cooper.
+}
 
 The relevant theorem for systems with different temporal scales, when applied to the case of electromagnetism, is that if one considers 
 smooth initial data satisfying the above equations, then the resulting solution will be smooth (both in space and time) and will satisfy
