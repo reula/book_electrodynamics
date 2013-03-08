@@ -1,4 +1,5 @@
-
+\documentclass[electrodynamics.tex]{subfiles} 
+\begin{document}
 
 \chapter{Special Relativity}
 \label{chap_SR}
@@ -332,27 +333,35 @@ Find two space-like vectors whose sum is time-like.
   \end{center}
 \end{figure}
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \subsection{Reference frame descriptions.}
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 Reference frames are useful to bring the description of physical phenomena to the more familiar Galilean or Aristotelian views.
 They are also important for there are many physically relevant quantities, measurable quantities, which depend on the observer who is realizing them, like for instance, frequencies.
 
-Given a unit time-like vector $\fve{t}$, $\fve{\eta}(\fve{t},\fve{t})=1$, at point $p$ in space-time, we can define the simultaneity hyperplane at that point as the set of space-time vectors such that $\fve{\eta}(\fve{t}, \fve{x})=0$. 
-This is a three-dimensional space with a norm, indeed $-\fve{\eta}(\fve{x},\fve{x})>0$ if $\fve{x} \neq 0$ for all the above vectors. When appropriate, for this vectors at a simultaneity space we shall write,
+Given a unit time-like vector $\fve{t}$, $\fve{\eta}(\fve{t},\fve{t})=-1$, at point $p$ in space-time, we can define the simultaneity hyperplane at that point as the set of space-time vectors such that $\fve{\eta}(\fve{t}, \fve{x})=0$. 
+This is a three-dimensional space with a norm, indeed $\fve{\eta}(\fve{x},\fve{x})>0$ if $\fve{x} \neq 0$ for all the above vectors. When appropriate, for this vectors at a simultaneity space we shall write,
 \[
--\fve{\eta}(\fve{x},\fve{y}) = \vec{x} \cdot \vec{y},
+\fve{\eta}(\fve{x},\fve{y}) = \vec{x} \cdot \vec{y},
 \]
 and so make contact with the Galilean view.
 %
 % habría que ver una manera piola de probar esto.
 %
 It is useful to consider the following coordinate system:
-Given the vector $\fve{t}$ at a point $p$ we can propagate this vector to the whole space-time by applying translations, either space-like or time-like and propagating it as a constant vector. Thus we have a constant vector field on the whole space-time. The simultaneity spaces of this vector field are integrable, that is they form global hypersurfaces, global simultaneity spaces.  The Minkowski metric induced in these simultaneity spaces is constant an negative definite, so we can choose there a Cartesian coordinate system, namely any coordinate system for which the induced metric becomes, $h_{ij} = \delta_{ij}$. 
+Given the vector $\fve{t}$ at a point $p$ we can propagate this vector to the whole space-time by applying translations, either space-like or time-like and propagating it as a constant vector. Thus we have a constant vector field on the whole space-time. The simultaneity spaces of this vector field are integrable, that is they form global hypersurfaces, global simultaneity spaces.  The Minkowski metric induced in these simultaneity spaces is constant an positive definite, so we can choose there a Cartesian coordinate system, namely any coordinate system for which the induced metric becomes, $h_{ij} = \delta_{ij}$. 
 We then extend this system to the whole space-time by declaring this coordinate system to be constant along the integral lines of the vector $\fve{t}$. 
 Furthermore we complete the coordinate system by choosing an extra coordinate, the time, by labeling the simultaneity hypersurfaces using the parameter of an integral curve of $\fve{t}$ which passes through $p$. 
 In this coordinate system the vector $\fve{t}$ has components $t^{\mu}=(1,0,0,0)$. This way we get all elements of a global  Aristotelian viewpoint. 
+Notice that if on each hypersurface we look at the curves obtained by fixing all coordinate vales, except one, we  can define at each point a set of orthonormal vectors, $\{\fve{e_{i}}\}$, $i=1..3$, namely the normalized vectors tangent to those curves. Together with $\fve{t}$ they form a global vector frame, that is a global base.
+With the help of this preferred vectors it is easy to get the components of any vector in the cartesian coordinate system, namely, 
+
+\[
+u^{i} = \fve{\eta}(\fve{u},\fve{e_{i}}).
+\] 
 
 Given the vector $\fve{t}$ we can decompose any tensor in parts along it and parts perpendicular to it. 
 For instance, given a vector $\fve{u}$ we can write it in a unique way as,
@@ -361,19 +370,19 @@ For instance, given a vector $\fve{u}$ we can write it in a unique way as,
 \fve{u} = a \fve{t} + \fve{\tilde{u}} \;\;\;\;\;\; \mbox{with} \;\;\; \fve{\eta}(\fve{t}, \fve{\tilde{u}})=0
 \]
  %
- contracting with $\fve{t}$ we find that $a = \fve{\eta}(\fve{t},\fve{u})$ 
- (so $\fve{\tilde{u}} = \fve{u} - \fve{\eta}(\fve{t},\fve{u})\fve{t} $).
+ contracting with $\fve{t}$ we find that $a = -\fve{\eta}(\fve{t},\fve{u})$ 
+ (so $\fve{\tilde{u}} = \fve{u} + \fve{\eta}(\fve{t},\fve{u})\fve{t} $).
  In particular, if we have a curve in space-time, $x^{\mu}(\tau)$ then the vector connecting two near by points is given by
  $dx^{\mu}:= \frac{dx^{\mu}}{d\tau} d\tau = \fve{u}d\tau$, 
  thus, in the adapted coordinate system we have, 
  
  \[
- dx^{0} = \fve{\eta}(\fve{t},\fve{u}) d\tau \;\;\;\;\;\;\; dx^{i} = \tilde{u}^{i}d\tau
+ dx^{0} = -\fve{\eta}(\fve{t},\fve{u}) d\tau \;\;\;\;\;\;\; dx^{i} = \tilde{u}^{i}d\tau
  \]
  %
  Thus, the velocity of this curve is, for the $\fve{t}$ observer, 
  \[
- \beta^{i} := \frac{\tilde{u}^{i}}{\fve{\eta}(\fve{t},\fve{u}) }
+ \beta^{i} := \frac{\tilde{u}^{i}}{-\fve{\eta}(\fve{t},\fve{u}) }
  \]
  % 
  Note that we use $\beta^{i}$ to express this velocity, the reason is that we are using as time function $x^{0}=ct$
@@ -384,7 +393,7 @@ For instance, given a vector $\fve{u}$ we can write it in a unique way as,
 Thus, it is better to express the above splitting in the following way,
 
 \[
-\fve{u} = \fve{\eta}(\fve{t},\fve{u})(\fve{t} + \fve{\beta}) 
+\fve{u} = -\fve{\eta}(\fve{t},\fve{u})(\fve{t} + \fve{\beta}) 
 \]
  %
 
@@ -399,7 +408,7 @@ Contracting $\fve{u}$ with itself we get,
 Therefore, 
 
 \[
-\fve{u} = \sqrt{\fve{\eta}(\fve{u},\fve{u})}\gamma(\fve{t} + \fve{\beta}) 
+\fve{u} = \sqrt{\fve{-\eta}(\fve{u},\fve{u})}\gamma(\fve{t} + \fve{\beta}) 
 \]
 %
 where,
@@ -417,6 +426,137 @@ where,
     \label{fig:unit}
   \end{center}
 \end{figure}                           
+
+%%%%%%%%%%%%%%%%%%%%
+
+\subsubsection{The view from two frames}
+
+%%%%%%%%%%%%%%%%%%%%
+
+Consider now two frames, obtained by two future directed time like vectors, $\fve{t}$ and $\fve{\hat{t}}$.
+We have seen that we can write one as a function of the other, namely, 
+
+\[
+ \fve{\hat{t}} = \gamma(\fve{t} + \fve{\beta}),
+\]
+%
+where $\fve{\beta}$ is the relative velocity of $\fve{\hat{t}}$ with respect to $\fve{{t}}$, and so is a vector in the space of the simultaneity surface perpendicular to $\fve{t}$. 
+Likewise we can write, $\fve{t}$ in terms of $\fve{\hat{t}}$,
+
+\[
+ \fve{{t}} = \hat{\gamma}(\fve{\hat{t}} + \fve{\hat{\beta}}).
+\]
+%
+We want to find now the relation among this quantities.
+Since both vectors are unit, we have, 
+
+\[
+\gamma = \fve{\eta}(\fve{{t}},\fve{\hat{t}}) = \fve{\eta}(\fve{\hat{t}},\fve{{t}}) = \hat{\gamma},
+\]
+%
+so both normalization constants are the same. It should be the case that $\fve{\hat{\beta}}$ represents the 
+negative of the relative velocity $\fve{{\beta}}$, but there is an important point here, these two vectors are not in the same hypersurface, one is in the simultaneity surface of $\fve{t}$ the other in the one of $\fve{\hat{t}}$. 
+Indeed we get, 
+
+\begin{eqnarray*}
+\fve{\hat{\beta}} &=& \fve{t}/\gamma - \fve{\hat{t}} \\
+                          &=& \fve{t}/\gamma - \gamma \fve{t} - \gamma \fve{\beta} \\
+                          &=& -\gamma([1-\frac{1}{\gamma^{2}}]\fve{t} + \fve{\beta}) \\
+                          &=& -\gamma(\beta^{2} \fve{t} + \fve{\beta}),
+\end{eqnarray*}
+%
+so it is a vector with a part sticking out of the hypersurface perpendicular to $\fve{t}$, and indeed it is perpendicular to $\fve{\hat{t}}$. To see the components of this vector in that hypersurface we  take a frame (and its associated coordinate system) $\{\fve{\hat{e}_{i}}\}$, $i=0..3$, with $\fve{e_{0}}=\fve{\hat{t}}$,
+and $\fve{\hat{e}_{1}}$ in the plane spanned by $\fve{\hat{t}}$ and $\fve{t}$. The orthonormality condition determines it to be, 
+
+\[
+\fve{\hat{e}_{1}}=\gamma(\beta \fve{t} + \fve{e_{1}}),
+\]
+%
+where $\fve{e_{1}}$ is the frame component perpendicular to $\fve{t}$ and in the plane spanned by 
+$\fve{\hat{t}}$ and $\fve{t}$, ($\fve{e_{1}} = \fve{\beta}/\beta$, or $\fve{\beta} = \beta \fve{e_{1}} $).
+Thus, we see that 
+
+\[
+\fve{\hat{\beta}} = -\beta \fve{\hat{e}_{1}},
+\]
+%
+so indeed in components the relative velocities are identical except that the directions are opposite.
+This could have been guessed from the fact that,
+
+\[
+\fve{\eta}(\fve{\hat{\beta}},\fve{\hat{\beta}}) = \fve{\eta}(\fve{{\beta}},\fve{{\beta}}) ,
+\]
+%
+and that it is perpendicular to $\fve{\hat{t}}$ and in the plane spanned by 
+$\fve{\hat{t}}$ and $\fve{t}$.
+
+\subsubsection{Relative Velocities}
+
+Frequently one is given the world lines of two bodies in some arbitrary reference frame, $\fve{t}$, and would like to find their relative velocities, namely the velocity of one as seen from the other.
+That is we are given their velocities, 
+
+\[
+\fve{u} = \gamma_{u}(\fve{t}+\fve{\beta}), \;\;\; \mbox{and} \;\;\; \fve{u'} = \gamma_{u'}(\fve{t}+\fve{\beta'}),
+\]
+%
+with $\fve{\eta}(\fve{\beta},\fve{t})=0$, and $\fve{\eta}(\fve{\beta'},\fve{t})=0$.
+and we want to find, 
+
+\[
+\fve{u'} = \gamma_{uu'}(\fve{u}+\fve{\hat{\beta}}),
+\]
+%
+with $\fve{\eta}(\fve{\hat{\beta}},\fve{u})=0$.
+The normalization factor is simple, 
+
+\[
+\gamma_{uu'} = - \fve{\eta}(\fve{u},\fve{u'} ) = - \gamma_{u}\gamma_{u'}\fve{\eta}(\fve{t}+\fve{\beta},\fve{t}+\fve{\beta'} ) = \gamma_{u}\gamma_{u'}(1-\fve{\eta}(\fve{\beta},\fve{\beta'} )).
+\]
+
+\ejer{Check that $\gamma_{uu'} \geq 1$, and so that $\hat{\beta} < 1$.}
+
+We also have, 
+
+\[
+\fve{\hat{\beta}} = \fve{u'}/\gamma_{uu'} - \fve{u},
+\]
+%
+form which it follows, 
+
+\begin{eqnarray*}
+\hat{\beta}^{2}&:=&\fve{\eta}(\fve{\hat{\beta}},\fve{\hat{\beta}})\\
+		   & =& 1 - \frac{1}{\gamma_{uu'}^{2}} \\
+                       & = &1 - \frac{(1-\beta^{2})(1-\beta'^{2})}{1-\fve{\eta}(\fve{\beta},\fve{\beta'}} \\
+                       &=& \frac{\fve{\eta}(\fve{\beta}-\fve{\beta'},\fve{\beta}-\fve{\beta'}) + \beta^{2}\beta^{2} \sin(\theta)^{2}}{(1-\beta\beta'\cos(\theta))^{2}}
+\end{eqnarray*}
+%
+In the limit of small velocities, $\beta <<1$, $\beta'<<1$ we get, 
+
+\[
+\hat{\beta}^{2} \approx \fve{\eta}(\fve{\beta}-\fve{\beta'},\fve{\beta}-\fve{\beta'}),
+\]
+%
+which corresponds to the usual addition of velocities en Galilean kinematics.
+
+We would like now to find the components of $\fve{\hat{\beta}}$ in the frame associated to $\fve{u}$. 
+If $\{\fve{e_{i}}\}$, $i=0..3$ is the frame associated to $\fve{t}$, and $\{\fve{\hat{e}_{i}}\}$ is the frame associated to $\fve{u}$, ($\fve{e}_{0}=\fve{t}$, and $\fve{\hat{e}_{0}} = \fve{u}$), such that both $\fve{e_{1}}$ and $\fve{\hat{e}_{1}}$ are in the plane spanned by these two vectors, and $\fve{e_{i}}=\fve{\hat{e}_{i}}$, $i=2,3$, we have, 
+
+\[
+\fve{e}_{0} = \gamma_{u}(\fve{\hat{e}_{0}} - \beta \fve{\hat{e}_{1}}), \;\;\;\; 
+\fve{e}_{1} = \gamma_{u}(\fve{\hat{e}_{1}} - \beta \fve{\hat{e}_{0}}).
+\]
+
+Therefore, 
+
+\[
+\fve{u'} = \gamma_{u'}(\fve{e}_{0} + \beta'{}^{i}\fve{e}_{i}) = \gamma_{u'}[\gamma_{u}(\fve{\hat{e}_{0}} - \beta \fve{\hat{e}_{1}}) + \gamma_{u} \beta'{}^{1}(\fve{\hat{e}_{1}} - \beta \fve{\hat{e}_{0}}) + \beta'^{2}\fve{\hat{e}_{2}} + \beta'^{2}\fve{\hat{e}_{2}} ],
+\]
+%
+and,
+\[
+\hat{\beta}^{1}:= \fve{\eta}(\fve{\hat{\beta}},\fve{\hat{e}_{1}})= \frac{-\beta + \beta'{}^{1}}{1-\fve{\eta}(\fve{\beta},\fve{\beta'})}, \;\;\;\;
+\hat{\beta}^{i}:= \fve{\eta}(\fve{\hat{\beta}},\fve{\hat{e}_{i}})= \frac{\beta'{}^{i}}{\gamma_{u}(1-\fve{\eta}(\fve{\beta},\fve{\beta'}))} \;\;\; i=2,3.
+\]
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -534,8 +674,12 @@ is negative definite unless $\fve{\delta u}=0$. Hint, perform a second variation
 terms of $\lambda$.
 } 
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \subsection{The size of objects}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 
 Consider a piece of chalk moving freely in space all its points with constant velocity, (so there is no rotation). 
 We can model it in space-time as a two surface object in a way similar as what we do to model a the history of a hair, that is suppressing its transversal directions, 
@@ -590,7 +734,12 @@ If we choose coordinates so that the relative velocity is along the $x$ axis, $\
 \tilde{x}^{2} + \tilde{y}^{2} + \tilde{z}^{2} = x^{2} + y^{2} + z^{2} + \frac{x^{2}v^{2}}{c^{2}(1-v^{2}/c^{2})} =  \gamma^{2}x^{2} + y^{2} + z^{2}
 \]
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 \subsection{Volume contraction and densities}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 
 Consider a cube of sides $(\Delta x, \Delta y, \Delta z)$ on its rest frame, if we see it from a frame moving with respect to it with speed $v$ in the $x$ direction, 
 we would see a shorter cube   $(\frac{\Delta x}{\gamma}, \Delta y, \Delta z)$ and its volume will be, $\frac{V_{0}}{\gamma}$, where $V_{0}$ is the volume at the
@@ -989,7 +1138,7 @@ this is what is called a scattering situation, see figure \ref{fig:21-scattering
   \end{center}
 \end{figure}
  
-
+\end{document}
 
 
 

@@ -8,9 +8,10 @@
 \usepackage{graphics,pictex,epsfig}
 \usepackage{graphicx}
 \usepackage[latin1]{inputenc}
+\usepackage{subfiles}
 
 %\documentstyle{libro}
-%\includeonly{chap11,chap13}
+%\subfileonly{chap11,chap13}
 %\usepackage{garamond}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
@@ -41,7 +42,7 @@
 %\renewcommand{\rmdefault}{ugm}
 \input{format}
 
-%\includeonly{chap9}
+%\subfileonly{chap9}
 
 \begin{document}
 %\bibliographystyle{plain}
@@ -49,7 +50,7 @@
 
 %\input{title}
 
-\include{title}
+\subfile{title}
 
 \tableofcontents
 \listoffigures
@@ -57,38 +58,38 @@
 
 \part{First Course}
 
-\include{chap1}
+\subfile{chap1}
 %\end{document}
-\include{chap2}
-\include{chap3}
-\include{chap4}
-\include{chap5}
-\include{chap6}
-\include{chap7}
-\include{chap8}
-%\include{chap8_bis}
-\include{chap9}
-\include{chap10}
-% todo lo que habia en el chap11 está ahora en el 10.
-%\include{chap11}
-\include{prob_teo}
-%\include{chap11_tail}
+\subfile{chap2}
+\subfile{chap3}
+\subfile{chap4}
+\subfile{chap5}
+\subfile{chap6}
+\subfile{chap7}
+\subfile{chap8}
+%\subfile{chap8_bis}
+\subfile{chap9}
+\subfile{chap10}
+% todo lo que habia en el chap11 esta ahora en el 10.
+%\subfile{chap11}
+\subfile{prob_teo}
+%\subfile{chap11_tail}
 
 \part{Second Course}
 
-\include{chap20}
-\include{chap21}
-\include{chap22}
-\include{chap23}
-\include{chap24}
-\include{chap25}
-\include{chap26}
-\include{chap27}
-\include{chap28}
-\include{chap29}
-\include{chap30}
+\subfile{chap20}
+\subfile{chap21}
+\subfile{chap22}
+\subfile{chap23}
+\subfile{chap24}
+\subfile{chap25}
+\subfile{chap26}
+\subfile{chap27}
+\subfile{chap28}
+\subfile{chap29}
+\subfile{chap30}
 
-\include{prob_teo2}
+\subfile{prob_teo2}
 %\bibliographystyle{plain.bs}
 %\bibliography{bib}
 \end{document}
