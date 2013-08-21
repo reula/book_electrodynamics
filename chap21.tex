@@ -121,7 +121,7 @@ namely an objet which takes two vectors, and provides a number, called the squar
 %
 This is a bi-function on a vector space $V$, (an entry for each vector), $\fve{h}(\cdot,\cdot)$ which is linear on each entry, namely, 
 \[
-\fve{h}(\fve{v},a\fve{w}+\fve{u})= a \fve{h}(\fve{v},\fve{w}) + \fve{h}(\fve{v},\fve{u}), \;\;\; \forall \fve{u}, \fve{v} \in V, \; a \in \real,
+\fve{h}(\fve{v},a\fve{w}+\fve{u})= a \fve{h}(\fve{v},\fve{w}) + \fve{h}(\fve{v},\fve{u}), \;\;\; \forall \fve{u}, \fve{v} \in V, \; a \in {\real},
 \]
 and symmetric, $\fve{h}(\fve{v},\fve{w})=\fve{h}(\fve{w},\fve{v})\;\;\; \forall \fve{u}, \fve{v} \in V$. 
 In Cartesian coordinates this tensor has components,
@@ -254,11 +254,12 @@ and this quantity is invariant under any of the symmetry transformations of the 
 This is the only invariant quantity one can built out of relative position vectors, and so the only thing that  makes physical sense.
 If this quantity is negative it means that the events are separated in a \textbf{space-like} way, that is, we can not reach one event from the other traveling at speeds smaller or equal to the speed of light. 
 That is, with light or any other material traveling at smaller speeds we can not influence from one of these events what is going on on the the other. 
-Furthermore we can always find another Aristotelian framework for which these two events are simultaneous, and the distance between them is just $\sqrt{-d^2_{{AB}}}$. 
+Furthermore, via a Lorentz transformation, we can always find another Aristotelian framework for which these two events are simultaneous, and the distance between them is just $\sqrt{-d^2_{{AB}}}$. 
 This new Aristotelian system has a relative speed to the previous one which is smaller than $c$.
 If the above quantity is null, then we can see that one event can be reached from another one by via a light ray, but not by any material thing flying slower than light. 
-We shall say these events are \textbf{light-related}. These events are along the special paths light travels on space-time.
-If the above distance is positive, then we can find another Aristotelian framework in which both events are at the same space point, that is are along a given preferred world-line of the framework. In this case $\sqrt{d^{2}_{AB}}$ is the time interval between these two events, we say that they are \textbf{time-like} related. 
+We shall say these events are \textbf{light-related}. 
+These events are along the special paths light travels on space-time.
+If the above distance is positive, then we can find, via a Lorentz transformation, another Aristotelian framework in which both events are at the same space point, that is are along a given preferred world-line of the framework. In this case $\sqrt{d^{2}_{AB}}$ is the time interval between these two events, we say that they are \textbf{time-like} related. 
 Again the relative velocity of this new Aristotelian framework with respect to the former one is less than the speed of light.
 This is what remains of our simultaneity surfaces, prior to this we could say whether two events were one into the future of the other or vice-versa or whether they were simultaneous (occurring simultaneously). 
 We could order them according to their time of existence. 
@@ -270,7 +271,7 @@ We are ready to define now our subject, special relativity. Which is just the fo
 \begin{enumerate}
 
 \item The set of events is four dimensional, that is it suffices four numbers to label all events and describe their interactions. 
-More specifically at each neighborhood $U_{p}$ of an event $p$ there exist four functions $(x^{0},x^{1}, x^{2},x^{3})$ 
+More specifically at each neighbourhood $U_{p}$ of an event $p$ there exist four functions $(x^{0},x^{1}, x^{2},x^{3})$ 
 form $U_{p}$ into the reals (a coordinate system), such that any function, $f$ from $U_{p}$ into the reals can be written as 
 $f(q) = \tilde{f}((x^{0}(q),x^{1}(q), x^{2}(q),x^{3}(q)) \;\;\;\; \forall q \in U_{p}$.
 
@@ -368,7 +369,7 @@ Furthermore we complete the coordinate system by choosing an extra coordinate, t
 In this coordinate system the vector $\fve{t}$ has components $t^{\mu}=(1,0,0,0)$. This way we get all elements of a global  Aristotelian viewpoint. 
 Notice that if on each hyper-surface we look at the curves obtained by fixing all coordinate vales, except one, we  can define at each point a set of orthonormal vectors, $\{\fve{e_{i}}\}$, $i=1..3$, namely the normalized vectors tangent to those curves. 
 Together with $\fve{t}$ they form a global vector frame, that is a global base. Its co-base is given by 
-$\theta^i = -\fve{\eta}(\fve{e}_i,\cdot)$.
+$\theta^i = -\fve{\eta}(\fve{e}_i,\cdot ), \;\;\; i=1..3$, $\theta^0 = \fve{\eta}(\fve{t},\cdot )$.
 With the help of this preferred vectors it is easy to get the components of any vector in the cartesian coordinate system, namely, 
 
 \[
@@ -382,8 +383,8 @@ For instance, given a vector $\fve{u}$ we can write it in a unique way as,
 \fve{u} = a \fve{t} + \fve{\tilde{u}} \;\;\;\;\;\; \mbox{with} \;\;\; \fve{\eta}(\fve{t}, \fve{\tilde{u}})=0
 \]
  %
- contracting with $\fve{t}$ we find that $a = -\fve{\eta}(\fve{t},\fve{u})$ 
- (so $\fve{\tilde{u}} = \fve{u} + \fve{\eta}(\fve{t},\fve{u})\fve{t} $).
+ contracting with $\fve{t}$ we find that $a = \fve{\eta}(\fve{t},\fve{u})$ 
+ (so $\fve{\tilde{u}} = \fve{u} - \fve{\eta}(\fve{t},\fve{u})\fve{t} $).
  In particular, if we have a curve in space-time, $x^{\mu}(\tau)$ then the vector connecting two near by points is given by
  $dx^{\mu}:= \frac{dx^{\mu}}{d\tau} d\tau = \fve{u}d\tau$, 
  thus, in the adapted coordinate system we have, 
