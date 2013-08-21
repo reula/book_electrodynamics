@@ -1,6 +1,10 @@
+
+
 %\documentstyle{book} \myinput{extdef} \myinput{format} \begin{document}
 \documentclass[electrodynamics.tex]{subfiles} 
 \begin{document}
+
+
 
 \chapter{The Symmetries of Maxwell's Equations}
 \label{chap_SME}
@@ -11,7 +15,8 @@ its symmetries.
 
 What is a symmetry? It is a property of the equations which allows to find
 more solutions once one is given. Some times, as we saw in the case of the
-wave equation, all solutions.
+wave equation, all solutions. More precisely, it is a map which sends solutions into solutions and
+preserves certain structure, the description of which is beyond the scope of this book.
 
 \section{Time Translation}
 
@@ -54,7 +59,7 @@ have another symmetry?}
 Time translation can easily explained by saying: {\it Since in physics
 there is no privileged time instants (not so in Cosmology), then any
 starting point is equivalent and so if we have a given evolution
--solution- we also could have an ``advanced one", by an arbitrary time
+-solution- we also could have an ``advanced one", by any arbitrary time
 interval.} 
 
 By the same reasoning, since no spatial (cartesian) coordinates
@@ -93,7 +98,7 @@ x^{i}} \frac{\partial \veB}{\partial x'{}^{j}} = \delta_i{}^j \frac{\partial
 \end{eqnarray*}
 
 \noindent
-and the result follow immediately. 
+and the result follow immediately. We attribute this symmetry to the homogeneity of space.
 
 \section{Rotation}
 
@@ -125,8 +130,26 @@ R(\veJ(t, R^{-1}(\vex))))\]
 where \([R(\veE)]^{i} = R^i{}_j E^{j}\) and \([R^{-1} (\vex)]^{i} =
 [R^{-1}]^{i}{}_j x^{j}\).
 
-We check this for the evolution and constraint equations for $\veE$. The
+
+We now check this symmetry transformation for the evolution and constraint equations for $\veE$. The
 others are similar. 
+
+For the constraint equation for $\veE$ we have,
+
+\begin{eqnarray*}
+\grad \cdot \veE_{R}(t, \vex) & = & \grad \cdot R(\veE(t, R^{-1}(\vex))) \\
+                              & = & \frac{\partial}{\partial x^{l}} R^{l}{}_k[\veE (t, \vex')]^{k} \\
+                              & = & \frac{\partial x'{}^{i}}{\partial x^{l}} R^{l}{}_k\frac{\partial}{\partial x^{'i}} [\veE (t, \vex')]^{k} \\
+                              & = & [R^{-1}]^{i}{}_l R^{l}{}_k \frac{\partial}{\partial x^{'i}} [\veE(t,\vex')]^{k} \\
+                              & = & \frac{\partial}{\partial x'{}^{k}}[\veE(t, \vex')]^{k} \\
+                              & = & \grad' \cdot \veE(t, \vex') \\
+                              & = & 4 \pi \rho (t,\vex') \\
+                              & = & 4 \pi \rho (t,R^{-1}(\vex)) \\
+                              & = & 4 \pi \rho_{R} (t, \vex).
+\end{eqnarray*}
+
+For the evolution equation for $\veE$ we have, 
+
 \begin{eqnarray*}
 \frac{\partial \veE_{R}}{\partial t} (t, \vex) & = &
 \frac{\partial}{\partial t} 
@@ -141,7 +164,7 @@ where the curl is with respect to the variable \(\vex' = R^{-1}(\vex)\).
 We write now the curl in components, 
 \[
 [\grad' \wedge \veB (t, \vex')]^{i} = {\cal E}^{ijk} \frac{\partial}{\partial x'{}^{j}} B_{k}(t, \vex') 
-                                    = {\cal E}^{ijk}  \frac{\partial x^{e}}{\partial x^{'j}} \frac{\partial B_{k}}{\partial x'{}^{e}} (t, \vex),
+                                    = {\cal E}^{ijk}  \frac{\partial x^{e}}{\partial x^{'j}} \frac{\partial B_{k}}{\partial x{}^{e}} (t, \vex),
 \]
 
 \noindent
@@ -157,11 +180,18 @@ Therefore, \([B]_{k} = R^{l}_k [B_{R}]_l\),
 [Notice that this is the same change as the one for the differential $\nabla_i$.] 
 so, 
 \[
-[\grad' \wedge \veB]^{i} = {\cal E}^{ijk} R^{e}{}_j R^{n}{}_k [\grad]_e
+[R \grad' \wedge \veB]^{i} = R^{i}_{l} {\cal E}^{ljk} R^{e}{}_j R^{n}{}_k [\grad]_e
 [\veB_{R}]_{k}. 
 \]
 %
-But the vector product is an invariant operation, and so the vector
+But 
+\[
+{\cal E}^{ljk} R^{i}{}_l R^{e}{}_j R^{n}{}_k = det (R)
+{\cal E}^{ien},
+\]
+% 
+and for a rotation, \(det R = 1\).
+Another way to see this is to notice that the vector product is an invariant operation, and so the vector
 product of two rotated vectors should be the rotated of the vector product
 of the vectors prior to the rotation, that is 
 \(R(v) \wedge R(w) = R(v \wedge w)\), but distinguishing between vectors
@@ -172,10 +202,6 @@ implies,
 \]
 
 \noindent
-(or equivalently, \({\cal E}^{ijk} R^{m}{}_i R^{l}{}_j R^{n}{}_k = det (R)
-{\cal E}^{mln}, \) that is \(det R = 1\) for rotations.)
-
-\noindent
 with this formula, we see that, 
 
 \begin{eqnarray*}
@@ -183,7 +209,7 @@ with this formula, we see that,
 & = & c \grad \wedge \veB_{R} (t, \vex) - 4 \pi \veJ_{R}(t, \vex)
 \end{eqnarray*}
 %
-and the result follows.
+and the result follows. We attribute this symmetry to the isotropy of space.
 
 \ejer{Check that: \({\cal E}^{ijk} R^{l}{}_i R^{m}{}_{j} R^{n}{}_k = det(R)
 {\cal E}^{lmn}\), for any matrix $R^{l}{}_i$; and that $det (R) = 1$ for
@@ -192,19 +218,6 @@ term of five known consecutive transformations, each one of determinant
 one. Or realize that the final expression is independent of the coordinate system and choose the coordinates after giving
 the rotation so as to make it leave invariant one of the axis.} 
 
-We check now the constraint equation for $\veE$.
-
-\begin{eqnarray*}
-\grad \cdot \veE_{R}(t, \vex) & = & \grad \cdot R(\veE(t, R^{-1}(\vex))) \\
-                              & = & \frac{\partial}{\partial x^{l}} R^{l}{}_k[\veE (t, \vex')]^{k} \\
-                              & = & \frac{\partial x'{}^{i}}{\partial x^{l}} R^{l}{}_k\frac{\partial}{\partial x^{'i}} [\veE (t, \vex')]^{k} \\
-                              & = & [R^{-1}]^{i}{}_l R^{l}{}_k \frac{\partial}{\partial x^{'i}} [\veE(t,\vex')]^{k} \\
-                              & = & \frac{\partial}{\partial x'{}^{k}}[\veE(t, \vex')]^{k} \\
-                              & = & \grad' \cdot \veE(t, \vex') \\
-                              & = & 4 \pi \rho (t,\vex') \\
-                              & = & 4 \pi \rho (t,R^{-1}(\vex)) \\
-                              & = & 4 \pi \rho_{R} (t, \vex).
-\end{eqnarray*}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -293,7 +306,8 @@ changing the time from $t$ to $-t$, we change the axis $\hat{z}$, say,
 from $z$ to $-z$. This is a linear transformation which changes -inverts- the $\hat{z}$ axis and leave invariant the other two, so it is like a
 rotation, but with determinant equal to $-1$. 
 
-\ejer{Check this last assertion.}
+\ejer{Check this last assertion writing down explicitly the inversion matrix. 
+Namely, $(\veE_{Invz} (t,\vex) = R_{Invz} \veE(t,R_{Invz} \vex), \veH_{Invz} (t,\vex) = -R_{Invz} \veH(t,R_{Invz} \vex))$.}
 
 \ejer{Check that inverting two axis is a transformation with determinant
 one. Check that indeed this that can be accomplished by a rotation.}
@@ -329,14 +343,14 @@ that is,
 \end{eqnarray*}
 as it would be the case for motion under the influence of their gravitational attraction.
 The Galilean principle of relativity, for this case would then imply that 
-\((\vex_1'(t),\vex_2'(t)) = (\vex_1(t) + \vev t, \vex_2(t) + \vev t)\) is also a solution, 
+\((\vex_1'(t),\vex_2'(t)) = (\vex_1(t) - \vev t, \vex_2(t) - \vev t)\) is also a solution, 
 if \((\vex_1'(t),\vex_2'(t))\)  was one.
 Indeed, 
 \begin{eqnarray*}
-m \frac{d^{2}\vex_1'}{d t^{2}} & = & m \frac{d^{2}}{d t^{2}} (\vex_1(t) + \vev t) \\
+m \frac{d^{2}\vex_1'}{d t^{2}} & = & m \frac{d^{2}}{d t^{2}} (\vex_1(t) - \vev t) \\
                                & = & m \frac{d^{2}}{ d t^{2}} \vex_1(t) \\
                                & = & \veF(\vex_1(t)-\vex_2(t))  \\
-                               & = & \veF(\vex_1(t) + \vev t - (\vex_2(t)-\vev t) )\\
+                               & = & \veF(\vex_1(t) - \vev t - (\vex_2(t) - \vev t) )\\
                                & = & \veF(\vex_1'(t) - \vex_2'(t) ).
 \end{eqnarray*}
 
@@ -386,8 +400,8 @@ a time derivative to the solution equations to get,
 \end{eqnarray*}
 
 We apply these two equations to $\veE_{g}$ and $\veB_{g}$ respectively, if
-they are not solutions to these equations they can not be solutions to the
-complete set of Maxwell's equations either. 
+they are not solutions to these equations then they can neither be solutions to the
+complete set of Maxwell's equations. 
 
 Substituting in the equation for $\veE$ we get, 
 
@@ -465,12 +479,12 @@ the constant $c$ appears on Maxwell equation.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-To see how it appears we shall resort to there experimental facts:
+To see how it appears we shall resort to three experimental facts:
 
 1.-) Charge Conservation. Mathematically this translate into the
 continuity equation, 
 \[
-\frac{\partial \rho}{\partial t} + \grad \cdot \veJ = 0 
+\frac{\partial \rho}{\partial t} + \grad \cdot \veJ = 0 \;\;\; \mbox{from which} \;\;\;\; [\rho]\frac{L}{T}=[J]
 \]
 
 From this we can obtain the dimensions of the electric current across a
@@ -490,7 +504,7 @@ and $q'$ respectively is,
 \[
 F_{c} = k_{1} \frac{q q'}{r^{2}}
 \]
-where $r$ is the distance between them. From this we deduce, 
+where $r$ is the distance between them. From this we deduce, using Newton's equations,
 \[
 [k_{1}] = [F] \frac{L^2}{[q]^2} = \frac{ML}{T^2} \frac{L^{2}}{[q]^2}.
 \]
@@ -504,9 +518,10 @@ F_{A} = k_{2} I I' \frac{l}{d}
 From here we see that,
 
 \[
-[k_2] = \frac{[F_{A}]}{[I]^2} = \frac{[F_{A}] T^2}{[q]^2} \mbox{therefore,}
+[k_2] = \frac{[F_{A}]}{[I]^2} = \frac{[F_{A}] T^2}{[q]^2}.
 \]
-
+%
+Therefore,
 \[
 \frac{[k_{1}]}{[k_{2}]} = \frac{L^{2}}{T^{2}} = [c]^2
 \]
@@ -514,6 +529,7 @@ From here we see that,
 Of course these laws not only allow to know the dimensions of $c$, put
 also its value! In spite of the fact that they are basically stationary
 experiments, where nothing travels to the speed $c$.
+In fact, when Maxwell unified electricity and magnetism and found this quantity noticed that its value was close to the speed of light! It took some time to relate both, for the optical phenomena were really not thought, at that time, as having anything to do with the electric or magnetic phenomena.
 
 \section{Other Symmetries}
 
