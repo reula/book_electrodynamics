@@ -1,0 +1,29 @@
+\begin{picture}(0,0)%
+\includegraphics{Figure/fig21_sim_1.pstex}%
+\end{picture}%
+\setlength{\unitlength}{1243sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(8579,8782)(316,-7455)
+\put(2346,-1641){\makebox(0,0)[lb]{\smash{{\SetFigFont{5}{6.0}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.82,0}$\fve{t}$}%
+}}}}
+\put(3576,-3256){\makebox(0,0)[lb]{\smash{{\SetFigFont{5}{6.0}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.75,.38,0}$\fve{e}_1$}%
+}}}}
+\put(4426,-4736){\makebox(0,0)[lb]{\smash{{\SetFigFont{5}{6.0}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.82,.82}$\fve{k}:=\fve{t}+\fve{e}_1$}%
+}}}}
+\put(4426,-2723){\makebox(0,0)[lb]{\smash{{\SetFigFont{5}{6.0}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.5,.17,0}$\tilde{\fve{e}}_1$}%
+}}}}
+\put(5274,-538){\makebox(0,0)[lb]{\smash{{\SetFigFont{5}{6.0}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,.56}$\tilde{\fve{l}}:=\tilde{\fve{t}} - \tilde{\fve{e}}_1$ }%
+}}}}
+\put(3726,-576){\makebox(0,0)[lb]{\smash{{\SetFigFont{5}{6.0}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,0}$\tilde{\fve{t}}$}%
+}}}}
+\put(595,-1183){\makebox(0,0)[lb]{\smash{{\SetFigFont{5}{6.0}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.82,.82}$\fve{l}:=\fve{t} - \fve{e}_1$ }%
+}}}}
+\put(564,-4473){\makebox(0,0)[lb]{\smash{{\SetFigFont{5}{6.0}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,.56}$\tilde{\fve{k}}:=\tilde{\fve{t}}+\tilde{\fve{e}}_1$}%
+}}}}
+\end{picture}%

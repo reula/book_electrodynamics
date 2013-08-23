@@ -227,7 +227,7 @@ In analogy with bullets, one could also ask what happens with the velocity of li
  Doing this with many events we get a whole set of rest observers, and so an Aristotelian framework.  
 % To see this, send light in all directions from events at $t=-T$ and uncover a mirror at an event, A,  at $t=0$ wait until hyper-surface $t=T$ and register where did the light reached, bouncing at $A$, from each event at $t=-T$. The line connecting these two events is a world-line, a preferred world-line!  So given simultaneity hyper-surfaces and trajectories fixed on space-time give us a preferred Aristotelian framework.
  
- When people realised this the first attempt of an explanation was to say, 
+ When people realized this the first attempt of an explanation was to say, 
  after all Aristotle was right and there must be a medium against which light moves, like a sound or elastic waves in matter. 
  But all attempts to measure the velocity difference on earth when it was moving in different directions with respect to the presumed ether gave negative results.
  
@@ -265,12 +265,24 @@ We could order them according to their time of existence.
 Now that is not longer the case, but still we can say whether one event is into the future of another or they are light related or space
 related. This is also an ordering system, but only partial. This is all what is needed for doing physics.
 
+
+\vspace{1cm}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_21_related.pstex_t}
+    \caption{Different causal relations among events: events $A$ and $B$ are space-related, events $A$ and $B$ are light-related, events $A$ and $D$ future-time-related, and event $A$ and $E$ past-time-related.}
+    \label{fig:related}
+  \end{center}
+\end{figure}                           
+
+
 We are ready to define now our subject, special relativity. Which is just the following assumptions.
 
 \begin{enumerate}
 
 \item The set of events is four dimensional, that is it suffices four numbers to label all events and describe their interactions. 
-More specifically at each neighbourhood $U_{p}$ of an event $p$ there exist four functions $(x^{0},x^{1}, x^{2},x^{3})$ 
+More specifically at each neighborhood $U_{p}$ of an event $p$ there exist four functions $(x^{0},x^{1}, x^{2},x^{3})$ 
 form $U_{p}$ into the reals (a coordinate system), such that any function, $f$ from $U_{p}$ into the reals can be written as 
 $f(q) = \tilde{f}((x^{0}(q),x^{1}(q), x^{2}(q),x^{3}(q)) \;\;\;\; \forall q \in U_{p}$.
 
@@ -352,8 +364,28 @@ Find two space-like vectors whose sum is time-like.
 Reference frames are useful to bring the description of physical phenomena to the more familiar Galilean or Aristotelian views.
 They are also important for there are many physically relevant quantities, measurable quantities, which depend on the observer who is realizing them, like for instance, frequencies.
 
-Given a unit time-like vector $\fve{t}$, $\fve{\eta}(\fve{t},\fve{t})=1$, at point $p$ in space-time, we can define the simultaneity hyperplane at that point as the set of space-time vectors such that $\fve{\eta}(\fve{t}, \fve{x})=0$. 
-This is a three-dimensional space with a norm, indeed $-\fve{\eta}(\fve{x},\fve{x})>0$ if $\fve{x} \neq 0$ for all the above vectors. When appropriate, for vectors at a simultaneity space we shall write,
+Given a unit time-like vector $\fve{t}$, $\fve{\eta}(\fve{t},\fve{t})=1$, at point $p$ in space-time, we can define the simultaneity hyperplane at that point as the set of space-time vectors such that 
+$\fve{\eta}(\fve{t}, \fve{x})=0$. 
+
+Why do we call this a simultaneity hyper-surface? Consider any vector on this perpendicular space, $\fve{e}_1$, then $\fve{k}:= \sqrt{-\fve{\eta}(\fve{e}_1,\fve{e}_1} \fve{t} + \fve{e}_1$ is a null vector.
+So is the vector, 
+$\fve{l}:= \sqrt{-\fve{\eta}(\fve{e}_1,\fve{e}_1} \fve{t} - \fve{e}_1$. 
+From figure \ref{fig:sim} we see that this means that a light ray coming from the point $-\sqrt{-\fve{\eta}(\fve{e}_1,\fve{e}_1} \fve{t}$ 
+will reach the point $\fve{e}_1$, and a light ray emanating from this one will reach the point $\sqrt{-\fve{\eta}(\fve{e}_1,\fve{e}_1} \fve{t}$. 
+So light will take the same amount of time, as seen from an observer moving with tangent velocity $\fve{t}$, from the observer to $\fve{e}_1$, as when coming back from that point 
+to the observer. An that is the best we can do to define a simultaneity hyper-surface.
+
+Notice that from the above reasoning $\fve{e}_1 = a \fve{t} - \fve{k}$, and  $\fve{e}_1 = - a \fve{t} + \tilde{\fve{k}}$, for some $a \in \real$, and $\fve{k}$ and $\tilde{\fve{k}}$ two null future directed vectors.
+Thus, $2\fve{e}_1 = - \fve{k} +  \tilde{\fve{k}}$, so, 
+
+\[
+ \fve{\eta}(\fve{e}_1,\fve{e}_1) = \frac{-1}{2} \fve{\eta}(\fve{k},\tilde{\fve{k}}) \leq 0. 
+\]
+%
+Equality only follows if both null vector are proportional, since $\fve{t} = \frac{-1}{2a}(\fve{k} + \tilde{\fve{k}})$ and we are assuming $\fve{t}$ to be future directed time-like, this can not be possible unless 
+$\fve{e}_1=0$. So we see that, if different from zero $\fve{e}_1$ is space-like.
+Therefore the space of vectors perpendicular to a time-like vector $\fve{t}$  is a three-dimensional space with a norm, indeed $-\fve{\eta}(\fve{x},\fve{x})>0$ if $\fve{x} \neq 0$ for all the above vectors. 
+When appropriate, for vectors at a simultaneity space we shall write,
 \[
 -\fve{\eta}(\fve{x},\fve{y}) = \vec{x} \cdot \vec{y},
 \]
@@ -361,6 +393,7 @@ and so make contact with the Galilean view.
 %
 % habría que ver una manera piola de probar esto.
 %
+
 It is useful to consider the following coordinate system:
 Given the vector $\fve{t}$ at a point $p$ we can propagate this vector to the whole space-time by applying translations, either space-like or time-like and propagating it as a constant vector. Thus we have a constant vector field on the whole space-time. The simultaneity spaces of this vector field are integrable, that is they form global hyper-surfaces, global simultaneity spaces.  The Minkowski metric induced in these simultaneity spaces is constant an positive definite, so we can choose there a Cartesian coordinate system, namely any coordinate system for which the induced metric becomes, $h_{ij} = \delta_{ij}$. 
 We then extend this system to the whole space-time by declaring this coordinate system to be constant along the integral lines of the vector $\fve{t}$. 
@@ -439,6 +472,19 @@ where,
   \end{center}
 \end{figure}                           
 
+
+
+
+\vspace{1cm}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig21_sim_1.pstex_t}
+    \caption{Different frames and simultaneity hyper-surfaces}
+    \label{fig:sim}
+  \end{center}
+\end{figure}                           
+
 %%%%%%%%%%%%%%%%%%%%
 
 \subsubsection{The view from two frames}
@@ -477,7 +523,8 @@ Indeed we get,
                           &=& -\gamma(\beta^{2} \fve{t} + \fve{\beta}),
 \end{eqnarray*}
 %
-so $\fve{\hat{\beta}}$ is a vector with a part sticking out of the hyper-surface perpendicular to $\fve{t}$, and indeed it is perpendicular to $\fve{\hat{t}}$. To see the components of this vector in that hyper-surface we  take a frame (and its associated coordinate system) 
+so $\fve{\hat{\beta}}$ is a vector with a part sticking out of the hyper-surface perpendicular to $\fve{t}$, and indeed it is perpendicular to $\fve{\hat{t}}$. 
+To see the components of this vector in that hyper-surface we  take a frame (and its associated coordinate system) 
 $\{\fve{\hat{e}_{i}}\}$, $i=0..3$, with $\fve{\hat{e}_{0}}=\fve{\hat{t}}$,
 and $\fve{\hat{e}_{1}}$ in the plane spanned by $\fve{\hat{t}}$ and $\fve{t}$. 
 The orthonormality condition determines it to be, 
