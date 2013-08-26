@@ -364,26 +364,49 @@ Find two space-like vectors whose sum is time-like.
 Reference frames are useful to bring the description of physical phenomena to the more familiar Galilean or Aristotelian views.
 They are also important for there are many physically relevant quantities, measurable quantities, which depend on the observer who is realizing them, like for instance, frequencies.
 
-Given a unit time-like vector $\fve{t}$, $\fve{\eta}(\fve{t},\fve{t})=1$, at point $p$ in space-time, we can define the simultaneity hyperplane at that point as the set of space-time vectors such that 
-$\fve{\eta}(\fve{t}, \fve{x})=0$. 
+Given a unit time-like vector $\fve{t}$, $\fve{\eta}(\fve{t},\fve{t})=1$, at point $p$ in space-time, we can define the simultaneity hyperplane at that point as the set of space-time vectors such that the tips of them can be reached by a light ray coming from a point in the past given by $-a\fve{t}$, $a \in \real$, positive, and from which one can send light which will reach the point $a\fve{t}$ into the future, that is the points from which light takes the same time, according to an observer moving along $\fve{t}$, \textsl{to go} than to \textsl{come back}. So these are the points which can be written as,
 
-Why do we call this a simultaneity hyper-surface? Consider any vector on this perpendicular space, $\fve{e}_1$, then $\fve{k}:= \sqrt{-\fve{\eta}(\fve{e}_1,\fve{e}_1} \fve{t} + \fve{e}_1$ is a null vector.
-So is the vector, 
-$\fve{l}:= \sqrt{-\fve{\eta}(\fve{e}_1,\fve{e}_1} \fve{t} - \fve{e}_1$. 
-From figure \ref{fig:sim} we see that this means that a light ray coming from the point $-\sqrt{-\fve{\eta}(\fve{e}_1,\fve{e}_1} \fve{t}$ 
-will reach the point $\fve{e}_1$, and a light ray emanating from this one will reach the point $\sqrt{-\fve{\eta}(\fve{e}_1,\fve{e}_1} \fve{t}$. 
-So light will take the same amount of time, as seen from an observer moving with tangent velocity $\fve{t}$, from the observer to $\fve{e}_1$, as when coming back from that point 
-to the observer. An that is the best we can do to define a simultaneity hyper-surface.
+\begin{eqnarray}
+\fve{e} &=& -a\fve{t} + \fve{k} \nn \\
+\fve{e} &=& a\fve{t} - \fve{l} \nn 
+\end{eqnarray}
+% 
+for $a>0$, and $\fve{l}$, and $\fve{k}$ two future directed vectors. 
+We immediately see that,
 
-Notice that from the above reasoning $\fve{e}_1 = a \fve{t} - \fve{k}$, and  $\fve{e}_1 = - a \fve{t} + \tilde{\fve{k}}$, for some $a \in \real$, and $\fve{k}$ and $\tilde{\fve{k}}$ two null future directed vectors.
-Thus, $2\fve{e}_1 = - \fve{k} +  \tilde{\fve{k}}$, so, 
-
-\[
- \fve{\eta}(\fve{e}_1,\fve{e}_1) = \frac{-1}{2} \fve{\eta}(\fve{k},\tilde{\fve{k}}) \leq 0. 
-\]
+\begin{eqnarray}
+\fve{e} &=& \frac{1}{2}( \fve{k} - \fve{l} ) \nn \\
+\fve{t} &=& \frac{1}{2a}( \fve{k} + \fve{l} ). \nn 
+\end{eqnarray}
 %
-Equality only follows if both null vector are proportional, since $\fve{t} = \frac{-1}{2a}(\fve{k} + \tilde{\fve{k}})$ and we are assuming $\fve{t}$ to be future directed time-like, this can not be possible unless 
-$\fve{e}_1=0$. So we see that, if different from zero $\fve{e}_1$ is space-like.
+Therefore, 
+
+\begin{eqnarray}
+\fve{\eta}(\fve{e}, \fve{e}) &=& \frac{-1}{2}\fve{\eta}( \fve{k},\fve{l} ) \leq 0 \nn \\
+\fve{\eta}(\fve{t},\fve{e}) &=& \frac{1}{4a}\fve{\eta}( \fve{k} + \fve{l}, \fve{k} - \fve{l} ) = 0. \nn 
+\end{eqnarray}
+%
+Thus, $\fve{e}$ is space-like (the scalar product of two future directed null vectors is positive or zero, being zero only when the vectors are zero or proportional to each other, this last condition can not hold since $\fve{t}$ was taken to be time-like), and it is perpendicular to $\fve{t}$. Thus, the simultaneity hyper-surfaces are space-like and perpendicular to the observer world line.
+
+%$\fve{\eta}(\fve{t}, \fve{x})=0$. 
+%
+%Why do we call this a simultaneity hyper-surface? Consider any vector on this perpendicular space, $\fve{e}_1$, then $\fve{k}:= \sqrt{-\fve{\eta}(\fve{e}_1,\fve{e}_1)} \fve{t} + \fve{e}_1$ is a null vector.
+%So is the vector, 
+%$\fve{l}:= \sqrt{-\fve{\eta}(\fve{e}_1,\fve{e}_1)} \fve{t} - \fve{e}_1$. 
+%From figure \ref{fig:sim} we see that this means that a light ray coming from the point $-\sqrt{-\fve{\eta}(\fve{e}_1,\fve{e}_1)} \fve{t}$ 
+%will reach the point $\fve{e}_1$, and a light ray emanating from this one will reach the point $\sqrt{-\fve{\eta}(\fve{e}_1,\fve{e}_1)} \fve{t}$. 
+%So light will take the same amount of time, as seen from an observer moving with tangent velocity $\fve{t}$, from the observer to $\fve{e}_1$, as when coming back from that point 
+%to the observer. An that is the best we can do to define a simultaneity hyper-surface.
+%
+%Notice that from the above reasoning $\fve{e}_1 = a \fve{t} - \fve{k}$, and  $\fve{e}_1 = - a \fve{t} + \tilde{\fve{k}}$, for some $a \in \real$, and $\fve{k}$ and $\tilde{\fve{k}}$ two null future directed vectors.
+%Thus, $2\fve{e}_1 = - \fve{k} +  \tilde{\fve{k}}$, so, 
+%
+%\[
+% \fve{\eta}(\fve{e}_1,\fve{e}_1) = \frac{-1}{2} \fve{\eta}(\fve{k},\tilde{\fve{k}}) \leq 0. 
+%\]
+%%
+%Equality only follows if both null vector are proportional, since $\fve{t} = \frac{-1}{2a}(\fve{k} + \tilde{\fve{k}})$ and we are assuming $\fve{t}$ to be future directed time-like, this can not be possible unless 
+%$\fve{e}_1=0$. So we see that, if different from zero $\fve{e}_1$ is space-like.
 Therefore the space of vectors perpendicular to a time-like vector $\fve{t}$  is a three-dimensional space with a norm, indeed $-\fve{\eta}(\fve{x},\fve{x})>0$ if $\fve{x} \neq 0$ for all the above vectors. 
 When appropriate, for vectors at a simultaneity space we shall write,
 \[
@@ -401,11 +424,11 @@ Furthermore we complete the coordinate system by choosing an extra coordinate, t
 In this coordinate system the vector $\fve{t}$ has components $t^{\mu}=(1,0,0,0)$. This way we get all elements of a global  Aristotelian viewpoint. 
 Notice that if on each hyper-surface we look at the curves obtained by fixing all coordinate vales, except one, we  can define at each point a set of orthonormal vectors, $\{\fve{e_{i}}\}$, $i=1..3$, namely the normalized vectors tangent to those curves. 
 Together with $\fve{t}$ they form a global vector frame, that is a global base. Its co-base is given by 
-$\theta^i = -\fve{\eta}(\fve{e}_i,\cdot ), \;\;\; i=1..3$, $\theta^0 = \fve{\eta}(\fve{t},\cdot )$.
+$\fve{\theta}^i(\cdot) = -\fve{\eta}(\fve{e}_i,\cdot ), \;\;\; i=1..3$, $\fve{\theta}^0(\cdot) = \fve{\eta}(\fve{t},\cdot )$.
 With the help of this preferred vectors it is easy to get the components of any vector in the cartesian coordinate system, namely, 
 
 \[
-u^{i} = \fve{\theta}^i(\fve{u}) = -\fve{\eta}(\fve{u},\fve{e_{i}}).
+u^{i} = \fve{\theta}^i(\fve{u}) = -\fve{\eta}(\fve{u},\fve{e_{i}}) \;\;\;\;\;\; u^0 = \fve{\theta}^0(\fve{u}) = \fve{\eta}(\fve{u},\fve{e_{0}}) = \fve{\eta}(\fve{u},\fve{t}) 
 \] 
 
 Given the vector $\fve{t}$ we can decompose any tensor in parts along it and parts perpendicular to it. 
@@ -769,27 +792,28 @@ From the figure we see that there must exist $\alpha$ such that
 \[
 \tilde{\fve{x}} = \fve{x} + \alpha \fve{u}.
 \]
-Since $\fve{u} = \gamma(\fve{t} + \fve{v})$ and $\fve{t}\cdot \fve{x}=0$, $\fve{u} \cdot \tilde{\fve{x}}=0$, contracting the above expression with $\fve{u}$ we obtain $\alpha$, and so,   
+Since $\fve{u} = \gamma(\fve{t} + \fve{v})$, $\fve{\eta}(\fve{t},\fve{x})=0$, and $\fve{\eta}(\fve{u}, \tilde{\fve{x}})=0$, contracting the above expression with $\fve{u}$ we obtain $\alpha$, and so,   
 
 \[
-\fve{x}  = -\frac{(\fve{u}\cdot \fve{x})}{c^{2}} \; \fve{u} + \tilde{\fve{x}} = -\frac{\gamma}{c^{2}}(\fve{v}\cdot \fve{x}) \; \fve{u} + \tilde{\fve{x}}
+\fve{x}  = -\fve{\eta}(\fve{u}, \fve{x}) \; \fve{u} + \tilde{\fve{x}} = -\gamma \fve{\eta}(\fve{\beta}, \fve{x}) \; \fve{u} + \tilde{\fve{x}}
 \]
 %
 therefore, 
 
 \[
-\fve{x} \cdot \fve{x} =   \tilde{\fve{x}} \cdot \tilde{\fve{x}} + \frac{\gamma^{2}}{c^{4}} (\fve{v}\cdot \fve{x})^{2} (\fve{u} \cdot \fve{u}) 
-                                 = \tilde{\fve{x}} \cdot \tilde{\fve{x}} - \frac{\gamma^{2}}{c^{2}} (\fve{v}\cdot \fve{x})^{2} 
+\fve{\eta}(\fve{x}, \fve{x}) =   \fve{\eta}(\tilde{\fve{x}}, \tilde{\fve{x}}) + \gamma^{2} \fve{\eta}(\fve{\beta}, \fve{x})^{2} \fve{\eta}(\fve{u},\fve{u}) 
+                                 = \fve{\eta}(\tilde{\fve{x}}, \tilde{\fve{x}}) + \gamma^2 \fve{\eta}(\fve{\beta}, \fve{x})^{2} 
 \]  
 %
 and so,
 \[
-  \tilde{\fve{x}} \cdot \tilde{\fve{x}} = \fve{x} \cdot \fve{x} + \frac{\gamma^{2}}{c^{2}} (\fve{v}\cdot \fve{x})^{2}.
+ \tilde{\fve{x}} \cdot \tilde{\fve{x}} = - \fve{\eta}(\tilde{\fve{x}}, \tilde{\fve{x}}) = 
+ -\fve{\eta}(\fve{x}, \fve{x}) + \gamma^{2} \fve{\eta}(\fve{\beta}, \fve{x})^{2} = \fve{x} \cdot \fve{x} + \gamma^{2} (\fve{\beta}\cdot \fve{x})^{2}.
 \]
 %
 we see that the largest distance the object has is precisely when viewed from the frame at which it is at rest.
 
-If we choose coordinates so that the relative velocity is along the $x$ axis, $\ve{v} = (1,0,0)$, then in the other frame we have,
+If we choose coordinates so that the relative velocity is along the $x$ axis, $\ve{v} = (v,0,0)$, then in the other frame we have,
 
 \[
 \tilde{x}^{2} + \tilde{y}^{2} + \tilde{z}^{2} = x^{2} + y^{2} + z^{2} + \frac{x^{2}v^{2}}{c^{2}(1-v^{2}/c^{2})} =  \gamma^{2}x^{2} + y^{2} + z^{2}
@@ -842,30 +866,47 @@ where $\rho := \rho_0 \gamma$, and
  %
 So we see we get the expression for particle number conservation when we set this four-divergence to zero. In general we can interpret it as the rate of particle creation. It also apply to other currents, as the charge density and electric currents, which we see they get together into a single four vector.
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
   
 \section{Relativistic Optics}
 
-Instead of working with light rays we shall work here with rays of the wave equation. 
-The reason for doing that is simply that we have not introduced yet light rays as plane wave solutions of Maxwell's equations and that for this simple geometrical optics setting, without polarization, both solutions behave in exactly the same way.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Light rays can be approximated by plane solutions of Maxwell's equations. For simple propagation it is enough to 
+restrict attention to just rays of the wave equation, for any component of the electric or magnetic field satisfies it.
+We shall see later the full plane wave solution of Maxwell's equations, they are needed to study reflexion and refraction,
+but for simple propagation in vacuum what follows is just enough.  
+%The reason for doing that is simply that we have not introduced yet light rays as plane wave solutions of Maxwell's equations and that for this simple geometrical optics setting, without polarization, both solutions behave in exactly the same way.
 
 A plane wave of the wave equation is a solution of the form,
 
+
 \[
- \phi(t,\vex) = f(\omega t + \vek \cdot \vex) = f(x^{\mu} k_{\mu}) 
+\phi(x^{\mu} = 
+f(x^{\mu} k_{\mu}) 
 \]
 %
-where in the second expression we have used our relativistic notation and introduced the four dimensional co-vector 
-$k_{\mu}=(\frac{\omega}{c},\vek)$ (in coordinates $\{x^{\mu}\}$ for which $x^0=ct$). 
-In the case that $f(s) := f_0 \; e^{is}$, $\omega$ is interpreted as the \textbf{wave frequency}~\index{wave frequency}.
-This expression represents a function which is constant along the lines perpendicular to $\fve{k}$, namely the position vectors of the form, 
+for some smooth function $f:\real \to \real$. Clearly the surface of constant $f$ are hyperplanes in space-time.
+Given a reference frame with Cartesian coordinates $x^{\mu} = (ct, x^i)$ we have, 
+\[
+ \phi(t,\vex) = f(\omega t + \vek \cdot \vex)  
+\]
+%
+where  
+$k_{\mu}=(\frac{\omega}{c},\vek)$ . 
+We see that expression represents a function which is constant along the lines perpendicular to $\fve{k}$, namely the position vectors of the form, 
 \[
  t= \frac{-\vek \cdot \vex}{\omega}
 \]
 %
 These hyperplanes are the level sets of $f$.
 
-The intersection of a simultaneity hyper-surfaces of this coordinate the level sets of $f$ consists the sum of a fixed (space) position vector plus an arbitrary vector perpendicular to $\vek$.
-That is on each simultaneity hyper-surface $f$ is constant along planes perpendicular to $\vek$. We can think of those space planes as moving along the lines $(t=\frac{-\vek \cdot \vex}{\omega}, \vex)$.
+The intersection of a simultaneity hyper-surfaces of this coordinate sister with the level sets of $f$ consists the sum of a fixed (space) position vector plus an arbitrary vector perpendicular to $\vek$.
+That is on each simultaneity hyper-surface $f$ is constant along planes perpendicular to $\vek$. 
+We can think of those space planes as moving along the lines $(t=\frac{-\vek \cdot \vex}{\omega}, \vex)$.
+In the case that $f(s) := f_0 \; e^{is}$, $\omega$ is interpreted as the \textbf{wave frequency}~\index{wave frequency}
+that observer at rest in such a frame will see the wave has. 
+
 
 If we apply the wave equation to this function we get,
 
@@ -902,7 +943,7 @@ Note that given any time like vector, $\fve{t}$, any null vector can be decompos
 %
 Contracting with $\fve{t}$ we obtain, as for the case of time-like vectors, $a=\fve{\eta}(\fve{t},\fve{k})$. 
 The value of this quantity can not be expressed in terms of the norm space part of $\fve{k}$. 
-The null character of the vector only implies that $\fve{\eta}(\fve{\hat{k}},\fve{\hat{k}}) = -1$, $\fve{\hat{k}} \cdot \fve{\hat{k}} = 1$.
+The null character of the vector only implies that $\fve{\eta}(\fve{\hat{k}},\fve{\hat{k}}) = -1$, or $\fve{\hat{k}} \cdot \fve{\hat{k}} = 1$.
 
 
 \subsection{Doppler shift}
@@ -910,10 +951,10 @@ The null character of the vector only implies that $\fve{\eta}(\fve{\hat{k}},\fv
 For the observer at rest with our coordinate system $\fve{t} = (1,0,0,0)$ the frequency of the wave is just, 
 
 \[
- \omega = c\fve{t}(\fve{k}) = ct^{\mu}k_{\mu}.
+ \omega = c\fve{t}(\fve{k}) = ct^{\mu}k_{\mu},
 \]
 %
-recalling that $x^{0}=ct$.
+the speed of light here appears because $x^{0}=ct$.
 Like wise, for any other observer, 
 $\tilde{\fve{t}} = \gamma(\fve{t} + \fve{v}) = \gamma(1,\vec{v})$ the frequency will be,
 
@@ -967,7 +1008,7 @@ which is present even in the case when the source moves perpendicular to the obs
 \ejer{At rest a interstellar hydrogen cloud absorbs light at some given spectral line frequencies, can we infer its relative motion with respect to a further away 
 background star?}
 
-\ejer{Millisecond pulsars planets}
+\ejer{Millisecond pulsars binaries. Using Newtonian gravity estimate the Doppler shift of a millisecond pulsar rotating around a normal star with a period of 1 hour.}
 
 \ejer{What happens when the observer velocity is perpendicular to the line of sight of the light source object?}
 

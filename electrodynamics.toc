@@ -85,14 +85,14 @@
 \contentsline {subsection}{\numberline {14.2.2}Reference frame descriptions.}{192}
 \contentsline {subsubsection}{The view from two frames}{194}
 \contentsline {subsubsection}{Relative Velocities}{196}
-\contentsline {subsection}{\numberline {14.2.3}The proper time of a trajectory.}{197}
-\contentsline {subsection}{\numberline {14.2.4}The trajectories of free particles and a variational principle.}{197}
-\contentsline {subsection}{\numberline {14.2.5}The size of objects}{199}
+\contentsline {subsection}{\numberline {14.2.3}The proper time of a trajectory.}{198}
+\contentsline {subsection}{\numberline {14.2.4}The trajectories of free particles and a variational principle.}{198}
+\contentsline {subsection}{\numberline {14.2.5}The size of objects}{200}
 \contentsline {subsection}{\numberline {14.2.6}Volume contraction and densities}{201}
-\contentsline {section}{\numberline {14.3}Relativistic Optics}{202}
-\contentsline {subsection}{\numberline {14.3.1}Doppler shift}{203}
-\contentsline {subsection}{\numberline {14.3.2}Aberration}{205}
-\contentsline {section}{\numberline {14.4}Energy-Momentum 4-vector}{208}
+\contentsline {section}{\numberline {14.3}Relativistic Optics}{203}
+\contentsline {subsection}{\numberline {14.3.1}Doppler shift}{204}
+\contentsline {subsection}{\numberline {14.3.2}Aberration}{206}
+\contentsline {section}{\numberline {14.4}Energy-Momentum 4-vector}{209}
 \contentsline {chapter}{\numberline {15}Relativistic Electrodynamics}{213}
 \contentsline {section}{\numberline {15.1}Maxwell's tensor}{213}
 \contentsline {section}{\numberline {15.2}Maxwell's equations}{215}
