@@ -882,7 +882,7 @@ A plane wave of the wave equation is a solution of the form,
 
 
 \[
-\phi(x^{\mu} = 
+\phi(x^{\mu}) = 
 f(x^{\mu} k_{\mu}) 
 \]
 %
@@ -901,9 +901,9 @@ We see that expression represents a function which is constant along the lines p
 %
 These hyperplanes are the level sets of $f$.
 
-The intersection of a simultaneity hyper-surfaces of this coordinate sister with the level sets of $f$ consists the sum of a fixed (space) position vector plus an arbitrary vector perpendicular to $\vek$.
-That is on each simultaneity hyper-surface $f$ is constant along planes perpendicular to $\vek$. 
-We can think of those space planes as moving along the lines $(t=\frac{-\vek \cdot \vex}{\omega}, \vex)$.
+The intersection of a simultaneity hyper-surfaces of this coordinate system with the level sets of $f$ consists the sum of a fixed (space) position vector plus an arbitrary vector perpendicular to $\vek$.
+That is on each simultaneity hyper-surface $f$ is constant along planes perpendicular to $\vek$. That is, the intersection of two hyper-planes is a 2-plane. 
+We can think of those space 2-planes as moving along the lines $(t=\frac{-\vek \cdot \vex}{\omega}, \vex)$.
 In the case that $f(s) := f_0 \; e^{is}$, $\omega$ is interpreted as the \textbf{wave frequency}~\index{wave frequency}
 that observer at rest in such a frame will see the wave has. 
 
@@ -942,9 +942,20 @@ Note that given any time like vector, $\fve{t}$, any null vector can be decompos
 \]
 %
 Contracting with $\fve{t}$ we obtain, as for the case of time-like vectors, $a=\fve{\eta}(\fve{t},\fve{k})$. 
-The value of this quantity can not be expressed in terms of the norm space part of $\fve{k}$. 
-The null character of the vector only implies that $\fve{\eta}(\fve{\hat{k}},\fve{\hat{k}}) = -1$, or $\fve{\hat{k}} \cdot \fve{\hat{k}} = 1$.
+Contrary to the case for time-like vectors, the value of this quantity can not be expressed in terms of the norm of the space part of $\fve{k}$. 
+It is just the frequency the observer $\fve{t}$ sees the wave has in its reference frame. A property of the whole vector $\fve{k}$. 
+Indeed, the null character of the vector only implies that $\fve{\eta}(\fve{\hat{k}},\fve{\hat{k}}) = -1$, or $\fve{\hat{k}} \cdot \fve{\hat{k}} = 1$.
 
+The geometrical description of this is simple, if one marks, null planes at which the function $f$ reaches, say,  its maximum, and several unit vectors, then the number of those planes  pierced through by that those vectors will be proportional to the frequency an observer moving along the line defined by each one of those vectors will measure
+that frequency. See figure \ref{fig:null_planes}.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig_21_null_planes.pstex_t}
+    \caption{Null planes and unit vectors. The number of planes the unit vector pierced through by the unit vector is proportional to the frequency the observer moving along it will measure.}
+    \label{fig:null_planes}
+  \end{center}
+\end{figure}
 
 \subsection{Doppler shift}
 
@@ -989,13 +1000,6 @@ which is present even in the case when the source moves perpendicular to the obs
   \end{center}
 \end{figure}
 
-\begin{figure}[htbp]
-  \begin{center}
-    \input{Figure/fig_21_null_planes.pstex_t}
-    \caption{Null planes and unit vectors.}
-    \label{fig:null_planes}
-  \end{center}
-\end{figure}
 
 \begin{figure}[htbp]
   \begin{center}
@@ -1050,13 +1054,13 @@ For small effects, defining $d\theta = \theta' -\theta$ and to first order in $\
 \]
 
 Using measurements of this effect when the earth was in opposite sides of its orbit around the sun, Bradley, who discovered it, was able to measure
-the speed of light. Notice that, as Doppler's, is an effect of order $\frac{v}{c}$, so not so difficult to measure. It is not due to the Minkowski metric,
+the speed of light. Notice that, as Doppler's, it is an effect of order $\frac{v}{c}$, so not so difficult to measure. It is not due to the Minkowski metric,
 which only can give effects of order $\frac{v^2}{c^2}$, and so only relativistic in the sense that the speed that appears is a relative speed.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-We now consider the full relativistic version, for this it is better to consider two stars at slightly different positions and relate all angles to the angles 
-between them. Following the situation in figure \ref{fig:Aberration}, we have two stars, each one sending light according to null vectors $\fve{k}_1$ and $\fve{k}_2$.
+We now consider the full relativistic version, for this it is better to consider two stars at slightly different positions and relate all angles to the angles between them. This is actually much closer to the real measurement, a plate is taken of a sector of the sky, and then a second one 6 month latter. One then looks for the difference on the plate distance among the stars, which is just proportional to the angles they have on the sky on both situations.  
+Following the situation in figure \ref{fig:Aberration}, we have two stars, each one sending light according to null vectors $\fve{k}_1$ and $\fve{k}_2$.
 At event $A$ they are registered by two observers moving with four-velocities $\fve{t}$ and $\fve{t}'$ respectively.
 In term of these two vectors we have, 
 
@@ -1103,29 +1107,40 @@ we have, $1 - \hat{k}_1 \cdot \hat{k}_2 = 1 - \cos \theta = 2 (\sin \frac{\theta
 %
 and this is the relativistic version of the aberration effect.
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \section{Energy-Momentum 4-vector}
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-We want now to define the four dimensional dynamics, that is the dynamics in space-time. We will assume that free particles travel at speeds lower that light and 
-along straight lines, that is lines which minimize the proper time along the trajectories. Using this parametrization along the straight trajectories they can be
-expressed as linear relations among coordinates. Forces, that is interaction with external fields will cause a modification 
-on these trajectories, that is they will modify them producing some acceleration, as we know from Newtonian theory.
+
+We want now to define the four dimensional dynamics, that is the dynamics in space-time. 
+We will assume that free particles travel at speeds lower that light and along straight lines, that is, lines which minimize the proper time along the trajectories. 
+Using this parametrization along the straight trajectories they can be expressed as linear relations among coordinates. Forces, that is interaction with external fields will cause a modification 
+on these trajectories, that is, they will modify them producing some acceleration, as we know from Newtonian theory.
 So we need to generate an equation of motion, on one side should have something like an acceleration and on the other something like a force. 
 Since we are in four dimensions this should be a relation among 4-vectors.
 
 We consider a particle along a trajectory $\gamma$, for reasons we shall explain below we parametrize it with its proper time, and so we get a unique 
-tangent vector $\fve{u}$ with (negative) constant norm. 
-If we take an instantaneous reference system which is at rest with the particle at a given event, then the time in this reference coordinate system coincides with the 
-proper time of the particle at that particular event. Since along the curve $\fve{u}\cdot \fve{u}=1$ we have, 
-$\frac{d\fve{\eta}(\fve{u}, \fve{u})}{dt} = \frac{ds}{dt}\frac{d\fve{\eta}(\fve{u}, \fve{u})}{ds} = 0$, so the  
-4-acceleration $\fve{a}:=\frac{d\fve{u}}{dt}$ is perpendicular to the 4-velocity,
+tangent vector $\fve{u}$ with unit constant norm. 
+If we take an instantaneous reference system which is at rest with the particle at a given event, then the time in this reference coordinate system coincides with the proper time of the particle at that particular event. 
+Since along the curve $\fve{u}\cdot \fve{u}=1$ we have, 
+
+\[
+\frac{d\fve{\eta}(\fve{u}, \fve{u})}{dt} = \frac{ds}{dt}\frac{d\fve{\eta}(\fve{u}, \fve{u})}{ds} = 0,
+\]
+% 
+so the  4-acceleration 
+$\fve{a}:=\frac{d\fve{u}}{dt}$ 
+is perpendicular to the 4-velocity,
+
 \[ 
 0=\frac{d\fve{\eta}(\fve{u}, \fve{u})}{dt} = 2 \fve{\eta}(\frac{d\fve{u}}{dt}, \fve{u}) = 2 \fve{\eta}(\fve{a}, \fve{u}).
 \]
+%
 Thus, we expect to have only three equations out of a vectorial equation determining $\fve{a}$.
 The 4-acceleration is a spatial vector with respect to the frame instantaneously co-moving with $\fve{u}$, that is,
-$\fve{a}= (0, \vec{a})$. 
+$\fve{a}= (0, \frac{\vec{a}}{c})$. 
 On it we impose Newtons equations,
 
 \begin{equation}
@@ -1133,9 +1148,8 @@ On it we impose Newtons equations,
 \end{equation}
 %
 Here $m_0$ is the mass of the particle as measured in the instantaneous rest frame of the particle, a additive property of the matter. 
-If no forces are present, then we see that the velocity vector remains constant and so, in this coordinate system we have a linear relation among the coordinates 
-along the trajectory. That is why we choose the proper time parametrization, any other parametrization not proportional to proper time would make the above
-relation undetermined, unless the force would also have information on the parametrization chosen. 
+If no forces are present, then we see that the velocity vector remains constant and so, in this coordinate system we have a linear relation among the coordinates along the trajectory. 
+That is why we choose the proper time parametrization, any other parametrization not proportional to proper time would make the above relation undetermined, unless the force would also have information on the parametrization chosen. 
 So we can remove now our frames and write an invariant four dimensional expression for the above law.
 
 \begin{equation}
@@ -1151,7 +1165,7 @@ How this expression results in an arbitrary system?
 Consider then a system whose constant 4-velocity is $\fve{t}$, then with respect to this systems 
 $\fve{u} = \gamma(\fve{t} + \fve{v\beta})$, 
 with 
-$\gamma = \fve{\eta}(\fve{t}, \fve{u}) = \frac{1}{1-\frac{v^2}{c^2}}$. 
+$\gamma = \fve{\eta}(\fve{t}, \fve{u}) = \frac{1}{\sqrt{1-\frac{v^2}{c^2}}}$. 
 For the force we get, $\fve{f}_{\perp} := \lambda \fve{t} + \frac{\fve{F}}{c}$, where, from the perpendicularity condition,
 \[
  \lambda = -\frac{(\fve{F}\cdot \fve{u})}{c\fve{\eta}(\fve{t}, \fve{u})}= \frac{\fve{\eta}(\fve{F},\fve{u})}{c\gamma}=\frac{1}{c^{2}}\vec{F}\cdot\vec{v},
@@ -1175,7 +1189,7 @@ To see this consider the limit of $v << c$ and perform a Taylor expansion of bot
  m_0\frac{d\gamma \fve{v}}{ds} &\approx& m_0\frac{d\fve{v}}{ds} \approx  m_0\frac{d\fve{v}}{dt} \approx \fve{F}         
 \end{eqnarray}
 %
-therefore the first equation follows up to an integration constant from integrating the second when contracted with $\fve{v}$.
+therefore the first equation follows, up to an integration constant, from integrating the second when contracted with $\fve{v}$. It is the well known equation giving the variation of the kinetic energy due to work done on the system.
 
 \ejer{Show that the first equation follows from the second one. To see this, get an equation relating $\gamma$ $\frac{d\gamma}{ds}$, $v^2$ and $\frac{dv^2}{ds}$.
 Integrate it to get back the expression of  $\gamma$ as a function of $v^2$. Compare with the Newtonian version, obtained by Taylor expanding the above expression and

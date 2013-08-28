@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013) (format=latex 2013.6.21)  26 AUG 2013 12:35
+This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013) (format=latex 2013.6.21)  27 AUG 2013 23:35
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -590,25 +590,26 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <20.74> on input line 14.
 ) [201] [202]
-[203] (./Figure/fig_21_Doppler_1.pstex_t
+[203] (./Figure/fig_21_null_planes.pstex_t
+File: Figure/fig_21_null_planes.pstex Graphic file (type eps)
+ <Figure/fig_21_null_planes.pstex>)
+[204] (./Figure/fig_21_Doppler_1.pstex_t
 File: Figure/fig_21_Doppler_1.pstex Graphic file (type eps)
  <Figure/fig_21_Doppler_1.pstex>
 LaTeX Font Info:    Font shape `U/lasy/b/n' in size <7> not available
 (Font)              Font shape `U/lasy/m/n' tried instead on input line 16.
 )
-(./Figure/fig_21_null_planes.pstex_t
-File: Figure/fig_21_null_planes.pstex Graphic file (type eps)
- <Figure/fig_21_null_planes.pstex>)
 (./Figure/fig_21_Doppler_2.pstex_t
 File: Figure/fig_21_Doppler_2.pstex Graphic file (type eps)
- <Figure/fig_21_Doppler_2.pstex>) [204]
-[205] [206] (./Figure/fig_21_Aberration_cls.pstex_t
+ <Figure/fig_21_Doppler_2.pstex>) [205]
+(./Figure/fig_21_Aberration_cls.pstex_t
 File: Figure/fig_21_Aberration_cls.pstex Graphic file (type eps)
-
-<Figure/fig_21_Aberration_cls.pstex>) [207] (./Figure/fig_21_Aberration.pstex_t
+ <Figure/fig_21_Aberration_cls.pstex>)
+[206] (./Figure/fig_21_Aberration.pstex_t
 File: Figure/fig_21_Aberration.pstex Graphic file (type eps)
-<Figure/fig_21_Aberration.pstex>) [208]
-Overfull \hbox (6.79999pt too wide) in paragraph at lines 1117--1123
+ <Figure/fig_21_Aberration.pstex>)
+[207] [208]
+Overfull \hbox (6.79999pt too wide) in paragraph at lines 1124--1128
 []\T1/lmr/m/n/12 We con-sider a par-ti-cle along a tra-jec-tory $\OML/lmm/m/it/
 12 ^^M$\T1/lmr/m/n/12 , for rea-sons we shall ex-plain be-low we parametrize
  []
@@ -934,4 +935,4 @@ Here is how much of TeX's memory you used:
  957 hyphenation exceptions out of 8191
  32i,13n,24p,1052b,483s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on electrodynamics.dvi (335 pages, 1297076 bytes).
+Output written on electrodynamics.dvi (335 pages, 1298884 bytes).
