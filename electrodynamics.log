@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013) (format=latex 2013.6.21)  27 AUG 2013 23:35
+This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013) (format=latex 2013.6.21)  28 AUG 2013 08:31
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -576,12 +576,12 @@ File: Figure/fig21_sim_1.pstex Graphic file (type eps)
 LaTeX Font Info:    Font shape `U/lasy/b/n' in size <5> not available
 (Font)              Font shape `U/lasy/m/n' tried instead on input line 14.
 ) [194] [195] [196]
-[197] (./Figure/fig_21_max.pstex_t
+[197] [198] (./Figure/fig_21_max.pstex_t
 File: Figure/fig_21_max.pstex Graphic file (type eps)
- <Figure/fig_21_max.pstex>) [198] [199]
-(./Figure/fig_21_size_1.pstex_t
+ <Figure/fig_21_max.pstex>) [199]
+[200] (./Figure/fig_21_size_1.pstex_t
 File: Figure/fig_21_size_1.pstex Graphic file (type eps)
- <Figure/fig_21_size_1.pstex>) [200]
+ <Figure/fig_21_size_1.pstex>) [201]
 (./Figure/fig_21_size_2.pstex_t
 File: Figure/fig_21_size_2.pstex Graphic file (type eps)
  <Figure/fig_21_size_2.pstex>
@@ -589,8 +589,8 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <24.88> on input line 14.
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <20.74> on input line 14.
-) [201] [202]
-[203] (./Figure/fig_21_null_planes.pstex_t
+) [202] [203]
+(./Figure/fig_21_null_planes.pstex_t
 File: Figure/fig_21_null_planes.pstex Graphic file (type eps)
  <Figure/fig_21_null_planes.pstex>)
 [204] (./Figure/fig_21_Doppler_1.pstex_t
@@ -602,194 +602,188 @@ LaTeX Font Info:    Font shape `U/lasy/b/n' in size <7> not available
 (./Figure/fig_21_Doppler_2.pstex_t
 File: Figure/fig_21_Doppler_2.pstex Graphic file (type eps)
  <Figure/fig_21_Doppler_2.pstex>) [205]
-(./Figure/fig_21_Aberration_cls.pstex_t
+[206] (./Figure/fig_21_Aberration_cls.pstex_t
 File: Figure/fig_21_Aberration_cls.pstex Graphic file (type eps)
- <Figure/fig_21_Aberration_cls.pstex>)
-[206] (./Figure/fig_21_Aberration.pstex_t
+
+<Figure/fig_21_Aberration_cls.pstex>) (./Figure/fig_21_Aberration.pstex_t
 File: Figure/fig_21_Aberration.pstex Graphic file (type eps)
- <Figure/fig_21_Aberration.pstex>)
-[207] [208]
-Overfull \hbox (6.79999pt too wide) in paragraph at lines 1124--1128
+
+<Figure/fig_21_Aberration.pstex>) [207] [208]
+Overfull \hbox (6.79999pt too wide) in paragraph at lines 1137--1141
 []\T1/lmr/m/n/12 We con-sider a par-ti-cle along a tra-jec-tory $\OML/lmm/m/it/
 12 ^^M$\T1/lmr/m/n/12 , for rea-sons we shall ex-plain be-low we parametrize
  []
 
-[209] [210] (./Figure/fig_21_TM.pstex_t
+[209] [210] [211] (./Figure/fig_21_TM.pstex_t
 File: Figure/fig_21_TM.pstex Graphic file (type eps)
  <Figure/fig_21_TM.pstex>)
 (./Figure/fig_21_scattering.pstex_t
 File: Figure/fig_21_scattering.pstex Graphic file (type eps)
  <Figure/fig_21_scattering.pstex>))
-(./chap22.tex [211] [212]
-Chapter 15.
-[213
+(./chap22.tex [212] [213] [214
 
-] [214] [215] [216] [217] [218] [219] [220]
+]
+Chapter 15.
+[215] [216] [217] [218] [219] [220] [221] [222]
 (./Figure/fig_22_energy_1.pstex_t
 File: Figure/fig_22_energy_1.pstex Graphic file (type eps)
- <Figure/fig_22_energy_1.pstex>) [221]
+ <Figure/fig_22_energy_1.pstex>) [223]
 (./Figure/fig_22_energy_2.pstex_t
 File: Figure/fig_22_energy_2.pstex Graphic file (type eps)
- <Figure/fig_22_energy_2.pstex>) [222]
+ <Figure/fig_22_energy_2.pstex>) [224]
 (./Figure/fig_22_energy_3.pstex_t
 File: Figure/fig_22_energy_3.pstex Graphic file (type eps)
  <Figure/fig_22_energy_3.pstex>)
 
-LaTeX Warning: Reference `eqn:div-T' on page 223 undefined on input line 525.
+LaTeX Warning: Reference `eqn:div-T' on page 225 undefined on input line 525.
 
-[223]
+[225]
 Overfull \hbox (2.27502pt too wide) in alignment at lines 572--579
  [][][] []
  []
 
-[224] [225]
+[226] [227]
 
-LaTeX Warning: Citation `Geroch-KD' on page 226 undefined on input line 656.
+LaTeX Warning: Citation `Geroch-KD' on page 228 undefined on input line 656.
 
-[226] [227]) (./chap23.tex [228]
+[228] [229]) (./chap23.tex [230]
 Chapter 16.
-[229
+[231
 
-] [230] [231] [232] [233]) (./chap24.tex [234]
+] [232] [233] [234] [235]) (./chap24.tex [236]
 Chapter 17.
-[235
+[237
 
-] [236] [237] [238]) (./chap25.tex [239] [240
+] [238] [239] [240]) (./chap25.tex [241] [242
 
 ]
 Chapter 18.
-[241] (./Figure/fig_25_plane.pstex_t
+[243] (./Figure/fig_25_plane.pstex_t
 File: Figure/fig_25_plane.pstex Graphic file (type eps)
  <Figure/fig_25_plane.pstex>)
 (./Figure/fig_25_null_plane.pstex_t
 File: Figure/fig_25_null_plane.pstex Graphic file (type eps)
- <Figure/fig_25_null_plane.pstex>) [242]
-[243] [244] (./Figure/fig_25_null_flag.pstex_t
+ <Figure/fig_25_null_plane.pstex>) [244]
+[245] [246] (./Figure/fig_25_null_flag.pstex_t
 File: Figure/fig_25_null_flag.pstex Graphic file (type eps)
- <Figure/fig_25_null_flag.pstex>) [245] (./Figure/fig_25_space_view.pstex_t
+ <Figure/fig_25_null_flag.pstex>) [247] (./Figure/fig_25_space_view.pstex_t
 File: Figure/fig_25_space_view.pstex Graphic file (type eps)
  <Figure/fig_25_space_view.pstex>)
-[246]
+[248]
 Overfull \hbox (99.32133pt too wide) has occurred while \output is active
 \T1/lmr/m/sl/12 18.6.  COVARIANT BOUNDARY CONDITIONS FOR SUPERCONDUCTORS AND TO
-TAL REFLEXION \T1/lmr/m/n/12 247
+TAL REFLEXION \T1/lmr/m/n/12 249
  []
 
-[247] [248] (./Figure/fig_25_reflexion.pstex_t
+[249] [250] (./Figure/fig_25_reflexion.pstex_t
 File: Figure/fig_25_reflexion.pstex Graphic file (type eps)
  <Figure/fig_25_reflexion.pstex>)
 Overfull \hbox (0.83849pt too wide) in paragraph at lines 392--392
 []\T1/lmr/bx/n/17.28 Monochromatic Waves and Fourier De-com-po-si-tion 
  []
 
-[249] [250] [251]) (./chap26.tex [252]
+[251] [252] [253]) (./chap26.tex [254]
 Chapter 19.
 
-LaTeX Warning: Reference `fig:ResCav' on page 253 undefined on input line 16.
+LaTeX Warning: Reference `fig:ResCav' on page 255 undefined on input line 16.
 
 (./Figure/fig_26_1.pstex_t
 File: Figure/fig_26_1.pstex Graphic file (type eps)
- <Figure/fig_26_1.pstex>) [253
+ <Figure/fig_26_1.pstex>) [255
 
-] [254] [255] [256]
-[257] (./Figure/fig_26_2.pstex_t
+] [256] [257] [258]
+[259] (./Figure/fig_26_2.pstex_t
 File: Figure/fig_26_2.pstex Graphic file (type eps)
- <Figure/fig_26_2.pstex>) [258] [259]
+ <Figure/fig_26_2.pstex>) [260] [261]
 
-LaTeX Warning: Reference `' on page 260 undefined on input line 453.
+LaTeX Warning: Reference `' on page 262 undefined on input line 453.
 
-[260] [261] [262] [263]) (./chap27.tex [264]
+[262] [263] [264] [265]) (./chap27.tex [266]
 Chapter 20.
-[265
+[267
 
-] [266] [267] [268] [269] [270] (./Figure/fig_27_theta2.pstex_t
+] [268] [269] [270] [271] [272] (./Figure/fig_27_theta2.pstex_t
 File: Figure/fig_27_theta2.pstex Graphic file (type eps)
 
-<Figure/fig_27_theta2.pstex>) [271] [272]
+<Figure/fig_27_theta2.pstex>) [273] [274]
 Overfull \hbox (69.9564pt too wide) has occurred while \output is active
 \T1/lmr/m/sl/12 20.3.  REFLECTION AND REFRACTION ACROSS INTERFACES, THE PERPEND
-ICULAR CASE. \T1/lmr/m/n/12 273
+ICULAR CASE. \T1/lmr/m/n/12 275
  []
 
-[273] (./Figure/fig_27_reflexion_3d.pstex_t
+[275] (./Figure/fig_27_reflexion_3d.pstex_t
 File: Figure/fig_27_reflexion_3d.pstex Graphic file (type eps)
  <Figure/fig_27_reflexion_3d.pstex>) (./Figure/fig_27_incidence_angle.pstex_t
 File: Figure/fig_27_incidence_angle.pstex Graphic file (type eps)
 
-<Figure/fig_27_incidence_angle.pstex>) [274] [275] [276]
+<Figure/fig_27_incidence_angle.pstex>) [276] [277] [278]
 File: Figure/small_n.eps Graphic file (type eps)
  <Figure/small_n.eps>
 File: Figure/large_n.eps Graphic file (type eps)
 
-<Figure/large_n.eps> [277]
+<Figure/large_n.eps> [279]
 Overfull \hbox (23.42542pt too wide) in alignment at lines 629--640
  [][][] []
  []
 
-[278] [279]
+[280] [281]
 File: Figure/reflexion_coeff.eps Graphic file (type eps)
  <Figure/reflexion_coeff.eps>
 File: Figure/Reflexion_coeff_01.eps Graphic file (type eps)
  <Figure/Reflexion_coeff_01.eps>
-[280]
+[282]
 File: Figure/metal.eps Graphic file (type eps)
- <Figure/metal.eps> [281]) (./chap28.tex [282]
+ <Figure/metal.eps> [283]) (./chap28.tex [284]
 Chapter 21.
-[283
+[285
 
-] [284] [285] [286] [287] (./Figure/fig_28_intsup.pstex_t
+] [286] [287] [288] [289] (./Figure/fig_28_intsup.pstex_t
 File: Figure/fig_28_intsup.pstex Graphic file (type eps)
 
 <Figure/fig_28_intsup.pstex>) (./Figure/fig_28_intinf.pstex_t
 File: Figure/fig_28_intinf.pstex Graphic file (type eps)
 
-<Figure/fig_28_intinf.pstex>) [288] [289] [290]
+<Figure/fig_28_intinf.pstex>) [290] [291] [292]
 (./Figure/fig_28_intclosed.pstex_t
 File: Figure/fig_28_intclosed.pstex Graphic file (type eps)
- <Figure/fig_28_intclosed.pstex>) [291]
-[292]
+ <Figure/fig_28_intclosed.pstex>) [293]
+[294]
 File: Figure/KK.eps Graphic file (type eps)
- <Figure/KK.eps> [293] [294]
+ <Figure/KK.eps> [295] [296]
 LaTeX Font Info:    Font shape `OMS/lmr/m/it' in size <12> not available
 (Font)              Font shape `OMS/lmsy/m/n' tried instead on input line 554.
 
 
 LaTeX Warning: Command \' invalid in math mode on input line 589.
 
-[295] (./Figure/fig_28_intsup-EC.pstex_t
+[297] (./Figure/fig_28_intsup-EC.pstex_t
 File: Figure/fig_28_intsup-EC.pstex Graphic file (type eps)
  <Figure/fig_28_intsup-EC.pstex>))
-(./chap29.tex [296]
+(./chap29.tex [298]
 Chapter 22.
-[297
+[299
 
 ]
-Overfull \hbox (40.09862pt too wide) has occurred while \output is active
-\T1/lmr/m/n/12 298 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
-CED BY CHARGE CURRENTS.
- []
-
-[298] (./Figure/fig_29_cone_cutted.pstex_t
-File: Figure/fig_29_cone_cutted.pstex Graphic file (type eps)
- <Figure/fig_29_cone_cutted.pstex>)
-[299]
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 300 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
 CED BY CHARGE CURRENTS.
  []
 
-[300] [301] (./Figure/fig_29_approx.pstex_t
-File: Figure/fig_29_approx.pstex Graphic file (type eps)
- <Figure/fig_29_approx.pstex>)
-(./Figure/fig_29_approx_2.pstex_t
-File: Figure/fig_29_approx_2.pstex Graphic file (type eps)
- <Figure/fig_29_approx_2.pstex>)
+[300] (./Figure/fig_29_cone_cutted.pstex_t
+File: Figure/fig_29_cone_cutted.pstex Graphic file (type eps)
+ <Figure/fig_29_cone_cutted.pstex>)
+[301]
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 302 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
 CED BY CHARGE CURRENTS.
  []
 
-[302] [303]
+[302] [303] (./Figure/fig_29_approx.pstex_t
+File: Figure/fig_29_approx.pstex Graphic file (type eps)
+ <Figure/fig_29_approx.pstex>)
+(./Figure/fig_29_approx_2.pstex_t
+File: Figure/fig_29_approx_2.pstex Graphic file (type eps)
+ <Figure/fig_29_approx_2.pstex>)
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 304 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
 CED BY CHARGE CURRENTS.
@@ -801,7 +795,13 @@ Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 CED BY CHARGE CURRENTS.
  []
 
-[306] [307] (./Figure/fig_29_antena.pstex_t
+[306] [307]
+Overfull \hbox (40.09862pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 308 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
+CED BY CHARGE CURRENTS.
+ []
+
+[308] [309] (./Figure/fig_29_antena.pstex_t
 File: Figure/fig_29_antena.pstex Graphic file (type eps)
  <Figure/fig_29_antena.pstex>)
 File: Figure/Dipolar_radiation.eps Graphic file (type eps)
@@ -812,11 +812,11 @@ File: Figure/PowRadQ11.eps Graphic file (type eps)
 File: Figure/PowRadQm11.eps Graphic file (type eps)
  <Figure/PowRadQm11.eps>
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
-\T1/lmr/m/n/12 308 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
+\T1/lmr/m/n/12 310 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
 CED BY CHARGE CURRENTS.
  []
 
-[308] [309] (./Figure/fig_29_lienard.pstex_t
+[310] [311] (./Figure/fig_29_lienard.pstex_t
 File: Figure/fig_29_lienard.pstex Graphic file (type eps)
  <Figure/fig_29_lienard.pstex>)
 Overfull \hbox (3.47441pt too wide) in paragraph at lines 3--544
@@ -824,12 +824,6 @@ Overfull \hbox (3.47441pt too wide) in paragraph at lines 3--544
  []
 
 
-Overfull \hbox (40.09862pt too wide) has occurred while \output is active
-\T1/lmr/m/n/12 310 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
-CED BY CHARGE CURRENTS.
- []
-
-[310] [311]
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 312 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
 CED BY CHARGE CURRENTS.
@@ -847,21 +841,27 @@ Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 CED BY CHARGE CURRENTS.
  []
 
-[316] [317] (./Figure/fig_29_cuts.pstex_t
-File: Figure/fig_29_cuts.pstex Graphic file (type eps)
- <Figure/fig_29_cuts.pstex>)
+[316] [317]
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 318 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
 CED BY CHARGE CURRENTS.
  []
 
-[318] [319]
+[318] [319] (./Figure/fig_29_cuts.pstex_t
+File: Figure/fig_29_cuts.pstex Graphic file (type eps)
+ <Figure/fig_29_cuts.pstex>)
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 320 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
 CED BY CHARGE CURRENTS.
  []
 
 [320] [321]
+Overfull \hbox (40.09862pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 322 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
+CED BY CHARGE CURRENTS.
+ []
+
+[322] [323]
 File: Figure/P_gamma_2.eps Graphic file (type eps)
  <Figure/P_gamma_2.eps>
 File: Figure/P_gamma_10.eps Graphic file (type eps)
@@ -875,17 +875,17 @@ File: Figure/Power_solid_angle_bp4.eps Graphic file (type eps)
 
 <Figure/Power_solid_angle_bp4.eps>
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
-\T1/lmr/m/n/12 322 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
-CED BY CHARGE CURRENTS.
- []
-
-[322] [323]
-Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 324 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
 CED BY CHARGE CURRENTS.
  []
 
-[324]
+[324] [325]
+Overfull \hbox (40.09862pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 326 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
+CED BY CHARGE CURRENTS.
+ []
+
+[326]
 File: Figure/Power_solid_angle_bp9.eps Graphic file (type eps)
  <Figure/Power_solid_angle_bp9.eps> (./Figure/fig_29_circ_motion.pstex_t
 File: Figure/fig_29_circ_motion.pstex Graphic file (type eps)
@@ -898,27 +898,27 @@ File: Figure/Power_solid_angle_perp_bp92.eps Graphic file (type eps)
 <Figure/Power_solid_angle_perp_bp92.eps>
 File: Figure/Power_solid_angle_perp_p92_cut.eps Graphic file (type eps)
 
-<Figure/Power_solid_angle_perp_p92_cut.eps>) (./chap30.tex [325]
-Overfull \hbox (40.09862pt too wide) has occurred while \output is active
-\T1/lmr/m/n/12 326 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
-CED BY CHARGE CURRENTS.
- []
-
-[326] [327]
+<Figure/Power_solid_angle_perp_p92_cut.eps>) (./chap30.tex [327]
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 328 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
 CED BY CHARGE CURRENTS.
  []
 
-[328]
-Chapter 23.
-[329
+[328] [329]
+Overfull \hbox (40.09862pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 330 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
+CED BY CHARGE CURRENTS.
+ []
 
-] [330]) (./prob_teo2.tex [331] [332
+[330]
+Chapter 23.
+[331
+
+] [332]) (./prob_teo2.tex [333] [334
 
 ]
 Chapter 24.
-[333] [334]) [335] (./electrodynamics.aux)
+[335] [336]) [337] (./electrodynamics.aux)
 
 LaTeX Warning: There were undefined references.
 
@@ -929,10 +929,10 @@ LaTeX Warning: There were multiply-defined labels.
 Here is how much of TeX's memory you used:
  3495 strings out of 493316
  47478 string characters out of 6137930
- 107006 words of memory out of 5000000
+ 107007 words of memory out of 5000000
  6482 multiletter control sequences out of 15000+600000
  150342 words of font info for 116 fonts, out of 8000000 for 9000
  957 hyphenation exceptions out of 8191
  32i,13n,24p,1052b,483s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on electrodynamics.dvi (335 pages, 1298884 bytes).
+Output written on electrodynamics.dvi (337 pages, 1299780 bytes).

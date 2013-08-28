@@ -574,7 +574,11 @@ This could have been guessed from the fact that,
 and that it is perpendicular to $\fve{\hat{t}}$ and in the plane spanned by 
 $\fve{\hat{t}}$ and $\fve{t}$.
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 \subsubsection{Relative Velocities}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 Frequently one is given the world lines of two bodies in some arbitrary reference frame, $\fve{t}$, and would like to find their relative velocities, namely the velocity of one as seen from the other.
 That is we are given their velocities, 
@@ -609,8 +613,9 @@ form which it follows,
 
 \begin{eqnarray*}
 \hat{\beta}^{2}&:=& - \fve{\eta}(\fve{\hat{\beta}},\fve{\hat{\beta}})\\
-		   & =& 1 - \frac{1}{\gamma_{uu'}^{2}} \\
-                       & = &1 - \frac{(1-\beta^{2})(1-\beta'^{2})}{1 + \fve{\eta}(\fve{\beta},\fve{\beta'}}) \\
+                       &=& -[\frac{1}{\gamma_{uu'}^2} + 1 - \frac{2\fve{\eta}(\fve{u}', \fve{u})}{\gamma_{uu'}}] \\
+		      &=& 1 - \frac{1}{\gamma_{uu'}^{2}} \\
+                       &=& 1 - \frac{(1-\beta^{2})(1-\beta'^{2})}{1 + \fve{\eta}(\fve{\beta},\fve{\beta'})} \\
                        &=& \frac{ - \fve{\eta}(\fve{\beta}-\fve{\beta'},\fve{\beta}-\fve{\beta'}) + \beta^{2}\beta^{2} \sin(\theta)^{2}}{(1-\beta\beta'\cos(\theta))^{2}}
 \end{eqnarray*}
 %
@@ -637,10 +642,10 @@ Therefore,
 \]
 %
 and,
-\[
-\hat{\beta}^{1}:= -\fve{\eta}(\fve{\hat{\beta}},\fve{\hat{e}_{1}})= \frac{-\beta + \beta'{}^{1}}{1 + \fve{\eta}(\fve{\beta},\fve{\beta'})}, \;\;\;\;
-\hat{\beta}^{i}:= -\fve{\eta}(\fve{\hat{\beta}},\fve{\hat{e}_{i}})= \frac{\beta'{}^{i}}{\gamma_{u}(1 + \fve{\eta}(\fve{\beta},\fve{\beta'}))} \;\;\; i=2,3.
-\]
+\begin{eqnarray}
+\hat{\beta}^{1}:= -\fve{\eta}(\fve{\hat{\beta}},\fve{\hat{e}_{1}})= -\fve{\eta}(\fve{u'}/\gamma_{uu'} - \fve{u}  ,\fve{\hat{e}_{1}}) =   \frac{-\beta + \beta'{}^{1}}{1 + \fve{\eta}(\fve{\beta},\fve{\beta'})}, \nn \\
+\hat{\beta}^{i}:= -\fve{\eta}(\fve{\hat{\beta}},\fve{\hat{e}_{i}})= \frac{\beta'{}^{i}}{\gamma_{u}(1 + \fve{\eta}(\fve{\beta},\fve{\beta'}))} \;\;\; i=2,3. \nn
+\end{eqnarray}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -957,7 +962,11 @@ that frequency. See figure \ref{fig:null_planes}.
   \end{center}
 \end{figure}
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 \subsection{Doppler shift}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 For the observer at rest with our coordinate system $\fve{t} = (1,0,0,0)$ the frequency of the wave is just, 
 
@@ -1018,8 +1027,12 @@ background star?}
 
 \ejer{Deduce the standard Doppler effect for sound.} 
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 \subsection{Aberration}
 \label{Aberration}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 Light aberration is also a classical (pre-relativistic) phenomena which has also its relativistic counterpart.
 In fact was used for the second measurement of the light speed by Bradley in 1729.
