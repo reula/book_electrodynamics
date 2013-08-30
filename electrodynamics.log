@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013) (format=latex 2013.6.21)  28 AUG 2013 08:58
+This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013) (format=latex 2013.6.21)  30 AUG 2013 08:54
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -624,16 +624,16 @@ File: Figure/fig_21_scattering.pstex Graphic file (type eps)
 
 ]
 Chapter 15.
-[215] [216] [217] [218] [219] [220] [221] [222]
-(./Figure/fig_22_energy_1.pstex_t
+[215] [216] [217] [218] [219] [220] [221] (./Figure/fig_22_energy_1.pstex_t
 File: Figure/fig_22_energy_1.pstex Graphic file (type eps)
- <Figure/fig_22_energy_1.pstex>) [223]
-(./Figure/fig_22_energy_2.pstex_t
+
+<Figure/fig_22_energy_1.pstex>) [222] [223] (./Figure/fig_22_energy_2.pstex_t
 File: Figure/fig_22_energy_2.pstex Graphic file (type eps)
- <Figure/fig_22_energy_2.pstex>) [224]
-(./Figure/fig_22_energy_3.pstex_t
+
+<Figure/fig_22_energy_2.pstex>) [224] (./Figure/fig_22_energy_3.pstex_t
 File: Figure/fig_22_energy_3.pstex Graphic file (type eps)
- <Figure/fig_22_energy_3.pstex>)
+
+<Figure/fig_22_energy_3.pstex>)
 
 LaTeX Warning: Reference `eqn:div-T' on page 225 undefined on input line 525.
 
@@ -935,4 +935,4 @@ Here is how much of TeX's memory you used:
  957 hyphenation exceptions out of 8191
  32i,13n,24p,1052b,483s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on electrodynamics.dvi (337 pages, 1299808 bytes).
+Output written on electrodynamics.dvi (337 pages, 1299856 bytes).
