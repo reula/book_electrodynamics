@@ -56,7 +56,7 @@ So we assert that this will be our electric field for this observer.
 How do we obtain $\veB$ now? Out of $\fve{t}$ and $\fve{F}$ we  need to obtain another space vector, this can be done with the help of the completely antisymmetric tensor
 $\eps^{\mu\nu\sigma\rho}$ with $\eps^{0123}=-1$ in one of our Minkowskian Cartesian systems.~\footnote{
 One could choose the opposite sign, this corresponds to a change in the direction of one of the coordinate axis, that is to a parity transformation. 
-With this sign  $t^{\rho}\eps_{\rho,\mu\nu\sigma}$ is the conventional volume 3-form.} This is the Levi-Civita tensor in four dimensions. Once we have fixed the value of this component all other components are fixed because the antisymmetry of it.
+With this sign  $t^{\rho}\eps_{\rho\mu\nu\sigma}$ is the conventional volume 3-form.} This is the Levi-Civita tensor in four dimensions. Once we have fixed the value of this component all other components are fixed because the antisymmetry of it.
 With the help of this tensor we define,
 
 \[
@@ -85,19 +85,19 @@ F_{\mu\nu}=\left(
           =\left(
 			\begin{array}{cccc}
 			0 & -E_{1} & -E_{2} & -E_{3} \\
-			E_{1} & 0 &  B_{3} & -B_{2} \\
-			E_{2} & -B_{3} & 0 &  B_{1} \\
-			E_{3} &  B_{2} & -B_{1} & 0
+			E_{1} & 0 &  -B^{3} & B^{2} \\
+			E_{2} & B^{3} & 0 &  -B^{1} \\
+			E_{3} & -B^{2} & +B^{1} & 0
 			\end{array}
 		\right)
 \end{equation}
 %
-That is, $E_{i} = F_{i0}$, $B^{i} = \frac{1}{2}\eps^{ijk}F_{jk}$, $i,j,k=1\ldots 3$. 
+That is, $E_{i} = F_{i0}$, $B^{i} = \frac{-1}{2}\eps^{ijk}F_{jk}$, $i,j,k=1\ldots 3$. 
 }
 
 \ejer{ Check that $F_{ij}= \eps_{ijk}B^{k}$}
 
-\ejer{What are these components ${}^{\star}F_{i0}$? And these $\frac{1}{2}\eps^{ijk}{}^{\star}F_{jk}$?}
+\ejer{Find the components of ${}^{\star}F_{i0}$. To which vector corresponds $\frac{1}{2}\eps^{ijk}{}^{\star}F_{jk}$?}
 
 \ejer{Check that,
 
@@ -120,10 +120,10 @@ That is, $E_{i} = F_{i0}$, $B^{i} = \frac{1}{2}\eps^{ijk}F_{jk}$, $i,j,k=1\ldots
 		\right) \nonumber \\
                     &=&\left(
 			\begin{array}{cccc}
-			0 & -B_{1} & -B_{2} & -B_{3} \\
-			B_{1} & 0 &  E_{3} & -E_{2} \\
-			B_{2} & -E_{3} & 0 &  E_{1} \\
-			B_{3} &  E_{2} & -E_{1} & 0
+			0 & B^{1} & B^{2} & B^{3} \\
+			-B^{1} & 0 &  E_{3} & -E_{2} \\
+			-B^{2} & -E_{3} & 0 &  E_{1} \\
+			-B^{3} &  E_{2} & -E_{1} & 0
 			\end{array}
 		\right)
 \end{eqnarray}
@@ -155,7 +155,7 @@ Thus, since matter is vectorial in nature, we must have,
 
 \begin{equation}
 \label{eqn:Max-source}
-  \partial^{\mu} F_{\mu\nu} = -4\pi j_{\nu}
+  \partial^{\mu} F_{\mu\nu} = 4\pi j_{\nu}
 \end{equation}
 %
 and
@@ -187,13 +187,13 @@ then
 
 \ejer{Use \ref{eqn:Max_dd-expanded} and \ref{eqn:Max-source} to show that 
 \[
-\bo F_{\mu\nu} = -8\pi \partial_{[\mu} j_{\nu]}.
+\bo F_{\mu\nu} = 8\pi \partial_{[\mu} j_{\nu]}.
 \]
 }
 
 To see that they are indeed Maxwell's equations we write them in Cartesian coordinates, $x^{\mu}=(ct,x,y,z)$ (so that the metric is now
 $\eta_{\mu\nu} = diag(1,-1,-1,-1)$). Then $t^{\mu} = (1,0,0,0)$, is unitary, and we can write a 4-velocity vector as 
-$u_{\mu} = c\gamma(t_{\mu} + \frac{v_{\mu}}{c})$ (recalling that $t_{\mu} = (1,0,0,0)$)
+$u_{\mu} = \gamma(t_{\mu} + \frac{v_{\mu}}{c})$ (recalling that $t_{\mu} = (1,0,0,0)$)
 
 The zero component, $\nu=0$, of \ref{eqn:Max-source} is,
 
@@ -236,7 +236,11 @@ and choosing $i=1$, and $j=2$ we see that we get the third component of the firs
 So we see that the tensor $F_{\mu\nu}$ has all the information of Maxwell fields and also can encode in a very simple manner Maxwell's equations. It is called the Maxwell tensor, and
 it is the real four dimensional object behind the electromagnetic phenomena. It unifies in one entity all magnetic and electric phenomena in a natural way.
  
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ 
 \section{Invariants of Maxwell Tensor}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 Given, $F_{\mu\nu}$, $\eta_{\mu\nu}$, and $\eps^{\mu\nu\sigma\rho}$, how many independent scalars quantities can we make? They are important for, since they are
 coordinate independent can tell us quickly whether we are in presence of some type of solution or another. The quick answer is that there are just two basic invariants,
@@ -248,7 +252,7 @@ It is instructive, and we shall use this latter, to see their expression in term
 To get the expressions we first show that given a future-directed, unit time-like vector $\fve{t}$ there exist two vectors perpendicular to it such that the Maxwell tensor can be decomposed as follows, 
 
 \begin{equation}
-F^{\mu\nu} = -2 E^{[\mu} t^{\nu ]} - \eps^{\mu\nu}{}_{\sigma\rho} B^{\sigma} t^{\rho}
+F^{\mu\nu} = -2 E^{[\mu} t^{\nu ]} + \eps^{\mu\nu}{}_{\sigma\rho} B^{\sigma} t^{\rho}
 \end{equation}
 %
 Indeed, defining $E_{\mu} = F_{\mu\nu} t^{\nu}$ we see that $F^{\mu\nu}  + 2 E^{[\mu} t^{\nu]}$ is antisymmetric and perpendicular to $\fve{t}$, so it can be though to be an antisymmetric
@@ -261,7 +265,7 @@ F^{\mu\nu}  + 2 E^{[\mu} t^{\nu ]} = \tilde{\eps}^{\mu\nu}{}_{\sigma} B^{\sigma}
 %
 from which the above expression follows. Notice that here we have used the fact that $\tilde{\eps}^{\mu\nu\sigma} = t_{\rho} \eps^{\rho\mu\nu\sigma}$ is the Levi-Civita tensor in the three dimensional space perpendicular to $\fve{t}$.
 
-\ejer{Use the above expression of $\fve{F}$ to show that $B^{\mu} = -{}^{\star}F^{\mu\nu}t_{\nu}$. For that prove first that 
+\ejer{Use the above expression of $\fve{F}$ to show that $B^{\mu} = {}^{\star}F^{\mu\nu}t_{\nu}$. For that prove first that 
 \[
 \eps_{\mu\nu\sigma\rho}\eps^{\kappa\chi\sigma\rho} = -2(\delta_{\mu}{}^{\kappa} \delta_{\nu}{}^{\chi} -  \delta_{\nu}{}^{\kappa} \delta_{\mu}{}^{\chi}),
 \]
@@ -272,7 +276,7 @@ from which the above expression follows. Notice that here we have used the fact 
 \ejer{Show that 
 \begin{equation}
 \label{eqn:star-F}
-{}^{\star}F^{\mu\nu} = 2 B^{[\mu} t^{\nu ]} - \eps^{\mu\nu}{}_{\sigma\rho} E^{\sigma} t^{\rho}
+{}^{\star}F^{\mu\nu} = -2 B^{[\mu} t^{\nu ]} - \eps^{\mu\nu}{}_{\sigma\rho} E^{\sigma} t^{\rho}
 \end{equation}
 }
 %
@@ -391,7 +395,7 @@ by virtue of Maxwell's equations.
 Indeed,
 
 \begin{eqnarray}
-\label{eqn:div_T}
+\label{eqn:div-T}
  \partial_{\mu} T^{\mu}{}_{\nu} &=& \frac{-1}{4\pi}((\partial_{\mu}F^{\mu\sigma})F_{\nu\sigma} + F^{\mu\sigma} \partial_{\mu}F_{\nu\sigma} 
                                   - \frac{1}{4} \partial_{\nu}(F^{\sigma\rho}F_{\sigma\rho})) \nonumber \\
                                 &=& \frac{-1}{4\pi}(-4\pi j^{\sigma} F_{\nu\sigma} + F^{\mu\sigma}(\partial_{\mu} F_{\nu\sigma} - \frac{1}{2}\partial_{\nu}F_{\mu\sigma})) \nonumber \\
@@ -640,7 +644,11 @@ making the appropriate substitutions, of course. They shall be used latter in an
 
 \ejer{Find the angular momentum flux. Find the total torque an electromagnetic field exerts over a static source in terms of a surface integral.}
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 \section{Killing Vector Fields in Minkowski space-time.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
 A \textbf{killing vector field}~\index{killing vector field} in Minkowski space-time is a vector field, $\fve{k}$, which satisfies,
@@ -649,9 +657,9 @@ A \textbf{killing vector field}~\index{killing vector field} in Minkowski space-
  \partial_{(\mu} k_{\nu)} = 0.
 \]
 
-In the presiding section we have seen that there is at least ten (10) of them which are linearly independent, four (4), are just constant vectors, taking a constant time-like vector $\fve{t}$, we can split the remaining six into three (3) infinitesimal rotations, given by $A^{\mu\nu} = t^{\mu}e_i^{\nu}$ where the vectors $\fve{e}_i$ represent the rotation axis, which for simplicity we take to be three ortonormal space-like vectors perpendicular to $\fve{t}$, and three (3) \textbf{boosts}~\index{boosts}, which we take to be, those vectors obtained from $A^{\mu\nu} = e_i^{\mu}e_j^{\nu}$, $i\neq j$. They are just proper infinitesimal Lorentz transformations. 
+In the presiding section we have seen that there is at least ten (10) of them which are linearly independent, four (4), are just constant vectors, taking a constant time-like vector $\fve{t}$, we can split the remaining six into three (3) infinitesimal rotations, given by $A^{\mu\nu} = t^{\mu}e_i^{\nu}$ where the vectors $\fve{e}_i$ represent the rotation axis, which for simplicity we take to be three ortonormal space-like vectors perpendicular to $\fve{t}$, and three (3) \textbf{boosts}~\index{boosts}, which we take to be, those vectors obtained from $A^{\mu\nu} = e_i^{\mu}e_j^{\nu}$, $i\neq j$. They are just proper infinitesimal Lorentz transformations along a 2-plane perpendicular to both frame vectors. 
 
-These vectors represent symmetries of the space-time and so are related to conserved quantities. So it is important to know how many of them there are, for we wil have as many conserved quantities as Killing vectors. 
+These vectors represent symmetries of the space-time and so are related to conserved quantities. So it is important to know how many of them there are, for we will have as many conserved quantities as Killing vectors. 
 
 To see this, we shall the following argument \cite{Geroch-KD}: note that if we define
 
@@ -683,14 +691,17 @@ So we see that these are all possible (up to linear constant combinations) infin
 Prove that if a Killing vector field vanishes at a point together with its first derivatives then it is the trivial vector field.
 }
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \subsection{Conformal Killing Vector Fields.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 Electrodynamics has further symmetries that come from the fact that the energy momentum tensor is trace free ($T^{\mu\nu}\eta_{\mu\nu}=0$).
 Indeed, computing
 
 \[
- \partial_{\mu}(T^{\mu\nu}k_{\nu}) = (\partial_{\mu}T{\mu\nu})k_{\nu} + T^{\mu\nu}\partial_{\mu}k_{\nu},
+ \partial_{\mu}(T^{\mu\nu}k_{\nu}) = (\partial_{\mu}T^{\mu\nu})k_{\nu} + T^{\mu\nu}\partial_{\mu}k_{\nu},
 \]
 we see that not only the last term vanishes when $\partial_{(\mu}k_{\nu)}$ vanishes, but also if it is proportional to $\eta_{\mu\nu}$, that is
 
@@ -717,10 +728,10 @@ and obtain,
 %
 where we have defined $L_{\mu}:= \partial_{\mu}\phi$.
 
-Taking another derivative and antisymetrizing we get, 
+Taking another derivative and anti-symetrizing we get, 
 
 \[
- 0=\partial_{[\rho}\partial_{\sigma]} = \frac{1}{2}[\eta_{\sigma\nu} \partial_{\rho}L_{\mu} - \eta_{\sigma\mu}\partial_{\rho}L_{\nu} - \eta_{\rho\nu}\partial_{\sigma}L_{\mu} + \eta_{\rho\mu}\partial_{\sigma}L_{\nu}].
+ 0=\partial_{[\rho}\partial_{\sigma]}L_{\mu\nu} = \frac{1}{2}[\eta_{\sigma\nu} \partial_{\rho}L_{\mu} - \eta_{\sigma\mu}\partial_{\rho}L_{\nu} - \eta_{\rho\nu}\partial_{\sigma}L_{\mu} + \eta_{\rho\mu}\partial_{\sigma}L_{\nu}].
 \]
 %
 Contracting with $\eta^{\sigma\rho}$ we get, 
@@ -735,7 +746,7 @@ from which it follows that
   \partial_{\rho}L_{\mu} = 0.
 \]
 %
-Thus we have another five posibilities, namely we can give the value of $\phi$ at some point and the constants $L_{\mu}$ and obtain 5 extra conformal killing vector fields.
+Thus we have another five possibilities, namely we can give the value of $\phi$ at some point and the constants $L_{\mu}$ and obtain 5 extra conformal killing vector fields.
 
 If we take $\phi=4$, and $L_{\mu}=0$ we get, $\partial_{\mu}k_{\nu} = \eta_{\mu\nu}$ which can be integrated to give, 
 
@@ -745,35 +756,37 @@ If we take $\phi=4$, and $L_{\mu}=0$ we get, $\partial_{\mu}k_{\nu} = \eta_{\mu\
 %
 this corresponds to a infinitesimal \textbf{dilation}~\index{dilation} or scale symmetry, namely a transformation which changes the units of time and space in the same way.
 
-If we choose at a point $\phi=0$, and some value for $L_{\mu}$, then we have, 
-
-\[
-\partial_{\sigma} L_{\mu\nu} = \eta_{\sigma \nu} L_{\mu} - \eta_{\sigma \mu} L_{\nu} 
-\]
-%
-which implies, 
+If we choose at a point $\phi=0$, (and set it as the coordinate origin), and some value for $L_{\mu}$, then we have, 
 
 \[
  \phi = L_{\mu}x^{\mu},
 \]
 %
-and
+and, 
 
 \[
- L_{\mu\nu} = 2L_{[\mu} x_{\nu]},
+\partial_{\sigma} L_{\mu\nu} = \eta_{\sigma \nu} L_{\mu} - \eta_{\sigma \mu} L_{\nu} 
 \]
 %
-and so, 
+which can be integrated to,
 
 \[
- \partial_{\mu}k_{\nu} = L_{\mu\nu} + \phi \eta_{\mu\nu}  = 2L_{[\mu} x_{\nu]} + \eta_{\mu\nu}L_{\sigma}x^{\sigma}. 
+ L_{\mu\nu} = 2L_{[\mu} x_{\nu]}.
 \]
 %
-which can be integrated to, 
+Thus,
+
+\[
+ \partial_{\mu}k_{\nu} = L_{\mu\nu} + \phi \eta_{\mu\nu}  = 2L_{[\mu} x_{\nu]} + \eta_{\mu\nu}L_{\sigma}x^{\sigma},
+\]
+%
+which in turn can be integrated to, 
 
 \[
  k_{\nu} = L_{\sigma}x^{\sigma}x_{\nu} - \frac{1}{2}x_{\sigma}x^{\sigma}L_{\nu}.
 \]
+%
+This completes the set of space-time symmetries of Maxwell's equations.  
 
 \end{document}
 

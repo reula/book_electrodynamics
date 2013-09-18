@@ -30,7 +30,7 @@ and
 %
 While there has be numerous experiments trying to detect sources for the second equations, notably magnetic monopoles, none of them have give any positive
 result. The tendency of theoretical physicists is to think about the second equation as intrinsically sourceless and in that case as acting as a {\sl integrability
-condition} or {\sl compatibility condition} to the existence of another field of a more fundamental character as the tensor $\fve{F}$, namely the existence
+condition} or {\sl compatibility condition} to the existence of another field of a more fundamental character than the tensor $\fve{F}$, namely the existence
 of a 4-vector, $\fve{A}$, such that 
 \begin{equation}
  \label{eqn:vector-potiential}
@@ -46,10 +46,10 @@ Indeed, it easily follows, from the fact that partial derivatives commute, that
 and we have seen that this equation is equivalent to \ref{eqn:Max_sFree}, so that this way we have already {\sl solved} one of Maxwell's equations and
 we can concentrate on the other. 
 
-It can be shown that if a field $F_{\mu\nu}$ satisfies
+It can be further shown that if a field $F_{\mu\nu}$ satisfies,
 
 \[
- \partial_{[\mu} F_{\nu \sigma]} = 0
+ \partial_{[\mu} F_{\nu \sigma]} = 0,
 \]
 %
 namely \ref{eqn:Max_sFree}, then locally there always exists a vector potential, $A_{\mu}$, in fact infinitely many, such that \ref{eqn:vector-potiential} holds.
@@ -69,23 +69,23 @@ So the physical field is not the 4-vector $\fve{A}$ but an \textbf{equivalence c
 if their difference is the gradient of some function, $A_{\mu} - \tilde{A}_{\mu} = \partial_{\mu} \lambda$. 
 So we arrive at something new in physics, a physically relevant entity is not a tensor field, but an equivalent class of them. To some extent we have a similar situation for the 
 scalar potential in electrostatics, since it was defined at the energy difference needed to carry a charge between two points it has an indeterminacy of an overall constant.
-Here the indeterminacy depends from point to point, it is not the 4-vector $\fve{A}$ which has a meaning, but only the equivalent class two which it corresponds.
+Here the indeterminacy depends from point to point, it is not the 4-vector $\fve{A}$ which has a meaning, but only the equivalent class to which it corresponds.
 All physically relevant quantities we measure have to be independent of this freedom, that is, they have to be functions on the equivalent class.
 
-\ejer{Given a constant unit time-like vector $\fve{t}$ define $A^{\mu} = \phi t^{\mu} + \tilde{A}^{\mu}$ that is, $\phi=A^{0}=-\fve{A}\cdot\fve{t}=-A_{0}$ and 
+\ejer{Given a constant unit time-like vector $\fve{t}$ define $A^{\mu} = -\phi t^{\mu} + \tilde{A}^{\mu}$ that is, $\phi=A^{0}=\fve{A}\cdot\fve{t}=A_{0}$ and 
 $\fve{\tilde{A}}\cdot \fve{t}=0$. 
-Check that 
+Check that,
 \[
  B^{\mu} = \tilde{\eps}^{\mu\nu\sigma} \partial_{\nu}A_{\sigma}:=  t_{\rho}\eps^{\rho\mu\nu\sigma} \partial_{\nu}A_{\sigma},
 \]
 %
 and
 \[
- E_{\mu} = - \partial_{\mu} \phi -t_{\mu} \partial_{0}\phi + \partial_{0} \tilde{A}_{\mu} = - \tilde{\partial}_{\mu} \phi + \partial_{0} \tilde{A}_{\mu} .
+ E_{\mu} = \partial_{\mu} \phi -  t_{\mu} \partial_{0}\phi - \partial_{0} \tilde{A}_{\mu} = \tilde{\partial}_{\mu} \phi - \partial_{0} \tilde{A}_{\mu} .
 \]
 %
 Where $\tilde{}$ means projection to the simultaneity surface. 
-Check explicitly that both vectors are gauge invariant.
+Check explicitly that both vectors are gauge invariant. Notice that with this definition $\veE = -\grad \phi$, consistent with the usual definition.
 }
 
 
@@ -94,17 +94,21 @@ Check explicitly that both vectors are gauge invariant.
 We now concentrate in the remaining Maxwell equation, \ref{eqn:Max-s}, which in terms of $\fve{A}$ becomes, 
 
 \begin{equation}
- \partial^{\mu} F_{\mu\nu} = \partial^{\mu}(\partial_{\mu} A_{\nu} - \partial_{\nu}A_{\mu}) = \bo A_{\nu} - \partial_{\nu}(\partial^{\mu}A_{\mu}) = -4\pi J_{\nu}
+ \partial^{\mu} F_{\mu\nu} = \partial^{\mu}(\partial_{\mu} A_{\nu} - \partial_{\nu}A_{\mu}) = \bo A_{\nu} - \partial_{\nu}(\partial^{\mu}A_{\mu}) = 4\pi J_{\nu}
 \end{equation}
 %
 This equation is not an evolution equation in the sense discussed for Maxwell's equations in the three dimensional formulation. This follows easily from the fact that
 $\fve{A}$ has a gauge freedom, or indeterminacy, indeed if we substitute $A_{\nu}$ by $A_{\nu}+\partial_{\nu}\lambda$ where $\lambda$ is any arbitrary function in space-time, we obtain the same 
 tensor $\fve{F}$ and so if  $A_{\nu}$ satisfied the above equation so does $A_{\nu}+\partial_{\nu}\lambda$. Since $\lambda$ is arbitrary it can not be determined from any initial data given at any $t=t_0$ hypersurface. 
-Indeed,  choosing a $\lambda$ function which is identically zero in a whole neighborhood of such hypersurface but is non-vanishing latter in time we obtain two potential vectors which are identical in a whole neighborhood of the hypersurface $t=t_0$, but differ at late times.
+Indeed,  choosing a $\lambda$ function which is identically zero in a whole neighbourhood of such hypersurface but is non-vanishing latter in time we obtain two potential vectors which are identical in a whole neighbourhood of the hypersurface $t=t_0$, but differ at late times.
 Thus, to obtain a deterministic evolution equation, an evolution equation which will give a unique solutions for given initial data, we must find a way to eliminate the gauge freedom, that is fix a gauge. 
-There are three favorite ways of doing this, and we shall see them in the sections that follow.
+There are at least three interesting ways of doing this, and we shall see them in the sections that follow.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \subsection{Lorentz Gauge}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 We choose among all equivalent 4-potentials those which satisfy
 
@@ -133,18 +137,18 @@ can prescribe the value of $\lambda$ and of $\partial_0 \lambda$ at some $t=t_0$
 For this choice of gauge Maxwell's equations reduces to just the  wave equation, 
 
 \begin{equation}
- \bo A^{\mu} = -4\pi j^{\mu}.
+ \bo A^{\mu} = 4\pi j^{\mu}.
 \end{equation}
 %
-So we know that giving $j^{\mu}$ in space-time, and the values of $A^{\mu}$ and $\partial_0 A^{\mu}$ at $t=t_0$ there will be a unique solution to the above equation, namely a unique $\fve{A}$ in
-the whole space-time. Does the tensor $\fve{F}$ built out of this vector potential, $\fve{A}$ satisfies Maxwell's equations?
+So we know that giving $j^{\mu}$ in space-time, and the values of $A^{\mu}$ and $\partial_0 A^{\mu}$ at $t=t_0$ there will be a unique solution to the above equation, namely a unique $\fve{A}$ in the whole space-time. 
+Does the tensor $\fve{F}$ built out of this vector potential, $\fve{A}$ satisfies Maxwell's equations?
 For that we need to see that our $\fve{A}$ so constructed satisfies the gauge we imposed on the equation, namely we have to check whether \ref{eqn:Lorentz-gauge} holds.
 
 To see that take the 4-divergence of the above equation to obtain,
 
 
 \begin{equation}
- \partial_{\mu} \bo A^{\mu} = \bo \partial_{\mu}A^{\mu} = -4\pi \partial_{\mu}j^{\mu}=0.
+ \partial_{\mu} \bo A^{\mu} = \bo \partial_{\mu}A^{\mu} = 4\pi \partial_{\mu}j^{\mu}=0.
 \end{equation}
 %
 So if we can prescribe initial data so that $\partial_{\mu}A^{\mu}=0$ and $\partial_0\partial_{\mu}A^{\mu}=0$ at $t=t_0$, then uniqueness of the solutions to the 
@@ -153,7 +157,7 @@ Thus consistency of the gauge fixing implies that not all initial data can be pr
 
 \begin{eqnarray}
  \partial_0 A^0|_{t=t_0} &=& -(\partial_i A^i) |_{t=t_0} =- \partial_i (A^i|_{t=t_0}) \nonumber \\
- \partial_0^2 A^0 |_{t=t_0} &=& (-\bo A^0 + \Delta A^0) |_{t=t_0} = (4\pi \rho + \Delta A^0) |_{t=t_0} = 4\pi \rho|_{t=t_0} + \Delta (A^0|_{t=t_0}).
+ \partial_0^2 A^0 |_{t=t_0} &=& (\bo A^0 + \Delta A^0) |_{t=t_0} = (4\pi \rho + \Delta A^0) |_{t=t_0} = 4\pi \rho|_{t=t_0} + \Delta (A^0 |_{t=t_0}).
 \end{eqnarray}
  %
 On the other hand, 
@@ -183,9 +187,11 @@ So in this gauge the free initial data for Maxwell's are the pairs $(A^i,\partia
 %
 }
 
-
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \subsection{Coulomb Gauge}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 In this case the gauge fixing is done by requiring,
 
@@ -199,17 +205,17 @@ This gauge is not space-time invariant, but it is very convenient in some calcul
 In this case  the equations become,
 
 \begin{equation}
- \partial^{\mu} F_{\mu\nu} = \partial^{\mu}(\partial_{\mu} A_{\nu} - \partial_{\nu}A_{\mu}) = \bo A_{\nu} - \partial_{\nu}(\partial_{0}A^{0}) = -4\pi J_{\nu}
+ \partial^{\mu} F_{\mu\nu} = \partial^{\mu}(\partial_{\mu} A_{\nu} - \partial_{\nu}A_{\mu}) = \bo A_{\nu} - \partial_{\nu}(\partial_{0}A^{0}) = 4\pi J_{\nu}
 \end{equation}
 %
 and so, in components we have, 
 
 \begin{eqnarray}
- \partial^0\partial_0 A^0 + \partial^i \partial_i A^0 - \partial^0 \partial_0 A^0 &=& \partial^i\partial_i A^0 = -4\pi \rho \nonumber \\
- \bo A^i - \partial^i (\partial_0A^0) &=& - 4\pi j^i 
+ \partial^0\partial_0 A^0 - \partial^i \partial_i A^0 - \partial^0 \partial_0 A^0 &=& - \partial^i\partial_i A^0 = 	4\pi \rho \nonumber \\
+ \bo A^i - \partial^i (\partial_0A^0) &=&  4\pi j^i 
 \end{eqnarray}
 %
-In this gauge one solves for $A^0$  at each time slice, t, using the first equation above and then plugs the result into the second equations as a source to
+In this gauge one solves for $A^0$  at each time slice, $t=const.$ using the first equation above and then plugs the result into the second equations as a source to
 solve for $A^i$.
 
 The consistency of the gauge fixing condition is granted by requiring for the initial conditions for the second equation $(A^i, \partial_0 A^i)|_{t=t_0}$
@@ -219,16 +225,15 @@ that they satisfy,
 \label{eqn:gauge-Coulomb-init-cond}
   \partial_i A^i|_{t=t_0} = \partial_i (\partial_0 A^i)|_{t=t_0} = 0.
 \end{equation}
-
-
+%
 Indeed, we have,
 
 \begin{eqnarray}
  \bo \partial_i A^i &=& \partial_i \bo A^i \nonumber \\
-                    &=& \partial_i \partial^i (\partial_0 A^0) - 4\pi \partial_i j^i  \nonumber \\
-                    &=& \partial_0 \partial_i \partial^i A^0 - 4\pi \partial_i j^i  \nonumber \\
-                    &=& -4\pi \partial_0 \rho - 4\pi \partial_i j^i  \nonumber \\
-                    &=& -4\pi \partial_{\mu}j^{\mu}  \nonumber \\
+                    &=& \partial_i \partial^i (\partial_0 A^0) + 4\pi \partial_i j^i  \nonumber \\
+                    &=& \partial_0 \partial_i \partial^i A^0 + 4\pi \partial_i j^i  \nonumber \\
+                    &=& 4\pi \partial_0 \rho + 4\pi \partial_i j^i  \nonumber \\
+                    &=& 4\pi \partial_{\mu}j^{\mu}  \nonumber \\
                     &=& 0.
 \end{eqnarray}
 %
@@ -273,16 +278,19 @@ So this vector potential initially satisfies Coulomb gauge.
 
 }
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \subsection{Temporal Gauge}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 In this case the gauge fixing is done requiring that $A^0:=0$.
 
 In this case the equations become, 
 
 \begin{eqnarray}
- \partial_0 (\partial_i A^i) &=& -4\pi \rho \nonumber \\
- \bo A^i - \partial^i (\partial_j A^j) &=& - 4\pi j^i,
+ \partial_0 (\partial_i A^i) &=& 4\pi \rho \nonumber \\
+ \bo A^i - \partial^i (\partial_j A^j) &=& 4\pi j^i,
 \end{eqnarray}
 %
 so the first equation can be integrated in time to find $\partial_i A^i$, this value can then be inserted into the second equation and then this one is solved for $A^i$.

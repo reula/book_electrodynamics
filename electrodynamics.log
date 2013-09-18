@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013) (format=latex 2013.6.21)  30 AUG 2013 09:06
+This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013) (format=latex 2013.6.21)  18 SEP 2013 14:47
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -633,20 +633,12 @@ File: Figure/fig_22_energy_2.pstex Graphic file (type eps)
 <Figure/fig_22_energy_2.pstex>) [224] (./Figure/fig_22_energy_3.pstex_t
 File: Figure/fig_22_energy_3.pstex Graphic file (type eps)
 
-<Figure/fig_22_energy_3.pstex>)
-
-LaTeX Warning: Reference `eqn:div-T' on page 225 undefined on input line 525.
-
-[225]
-Overfull \hbox (2.27502pt too wide) in alignment at lines 572--579
+<Figure/fig_22_energy_3.pstex>) [225]
+Overfull \hbox (2.27502pt too wide) in alignment at lines 576--583
  [][][] []
  []
 
-[226] [227]
-
-LaTeX Warning: Citation `Geroch-KD' on page 228 undefined on input line 656.
-
-[228] [229]) (./chap23.tex [230]
+[226] [227] [228] [229]) (./chap23.tex [230]
 Chapter 16.
 [231
 
@@ -918,7 +910,9 @@ Chapter 23.
 
 ]
 Chapter 24.
-[335] [336]) [337] (./electrodynamics.aux)
+[335] [336]) (./electro-bib.tex [337] [338
+
+]) [339] (./electrodynamics.aux)
 
 LaTeX Warning: There were undefined references.
 
@@ -927,12 +921,12 @@ LaTeX Warning: There were multiply-defined labels.
 
  ) 
 Here is how much of TeX's memory you used:
- 3495 strings out of 493316
- 47478 string characters out of 6137930
- 107007 words of memory out of 5000000
+ 3498 strings out of 493316
+ 47520 string characters out of 6137930
+ 106969 words of memory out of 5000000
  6482 multiletter control sequences out of 15000+600000
  150342 words of font info for 116 fonts, out of 8000000 for 9000
  957 hyphenation exceptions out of 8191
  32i,13n,24p,1052b,483s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on electrodynamics.dvi (337 pages, 1299932 bytes).
+Output written on electrodynamics.dvi (339 pages, 1301464 bytes).
