@@ -16,7 +16,7 @@
 }}}}
 \put(1936,-916){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.53,.81,1}$\fve{k}$}%
 }}}}
-\put(3151,-1681){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.53,.81,1}$\frac{2}{3}\fve{k}$}%
+\put(3151,-1681){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{.53,.81,1}$\alpha\fve{k}$}%
 }}}}
 \put(3151,-916){\makebox(0,0)[lb]{\smash{{\SetFigFont{8}{9.6}{\rmdefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,0}$\fve{\tilde{u}}$}%
 }}}}

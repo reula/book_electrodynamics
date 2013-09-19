@@ -72,7 +72,7 @@ We can represent the solutions in the following figure, \ref{fig:Planes} the ten
 \begin{figure}[htbp]
   \begin{center}
     \input{Figure/fig_25_plane.pstex_t}
-    \caption{Level surfaces of $s:= k_{\mu}x^{\mu} + s_{0}$  }
+    \caption{Level surfaces of $s:= k_{\mu}x^{\mu} + s_{0}$ for a non-null vector $\fve{k}$. }
     \label{fig:Planes}
   \end{center}
 \end{figure}
@@ -117,7 +117,7 @@ So we see that this solutions are very special indeed.
 It is interesting to compute the energy-momentum tensor of this solution,
 
 \begin{equation}
- T^{\mu\nu} = \frac{1}{2\pi}(k^{\mu} v^{\sigma} - k^{\sigma} v^{\mu})k^{\nu} v_{\sigma} = \frac{1}{2\pi}k^{\mu}k^{\nu}v^{\sigma}v_{\sigma}.
+ T^{\mu\nu} = \frac{-1}{2\pi}(k^{\mu} v^{\sigma} - k^{\sigma} v^{\mu})k^{\nu} v_{\sigma} = \frac{-1}{2\pi}k^{\mu}k^{\nu}v^{\sigma}v_{\sigma}.
 \end{equation}
 %
 Thus, the momentum any observer with 4-velocity $\fve{u}$ would assign to this solution is, 
@@ -127,18 +127,20 @@ Thus, the momentum any observer with 4-velocity $\fve{u}$ would assign to this s
 \]
 %
 So it is a null vector, $p^{\mu}p_{\mu}=0$. 
-Furthermore notice that $v^{\sigma}v_{\sigma} \geq 0$, vanishing only if $\fve{v}$ is proportional to $\fve{k}$ in which case $\fve{F}$ vanishes.
+Furthermore notice that $v^{\sigma}v_{\sigma} \leq 0$, vanishing only if $\fve{v}$ is proportional to $\fve{k}$ in which case $\fve{F}$ vanishes.
 So the waves always carry energy-momentum at it is on the form of a null four-vector.
-
-\ejer{Check that last assertion by choosing a Cartesian base so that $k^{\mu} = \omega(\hat{t}^{\mu} + \hat{x}^{\mu})$ and so we have, 
-$\hat{t}^{\mu}v_{\mu} = - \hat{x}^{\mu}v_{\mu}$. Write now the metric in this base and compute  $v^{\sigma}v_{\sigma}$.
-}
+If $\fve{k}$ is future directed, then the speak about a plane wave moving into the future.
 
 Energy flux, which is proportional to Poynting vector, is given by the space component of $p^{\mu}$, namely, writing $k_{\mu} = \omega(u_{\mu} + \hat{k}_{\mu})$
 
 \[
-  p^{\mu}_{\perp} = \frac{-\omega}{2\pi}v^{\sigma}v_{\sigma}k^{\nu}u_{\nu}\; \hat{k}^{\mu}
+  p^{\mu}_{\perp} = \frac{\omega}{2\pi}v^{\sigma}v_{\sigma}k^{\nu}u_{\nu}\; \hat{k}^{\mu}
 \]
+
+\ejer{Check that $v^{\sigma}v_{\sigma} \leq 0$ by choosing a Cartesian base so that $k^{\mu} = \omega(\hat{t}^{\mu} + \hat{x}^{\mu})$ and so we have, 
+$\hat{t}^{\mu}v_{\mu} = - \hat{x}^{\mu}v_{\mu}$. Write now the metric in this base and compute  $v^{\sigma}v_{\sigma}$.
+}
+
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -146,27 +148,26 @@ Energy flux, which is proportional to Poynting vector, is given by the space com
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-Notice that since $\fve{v} = \fve{v}(s)$
+Notice that since $\fve{v} = \fve{v}(s)$, given a 4-vector potential we must have,
 
 \[
  F_{\mu\nu} = 2 k_{[\mu}v_{\nu]} = 2 \partial_{[\mu} A_{\nu]},
 \]
 %
-where
+so,
 
 \[
- A_{\nu}' = v_{\nu}
+ A_{\nu}' = v_{\nu}.
 \]
 %
-that is a first integral of the vector $\fve{v}$. Since $\fve{v}$ is perpendicular to $\fve{k}$ we can choose the integration constants so that $\fve{A}$ is also perpendicular
-to it. Notice that 
+That is the vector potential is a first integral of the vector $\fve{v}$. Since $\fve{v}$ is perpendicular to $\fve{k}$ we can choose the integration constants so that $\fve{A}$ is also perpendicular to it,
 
 \[
- \partial_{\mu}A^{\mu} = k_{\mu} v^{\mu} = 0,
+ \partial_{\mu}A^{\mu} = k_{\mu} v^{\mu} = 0.
 \]
 %
-so this 4-potential is in Lorentz gauge! The freedom we have in adding to $\fve{v}$ a vector proportional to $\fve{k}$ is just the freedom to add to $\fve{A}$ the differential 
-of a function which depends only on $s$, and those are just (plane) solutions to the wave equation, so just the freedom one has on the choice of Lorentz gauges.~\footnote{
+So this 4-potential is in Lorentz gauge! The freedom we have in adding to $\fve{v}$ a vector proportional to $\fve{k}$ is just the freedom to add to $\fve{A}$ the differential 
+of a function which depends only on $s$, and those are just (plane) solutions to the wave equation, so it is just the freedom one has on the choice of Lorentz gauges.~\footnote{
 One can of course choose other gauge functions solutions to the wave equation which do not satisfy the plane symmetry, but we are restricting attention here only to the ones that do.}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
