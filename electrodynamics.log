@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013) (format=latex 2013.6.21)  18 SEP 2013 14:47
+This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013) (format=latex 2013.6.21)  19 SEP 2013 20:07
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -258,9 +258,9 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 ] (./electrodynamics.lof [9]
 [10]
 LaTeX Font Info:    Font shape `U/lasy/b/n' in size <8> not available
-(Font)              Font shape `U/lasy/m/n' tried instead on input line 104.
+(Font)              Font shape `U/lasy/m/n' tried instead on input line 102.
 LaTeX Font Info:    Font shape `U/lasy/b/n' in size <6> not available
-(Font)              Font shape `U/lasy/m/n' tried instead on input line 104.
+(Font)              Font shape `U/lasy/m/n' tried instead on input line 102.
  [11])
 \tf@lof=\write5
 \openout5 = `electrodynamics.lof'.
@@ -658,23 +658,36 @@ File: Figure/fig_25_null_plane.pstex Graphic file (type eps)
  <Figure/fig_25_null_plane.pstex>) [244]
 [245] [246] (./Figure/fig_25_null_flag.pstex_t
 File: Figure/fig_25_null_flag.pstex Graphic file (type eps)
- <Figure/fig_25_null_flag.pstex>) [247] (./Figure/fig_25_space_view.pstex_t
+ <Figure/fig_25_null_flag.pstex>) [247]
+Overfull \hbox (6.63531pt too wide) in paragraph at lines 241--246
+\T1/lmr/m/n/12 the mag-netic field is per-pen-dic-u-lar to it and to $[]$, and 
+of the same mag-ni-tude, $[]\OT1/lmr/m/n/12 ([]\OML/lmm/m/it/12 ; []\OT1/lmr/m/
+n/12 )[]$\T1/lmr/m/n/12 ,
+ []
+
+(./Figure/fig_25_space_view.pstex_t
 File: Figure/fig_25_space_view.pstex Graphic file (type eps)
- <Figure/fig_25_space_view.pstex>)
-[248]
+ <Figure/fig_25_space_view.pstex>) [248]
 Overfull \hbox (99.32133pt too wide) has occurred while \output is active
 \T1/lmr/m/sl/12 18.6.  COVARIANT BOUNDARY CONDITIONS FOR SUPERCONDUCTORS AND TO
 TAL REFLEXION \T1/lmr/m/n/12 249
  []
 
-[249] [250] (./Figure/fig_25_reflexion.pstex_t
+[249] (./Figure/fig_25_reflexion.pstex_t
 File: Figure/fig_25_reflexion.pstex Graphic file (type eps)
  <Figure/fig_25_reflexion.pstex>)
-Overfull \hbox (0.83849pt too wide) in paragraph at lines 392--392
+[250]
+Overfull \hbox (99.32133pt too wide) has occurred while \output is active
+\T1/lmr/m/sl/12 18.6.  COVARIANT BOUNDARY CONDITIONS FOR SUPERCONDUCTORS AND TO
+TAL REFLEXION \T1/lmr/m/n/12 251
+ []
+
+[251]
+Overfull \hbox (0.83849pt too wide) in paragraph at lines 408--408
 []\T1/lmr/bx/n/17.28 Monochromatic Waves and Fourier De-com-po-si-tion 
  []
 
-[251] [252] [253]) (./chap26.tex [254]
+[252] [253]) (./chap26.tex [254]
 Chapter 19.
 
 LaTeX Warning: Reference `fig:ResCav' on page 255 undefined on input line 16.
@@ -921,12 +934,12 @@ LaTeX Warning: There were multiply-defined labels.
 
  ) 
 Here is how much of TeX's memory you used:
- 3498 strings out of 493316
- 47520 string characters out of 6137930
- 106969 words of memory out of 5000000
- 6482 multiletter control sequences out of 15000+600000
+ 3499 strings out of 493316
+ 47534 string characters out of 6137930
+ 106982 words of memory out of 5000000
+ 6483 multiletter control sequences out of 15000+600000
  150342 words of font info for 116 fonts, out of 8000000 for 9000
  957 hyphenation exceptions out of 8191
  32i,13n,24p,1052b,483s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on electrodynamics.dvi (339 pages, 1301464 bytes).
+Output written on electrodynamics.dvi (339 pages, 1301568 bytes).
