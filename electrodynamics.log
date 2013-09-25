@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013) (format=latex 2013.6.21)  24 SEP 2013 22:31
+This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013) (format=latex 2013.6.21)  25 SEP 2013 13:23
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -682,7 +682,7 @@ TAL REFLEXION \T1/lmr/m/n/12 251
  []
 
 [251]
-Overfull \hbox (0.83849pt too wide) in paragraph at lines 422--422
+Overfull \hbox (0.83849pt too wide) in paragraph at lines 441--441
 []\T1/lmr/bx/n/17.28 Monochromatic Waves and Fourier De-com-po-si-tion 
  []
 
@@ -941,4 +941,4 @@ Here is how much of TeX's memory you used:
  957 hyphenation exceptions out of 8191
  32i,13n,24p,1052b,483s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on electrodynamics.dvi (339 pages, 1303188 bytes).
+Output written on electrodynamics.dvi (339 pages, 1304340 bytes).
