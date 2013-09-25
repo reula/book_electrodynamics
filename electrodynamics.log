@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013) (format=latex 2013.6.21)  19 SEP 2013 20:07
+This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013) (format=latex 2013.6.21)  24 SEP 2013 22:31
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -624,17 +624,17 @@ File: Figure/fig_21_scattering.pstex Graphic file (type eps)
 
 ]
 Chapter 15.
-[215] [216] [217] [218] [219] [220] [221] (./Figure/fig_22_energy_1.pstex_t
+[215] [216] [217] [218] [219] [220] [221] [222]
+(./Figure/fig_22_energy_1.pstex_t
 File: Figure/fig_22_energy_1.pstex Graphic file (type eps)
-
-<Figure/fig_22_energy_1.pstex>) [222] [223] (./Figure/fig_22_energy_2.pstex_t
+ <Figure/fig_22_energy_1.pstex>) [223]
+(./Figure/fig_22_energy_2.pstex_t
 File: Figure/fig_22_energy_2.pstex Graphic file (type eps)
-
-<Figure/fig_22_energy_2.pstex>) [224] (./Figure/fig_22_energy_3.pstex_t
+ <Figure/fig_22_energy_2.pstex>) [224]
+(./Figure/fig_22_energy_3.pstex_t
 File: Figure/fig_22_energy_3.pstex Graphic file (type eps)
-
-<Figure/fig_22_energy_3.pstex>) [225]
-Overfull \hbox (2.27502pt too wide) in alignment at lines 576--583
+ <Figure/fig_22_energy_3.pstex>) [225]
+Overfull \hbox (2.27502pt too wide) in alignment at lines 598--605
  [][][] []
  []
 
@@ -659,7 +659,7 @@ File: Figure/fig_25_null_plane.pstex Graphic file (type eps)
 [245] [246] (./Figure/fig_25_null_flag.pstex_t
 File: Figure/fig_25_null_flag.pstex Graphic file (type eps)
  <Figure/fig_25_null_flag.pstex>) [247]
-Overfull \hbox (6.63531pt too wide) in paragraph at lines 241--246
+Overfull \hbox (6.63531pt too wide) in paragraph at lines 245--250
 \T1/lmr/m/n/12 the mag-netic field is per-pen-dic-u-lar to it and to $[]$, and 
 of the same mag-ni-tude, $[]\OT1/lmr/m/n/12 ([]\OML/lmm/m/it/12 ; []\OT1/lmr/m/
 n/12 )[]$\T1/lmr/m/n/12 ,
@@ -673,17 +673,16 @@ Overfull \hbox (99.32133pt too wide) has occurred while \output is active
 TAL REFLEXION \T1/lmr/m/n/12 249
  []
 
-[249] (./Figure/fig_25_reflexion.pstex_t
+[249] [250] (./Figure/fig_25_reflexion.pstex_t
 File: Figure/fig_25_reflexion.pstex Graphic file (type eps)
  <Figure/fig_25_reflexion.pstex>)
-[250]
 Overfull \hbox (99.32133pt too wide) has occurred while \output is active
 \T1/lmr/m/sl/12 18.6.  COVARIANT BOUNDARY CONDITIONS FOR SUPERCONDUCTORS AND TO
 TAL REFLEXION \T1/lmr/m/n/12 251
  []
 
 [251]
-Overfull \hbox (0.83849pt too wide) in paragraph at lines 408--408
+Overfull \hbox (0.83849pt too wide) in paragraph at lines 422--422
 []\T1/lmr/bx/n/17.28 Monochromatic Waves and Fourier De-com-po-si-tion 
  []
 
@@ -934,12 +933,12 @@ LaTeX Warning: There were multiply-defined labels.
 
  ) 
 Here is how much of TeX's memory you used:
- 3499 strings out of 493316
- 47534 string characters out of 6137930
- 106982 words of memory out of 5000000
- 6483 multiletter control sequences out of 15000+600000
+ 3501 strings out of 493316
+ 47581 string characters out of 6137930
+ 107009 words of memory out of 5000000
+ 6485 multiletter control sequences out of 15000+600000
  150342 words of font info for 116 fonts, out of 8000000 for 9000
  957 hyphenation exceptions out of 8191
  32i,13n,24p,1052b,483s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on electrodynamics.dvi (339 pages, 1301568 bytes).
+Output written on electrodynamics.dvi (339 pages, 1303188 bytes).
