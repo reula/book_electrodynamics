@@ -7,12 +7,10 @@
 
 \section{Introduction}
 
-Variational formalisms, that is the treatment of equations as coming from a variational principle, are central in physics for it allows a different view point
-to understand them and in many case to apply powerful mathematical techniques to solve them or to find out how do they behave.
-We start with a mechanical system, namely the variational principle ruling the motion of a charged particle in the presence of an electromagnetic field.
+Variational formalisms, that is the treatment of systems of equations as coming from a variational principle, are central in physics for they allow a different view point to understand these systems, and, in many cases, to apply powerful mathematical techniques to solve them or to find out how they behave.
+We start with a mechanical, finite dimensional system, namely the variational principle ruling the motion of a charged particle in the presence of a given, fixed, electromagnetic field.
 We then present the variational principle leading to Maxwell's equations interacting with charged matter.
-What we present here is just a glimpse of the beauty of these theories and for a problem of the purpose of this book we don't discuss the many interesting
-properties and ramifications these approach renders. But we hope the reader will get interested to return to these topics at future points of his/her formation. 
+What we show here is just a glimpse of the beauty of these theories and, in order not to loos the scope and purpose of this book we shall not discuss the many interesting properties and ramifications these approach renders. But we hope the reader will get interested and will return to these topics at future instances of his/her formation. 
 
 
 \section{Variational Dynamics of a Charged Particle}
@@ -43,7 +41,7 @@ The simplest expression which we can build out of the four velocity and the elec
 %
 This expression depends on the potential and so the first question we must ask is whether it is gauge invariant, otherwise any conclusion we could obtain from it would not be physical. We have included the mass coefficient in the first term, $m_0 c$ so that the function has the dimensions of an action, and have included another coefficient, $e$, which would be the definition of charge. Since the equations will appear as a result of a extremal principle they can not depend on the over all magnitude of this integral. Thus the interaction will only depend on the ratio $\frac{e}{m_0 c^2}$.
 
-Changing the 4-potential by the gradient of a, $A_{\mu} \to A_{\mu} + \partial_{\mu}\lambda$, function we obtain,  
+Changing the 4-potential by the gradient of a function, $A_{\mu} \to A_{\mu} + \partial_{\mu}\lambda$, we obtain,  
 
 
 \begin{eqnarray}
@@ -56,7 +54,7 @@ Changing the 4-potential by the gradient of a, $A_{\mu} \to A_{\mu} + \partial_{
 %
 Thus we see that this quantity is not gauge invariant, so is not a physical quantity. Nevertheless, the gauge dependence is only through the values of the field
 at the extremes of the integration curve, and so variations which vanish at the extreme will still give gauge independent equations.
-Indeed looking at a one parameter families of curves of the form, $x_{\eps}^{\mu} := x_0^{\mu} + \eps x_1^{\mu}$, we obtain,
+Indeed looking at a one parameter families of curves of the form, $x_{\eps}^{\mu} := x_0^{\mu} + \eps x_1^{\mu}$, with fixed extremes, namely, $x_1^{\mu}(0) = x_1^{\mu}(1) = 0$, we obtain,
 
 \begin{equation}
 \label{eqn:charge-particle-action-variation}
@@ -97,16 +95,17 @@ where we have already chosen  the proper time parametrization for the extremal c
 
 Notice that the expression for the action, \ref{eqn:charge-particle-action},  depends on the potential $\fve{A}$ instead of the Maxwell tensor $\fve{F}$.
 So we see that variational principles need the potential as a basic component of the theory and here it is no longer a helpful way of getting rid of an
-equation, acquiring a more foundational character. It is interesting that defining the Lagrangian for this theory as,
+equation, acquiring a more foundational character. 
+It is interesting that defining the Lagrangian for this theory as,
 
 \[
- \mathcal{L} := -m_0c\sqrt{\eta_{\mu\nu} \frac{dx^{\mu}}{d\tau} \frac{dx^{\nu}}{d\tau}} - \frac{e}{c} A_{\mu}(x^{\nu}(\tau)) \frac{dx^{\mu}}{d\tau},
+ \mathcal{L} := m_0c\sqrt{\eta_{\mu\nu} \frac{dx^{\mu}}{d\tau} \frac{dx^{\nu}}{d\tau}} + \frac{e}{c} A_{\mu}(x^{\nu}(\tau)) \frac{dx^{\mu}}{d\tau},
 \]
 %
-namely minus the action's integrand, we get as associated momentum, 
+we get as the associated momentum, 
 
 \[
- p_{\mu} := \frac{\partial \mathcal{L}}{\partial \frac{dx^{\mu}}{d\tau}} = m_0 c \frac{dx_{\mu}}{d\tau} - \frac{e}{c} A_{\mu}
+ p_{\mu} := \frac{\partial \mathcal{L}}{\partial \frac{dx^{\mu}}{d\tau}} = m_0 c \frac{dx_{\mu}}{d\tau} + \frac{e}{c} A_{\mu}
 \]
 %
 and we see that now the momentum is no longer a property of the particle itself, but also depends on the electromagnetic field present at the particle position. 
@@ -115,29 +114,31 @@ This property is related to the gauge character of the theory and has a natural 
 
 \section{Variational Dynamics of Maxwell's Fields}
 
-We now turn to Maxwell's fields and their dynamics as deduced by a variational principle. So the question is now, thus there exists an action integral such that 
-its variation will result in Maxwell's equations?
+We now turn to Maxwell's fields and their dynamics as deduced from a variational principle. 
+So the question is now: \textsl{Does there exists an action integral such that 
+its variation will result in Maxwell's equations?}
 
-Notice that we want to vary an object with respect to some tensorial fields and obtain equations, another tensorial objects. But this equations are partial differential 
-equations, so the object we vary can not be a line integral as was conventional in classical mechanics, that would only give us ordinary differential equations, namely 
-equations where the derivatives are with respect to the parameters involved in the integration. So for this case the integral should be over space-time.
-The integrand should then be a scalar function over the basic fields of the theory, $\fve{F}$, or the vector potential associated to it, $\fve{A}$.
+Notice that we want to vary an object with respect to some tensorial fields and obtain equations, another tensorial objects. 
+This equations are partial differential equations, so the object we vary can not be a line integral as was conventional in classical mechanics, that would only give us ordinary differential equations, namely 
+equations where the derivatives are with respect to the parameters involved in the integration. 
+So for this case the integral should be over space-time, or at least part of it.
+The integrand should then be a scalar function over the basic fields of the theory, 
+$\fve{F}$, or the vector potential associated to it, $\fve{A}$.
 But we have already seen that there are at most two scalars one can construct out of the tensor $ \fve{F}$, $F_{\mu\nu}F^{\mu\nu}$ and $F_{\mu\nu}{}^{\star}F^{\mu\nu}$.
-The same result holds if we use $\fve{A}$ and furthermore require gauge invariance. Furthermore we want the action to be only up to second order in powers of $\fve{F}$,
+The same result holds if we use $\fve{A}$ and furthermore require gauge invariance. 
+Furthermore we want the action to include only terms up to second order in powers of $\fve{F}$,
 since otherwise the variation would give non-linear equations.
 
 Thus, no much room is left and the action integral has to be of the form, 
 
 \begin{equation}
- I:= \int_{space-time} [\frac{1}{16\pi}(F_{\mu\nu}F^{\mu\nu} + R F_{\mu\nu}{}^{\star}F^{\mu\nu}) + j^{\mu}A_{\mu}]\; d^4 x.
+ I:= \int_{space-time} [\frac{1}{16\pi}(F_{\mu\nu}F^{\mu\nu} + \mathcal{R} F_{\mu\nu}{}^{\star}F^{\mu\nu}) + j^{\mu}A_{\mu}]\; d^4 x.
 \end{equation}
 %
-We have also added the same factor we had for the charged particle, it is the same factor, but now to represent the interaction between charge matter and 
-the electromagnetic field from the side of the electromagnetic source terms. 
-Again this is the only scalar term we can make which is both linear in the field and in the sources, notice that we need to use the 4-vector potential, we can not 
-get a scalar out of $\fve{j}$ and $\fve{F}$ alone.  
+We have also added the same factor we had for the charged particle, it is the same factor, but now to represent the interaction between charge matter and the electromagnetic field from the side of the electromagnetic source terms. 
+Again this is the only scalar term we can make which is both linear in the fields and in the sources, notice that we need to use the 4-vector potential, we can not get a scalar out of $\fve{j}$ and $\fve{F}$ alone.  
 The factor $\frac{1}{16\pi}$ is to get the correct equations when coupled to the 
-sources, the other factor is arbitrary and we shall see that its value is irrelevant for that part of the action does not contribute to the variation.
+sources, the other factor, $\mathcal{R}$, is arbitrary and we shall see that its value is irrelevant for that part of the action does not contribute to the variation.
 
 Again we have to check whether this term is gauge invariant, under a gauge transformation $A_{\mu} \to A_{\mu} + \partial_{\mu}\lambda$, we get,
 
@@ -149,23 +150,23 @@ Again we have to check whether this term is gauge invariant, under a gauge trans
 \end{eqnarray}
 %
 where we have used charge conservation in the second line. The integral of the last line has to be understood as the limit $r \to \infty$ of an integral over the surface $r=\sqrt{t^{2}+x^{2}+y^{2}+z^{2}}$. So, again, for gauge transformations which are of compact support, or which vanish sufficiently fast at both, 
-space {\sl and} time directions the action is gauge invariant.~\footnote{It is difficult to make these formalisms to be mathematically correct in the sense that some of these 
-space-time integrals might be infinite at the extreme points, for there are many solutions which are of compact support on space directions, but can not be so along time
+space {\sl and} time directions the action is gauge invariant.~\footnote{It is difficult to make these formalisms to be mathematically correct in the sense that some of these space-time integrals might be infinite at the extreme points, for there are many solutions which are of compact support on space directions, but can not be so along time
 directions (basically by uniqueness or energy conservation). So they usually are {\sl formal} in more than one sense.}
 
 We shall perform variations over a region $\mathcal{D}$ of space-time bounded by two space-like hyperplanes, $\Sigma_1$ and $\Sigma_2$, one to the future of the other, both going like parallel planes towards infinity. We imagine now we have some field $\fve{A}_0$ which we assume are a extrema of the action and look at variations along arbitrary
-one parameter families of fields of the form $\fve{A}_{\eps} :=  \fve{A}_0 + \eps \fve{A}_1$, and consequently $\fve{F}_{\eps} :=  \fve{F}_0 + \eps \fve{F}_1$. We shall request the variations to vanish at both hyperplanes, $\fve{A}_1|_{\Sigma_1} =  \fve{A}_1|_{\Sigma_2} = 0$, and to decay sufficiently fast at infinity.
+one parameter families of fields of the form $\fve{A}_{\eps} :=  \fve{A}_0 + \eps \fve{A}_1$, and consequently $\fve{F}_{\eps} :=  \fve{F}_0 + \eps \fve{F}_1$. 
+We shall request the variations to vanish at both hyperplanes, $\fve{A}_1|_{\Sigma_1} =  \fve{A}_1|_{\Sigma_2} = 0$, and to decay sufficiently fast at infinity.~\footnote{Again, mathematically these sort of variations are difficult to define, the solutions do not decay as fast as we would like to at infinity and so the finiteness of the integral is delicate, furthermore the set of field solutions which vanish at the extreme surfaces does not have a nice topology.}
 
 We then get, 
 
 \begin{eqnarray}
-\frac{dI}{d\eps}|_{\eps=0} &=& \int_{\mathcal{D}} [\frac{1}{8\pi}(F^{\mu\nu}_{0} 2\partial_{\mu}A_{1\nu} + 2R\; {}^{\star}F^{\mu\nu}_{0} \partial_{\mu}A_{1\nu}) 
+\frac{dI}{d\eps}|_{\eps=0} &=& \int_{\mathcal{D}} [\frac{1}{8\pi}(F^{\mu\nu}_{0} 2\partial_{\mu}A_{1\nu} + 2\mathcal{R}\; {}^{\star}F^{\mu\nu}_{0} \partial_{\mu}A_{1\nu}) 
                                                                              + j^{\nu}A_{1\nu}]\; d^4 x \nonumber \\
-                                         &=& \int_{\mathcal{D}} [\frac{1}{4\pi} \partial_{\mu}(F^{\mu\nu}_{0} A_{1\nu} + R\; {}^{\star}F^{\mu\nu}_{0} A_{1\nu}) 
-                                                                           + \frac{1}{4\pi} \partial_{\mu}(F^{\mu\nu}_{0} + R\; {}^{\star}F^{\mu\nu}_{0}) A_{1\nu})
+                                         &=& \int_{\mathcal{D}} [\frac{1}{4\pi} \partial_{\mu}(F^{\mu\nu}_{0} A_{1\nu} + \mathcal{R}\; {}^{\star}F^{\mu\nu}_{0} A_{1\nu}) 
+                                                                           + \frac{1}{4\pi} \partial_{\mu}(F^{\mu\nu}_{0} + \mathcal{R}\; {}^{\star}F^{\mu\nu}_{0}) A_{1\nu})
                                                                              + j^{\nu}A_{1\nu}]\; d^4 x \nonumber \\
                                          &=& \int_{\mathcal{D}} [- \frac{1}{4\pi} \partial_{\mu}F^{\mu\nu}_{0} + j^{\nu}]A_{1\nu} \; d^4 x
-                                           + \frac{1}{4\pi}  \int_{\partial\mathcal{D}} N_{\mu}(F^{\mu\nu}_{0} A_{1\nu} + R\; {}^{\star}F^{\mu\nu}_{0} A_{1\nu}) \; d^{3}x \nonumber 
+                                           + \frac{1}{4\pi}  \int_{\partial\mathcal{D}} N_{\mu}(F^{\mu\nu}_{0} A_{1\nu} + \mathcal{R}\; {}^{\star}F^{\mu\nu}_{0} A_{1\nu}) \; d^{3}x \nonumber 
 \end{eqnarray}
 %
 where in the last line we have used that 

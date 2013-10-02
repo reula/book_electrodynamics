@@ -493,8 +493,10 @@ Notice that these contributions must satisfy,
 $\hat{v}^{\pm\mu}(\vek) k^{\pm}_{\mu}=0 $, 
 and since they can be chosen such that they are perpendicular to the time direction, they result to be perpendicular to $\vek$.
 
-If one assumes some asymptotic and regularity conditions, then all solutions satisfying them can be written in this way, namely as linear combination of plane waves. 
-To see this recall that given $\fve{F}$ at $t=0$, with the conditions assumed above there is a unique solution to vacuum Maxwell's equations, for it is determined by that initial data. 
+Consider now arbitrary solutions to vacuum Maxwell's equations, 
+if one assumes some asymptotic and regularity conditions, then we claim all such solutions can be written in this way, 
+namely as linear combination of plane waves. 
+To see this recall that given $\fve{F}$ at $t=0$, with the conditions assumed above there is a unique solution to vacuum Maxwell's equations, for they are determined by their initial data. 
 So we assume $E_j(\vex,0)$ and $F_{lm}(\vex,0)$ are given and have their corresponding Fourier transform, 
 $\hat{E}_j(\vek)$, and $\hat{F}_{lm}(\vek)$.
 Using the expression above (\ref{eqn:FFourier}) we have, 
@@ -506,8 +508,8 @@ F_{\mu\nu}(t=0,\vex) = \frac{1}{(2\pi)^{\frac{3}{2}}} \int_{R^{3}} [2k^{+}_{[\mu
 In particular, 
 
 \[
-\hat{E}_{j}(t=0,\vex)
-                             = [\hat{v}^{+}_{j}(\vek)   - \hat{v}^{-}_{j}(\vek)]
+\hat{E}_{j}(\vek)
+                             = [\hat{v}^{+}_{j}(\vek)   - \hat{v}^{-}_{j}(\vek)]|\vek|
 \]
 %
 where we have used that we are using the gauge in which $\fve{\eta}(\fve{t},\hat{\fve{v}}^{\pm})=0$,
@@ -535,6 +537,7 @@ Therefore we get the whole solution in terms of an integral over plane waves.
 
 %\ejer{Complete the above argument by finding the explicit formulae for $\hat{v}^{\pm}_{j}(\vek)$ in terms of $\hat{F}_{\mu\nu}$.}
 
+\ejer{Why it is true that these $\hat{v}_j^{\pm}$ satisfy $k^j \hat{v}_j^{\pm} = 0$?}
 
 For computing energy fluxes and other physical quantities some time it is useful to take time averages of harmonic functions, in that case, it
 we are given two functions $A(t)= \frac{1}{2}(A_{0}e^{i \omega t} + \bar{A}_{0}e^{-i \omega t})$ and $B(t)=\frac{1}{2}(B_{0}e^{i \omega t} + \bar{B}_{0}e^{-i \omega t})$, then
@@ -544,7 +547,7 @@ we are given two functions $A(t)= \frac{1}{2}(A_{0}e^{i \omega t} + \bar{A}_{0}e
 <A(t)B(t)> &:=& lim_{T \to \infty} \frac{1}{T} \int_{0}^{T}A(t)B(t) dt \nonumber \\
                  &=& lim_{T \to \infty} \frac{1}{T} \int_{0}^{T} \frac{1}{4}(A_{0}e^{i \omega t} + \bar{A}_{0}e^{-i \omega t})(B_{0}e^{i \omega t} + \bar{B}_{0}e^{-i \omega t})dt \nonumber \\
                  &=& lim_{T \to \infty} \frac{1}{T} \int_{0}^{T} \frac{1}{4}(A_{0}\bar{B}_{0} + \bar{A}_{0} B_{0} + A_{0}B_{0}e^{i 2\omega t}+ \bar{A}_{0}\bar{B}_{0}e^{-i2 \omega t})dt \nonumber \\
-                 &=& lim_{T \to \infty} \frac{1}{T} \int_{0}^{T} \frac{1}{4}(A_{0}\bar{B}_{0} + \bar{A}_{0} B_{0} + A_{0}B_{0}e^{i 2\omega t}+ \bar{A}_{0}\bar{B}_{0}e^{-i2 \omega t})dt \nonumber \\
+%                 &=& lim_{T \to \infty} \frac{1}{T} \int_{0}^{T} \frac{1}{4}(A_{0}\bar{B}_{0} + \bar{A}_{0} B_{0} + A_{0}B_{0}e^{i 2\omega t}+ \bar{A}_{0}\bar{B}_{0}e^{-i2 \omega t})dt \nonumber \\
                  &=& \frac{1}{2} \Re (A_{0}\bar{B}_{0}).
 \end{eqnarray}                 
 
