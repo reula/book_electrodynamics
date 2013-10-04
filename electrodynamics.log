@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013) (format=latex 2013.6.21)  3 OCT 2013 15:19
+This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013) (format=latex 2013.6.21)  4 OCT 2013 08:49
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -688,9 +688,6 @@ Overfull \hbox (0.83849pt too wide) in paragraph at lines 441--441
 
 [252] [253]) (./chap26.tex [254]
 Chapter 19.
-
-LaTeX Warning: Reference `fig:ResCav' on page 255 undefined on input line 16.
-
 (./Figure/fig_26_1.pstex_t
 File: Figure/fig_26_1.pstex Graphic file (type eps)
  <Figure/fig_26_1.pstex>) [255
@@ -700,7 +697,7 @@ File: Figure/fig_26_1.pstex Graphic file (type eps)
 File: Figure/fig_26_2.pstex Graphic file (type eps)
  <Figure/fig_26_2.pstex>) [260] [261]
 
-LaTeX Warning: Reference `' on page 262 undefined on input line 453.
+LaTeX Warning: Reference `' on page 262 undefined on input line 455.
 
 [262] [263] [264] [265]) (./chap27.tex [266]
 Chapter 20.
@@ -933,12 +930,12 @@ LaTeX Warning: There were multiply-defined labels.
 
  ) 
 Here is how much of TeX's memory you used:
- 3501 strings out of 493316
- 47581 string characters out of 6137930
+ 3500 strings out of 493316
+ 47569 string characters out of 6137930
  107009 words of memory out of 5000000
- 6485 multiletter control sequences out of 15000+600000
+ 6484 multiletter control sequences out of 15000+600000
  150342 words of font info for 116 fonts, out of 8000000 for 9000
  957 hyphenation exceptions out of 8191
  32i,13n,24p,1052b,483s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on electrodynamics.dvi (339 pages, 1304772 bytes).
+Output written on electrodynamics.dvi (339 pages, 1305476 bytes).

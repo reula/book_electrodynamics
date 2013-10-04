@@ -13,7 +13,7 @@
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-We want to consider now waves in a compact region of vacuum space, $V$, enclosed by a conductor, as shown on Figure \ref{fig:ResCav}.
+We want to consider now waves in a compact region of vacuum space, $V$, enclosed by a conductor, as shown on Figure \ref{fig:26_1}.
 In this region the electromagnetic field will satisfy Maxwell vacuum equations,
 
 \beq
@@ -192,7 +192,7 @@ where in the last step we have used the boundary condition.
 \ejer{Check that using that $i\omega \veB_{\omega} = c \grad \wedge \veE_{\omega}$ that the other boundary condition, $\veB_{\omega}\cdot \hat{n}|_{\partial V}=0$ is also satisfied. 
 }
 
-We shall not prove the above assertion, but show its implication in a example.
+We shall not prove the above assertion, but show its implication in an example.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -240,7 +240,7 @@ relation \ref{eqn:disp_rel_RC_WG}, and furthermore for the first, $k_y=\frac{\pi
 It remains now to impose the divergence free condition,
 
 \beq
-\partial_x X^1 Y^1Z^1 + X^2 \partial_y Y^2 Z^2 + X^3 Y^3 \partial_z Z^3 = 0
+(\partial_x X^1) Y^1Z^1 + X^2 (\partial_y Y^2) Z^2 + X^3 Y^3 (\partial_z Z^3) = 0
 \eeq
 %
 dividing by $Y^1 Z^1$ we find that $\partial_x X^1$, $X^2$, and, $X^3$ are proportional among each other. Likewise for the $Y$ and $Z$ functions, so we see that
@@ -266,7 +266,7 @@ k_x E^1 + k_y E^2 + k_z E^3 = 0,
 the last requirement from the divergence free condition, and 
 
 \beq
-\vek = (\frac{\pi l}{a},\frac{\pi n}{b},\frac{\pi m}{c})
+\vek = (\frac{\pi l}{a},\frac{\pi n}{b},\frac{\pi m}{c}).
 \eeq
 %
 Since 
@@ -274,9 +274,11 @@ Since
  \omega_{lnm} = \pm \pi \sqrt{\frac{l^2}{a^2}+\frac{m^2}{b^2} + \frac{n^2}{c^2}},
 \]
 %
-we see that it is real and there are a countable infinite number of them. For each vector $\vek_{lmn}$ there are two linearly independent solutions, 
-according to \ref{eqn:div-cond-RC-WG}, we can choose any two vectors perpendicular to $\vek_{lmn}$, except for the case where one of the integers vanish,
-in that case the vector direction is completely determined. For instance if $l=0$ then the vector is 
+we see that it is real and there are a countable infinite number of them. For each vector $\vek_{lmn}$ there are at most two linearly independent solutions for we have also to satisfy \ref{eqn:div-cond-RC-WG}. 
+To do that we can choose, for instance, any two vectors perpendicular to $\vek_{lmn}$,  
+except for the case where one of the integers vanish,
+in that case the vector direction is completely determined. 
+For instance if $l=0$ then the vector is 
 
 \beq
 (E^1 \sin(k_y y) \sin(k_z z), 0, 0).
@@ -294,7 +296,7 @@ Thus the general solution can be written in terms of them,
 \eeq   
 %
 Notice that these are all standing waves, namely waves which do not propagate, their nodes remain at fixed points in space. Nevertheless they can describe 
-general solutions which can travel along the cavity bouncing in their walls. 
+general solutions which can travel along the cavity bouncing off their walls. 
 
 \ejer{Check that given initial data $(\veE_0,\veB_0)$ satisfying the constraint equations we can construct a solution.  Find the explicit values for $C^{\pm\pm}_{lmn}$.} 
 
@@ -303,10 +305,10 @@ general solutions which can travel along the cavity bouncing in their walls.
 \ejer{Show that for a mode in a cavity, 
 
 \[
- \int_V |\veE_{\omega}|^2 \;dV =  \int_V |\veB_{\omega}|^2 \;dV = 
+ \int_V |\veE_{\omega}|^2 \;dV =  \int_V |\veB_{\omega}|^2 \;dV  
 \]
 
-Hint: use $\frac{\omega^2}{c^2} \veE_{\omega} + \Delta \veE_{\omega} = 0$ and $-i\omega \veB_{\omega} = \grad \wedge \veE_{\omega}$.
+Hint: use $-i\omega \veB_{\omega} = \grad \wedge \veE_{\omega}$ and then $\frac{\omega^2}{c^2} \veE_{\omega} + \Delta \veE_{\omega} = 0$.
 This is a type of energy equipartition theorem. 
 }
 
@@ -336,7 +338,7 @@ as shown in the figure. We shall choose the z-axis in that direction, which we d
 Because this translational invariance, all the relevant equations will be confined to the perpendicular section, which we shall call $\Sigma$.
 Out of all components of the electric and magnetic fields of particular relevance will be the following two scalars, $E_{z} := \hat{k} \cdot \veE$ and  $B_{z} := \hat{k} \cdot \veB$.
 
-Since each of the component of the electric and magnetic fields satisfy the wave equation, we can see, using separation of variables that each component must be of the form, 
+Since each of the component of the electric and magnetic fields satisfy the wave equation, we can see, using separation of variables, that each component must be of the form, 
 
 \beq
 U(t,x,y,z) = V(x,y)e^{-i(\omega t \pm k_z z)},
@@ -413,14 +415,14 @@ that is,
 k_z^2=\frac{\omega^2}{c^2} \;\;\;\; \mbox{or} \;\;\;\; k^2=0
 \eeq
 
-Thus this waves travel to the speed of light. Since we are assuming $sign({k_z}) = sign({\omega})$, we have, $B_x=-E_y$, and $B_y=E_x$,
+Thus these waves travel to the speed of light. Since we are assuming $sign({k_z}) = sign({\omega})$, we have, $B_x=-E_y$, and $B_y=E_x$,
 that is,
 
 \beq
 \veB = \hat{k} \wedge \veE,
 \eeq
 %
-and $\veB$ is completely determined once we know $\veE$.
+and so $\veB$ is completely determined once we know $\veE$.
 
 The remaining  two equations are:
 
@@ -434,7 +436,7 @@ The first equation tell us that there exists a scalar field $\phi(x,y)$ such tha
 The second that it must satisfy,
 
 \beq
-\Delta_2 \phi = 0, 
+\Delta_{\Sigma} \phi = 0, 
 \eeq
 in the guide section. Since we are assuming the conductor is perfect at its boundary we must have,
 
@@ -451,7 +453,7 @@ Thus, the boundary condition implies that on each connected component of the bou
 %
 From the uniqueness of solutions to the Laplace equations we see that in order to have nontrivial solutions we need at
 least a guide with two separate conductors at different potentials, for instance the ones in the figure \ref{}.
-Otherwise, if $\partial \Sigma $ is connected, then $\phi=\phi_{0}$ in all of $\partial \Sigma $, then $\delta \phi := \phi -\phi_{0}$ satisfies $\Delta_2 \delta \phi=0$, $\delta \phi|_{\partial \Sigma} =0$ and so
+Otherwise, if $\partial \Sigma $ is connected, then $\phi=\phi_{0}$ in all of $\partial \Sigma $, then $\delta \phi := \phi -\phi_{0}$ satisfies $\Delta_{\Sigma} \delta \phi=0$, $\delta \phi|_{\partial \Sigma} =0$ and so
 $\delta \phi=0$ on $\Sigma$.
 When the guide configuration allows for these waves they propagate at the speed of light along the $\hat{k}$ direction with the electric and magnetic
 fields perpendicular to it and to each other.
@@ -521,7 +523,7 @@ So,
 where the label $\Sigma$ means projection into the two dimensional section $\Sigma$.
 
 
-The other equation are as in Case 1, so we get, 
+The other equations are identical as those in Case 1, so we get, 
 
 \beq 
 \veB = \frac{\omega}{ck_z}(\hat{k} \wedge \veE_{\Sigma}) = \frac{\omega}{ck_z}(\hat{k} \wedge \veE).
@@ -538,23 +540,23 @@ One can check that this is equivalent to the divergence free equation, \ref{eqn:
 To see which is the appropriate boundary condition for this case, we compute, 
 
 \beqarr
-(\hat{n} \wedge \veE)|_{\Sigma} &=& (\hat{n} \wedge (\veE_{\Sigma} + \hat{k}E_z))|_{\Sigma} \nonumber \\
-                                      &=&  (\hat{n} \wedge (\frac{ik_z}{k^2} \grad E_z + \hat{k}E_z))|_{\Sigma}  \nonumber \\
-                                      &=&  \frac{ik_z}{k^2} (\hat{n} \wedge \grad E_z)|_{\Sigma}  + (\hat{n} \wedge \hat{k}) E_z|_{\Sigma} 
+(\hat{n} \wedge \veE)|_{\partial\Sigma} &=& (\hat{n} \wedge (\veE_{\Sigma} + \hat{k}E_z))|_{\partial\Sigma} \nonumber \\
+                                      &=&  (\hat{n} \wedge (\frac{ik_z}{k^2} \grad_{\Sigma} E_z + \hat{k}E_z))|_{\partial\Sigma}  \nonumber \\
+                                      &=&  \frac{ik_z}{k^2} (\hat{n} \wedge \grad_{\Sigma} E_z)|_{\partial\Sigma}  + (\hat{n} \wedge \hat{k}) E_z|_{\partial\Sigma} 
 \eeqarr
 %
 each term points in a different direction, so they both must cancel. This is the case if we require, 
 
 \beq 
 \label{eqn:boudndary_2_CR-WG}
-E_z|_{\Sigma}=0
+E_z|_{\partial\Sigma}=0
 \eeq 
 % 
 then both conditions are satisfied.
 As before we also have, 
 
 \beq
-\veB \cdot \hat{n} = \frac{\omega}{ck_z}(\hat{k} \wedge \veE_{\Sigma}) \cdot  \hat{n} =  \frac{\omega}{ck_z} \hat{k} \cdot (\veE \wedge \hat{n}).
+\veB \cdot \hat{n}|_{\partial\Sigma} = \frac{\omega}{ck_z}(\hat{k} \wedge \veE_{\Sigma}) \cdot  \hat{n} |_{\partial\Sigma}=  \frac{\omega}{ck_z} \hat{k} \cdot (\veE \wedge \hat{n})|_{\partial\Sigma}.
 \eeq
 %
 
@@ -572,13 +574,13 @@ Multiplying both sides of \ref{eqn:eigenvalue_CR-WG} by $-E_z$ and integrating o
 
 
 \beqarr
-\int_{\Sigma}  k^2 E_z^2  \; d^3\vex &=& \int_{\Sigma} -E_z \Delta_2 E_z \; d^3\vex \nonumber \\
-                                     &=& \int_{\Sigma} \grad E_z \cdot \grad E_z \; d^3\vex - \int_{\partial\Sigma} E_z \partial_n E_z \; d\Sigma \nonumber \\
-                                     &=& \int_{\Sigma} \grad E_z \cdot \grad E_z \; d^3\vex \nonumber \\
+\int_{\Sigma}  k^2 E_z^2  \; d^3\vex &=& \int_{\Sigma} -E_z \Delta_{\Sigma} E_z \; d^3\vex \nonumber \\
+                                     &=& \int_{\Sigma} \grad_{\Sigma} E_z \cdot \grad_{\Sigma} E_z \; d^3\vex - \int_{\partial\Sigma} E_z \partial_n E_z \; d\Sigma \nonumber \\
+                                     &=& \int_{\Sigma} \grad_{\Sigma} E_z \cdot \grad_{\Sigma} E_z \; d^3\vex \nonumber \\
                                      &\geq 0 \nonumber.
 \eeqarr
 %
-Since we have seen that $k^2=0$ reduces to the Case 1, we take $k^2>0$, thus $k$ is real and we have traveling waves. We also have,
+Thus $k^2 \geq 0$. The case $k^2=0$ reduces to the Case 1, for the above equation implies $\grad E_z=0$ and then the boundary condition implies $E_z=0$. Thus, we take $k^2>0$, thus $k$ is real and we have traveling waves. We also have,
 
 \beq 
 \frac{\omega^2}{c^2} = k^2 + k_z^2 > k_z^2,
@@ -600,7 +602,7 @@ From the symmetry of vacuum Maxwell equations under substitution $\veE \leftrigh
 with the one above: All fields would now depend on $B_z$ and this component would satisfy 
 
 \beq 
-\Delta_2 B_z + k^2 B_z = 0 \;\;\;\;,\;\;\; \partial_n B_z|_{\Sigma} = 0.
+\Delta_{\Sigma} B_z + k^2 B_z = 0 \;\;\;\;,\;\;\; \partial_n B_z|_{\partial\Sigma} = 0.
 \eeq
 %
 Indeed, in this case, 
@@ -611,7 +613,7 @@ Indeed, in this case,
 and so,
 
 \[
- (\hat{n} \cdot \veB)|_{\Sigma} = (\hat{n} \cdot \veB_{\Sigma})|_{\Sigma} = \frac{ik_z}{k^2}(\hat{n} \cdot \grad_{\Sigma} B_z)|_{\Sigma} = 0.
+ (\hat{n} \cdot \veB)|_{\partial\Sigma} = (\hat{n} \cdot \veB_{\Sigma})|_{\partial\Sigma} = \frac{ik_z}{k^2}(\hat{n} \cdot \grad_{\Sigma} B_z)|_{\partial\Sigma} = 0.
 \]
 %
 Also, since,
@@ -622,8 +624,8 @@ Also, since,
 %
 
 \beqarr
-\hat{n}\wedge \veE|_{\Sigma} &=&  \frac{-\omega}{ck_z} \hat{n}\wedge (\hat{k} \wedge \veB) \nonumber \\
-                                   &=& \frac{-\omega}{ck_z} [(\hat{n}\cdot \veB) \hat{k} - (\hat{n}\cdot \hat{k}) \veB]\nonumber \\
+\hat{n}\wedge \veE|_{\partial\Sigma} &=&  \frac{-\omega}{ck_z} \hat{n}\wedge (\hat{k} \wedge \veB) \nonumber \\
+                                   &=& \frac{-\omega}{ck_z} [(\hat{n}\cdot \veB) \hat{k} - (\hat{n}\cdot \hat{k}) \veB]|_{\partial \Sigma} \nonumber \\
                                    &=& 0.
 \eeqarr                                   
 %
@@ -669,15 +671,16 @@ and so the energy across a section $\Sigma$ per unit time (averaged) is,
 and
 
 \beqarr
- <P>_T &=&  \frac{c}{8\pi} \int_{\Sigma} |\veE|^2 d\Sigma \nonumber \\
-       &=& \frac{c}{8\pi} \int_{\Sigma} |\grad_{\Sigma} \phi|^2 d\Sigma \nonumber \\
-       &=& \frac{c}{8\pi} \int_{\Sigma} \bar{\phi} \hat{n}\cdot \veE d\Sigma \nonumber \\
-       &=& \frac{c}{2} \int_{\Sigma} \bar{\phi} \sigma d\Sigma \nonumber \\
-       &=& \frac{c}{2} \sum_i \bar{\phi}_{i} Q^i \nonumber \\
-       &=& \frac{c} \sum_i \langle \phi_{i}(t) Q^i(t) \rangle \nonumber  
+ <P>_T &=&  \frac{c}{8\pi} \int_{\Sigma} |\veE|^2 \; d\Sigma \nonumber \\
+       &=& \frac{c}{8\pi} \int_{\Sigma} |\grad_{\Sigma} \phi|^2 \; d\Sigma \nonumber \\
+       &=& \frac{c}{8\pi} \int_{\Sigma} \bar{\phi}\; \hat{n}\cdot \veE\; d\Sigma \nonumber \\
+       &=& \frac{c}{2} \int_{\Sigma} \bar{\phi} \; \sigma \; d\Sigma \nonumber \\
+       &=& \frac{c}{2} \sum_i \; \bar{\phi}_{i} \int_{\Sigma_i} \sigma \; d\Sigma \nonumber \\
+       &=& \frac{c}{2} \sum_i \; \bar{\phi}_{i} Q^i \nonumber \\
+       &=& \frac{c}{2} \sum_i \langle \phi_{i}(t) \; Q^i(t) \rangle \nonumber  
 \eeqarr
 %
-where $Q^i$, and $\phi_i$ are respectively  the total charges by unit length, and the potentials (constants) on the conducting boundaries.
+where $Q^i$, and $\phi_i$ are respectively  the total charges by unit length, and the potentials (constants) on each of the conducting boundaries.
 
 
 
