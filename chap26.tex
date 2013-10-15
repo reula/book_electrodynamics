@@ -206,7 +206,7 @@ $\Phi=X(x)Y(y)Z(z)$, we must have,
 
 \beq
 \label{eqn:disp_rel_RC_WG}
-YZ\frac{\partial^2 X}{\partial x^2} + XZ\frac{\partial^2 Y}{\partial y^2} + XY\frac{\partial^2 Z}{\partial z^2} + \frac{\omega^2}{c^2} XYZ = 0
+YZ\frac{\partial^2 X}{\partial x^2} + XZ\frac{\partial^2 Y}{\partial y^2} + XY\frac{\partial^2 Z}{\partial z^2} + \frac{\omega^2}{c^2} XYZ = -\omega^2 XYZ
 \eeq
 %
 so that, 
@@ -226,7 +226,11 @@ and,
 The solutions to the above system are, $X(x) = A^+ e^{ik_x x} + A^- e^{-ik_x x}$, and similarly for the other coordinates.
 In particular if we want, for instance, that $X(0) = X(a) = 0$, then the solution is $X(x) = A \sin(k_x x)$ with $k_x = \frac{\pi l}{a}$.
 
-We now impose the boundary conditions, we have then, 
+We now impose the boundary conditions, 
+$E^1_{\omega}(x,0,z) = E^1_{\omega}(x,b,z) = E^1_{\omega}(x,y,0) = E^1_{\omega}(x,y,c) = 0$, 
+$E^2_{\omega}(0,y,z) = E^1_{\omega}(a,y,z) = E^1_{\omega}(x,y,0) = E^1_{\omega}(x,y,c) = 0$,
+etc. 
+We have then, 
 
 \beqarr
 E^1_{\omega} &=& (E^1_+ e^{i k_x x} + E^1_- e^{-i k_x x})\sin(k_y y) \sin(k_z z) \nonumber \\
@@ -607,6 +611,7 @@ with the one above: All fields would now depend on $B_z$ and this component woul
 %
 Indeed, in this case, 
 \[
+\label{eqn:eigenvalue_CR-WG-B}
 \veB_{\Sigma} = \frac{ik_z}{k^2}\grad_{\Sigma} B_z
 \]
 %
@@ -682,8 +687,84 @@ and
 %
 where $Q^i$, and $\phi_i$ are respectively  the total charges by unit length, and the potentials (constants) on each of the conducting boundaries.
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Cavities with constant section}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+A particular case of cavities is when they are pieces of a wave guide as shown in the figure below.
+
+To find the modes of such cavities we can use the machinery just developed above, but take into account that we need to 
+find standing waves, namely waves with fixed nodes at the end of the cavities in the symmetry direction. 
+Thus, we need to consider waves traveling in both direction and take linear combination of them to obtain the standing ones.
+So in the case of the electric field we will have, 
+
+\[
+\veE(t,\vex) = \veE^+ (x,y) e^{i \omega t + k_z z} + \veE^- e^{i \omega t - k_z z},
+\]
+% 
+and the boundary conditions at $z=0$ and $z=z_0$, ($\veE_{\Sigma} = 0, B_z=0$), would imply that,
+
+\[
+\veE^+(x,y) + \veE^-(x,y) \;\;\;\; (z=0) \;\;\;\;\;\;\;\;\;\;\;\;\;\;\;\;\;\; \veE^+(x,y)e^{i k_z z_0} + \veE^-(x,y)e^{-i k_z z_0} = 0 \;\;\;\; (z=z_0).
+\]
+%
+These two conditions imply,
+
+\[
+k_z = \pi n / z_0.
+\]
+% 
+So, as expected, we get only discrete modes.
+
+We can now analyse each case:
+
+%%%%%%%%%%%%%%
+
+\subsection{T modes}
+
+%%%%%%%%%%%%%%
+
+In that case $B_z=0$ and so no extra condition is needed. The modes are given by the solution to the 2-dimensional Laplace equation times the solutions just find above. 
+
+\[
+\veE(t,\vex)_{n} = -\grad \phi(x,y) e^{i \frac{\pi c n t}{z_0}} \sin(\frac{\pi n z}{z_0}) 
+\]
+
+Note that again in this case, the boundary to the cavity section must have at least two disconnected components.
+
+%%%%%%%%%%%%%%
+
+\subsection{TE}
+
+%%%%%%%%%%%%%%
+
+In that case we still have $B_z=0$, so we just solve for 
+\ref{eqn:eigenvalue_CR-WG} with Dirichlet homogeneous boundary conditions.
+The frequency of the resulting modes will be:
+
+\[
+\omega_{ni} = c \sqrt{(\frac{\pi n}{z_0})^2 + k_i^2},
+\]
+%
+and the mode, is built out of,
+
+\[
+E_z^{ni}(t,\vex) = E_z^i (x,y) e^{i \omega_{ni}t} \sin(\frac{\pi n z}{z_0}).
+\]
 
 
+%%%%%%%%%%%%%%
+
+\subsection{TM}
+
+%%%%%%%%%%%%%%
+
+In this case we must make sure $E_z$ vanishes at the boundary. We solve \ref{eqn:eigenvalue_CR-WG-B} with Neumann homogeneous boundary conditions, since $B_z=0$~\footnote{One could consider $B_z=const.$ at the extremes, but this just generates the trivial solution.} at the extremes would mean $E_{\Sigma} = 0$ there we again use the same $k_z$ as in the other cases and the same form for the standing waves.
+
+
+\ejer{Check that all these modes are present are the same as those we found for the case of the cubical resonant cavity.}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

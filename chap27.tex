@@ -49,7 +49,7 @@ Thus we see the interaction results in a dipole,
 which oscillates to the same frequency as the electric field, but with a different phase and an amplitude 
 that depends on the frequency. 
 
-In fact, in Fourier space, summing over all contributions, 
+In fact, in Fourier--Laplace space, summing over all contributions, 
 
 \[
  \vep_{\omega}(\vex) = \chi_e(\omega) \veE_{\omega}(\vex) = \frac{e^2 N }{m}[\omega_0^2 - \omega^2 - i \omega \gamma]^{-1} \veE_{\omega}(\vex),
@@ -351,7 +351,8 @@ In particular, along the real direction $\vel := -i(\vek - \vek^{\star})$ we hav
 = \frac{c}{\omega}(\Re\{\vek\}\cdot \vel) |\veE_{\omega}|^2
 \]
 %
-It is necessary to remark that this expression for Poynting's vector is only valid for transparent media, $\kappa=0$. In general the more general setting we are now considerin Poynting's vector can be defined as 
+It is necessary to remark that this expression for Poynting's vector is only valid for transparent media, $\kappa=0$. 
+%In general the more general setting we are now considering Poynting's vector can be defined as 
 
 \end{enumerate}
 
@@ -389,7 +390,21 @@ Maxwell's equations provide us with the jumping conditions for this problem, ind
 %
 Where$[\cdot]$ indicates the field difference across the interface, and $n^{2}:=\eps\mu$. So we see that in this case the only lack of continuity is in the normal component of the electric field.
 
-Since the jumps are fixed, we must have that the waves have all the same time dependence, so the $\omega$'s are all the same.
+We shall choose coordinates so that the plane $z=0$ is the interface plane, to the left we shall have a medium with refraction index $n$, and an incident wave on it.
+To the right we shall denote the refraction index by $n'$.
+
+Since the jumps are fixed, we must have that the waves have all the same time dependence, so the $\omega$'s are all the same. Thus we expect to have three waves, two on the side (left) where the wave is coming, (the incoming one and the reflected one), and one on the side the wave is leaving the interface.
+
+\begin{equation}
+\veE(t,\vex)  = \left\{ 
+                \begin{array}{ll}
+                \veE_I e^{i\omega t - k_I  z} + \veE_R e^{i\omega t - k_R  z}  & z < 0 \\
+                \veE_I e^{i\omega t - k_T  z}                                                      & z > 0
+                \end{array}
+                \right.
+\end{equation}
+ 
+
 From the conditions,
 
 \[
@@ -419,21 +434,23 @@ From which we obtain,
 
 For transparent media ($\eps$ real and positive), we have three plane waves without any dispersion nor dissipation and without any phase difference.
 In that case the energy fluxes of the incoming wave minus the one of the reflected wave should equal the one of the transmitted wave, indeed,
-recalling that $\veB = n \veE$ we have, 
+recalling that $\veB = -n \hat{\vek} \wedge \veE$ we have, 
 
 \beqarr
 \langle S_{left}\rangle_T \cdot \hat{n} &=& (\langle\veS_I\rangle_{T} - \langle \veS_R \rangle_{T})\cdot \hat{n} \nonumber \\
                           &=& \frac{c\Re{n}}{8\pi}\{||\veE_I|^{2} - |\veE_R|^{2} \}\nonumber \\
-                          &=& \Re{n}(1-\frac{|n-n'|^2}{|n+n'|^2})|\veE_I|^2 = \frac{c}{8\pi}\frac{4\Re{n}|n||n'|}{|n+n'|^{2}}|\veE_I|^2 \nonumber
+                          &=&  \frac{c}{8\pi}\Re{n}(1-\frac{|n-n'|^2}{|n+n'|^2})|\veE_I|^2 
+                          = \frac{c}{8\pi}\frac{4\Re{n}|n||n'|}{|n+n'|^{2}}|\veE_I|^2 \nonumber
 \eeqarr
 %
 while, 
 \beq
-\langle S_{right}\rangle_T \cdot \hat{n} = \langle \veS_T \rangle_{T} \cdot \hat{n} = \frac{c\Re{n'}}{8\pi}|\veE_T|^2 = \frac{4|n|^{2}\Re{n'}}{|n+n'|^{2}}|\veE_I|^2 \nonumber
+\langle S_{right}\rangle_T \cdot \hat{n} = \langle \veS_T \rangle_{T} \cdot \hat{n} = \frac{c\Re{n'}}{8\pi}|\veE_T|^2 = \frac{c}{8\pi}\frac{4|n|^{2}\Re{n'}}{|n+n'|^{2}}|\veE_I|^2 \nonumber
 \eeq 
 
 
 These two expressions coincide, as it should be because of energy conservation. 
+
 \ejer{Assume the left side medium is transparent while the one at the right is dissipative. Should the energy fluxes also coincide at the interface?
 Compute the energy flux as a function of the depth in the right media.}
 
@@ -459,7 +476,7 @@ We recall the general solution for plane waves,
 %
 with $\omega^{2} = \frac{\vek \cdot \vek c^{2}}{n^{2}}$, and $\vek \cdot \veE_{\omega}=0$.
 For some cases we shall allow $\vek$ to be complex, and not only of the form $\vek=a\vek'$ with $a$ complex and $\vek'$ real. 
-With $\vek$ not defining a real direction the solutions are strictly speaking no longer plane waves, for they do not have a planar symmetry in real space.
+When $\vek$ does not defines a real direction the solutions are strictly speaking no longer plane waves, for they do not have a planar symmetry in real space.
 
 We shall choose coordinates so that the plane $z=0$ is the interface plane, to the left we shall have a medium with refraction index $n$, and an incident wave on it.
 To the right we shall denote the refraction index by $n'$.
@@ -484,11 +501,9 @@ $\vek_{I}$ we are in the case already considered, so we assume they are not para
 \end{figure}
  
 As before we shall propose an ansatz consisting in a transmitted wave, with wave number vector $\vek_{T}$, and a reflected wave, with wave number vector $\vek_{R}$.
-Since the incident wave and the interface plane have a direction in common that direction will remain a symmetry direction, in our scheme that coincides with the $\hat{y}$
-direction, so we expect the wave vectors will not have any component along it, $k_{Iy}=k_{Ty}=k_{Ry}=0$.
+The direction perpendicular to the incident plane is common in both sides, and so will remain a symmetry direction, in our scheme that coincides with the $\hat{y}$ direction, so we expect the wave vectors will not have any component along it, $k_{Iy}=k_{Ty}=k_{Ry}=0$.
  
-In order to be able to satisfy the jumping conditions at the interface we need the waves at both sides to have the same functional dependence both in time and in the directions tangent to the 
-interface, that is at the plane $z=0$.
+In order to be able to satisfy the jump conditions at the interface we need the waves at both sides to have the same functional dependence both in time and in the directions tangent to the interface, that is at the plane $z=0$.
 This means that $\omega_{I}=\omega_{R}=\omega_{T}$ and 
 $k_{Ix}=k_{Tx}=k_{Rx}$.
 
@@ -501,12 +516,12 @@ Furthermore we have that
 Since  $k_{Ix}=k_{Rx}$ and $\vek_{I}\cdot \vek_{I}=\vek_{R}\cdot\vek_{R}$, that is $k_{I}=k_{R}$, we have,
 
 \beq
-\frac{k_{Rx}}{k_{R}} = \frac{-k_{Ix}}{k_{I}}
+\frac{k_{Rx}}{k_{R}} = \frac{k_{Ix}}{k_{I}}
 \eeq
 %
 if the medium to the left is transparent, then 
 \beq
-\sin\theta_{R} := \frac{k_{Rx}}{k_{R}} = \frac{-k_{Ix}}{k_{I}}:=-\sin\theta_{I},
+\sin\theta_{R} := \frac{k_{Rx}}{k_{R}} = \frac{k_{Ix}}{k_{I}}:=\sin\theta_{I},
 \eeq 
 so the reflection angle equals the incidence angle.
 
@@ -540,16 +555,23 @@ We call the limiting angle, for which $k_{Tz}=0$, the total reflexion angle, $\t
 \]
 
 For those angles with $\theta_I>\theta_r$ the field decays exponentially inside the medium on the right and so we have total reflection. 
-On the above equation we must have take the positive root, that is $\Re k_{Tz} \geq 0$, in order to have a wave traveling to the right. 
+On the above equation we must take the positive root, that is $\Re k_{Tz} \geq 0$, in order to have a wave traveling to the right. 
 If $\Re k_{Tz}=0$, that is when 
-$n'< n$ both real, and $\sin^{2} \theta_{I} > \frac{n'^{2}}{n^{2}}$, then one must choose, for consistency, the root with $\Im k_{Tz} \geq 0$, so that the wave decays to the right.
+$n'< n$ both real, and $\sin^{2} \theta_{I} > \frac{n'^{2}}{n^{2}}$, 
+then one must choose, for consistency, the root with $\Im k_{Tz} \geq 0$, so that the wave decays to the right.
 If both $\Re k_{Tz} \neq 0$, and $\Im k_{Tz} \neq 0$ then we can only make one choice and check for the other, that is, if we choose the root with $\Re k_{Tz}\geq 0$, 
-then we must check that $\Im k_{Tz} \geq 0$. If this does not happens, that is if $\Im (\frac{n'^{2}}{n^{2}} - \sin^{2}) = \Im \frac{\eps'}{\eps} < 0$, then we say one of the susceptibilities is unphysical.
+then we must check that $\Im k_{Tz} \geq 0$. If this does not happens, that is if 
+$\Im (\frac{n'^{2}}{n^{2}} - \sin^{2} \theta_{I}) = \Im \frac{\eps'}{\eps} < 0$, 
+then we say one of the susceptibilities is unphysical.
 
 We now look for the relative field strengths. We consider two separate cases, in the first we shall assume the electric field is perpendicular to the incidence plane, that
 is in the $\hat{y}$ direction, in the second that it is in the incidence plane, the general case can be obtained by decomposing the general wave into these two directions.
 
+%%%%%%%%%%%%%%%%%%%%%%
+
 \subsection{Electric field perpendicular to the incidence plane}
+
+%%%%%%%%%%%%%%%%%%%%%%
  
 For the first case, we have the same situation as for the case of normal incidence already considered, except that now the magnetic field will not, in general be tangent to the interface.
 
@@ -601,11 +623,13 @@ The other components of the electric field, namely those at the incidence plane,
 
 \ejer{Consider the equations for these other components, show that they form a linear homogeneous system and compute its determinant.}
 
+%%%%%%%%%%%%%%%%%%%
 
 \subsection{Electric field at the incidence plane}
 
+%%%%%%%%%%%%%%%%%%%
 
-In this case the Magnetic field will be perpendicular to the incidence plane, indeed, both $\vek_I$ and $\veE_I$ are at the incidence plane, and are perpendicular to each other, so define it, and $\veB_I$ has to be perpendicular to both, $\veB_I=(0,B_{Iy},0)$. Since $\veB = \vek \wedge \veE$ and $\vek \cdot \veE = 0$, we have, $\vek \wedge \veB = -(\vek \cdot \vek)\veE$ and therefore,
+In this case the magnetic field will be perpendicular to the incidence plane, indeed, both $\vek_I$ and $\veE_I$ are at the incidence plane, and are perpendicular to each other, and so $\veB_I$ has to be perpendicular to both, $\veB_I=(0,B_{Iy},0)$. Since $\veB = \vek \wedge \veE$ and $\vek \cdot \veE = 0$, we have, $\vek \wedge \veB = -(\vek \cdot \vek)\veE$ and therefore,
 
 % 
 % \ejer{Write the above expressions in terms of $n$, $n'$, and the incidence and transmition angles.
@@ -691,7 +715,7 @@ From the above expression we see that these incidence angle satisfies,
 % 
 where we have used \ref{eqn:snell}, and where $\theta_T$ is the transmission angle corresponding to the incidence angle $\theta_b$.
 Therefore we see that $\theta_T = \frac{\pi}{2} + \theta_b$ so the incidence direction is perpendicular to the transmission direction.
-Notice that in this case the denominator in \ref{eqn:R||} for $R_{||}$. So this coefficient indeed vanishes.
+Notice that in this case the denominator in \ref{eqn:R||} for $R_{||}$ is not null. So this coefficient indeed vanishes.
 
 \subsection{Total Reflexion}
 
@@ -701,7 +725,7 @@ As we saw, in this case, for angles bigger than $\theta_r$, those fields have th
 \[
  \frac{a - ib}{a + ib}, \;\;\;\; \mbox{$a$ and $b$ real}
 \]
-
+%
 so they absolute value is unity. Thus $R_{\perp}=R_{||}=1$. Energy conservation then implies that the transmitted flux in the incidence direction vanishes.
 This does not means that the fields inside vanish, they decay inside, but their Poynting vector is tangent to the interface.
 Note that although the magnitude of the reflected field coincide with that of the incidence one,  there is a phase change between them.
@@ -711,7 +735,7 @@ It is given by
  e^{-i\delta} = \frac{a - ib}{a + ib},\;\; \Longleftrightarrow \;\; \tan{\frac{\delta}{2}}=\frac{b}{a}
 \]
 
-\ejer{Find the expression for the phase difference between the parallel and perpendicular phases.}
+\ejer{Find the expression for the phase difference between the parallel and perpendicular cases.}
 
 The general behavior of the reflexion coefficients can be seen on the following figures [\ref{fig:27-RefCoef}-\ref{fig:27-RefCoef-01}].
 Notice that $R_{||} \leq R_{\perp}$ so that in general the reflected light is (partially) polarized in the normal direction to the incidence angle. 
