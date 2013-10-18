@@ -113,34 +113,34 @@
 \contentsline {figure}{\numberline {20.3}{\ignorespaces The incidence plane.}}{279}
 \contentsline {figure}{\numberline {20.4}{\ignorespaces $E_{I}$ and $E_{T}$ for the case where the electric field is tangent to the interface. Case ${\begingroup n'\endgroup \over n}<1$.}}{281}
 \contentsline {figure}{\numberline {20.5}{\ignorespaces $E_{I}$ and $E_{T}$ for the case where the electric field is tangent to the interface. Case ${\begingroup n'\endgroup \over n}>1$.}}{282}
-\contentsline {figure}{\numberline {20.6}{\ignorespaces Reflexion coefficient for the case $n' > n$. }}{284}
-\contentsline {figure}{\numberline {20.7}{\ignorespaces Reflexion coefficient for the case $n' < n$. }}{285}
+\contentsline {figure}{\numberline {20.6}{\ignorespaces Reflexion coefficient as a function of the incidence angle for the case $n' > n$. }}{284}
+\contentsline {figure}{\numberline {20.7}{\ignorespaces Reflexion coefficient as a function of the incidence for the case $n' < n$. }}{285}
 \contentsline {figure}{\numberline {20.8}{\ignorespaces $E_{I}$ and $E_{T}$ for a metal in the case where the incident electric field is tangent to the interface. }}{286}
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {21.1}{\ignorespaces Integration path for $\mathaccent "707E\relax {t}<0$. }}{292}
-\contentsline {figure}{\numberline {21.2}{\ignorespaces Integration path for $\mathaccent "707E\relax {t}>0$. }}{293}
-\contentsline {figure}{\numberline {21.3}{\ignorespaces Integration path for Kramers--Kroning relations. }}{296}
-\contentsline {figure}{\numberline {21.4}{\ignorespaces Measured extinction curves of F and M color centers in a KBr crystal at different temperatures (a); the corresponding changes of the refractive index are computed via Kramers-Kronig relation (b). The curves correspond to 1) 250 K, 2) 170 K, 3) 100 K, and 4) 35 K, with peaks becoming sharper at low temperature. Adapted from Peiponen et al. (1984).}}{298}
-\contentsline {figure}{\numberline {21.5}{\ignorespaces Path deformation for Einstein Causality argument.}}{300}
+\contentsline {figure}{\numberline {21.1}{\ignorespaces Integration path for $\mathaccent "707E\relax {t}<0$. }}{294}
+\contentsline {figure}{\numberline {21.2}{\ignorespaces Integration path for $\mathaccent "707E\relax {t}>0$. }}{295}
+\contentsline {figure}{\numberline {21.3}{\ignorespaces Integration path for Kramers--Kroning relations. }}{298}
+\contentsline {figure}{\numberline {21.4}{\ignorespaces Measured extinction curves of F and M color centers in a KBr crystal at different temperatures (a); the corresponding changes of the refractive index are computed via Kramers-Kronig relation (b). The curves correspond to 1) 250 K, 2) 170 K, 3) 100 K, and 4) 35 K, with peaks becoming sharper at low temperature. Adapted from Peiponen et al. (1984).}}{300}
+\contentsline {figure}{\numberline {21.5}{\ignorespaces Path deformation for Einstein Causality argument.}}{302}
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {22.1}{\ignorespaces The Current Integral.}}{304}
-\contentsline {figure}{\numberline {22.2}{\ignorespaces First approximation, the integration region is at the surface $t=t-{\begingroup |\unhbox \voidb@x \hbox {$\mathaccent "017E\relax {x}$}|\endgroup \over c}$.}}{307}
-\contentsline {figure}{\numberline {22.3}{\ignorespaces Second approximation, the integration region is now along a null plane tangent to the cone.}}{308}
-\contentsline {figure}{\numberline {22.4}{\ignorespaces Dipolar antenna configuration.}}{312}
-\contentsline {figure}{\numberline {22.5}{\ignorespaces Dipole radiation. Power radiated by solid angle.}}{313}
-\contentsline {figure}{\numberline {22.6}{\ignorespaces Quadrupolar Radiation, case $a=1,b=1$. Power radiated by solid angle.}}{313}
-\contentsline {figure}{\numberline {22.7}{\ignorespaces Quadrupolar Radiation, case $a=1,b=-1$. Power radiated by solid angle.}}{314}
-\contentsline {figure}{\numberline {22.8}{\ignorespaces Lienard--Wiechert setting.}}{315}
-\contentsline {figure}{\numberline {22.9}{\ignorespaces Different cuts where the flux integration can be carried out.}}{323}
-\contentsline {figure}{\numberline {22.10}{\ignorespaces Power radiated by solid angle. Approximation for small angle for $\gamma =2$.}}{327}
-\contentsline {figure}{\numberline {22.11}{\ignorespaces Power radiated by solid angle. Approximation for small angle for $\gamma =10$.}}{327}
-\contentsline {figure}{\numberline {22.12}{\ignorespaces Power radiated by solid angle in the co-linear case, $\beta =0.5$.}}{328}
-\contentsline {figure}{\numberline {22.13}{\ignorespaces Power radiated by solid angle in the co-linear case, $\beta =0.9$.}}{328}
-\contentsline {figure}{\numberline {22.14}{\ignorespaces Power radiated by solid angle, velocity and acceleration co-linear, $\beta =0.4$}}{329}
-\contentsline {figure}{\numberline {22.15}{\ignorespaces Power radiated by solid angle, velocity and acceleration co-linear, $\beta =0.9$.}}{330}
-\contentsline {figure}{\numberline {22.16}{\ignorespaces Angles definition for the circular motion.}}{330}
-\contentsline {figure}{\numberline {22.17}{\ignorespaces Power radiated by solid angle, case velocity perpendicular to acceleration, $\beta =0.5$, $\phi =0$ and $\phi =\pi /2$.}}{331}
-\contentsline {figure}{\numberline {22.18}{\ignorespaces Power radiated by solid angle, case velocity perpendicular to acceleration, $\beta =0.92$}}{331}
-\contentsline {figure}{\numberline {22.19}{\ignorespaces Power radiated by solid angle, case velocity perpendicular to acceleration, $\beta =0.92$, cut to see the $\phi $ dependence.}}{332}
+\contentsline {figure}{\numberline {22.1}{\ignorespaces The Current Integral.}}{306}
+\contentsline {figure}{\numberline {22.2}{\ignorespaces First approximation, the integration region is at the surface $t=t-{\begingroup |\unhbox \voidb@x \hbox {$\mathaccent "017E\relax {x}$}|\endgroup \over c}$.}}{309}
+\contentsline {figure}{\numberline {22.3}{\ignorespaces Second approximation, the integration region is now along a null plane tangent to the cone.}}{310}
+\contentsline {figure}{\numberline {22.4}{\ignorespaces Dipolar antenna configuration.}}{314}
+\contentsline {figure}{\numberline {22.5}{\ignorespaces Dipole radiation. Power radiated by solid angle.}}{315}
+\contentsline {figure}{\numberline {22.6}{\ignorespaces Quadrupolar Radiation, case $a=1,b=1$. Power radiated by solid angle.}}{315}
+\contentsline {figure}{\numberline {22.7}{\ignorespaces Quadrupolar Radiation, case $a=1,b=-1$. Power radiated by solid angle.}}{316}
+\contentsline {figure}{\numberline {22.8}{\ignorespaces Lienard--Wiechert setting.}}{317}
+\contentsline {figure}{\numberline {22.9}{\ignorespaces Different cuts where the flux integration can be carried out.}}{325}
+\contentsline {figure}{\numberline {22.10}{\ignorespaces Power radiated by solid angle. Approximation for small angle for $\gamma =2$.}}{329}
+\contentsline {figure}{\numberline {22.11}{\ignorespaces Power radiated by solid angle. Approximation for small angle for $\gamma =10$.}}{329}
+\contentsline {figure}{\numberline {22.12}{\ignorespaces Power radiated by solid angle in the co-linear case, $\beta =0.5$.}}{330}
+\contentsline {figure}{\numberline {22.13}{\ignorespaces Power radiated by solid angle in the co-linear case, $\beta =0.9$.}}{330}
+\contentsline {figure}{\numberline {22.14}{\ignorespaces Power radiated by solid angle, velocity and acceleration co-linear, $\beta =0.4$}}{331}
+\contentsline {figure}{\numberline {22.15}{\ignorespaces Power radiated by solid angle, velocity and acceleration co-linear, $\beta =0.9$.}}{332}
+\contentsline {figure}{\numberline {22.16}{\ignorespaces Angles definition for the circular motion.}}{332}
+\contentsline {figure}{\numberline {22.17}{\ignorespaces Power radiated by solid angle, case velocity perpendicular to acceleration, $\beta =0.5$, $\phi =0$ and $\phi =\pi /2$.}}{333}
+\contentsline {figure}{\numberline {22.18}{\ignorespaces Power radiated by solid angle, case velocity perpendicular to acceleration, $\beta =0.92$}}{333}
+\contentsline {figure}{\numberline {22.19}{\ignorespaces Power radiated by solid angle, case velocity perpendicular to acceleration, $\beta =0.92$, cut to see the $\phi $ dependence.}}{334}
 \addvspace {10\p@ }
 \addvspace {10\p@ }

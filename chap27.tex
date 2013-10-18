@@ -12,7 +12,7 @@ The leading effect on wave propagation on continuum media is due to polarizabili
 To study the polarizability effects on time varying fields a dynamical model is needed. The simplest one is to represent the atomic dipoles as charges of opposite sign with a force acting upon them in the linear approximation, but including a viscosity term representing energy absorption by the system. If $m$ represents the mass, $e$ the charge, and $\vex_l$ the displacement from equilibrium of particle at rest position $\vex$, we have the equation:
 
 \[
- m[\ddot{\vex}_l + \gamma \dot{\vex}_l + \omega_0^2 \vex_l] = -e \veE(\vex,t)
+ m[\ddot{\vex}_l + \gamma \dot{\vex}_l + \omega_0^2 \vex_l] = -e \veE(\vex+\vex_l,t)
 \]
 %
 Here, $\gamma$, with dimensions of $\frac{1}{time}$, is an attenuation factor modeling different energy losses.
@@ -29,13 +29,14 @@ If we assume a harmonic dependence on the fields,
  \veE(\vex,t) = \veE_0(\vex) e^{-i\omega t},
 \]
 % 
-and consider long enough wave lengths so that the spatial dependence can be ignored, the the solution is:
+and consider long enough wave lengths so that the spatial dependence of the field can be ignored, ($\frac{|\grad \veE |}{\veE} << |\vex_l |$).
+Under these assumptions the solution is approximately given by:
 
 \[
  \vex(t)_l = \frac{-e}{m} \Re[\frac{\veE_0(\vex) e^{-i\omega t}}{\omega_0^2 - \omega^2 - i \omega \gamma}].
 \]
 %
-besides this solution there are homogeneous ones, but they decay exponentially on times of the order of 
+besides this solution there are homogeneous ones, but they decay exponentially to the equilibrium position ($\vex_l = 0$) on times of the order of 
 $T=\frac{1}{\gamma}$, and so, after that transient they do not play any role.
 
 \ejer{Find the homogeneous solutions and check the above assertion.}
@@ -65,7 +66,7 @@ Thus,
 with,
 
 \[
- \eps(\omega) = 1 + 4\pi \chi_e(\omega).
+ \eps(\omega) = 1 + 4\pi \chi_e(\omega) = 1 +  \frac{4\pi e^2 N }{m}[\omega_0^2 - \omega^2 - i \omega \gamma]^{-1}.
 \]
 
 We have then:
@@ -73,19 +74,19 @@ We have then:
 \begin{enumerate}
  \item The polarizability of a medium depends on the frequency, if we have different types of dipoles, 
 \[
- \chi_e(\omega) = \sum_j \frac{e_j^2 N_j}{m_j} \frac{1}{\omega_j^2 - \omega^2 - i\gamma_j \omega},
+ \chi_e(\omega) = \sum_j \frac{e_j^2 N_j}{m_j} \frac{1}{\omega_j^2 - \omega^2 - i\gamma_j \omega}, \;\;\;\;\;\; \eps(\omega) = 1 + \sum_j \frac{4\pi e_j^2 N_j}{m_j} \frac{1}{\omega_j^2 - \omega^2 - i\gamma_j \omega},
 \]
  % 
 where $N_j$ is the number density of dipole sites times the number of charged particles per site.
 
-\item If $\gamma \geq 0$ then for $\omega \geq 0$),
+\item If $\gamma \geq 0$, then for $\omega \geq 0$),
 
 \[
  \Im{\eps(\omega)} = \Im \sum_j \frac{e_j^2 N_j}{m_j} \frac{\omega_j^2 - \omega^2 + i\gamma_j \omega}{|\omega_j^2 - \omega^2 - i\gamma_j \omega|^2}= \sum_j \frac{e_j^2 N_j}{m_j} \frac{\gamma_j \omega}{|\omega_j^2 - \omega^2 - i\gamma_j \omega|^2}  \geq 0.
 \]
 %
-This fact will be very important in what follows. We shall see that is a necessary condition for not
-having \textsl{strange} waves and for the theory to by causal.
+This fact will be very important in what follows. 
+We shall see that this is a necessary condition for not having \textsl{strange} waves and for the theory to by causal.
 
 \item Near resonances, $\omega \approx \omega_i$, $\chi_e(\omega)$ is almost purely imaginary, so $\veE_{\omega_j}$ and $\vep_{\omega_j}$ have maximum phase difference.
 
@@ -117,7 +118,7 @@ Thus,
   \frac{\partial \veD}{\partial t} = \int_{-\infty}^{\infty}\eps(\tilde{t})  \frac{\partial \veE_{\omega}(\vex,t-\tilde{t})}{\partial t} d\tilde{t} \neq \eps \frac{\partial \veE}{\partial t},
 \]
 %
-unless $\eps(t)=\eps_0 \delta(t)$. Which in general, as in our model, is not the case. This implies that in general the space-time equations describing these fenomena are no longer partial differential equations, and are, at best, integro-diferencial ones.
+unless $\eps(t)=\eps_0 \delta(t)$. Which in general, as in our model, it is not the case. This implies that in general the space-time equations describing these fenomena are no longer partial differential equations, and are, at best, integro-diferencial ones.
 
 \item \underline{Dielectrics:} If $\omega_j\neq 0 \;\; \forall j$, so that there are no free electrons, then at low frequencies,
 
@@ -296,7 +297,7 @@ In the case a real direction can be defined, namely when $\vek = (\tilde{n} + i\
 of the medium, and $\kappa$ the \textsl{absortion coefficient}~\index{absortion coefficient}.
 \end{itemize}
 
-\item Notice that already in cases b, and c, above the solutions grow exponentially in one direction and decay exponentially in the opposite. In the case $\vek = (\tilde{n}+i\kappa) $, with $\hat{k}$ a real unit vector, if $sign(\tilde{n}) = sign(\kappa)$, say positive, then we have a wave traveling along $\hat{k}$ and decaying along the same direction. This is acceptable because it means there is absorption from the media, but if $sign(\kappa)$ is the opposite to $sign(\tilde{n})$, then we should be having a medium producing the wave and this one growing exponentially as it travels.
+\item Notice that already in cases b, and c, above the solutions grow exponentially in one direction and decay exponentially in the opposite. In the case $\vek = (\tilde{n}+i\kappa)\hat{k} $, with $\hat{k}$ a real unit vector, if $sign(\tilde{n}) = sign(\kappa)$, say positive, then we have a wave traveling along $\hat{k}$ and decaying along the same direction. This is acceptable because it means there is absorption from the media, but if $sign(\kappa)$ is the opposite to $sign(\tilde{n})$, then we should be having a medium producing the wave and this one growing exponentially as it travels.
 This is not physically acceptable, so we should always have, $\Im \eps \geq 0$. 
 
 Indeed, if 
@@ -399,7 +400,7 @@ Since the jumps are fixed, we must have that the waves have all the same time de
 \veE(t,\vex)  = \left\{ 
                 \begin{array}{ll}
                 \veE_I e^{i\omega t - k_I  z} + \veE_R e^{i\omega t - k_R  z}  & z < 0 \\
-                \veE_I e^{i\omega t - k_T  z}                                                      & z > 0
+                \veE_T e^{i\omega t - k_T  z}                                                      & z > 0
                 \end{array}
                 \right.
 \end{equation}
@@ -481,7 +482,8 @@ When $\vek$ does not defines a real direction the solutions are strictly speakin
 We shall choose coordinates so that the plane $z=0$ is the interface plane, to the left we shall have a medium with refraction index $n$, and an incident wave on it.
 To the right we shall denote the refraction index by $n'$.
 Let us assume that the incident wave is a plane wave with wave number, $\vek_{I}$, real. Let us denote by $\hat{n}$ the unit normal to the discontinuity surface. If $\hat{n}$ is parallel to 
-$\vek_{I}$ we are in the case already considered, so we assume they are not parallel, so both define a plane, called the incidence plane, in our figure the $(x,z)$ plane.
+$\vek_{I}$ we are in the case already considered, so we assume they are not parallel. 
+Thus both define a plane, called the incidence plane, in our figure (\ref{fig:27_1}), the $(x,z)$ plane.
 
 
 \begin{figure}[htbp]
@@ -496,7 +498,7 @@ $\vek_{I}$ we are in the case already considered, so we assume they are not para
   \begin{center}
     \input{Figure/fig_27_incidence_angle.pstex_t}
     \caption{The incidence plane.}
-    \label{fig:27_1}
+    \label{fig:27_2}
   \end{center}
 \end{figure}
  
@@ -510,7 +512,7 @@ $k_{Ix}=k_{Tx}=k_{Rx}$.
 Furthermore we have that 
 \beq
 \label{eqn:WV_norms}
- \vek_{I}\cdot \vek_{I}=\vek_{R}\cdot\vek_{R}= \frac{n^{2}\omega^{2}}{c^{2}}.
+ \vek_{I}\cdot \vek_{I}=\vek_{R}\cdot\vek_{R}= \frac{n^{2}\omega^{2}}{c^{2}} \;\;\; \vek_{T}\cdot\vek_{T}= \frac{n'^{2}\omega^{2}}{c^{2}}.
 \eeq
 
 Since  $k_{Ix}=k_{Rx}$ and $\vek_{I}\cdot \vek_{I}=\vek_{R}\cdot\vek_{R}$, that is $k_{I}=k_{R}$, we have,
@@ -519,7 +521,7 @@ Since  $k_{Ix}=k_{Rx}$ and $\vek_{I}\cdot \vek_{I}=\vek_{R}\cdot\vek_{R}$, that 
 \frac{k_{Rx}}{k_{R}} = \frac{k_{Ix}}{k_{I}}
 \eeq
 %
-if the medium to the left is transparent, then 
+if the medium to the left is transparent, then (see figure \ref{fig:27_2})
 \beq
 \sin\theta_{R} := \frac{k_{Rx}}{k_{R}} = \frac{k_{Ix}}{k_{I}}:=\sin\theta_{I},
 \eeq 
@@ -584,20 +586,20 @@ where we have only considered the $x$ component of equation \ref{eqn:wave-2}, si
 As before we obtain, 
 
 \beqarr
-E_{Ty} &=& \frac{2k_{Iz}}{k_{Iz}+k_{Tz}}E_{Iy} 
+\frac{E_{Ty}}{E_{Iy} } &=& \frac{2k_{Iz}}{k_{Iz}+k_{Tz}}
 = 
-\frac{2\cos{\theta_{I}}}{\cos{\theta_{I}} + \sqrt{\left(\frac{n'}{n}\right)^2 - \sin^{2}{\theta_{I}}}} E_{Iy} 
+\frac{2\cos{\theta_{I}}}{\cos{\theta_{I}} + \sqrt{\left(\frac{n'}{n}\right)^2 - \sin^{2}{\theta_{I}}}} 
 = 
-\frac{2\cos{\theta_{I}}\sin{\theta_{T}}}{\sin{(\theta_{I}}+\theta_{T})}E_{Iy} 
+\frac{2\cos{\theta_{I}}\sin{\theta_{T}}}{\sin{(\theta_{I}}+\theta_{T})} 
 \nonumber \\
-E_{Ry} &=& \frac{k_{Iz}-k_{Tz}}{k_{Iz}+k_{Tz}} E_{Iy} 
+\frac{E_{Ry}}{E_{Iy} } &=& \frac{k_{Iz}-k_{Tz}}{k_{Iz}+k_{Tz}} 
 = 
-\frac{\cos{\theta_{I}} - \sqrt{\left(\frac{n'}{n}\right)^2 - \sin^{2}{\theta_{I}}}}{\cos{\theta_{I}} + \sqrt{\left(\frac{n'}{n}\right)^2 - \sin^{2}{\theta_{I}}}}E_{Iy} 
+\frac{\cos{\theta_{I}} - \sqrt{\left(\frac{n'}{n}\right)^2 - \sin^{2}{\theta_{I}}}}{\cos{\theta_{I}} + \sqrt{\left(\frac{n'}{n}\right)^2 - \sin^{2}{\theta_{I}}}} 
 = 
-\frac{\sin{(\theta_{T}-\theta_{I})}}{\sin{(\theta_{I}}+\theta_{T})}E_{Iy},
+\frac{\sin{(\theta_{T}-\theta_{I})}}{\sin{(\theta_{I}}+\theta_{T})},
 \eeqarr
 %
-that is, Fresnel's law. The second formulae are valid when the incident medium is transparent. The third formulae, in terms of incidence and transmission angles, are valid only for transparent media.
+that is, Fresnel's law. The second formulae are valid when the incident medium is transparent. The third formulae, in terms of incidence and transmission angles, are valid only when both media are transparent.
 
 \begin{figure}[htbp]
   \begin{center}
@@ -651,19 +653,20 @@ Thus we expect to have the same formulae, but replacing $\vek_{I}$ by $\frac{\ve
 Thus we get, 
 
 \beqarr
-B_{Ty} &=& \frac{2n'^{2}k_{Iz}}{n'^{2}k_{Iz}+n^{2}k_{Tz}}B_{Iy} 
+\frac{B_{Ty}}{B_{Iy}} &=& \frac{2n'^{2}k_{Iz}}{n'^{2}k_{Iz}+n^{2}k_{Tz}} 
 = 
-2\frac{(\frac{n'}{n})^{2}\cos{\theta_{I}}}{(\frac{n'}{n})^{2}\cos{\theta_{I}} + \sqrt{(\frac{n'}{n})^{2} - \sin^{2}{\theta_{I}}}}B_{Iy}
+2\frac{(\frac{n'}{n})^{2}\cos{\theta_{I}}}{(\frac{n'}{n})^{2}\cos{\theta_{I}} + \sqrt{(\frac{n'}{n})^{2} - \sin^{2}{\theta_{I}}}}
 = 
-\frac{\sin{2\theta_{I}}}{\sin{(\theta_{I}+ \theta_{T})}\cos{(\theta_{I}-\theta_{T})}}B_{Iy}\\
-B_{Ry} &=& \frac{n'^{2}k_{Iz}-n^{2}k_{Tz}}{n'^{2}k_{Iz}+n^{2}k_{Tz}} B_{Iy}
+\frac{\sin{2\theta_{I}}}{\sin{(\theta_{I}+ \theta_{T})}\cos{(\theta_{I}-\theta_{T})}} \nonumber \\ 
+%
+\frac{B_{Ry}}{B_{Iy}} &=& \frac{n'^{2}k_{Iz}-n^{2}k_{Tz}}{n'^{2}k_{Iz}+n^{2}k_{Tz}} 
 = 
-\frac{(\frac{n'}{n})^{2}\cos{\theta_{I}} - \sqrt{(\frac{n'}{n})^{2} - \sin^{2}{\theta_{I}}}}{(\frac{n'}{n})^{2}\cos{\theta_{I}} + \sqrt{(\frac{n'}{n})^{2} - \sin^{2}{\theta_{I}}}}B_{Iy} 
+\frac{(\frac{n'}{n})^{2}\cos{\theta_{I}} - \sqrt{(\frac{n'}{n})^{2} - \sin^{2}{\theta_{I}}}}{(\frac{n'}{n})^{2}\cos{\theta_{I}} + \sqrt{(\frac{n'}{n})^{2} - \sin^{2}{\theta_{I}}}} 
 = 
-\frac{\tan{(\theta_{I} - \theta_{T})}}{\tan{(\theta_{I}+\theta_{T})}}B_{Iy},
+\frac{\tan{(\theta_{I} - \theta_{T})}}{\tan{(\theta_{I}+\theta_{T})}},
 \eeqarr
 %
-As above, the second formulae are valid when the incidence medium is transparent, the third, in terms of incidence and transmission angles, are valid only for transparent media.
+As above, the second formulae are valid when the incidence medium is transparent, the third, in terms of incidence and transmission angles, are valid only when both media are transparent.
 
 
 \subsection{Reflexion Coefficients}
@@ -678,8 +681,8 @@ That is,
 For transparent media they become,
 
 \beqarr
-R_{\perp} &=& \frac{\sin^2{(\theta_T-\theta_R)}}{\sin^2{(\theta_T+\theta_R)}} \label{eqn:Rperp} \\
-R_{||} &=& \frac{\tan^2{(\theta_T-\theta_R)}}{\tan^2{(\theta_T+\theta_R)}} \label{eqn:R||}
+R_{\perp} &=& \frac{\sin^2{(\theta_T-\theta_R)}}{\sin^2{(\theta_T+\theta_I)}} \label{eqn:Rperp} \\
+R_{||} &=& \frac{\tan^2{(\theta_T-\theta_R)}}{\tan^2{(\theta_T+\theta_I)}} \label{eqn:R||}
 \eeqarr
 
 \ejer{From this coefficients, and energy conservation find a bound for the power of the transmitted power as a function of the incident power.}
@@ -703,9 +706,12 @@ This is a quadratic equation for $x:=\left(\frac{n'}{n}\right)^2$. By inspection
 Thus, there is always an incidence angle, called the \textsl{Brewster angle}~\index{Brewster angle},
 
 \[
- \arctan{\theta_b} := \left(\frac{n'}{n}\right)
+\theta_b :=  \arctan{\left(\frac{n'}{n}\right)}
 \]
  such that the reflected wave is totally polarized in the direction tangent to the interface.
+ 
+ \ejer{What does represents the other solution?}
+ 
 From the above expression we see that these incidence angle satisfies, 
 
 
@@ -714,8 +720,8 @@ From the above expression we see that these incidence angle satisfies,
 \]
 % 
 where we have used \ref{eqn:snell}, and where $\theta_T$ is the transmission angle corresponding to the incidence angle $\theta_b$.
-Therefore we see that $\theta_T = \frac{\pi}{2} + \theta_b$ so the incidence direction is perpendicular to the transmission direction.
-Notice that in this case the denominator in \ref{eqn:R||} for $R_{||}$ is not null. So this coefficient indeed vanishes.
+Therefore we see that $\theta_T = \frac{\pi}{2} - \theta_b$ so the incidence direction is perpendicular to the transmission direction.
+Notice that in this case the denominator in \ref{eqn:R||} for $R_{||}$ tends to infinity. So this coefficient indeed vanishes.
 
 \subsection{Total Reflexion}
 
@@ -743,7 +749,7 @@ Notice that $R_{||} \leq R_{\perp}$ so that in general the reflected light is (p
 \begin{figure}[htbp]
   \begin{center}
     \includegraphics[width=0.4\textwidth]{Figure/reflexion_coeff.eps}
-    \caption{Reflexion coefficient for the case $n' > n$. }
+    \caption{Reflexion coefficient as a function of the incidence angle for the case $n' > n$. }
     \label{fig:27-RefCoef}
   \end{center}
 \end{figure}
@@ -751,7 +757,7 @@ Notice that $R_{||} \leq R_{\perp}$ so that in general the reflected light is (p
 \begin{figure}[htbp]
   \begin{center}
      \includegraphics[width=0.4\textwidth]{Figure/Reflexion_coeff_01.eps}
-    \caption{Reflexion coefficient for the case $n' < n$. }
+    \caption{Reflexion coefficient as a function of the incidence for the case $n' < n$. }
     \label{fig:27-RefCoef-01}
   \end{center}
 \end{figure}
@@ -777,16 +783,17 @@ and so,
 n' \approx \sqrt{\frac{2\pi \sigma}{\omega}}(1+i),
 \]
 %
-If the wave length of a wave incident in the metal surface is much longer than $\delta := \frac{c}{\sqrt{2\pi \sigma \omega}}$ the tangential component of the transmitted wave vector will be small compared with
+If the wave length, $\lambda= k/2\pi$ of a wave incident in the metal surface is much longer than $\delta := \frac{c}{\sqrt{2\pi \sigma \omega}}$ the tangential component of the transmitted wave vector will be small compared with
 the normal component. 
 Thus, inside a metal we will have a wave vector given by $\vek \approx \frac{\sqrt{2\pi \sigma \omega}}{c}(1+i)\hat{k}$ and so will decays along that direction like 
 $e^{\frac{\sqrt{2\pi \sigma \omega}}{c}z}$, that is, at a distance,
 
 \[
- \delta = \frac{c}{\sqrt{2\pi \sigma \omega}}
+ \delta = \frac{c}{\sqrt{2\pi \sigma \omega}} = \frac{1}{2\pi}\sqrt{\frac{c}{\sigma}} \sqrt{\lambda n} = \frac{1}{2\pi}\sqrt{\delta_{\sigma}}\sqrt{\lambda n},
 \]
 %
-the field has decreased to half its value. The fact that we have decay does not means there is absorption, it could means reflection, or in general, scattering. 
+where $n$ is the index of the transparent medium, the field has decreased to half its value. 
+The fact that we have decay does not means there is absorption, it could means reflection, or in general, scattering. 
 The skin effect is the fact that the electric fields penetrate a metal a length $\delta$ called the metal skin thickness.
 
 Thus, the derivatives which are really important in Maxwell's equations inside the metal are the normal derivatives. 
@@ -801,7 +808,7 @@ That is, defining $\zeta = \frac{1}{n'}$,
 For the case we are dealing with, 
 
 \[
- \zeta = \zeta_r + i \zeta_i = (1-i)\sqrt{\frac{\omega\mu'}{8\pi \sigma}} \;\;\;\;\; |\zeta| << 1,
+ \zeta = \zeta_r + i \zeta_i = (1-i)\sqrt{\frac{\omega\mu'}{8\pi \sigma}} = \frac{1-i}{2} \frac{\sqrt{\delta_{\sigma}}}{\sqrt{\lambda n}}     \;\;\;\;\; |\zeta| << 1,
 \]
 % 
 where we are considering $\mu$ and $\sigma$ (the resistivity) to be real.
@@ -836,8 +843,30 @@ With this approximation we can estimate, using \ref{eqn:metalEL}, and the magnet
 
 \ejer{Find the frequency range (or/and wave length) for which cooper satisfies the approximations assumed above. Compute $\delta_{cooper}$.}
 
-For cooper we have, $\rho = 1.68 \times 10^{-8} \;\frac{Ohm}{m} = 1.18\times 10^{-17}\; s$ or $\sigma=5.\times 10^{17}\; s^{-1}$.
+For cooper we have a conductivity of, $\rho = 1.68 \times 10^{-8} \;\frac{Ohm}{m} = 1.18\times 10^{-17}\; s$ or $\sigma=5.\times 10^{17}\; s^{-1}$.
 
-Defining $\delta_{\sigma} := \frac{c}{2\pi \sigma} = \frac{c\rho}{2\pi}$, then the decay length is given by $\delta = \sqrt{\delta_{\sigma}\lambda}$, where $\lambda:=\frac{c}{\omega}$ is the vacuum wave length of the incident wave. While $|\zeta| = \sqrt{\frac{\delta_{\sigma}}{\lambda}}$. For cooper we have, $\delta_{\sigma} \approx 10^{-2}nm$, while visible light has a wave length of the order of $\lambda = 100 nm$.
+Defining $\delta_{\sigma} := \frac{c}{\sigma} = c\rho$, then the decay length is given by $\delta = \sqrt{\delta_{\sigma}\lambda}$, where $\lambda:=\frac{c}{\omega}$ is the vacuum wave length of the incident wave. While $|\zeta| = \sqrt{\frac{\delta_{\sigma}}{\lambda}}$. 
+For cooper we have, $\delta_{\sigma} \approx 10^{-2}nm$, while visible light has a wave length of the order of $\lambda = 100 nm$.
+
+
+\section{Energy losses in cavities and guides}
+
+In a good cavity the Ohmic looses will be very small, indeed, as seen above $\zeta_r \approx 10^{-2}$. Thus we can have a good measure of the rate energy is leaking by just computing the fields assuming the cavity is perfect and thus estimate it. To have a measure independent on the field mode strength we compute the rate of energy loss by unit energy, that is,
+
+\[
+\frac{\frac{d\mathcal{E}}{dt}}{\mathcal{E}} = \frac{c \zeta_r \int_{\partial V} |\veH|^2 dS}{2\int_{V}|\veH|^2 dV}
+\]
+%
+where we have already used that the energy is equiparted among the electric and magnetic fields. We are also assuming, for simplicity, that the interior of the cavity is empty. Using (\ref{eq:Edot-RC_WG}, \ref{eq:Bdot-RC_WG}) we can transform the volume integral into a surface one, obtaining 
+
+\[
+\frac{\frac{d\mathcal{E}}{dt}}{\mathcal{E}} = \frac{\omega \zeta_r \int_{\partial V} |\veH|^2 dS}{\int_{\partial V}[|\veH|^2  - |\veE|^2]dV} := \frac{-\omega}{\mathcal{Q}}
+\]
+%
+The dimensional quantity $\mathcal{Q}$ is called the quality factor of the cavity, it depends on the geometry of the cavity and on the conductivity of its walls. It counts the cavity's attenuation rate in periods of the mode that has been exited. 
+
+Similar expressions are valid for wave guides, in that case the relevant quantity is the attenuation rate per unit energy flux across the guide section. In this case the final integral is a line integral along the section contour. 
+
+
 
 \end{document}
