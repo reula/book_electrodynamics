@@ -133,7 +133,7 @@
 \contentsline {section}{\numberline {19.3}Cavities with constant section}{266}
 \contentsline {subsection}{\numberline {19.3.1}T modes}{267}
 \contentsline {subsection}{\numberline {19.3.2}TE}{267}
-\contentsline {subsection}{\numberline {19.3.3}TM}{267}
+\contentsline {subsection}{\numberline {19.3.3}TM}{268}
 \contentsline {chapter}{\numberline {20}Wave Propagation in Continuum Media}{269}
 \contentsline {section}{\numberline {20.1}The polarizability model for time dependent fields.}{269}
 \contentsline {section}{\numberline {20.2}Plane Waves in Homogeneous and Isotropic Media.}{273}
@@ -152,7 +152,7 @@
 \contentsline {subsection}{\numberline {21.1.2}Dispersive Waves}{290}
 \contentsline {section}{\numberline {21.2}Group Velocity}{293}
 \contentsline {section}{\numberline {21.3}Kramers--Kroning Relations}{293}
-\contentsline {section}{\numberline {21.4}Einstein's Causality}{299}
+\contentsline {section}{\numberline {21.4}Einstein's Causality}{301}
 \contentsline {chapter}{\numberline {22}Electromagnetic Radiation produced by charge currents.}{303}
 \contentsline {section}{\numberline {22.1}Introduction}{303}
 \contentsline {section}{\numberline {22.2}Asymptotic behavior of the fields}{306}
@@ -169,9 +169,9 @@
 \contentsline {subsection}{\numberline {22.4.3}Power radiated}{323}
 \contentsline {subsection}{\numberline {22.4.4}Co--linear acceleration}{326}
 \contentsline {subsection}{\numberline {22.4.5}Centripetal acceleration}{327}
-\contentsline {section}{\numberline {22.5}Angular distribution of radiation}{328}
+\contentsline {section}{\numberline {22.5}Angular distribution of radiation}{327}
 \contentsline {subsection}{\numberline {22.5.1}Co-linear motion}{328}
-\contentsline {subsection}{\numberline {22.5.2}Circular motion}{331}
+\contentsline {subsection}{\numberline {22.5.2}Circular motion}{332}
 \contentsline {chapter}{\numberline {23}Quasi static fields, different time scales}{335}
 \contentsline {section}{\numberline {23.1}Introduction}{335}
 \contentsline {subsection}{\numberline {23.1.1}Example: The lowest decay of a magnetic field on a conducting sphere.}{337}

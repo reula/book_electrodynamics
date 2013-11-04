@@ -602,40 +602,47 @@ there can not be transmission of TM waves.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-From the symmetry of vacuum Maxwell equations under substitution $\veE \leftrightarrow \veB$ and time inversion we see that this situation is almost identical 
-with the one above: All fields would now depend on $B_z$ and this component would satisfy 
+From the symmetry of vacuum Maxwell equations under substitution $\veE \leftrightarrow \veB$ and time inversion we see that this situation is almost identical with the one above: All fields would now depend on $B_z$ and this component would satisfy 
 
 \beq 
-\Delta_{\Sigma} B_z + k^2 B_z = 0 \;\;\;\;,\;\;\; \partial_n B_z|_{\partial\Sigma} = 0.
+\Delta_{\Sigma} B_z + k^2 B_z = 0 %\;\;\;\;,\;\;\; \partial_n B_z|_{\partial\Sigma} = 0.
 \eeq
 %
-Indeed, in this case, 
+To complete the system we need to impose some boundary condition to the above equation. 
+Since for this case, 
 \[
 \label{eqn:eigenvalue_CR-WG-B}
-\veB_{\Sigma} = \frac{ik_z}{k^2}\grad_{\Sigma} B_z
+\veB_{\Sigma} = \frac{ik_z}{k^2}\grad_{\Sigma} B_z.
 \]
 %
-and so,
+We have, 
 
 \[
- (\hat{n} \cdot \veB)|_{\partial\Sigma} = (\hat{n} \cdot \veB_{\Sigma})|_{\partial\Sigma} = \frac{ik_z}{k^2}(\hat{n} \cdot \grad_{\Sigma} B_z)|_{\partial\Sigma} = 0.
+ (\hat{n} \cdot \veB)|_{\partial\Sigma} = (\hat{n} \cdot \veB_{\Sigma})|_{\partial\Sigma} = \frac{ik_z}{k^2}(\hat{n} \cdot \grad_{\Sigma} B_z)|_{\partial\Sigma} = \frac{ik_z}{k^2} \partial_n B_z|_{\partial\Sigma}.
 \]
 %
-Also, since,
+On the other hand, since,
 
 \beq 
-\veE = \frac{-\omega}{ck_z}(\hat{k} \wedge \veB_{\Sigma}) = \frac{-\omega}{ck_z}(\hat{k} \wedge \veB).
+\veE = \frac{-\omega}{ck_z}(\hat{k} \wedge \veB_{\Sigma}) = \frac{-\omega}{ck_z}(\hat{k} \wedge \veB),
 \eeq
 %
+we have, 
 
 \beqarr
 \hat{n}\wedge \veE|_{\partial\Sigma} &=&  \frac{-\omega}{ck_z} \hat{n}\wedge (\hat{k} \wedge \veB) \nonumber \\
-                                   &=& \frac{-\omega}{ck_z} [(\hat{n}\cdot \veB) \hat{k} - (\hat{n}\cdot \hat{k}) \veB]|_{\partial \Sigma} \nonumber \\
-                                   &=& 0.
+                                   &=& \frac{-\omega}{ck_z} [(\hat{n}\cdot \veB) \hat{k} - (\hat{n}\cdot \hat{k}) \veB]|_{\partial \Sigma} \nonumber 
+                                  % &=& 0.
 \eeqarr                                   
 %
-and the boundary condition for the electric field is also satisfied. In this case we also have an infinite number wave modes. They are obviously 
-different than those found on the other cases.
+Since $\hat{n}\cdot \hat{k} = 0$ we see that we can satisfy both boundary conditions by requiring,
+
+\[
+\partial_n B_z|_{\partial\Sigma} = 0.
+\]
+%
+In this case we also have an infinite number of wave modes. 
+They are obviously different than those found on the other cases.
 
 \ejer{By an argument similar to the one employed for the TM waves, see that $k^2\geq 0$.}
  

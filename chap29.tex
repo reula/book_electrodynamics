@@ -70,7 +70,7 @@ Thus we can concentrate on the second equation,
 
 \beq
 \label{eqn:retarded-Green}
-\veA(t,\vex) = \frac{1}{c} \int_{\re3} \frac{\veJ(t - \frac{|\vex - \vex'|}{c},\vex')}{|\vex - \vex'|} \; d^{3}\vex,
+\veA(t,\vex) = \frac{1}{c} \int_{\re3} \frac{\veJ(t - \frac{|\vex - \vex'|}{c},\vex')}{|\vex - \vex'|} \; d^{3}\vex',
 \eeq
 %
 with the components of $\veJ$ expressed in Cartesian coordinates.
@@ -330,7 +330,7 @@ If the second order time derivative of the momentum vanishes then we must look a
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-If $R << \lambda$ and $R << |\vex|$, but $|\vex| \approx \lambda$, we have to be a bit more careful than in the presiding calculation, for now terms of the form $\frac{\lambda}{|\vex|^2}$ can be as important terms of the form $\frac{1}{|\vex|}$.
+If $R << \lambda$ and $R << |\vex|$, but $|\vex| \approx \lambda$, we have to be a bit more careful than in the presiding calculation, for now terms of the form $\frac{\lambda}{|\vex|^2}$ can be as important as terms of the form $\frac{1}{|\vex|}$.
 
 One can check that to arrive to the approximation,
 
@@ -368,7 +368,7 @@ Therefore,
 where we have chosen the integration initial time so that all fields are static at that earlier times. Thus we have,
 
 \beqarr
- \veE(t,\vex) &=& - \grad \phi(t,\vex) - c\partial_t \veA(t,\vex) \nonumber \\
+ \veE(t,\vex) &=& - \grad \phi(t,\vex) - \frac{1}{c} \partial_t \veA(t,\vex) \nonumber \\
               &=& - \grad (\phi_0(\vex) + \grad \cdot [\frac{1}{|\vex|} {\vec{p}}(t_0-\frac{|\vex|}{c})]) + \grad(\grad \cdot [\frac{1}{|\vex|} {\vec{p}}(t-\frac{|\vex|}{c})]) - \frac{1}{c^2|\vex|}\ddot{\vec{p}}(t-\frac{|\vex|}{c}).\nonumber
 \eeqarr
 %
@@ -527,16 +527,29 @@ and the total power,
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 We want now to consider point like charges moving along an arbitrary world line and find the electromagnetic fields they produce.
+
+So, we want to consider,
+
+\[
+\bo A^{\mu} = 4\pi j^{\mu}             \;\;\;\;\;\;\; 
+ \Longleftrightarrow \;\;\;\;\;\;\;\; 
+  A^{\mu}(t,\vex) = \int_{\re3} \frac{j^{\mu}(t-\frac{|\vex - \vex' |}{c},\vex')}{|\vex - \vex' |} \; d^3 \vex'
+\]
+%
+where the source current becomes in the limit a distribution with support on a world--line.
 This is a complicated limiting process: The charge distribution in this case is a four--dimensional distribution, having support only on a world line, $y^{\mu}(\tau)$,
 and the formula we have for computing the potential is also a four--dimensional distribution, having support only in the past light--cone of the 
-observation point.
+observation point. We shall proceed in two ways, first we shall use an argument by Landau and Lifshitz to find the potential in a preferred frame and then get an equivalent covariant expression valid in any system. After using this expression for finding the Maxwell tensor y present a different argument leading to the same expression but performing the distributional calculus needed. 
 
 The simplest way of doing this computation is as follows, we look into the past of our observation point along null directions, those directions form 
-the past like cone of this point. A particle world line would intersect the cone in just a single point, since its velocity is smaller than the velocity of
-light and is coming from the infinite past. So the contribution to the potential integral would come only from that point, $(c\tilde{t}(\tau),\vey(\tau))$. 
-We can now go to a frame for which the particle at that past point is at rest, so at that point, $(c\tilde{t}(\tau),\vey(\tau))$, its four--velocity will be, 
-$u^{\mu}=(1,0)$, and the corresponding current vector $j^{\mu} = eu^{\mu}=(e,0)$. 
-At this point the proper time of the particle coincides with its coordinate time, $c\tilde{t}(\tau) = \tau$, and therefore at that instance, $\frac{d\tilde{x}^0}{d\tau}=1$.
+the past like cone of this point.  Since its velocity is smaller than the velocity of light and is coming from the infinite past, a particle world line would intersect the cone in just a single point. So the contribution to the potential integral would come only from that point, $(c\tilde{t}(\tau_0),\vey(\tau_0))$. 
+Given the observer's point, $(t,\vex)$, and the particle world line, $y^{\mu}(\tau)$ we can find the intersection point of it with the past like cone, and so we have, $\tau_0 = \tau_0(t,\vex)$, and correspondingly $\tilde{t} = \tilde{t}(\tau_0(t,\vex))$, and $\vey = \vey(\tau_0(t,\vex))$.
+We can now go to a frame for which the particle at that past point is at rest, so at that point, $(c\tilde{t}(\tau_0),\vey(\tau_0))$, 
+its four--velocity will be, 
+$u^{\mu}=(1,0)$, 
+and the corresponding current vector 
+$j^{\mu} = eu^{\mu}=(e,0)$. 
+At this point the proper time of the particle coincides with its coordinate time, $c\tilde{t}(\tau_0) = \tau_0$, and therefore at that instance, $\frac{d\tilde{x}^0}{d\tau}=1$.
 
 \begin{figure}[htbp]
   \begin{center}
@@ -549,10 +562,11 @@ At this point the proper time of the particle coincides with its coordinate time
 In this frame the integral can be done easily and the four--potential is given by,
 
 \[
- \phi(t,\vex) = \frac{e}{c|\vex - \vey|}, \;\;\;\; \veA(t,\vex) = 0
+ \phi(t,\vex) = \frac{e}{|\vex - \vey|}, \;\;\;\; \veA(t,\vex) = 0
 \]
 %
-so the field corresponds to the static field of the particle as if it continue at rest at the position $\vey$ it had at the past at time $\tilde{t}=t-\frac{|\vex - \vey|}{c}$.
+so the field corresponds to the static field of the particle as if it continue at rest at the position $\vey$ it had at the past at time 
+$\tilde{t}=t-\frac{|\vex - \vey|}{c}$.
 Since the potential is a four-vector, all we have to do now is to write this expression on a covariant way and then it would be valid in any other frame.
 At our disposal we only have the four-velocity vector, $u^{\mu}$, which in this frame is $u^{\mu}=(1,0,0,0)$, the corresponding current $j^{\mu} = eu^{\mu}$ and the four-vector connecting the observation point
 with the position of the charge along the light cone, $l^{\mu} = x^{\mu} - y^{\mu} = (c(t-\tilde{t}), \vex - \vey)$. This last one is a null vector, thus
@@ -561,10 +575,10 @@ with the position of the charge along the light cone, $l^{\mu} = x^{\mu} - y^{\m
  c^2(t-\tilde{t})^2 - |\vex - \vey|^2 = 0, \;\;\;\; \mbox{or} \;\;\;\; |\vex - \vey| = c(t-\tilde{t}),
 \]
  %
-since $y^{\mu}$ lies into the past of $x^{\mu}$ (otherwise we should have taken the other root). But $ c(t-\tilde{t}) = - u^{\mu}l_{\mu}$, so 
+since $y^{\mu}$ lies into the past of $x^{\mu}$ (otherwise we should have taken the other root). But $ c(t-\tilde{t}) = u^{\mu}l_{\mu}$, so 
 
 \[
- A^{\mu} = - \frac{j^{\mu}}{u^{\nu}l_{\nu}},
+ A^{\mu} = \frac{j^{\mu}}{u^{\nu}l_{\nu}},
 \]
 %
 is the required expression, valid now on any frame we please. For a generic frame, $t^{\mu}$, $u^{\mu}=\gamma(1,\vec{\beta})$, in terms of three--dimensional quantities we have associated to it,
@@ -579,33 +593,34 @@ where $\vev$ is the three velocity of the particle at point $\vey$ and time $\ti
 We can now build the Maxwell tensor, $F_{\mu\nu} := 2\partial_{[\mu} A_{\nu]}$. In taking time derivatives of the potential we will have normal ones, on the dependence of the vector $l^{\mu}$ connecting 
 the emission point and the observer, and on the dependence of $l^{\mu}$ and $u^{\mu}$ on $\tau$. So first we compute the space time derivatives of $\tau$.
 
-Differentiating  the relation, $c(t - \tau) = |\vex - \vey|$ one gets, $c(1 - \frac{\partial \tau}{\partial t}) = -\frac{(\vex-\vey)\cdot \vev}{|\vex - \vey|}\frac{\partial \tau}{\partial t}$.
+Differentiating  the relation, $c(t - \tilde{t}) = |\vex - \vey|$ one gets, 
+$c(1 - \frac{\partial \tilde{t}}{\partial t}) = -\frac{(\vex-\vey)\cdot \vev}{|\vex - \vey|}\frac{\partial \tilde{t}}{\partial t}$.
        So, 
 \[
- \frac{\partial \tau}{\partial t} = \frac{1}{1-\frac{(\vex-\vey)\cdot \vev}{|\vex - \vey| c}}.
+ \frac{\partial \tilde{t}}{\partial t} = \frac{1}{1-\frac{(\vex-\vey)\cdot \vev}{|\vex - \vey| c}} = \frac{1}{1 - \hatn \cdot \vec{\beta}}.
 \]
 
 Differentiating with respect to the space coordinates, the same relation, we get, 
 \[
- \partial^i \tau = - \frac{n^i}{c}\frac{1}{1-\frac{(\vex-\vey)\cdot \vev}{|\vex - \vey| c}}.
+ \partial_i \tilde{t} = - \frac{n_i}{c}\frac{1}{1-\frac{(\vex-\vey)\cdot \vev}{|\vex - \vey| c}} = - \frac{n_i}{c}\frac{1}{1 - \hatn \cdot \vec{\beta}} .
 \]
 %
-We thus have, 
+Since $\frac{d\tilde{t}}{d\tau} = \frac{\gamma}{c}$, we have, 
 
 \beq
 \label{eqn:tau-deriv}
- \partial_{\mu}\tau = \frac{1}{c}\frac{l_{\mu}}{(u^{\sigma}l_{\sigma})},
+ \partial_{\mu}\tau = \frac{l_{\mu}}{(u^{\sigma}l_{\sigma})},
 \eeq
 %
 Something which it is simplest to see in the frame co-moving with the particle. 
 Consequently,
 \[
-\partial_{\mu}u^{\nu} = \dot{u}^{\nu}\partial_{\mu}\tau = a^{\nu}\frac{l_{\mu}}{(u^{\sigma}l_{\sigma})}
+\partial_{\mu}u^{\nu} = \dot{u}^{\nu}\partial_{\mu}\tau = a^{\nu}\frac{l_{\mu}}{(u^{\sigma}l_{\sigma})},
 \]
 %
-and,
+similarly,
 \[
- \partial_{\mu}l^{\sigma} = \delta_{\mu}{}^{\sigma} - c u^{\sigma}\partial_{\mu}\tau = \delta_{\mu}{}^{\sigma} - \frac{u^{\sigma}l_{\mu}}{u^{\rho}l_{\rho}},
+ \partial_{\mu}l^{\sigma} = \delta_{\mu}{}^{\sigma} - u^{\sigma}\partial_{\mu}\tau = \delta_{\mu}{}^{\sigma} - \frac{u^{\sigma}l_{\mu}}{u^{\rho}l_{\rho}},
 \]
 %
 it follows that 
@@ -613,9 +628,9 @@ it follows that
 
 \beqarr
  F^{\mu\nu} &=& 2\partial^{[\mu} A^{\nu]} \nonumber \\
-            &=& -2e[\frac{\dot{u}^{[\nu} \partial^{\mu]}\tau}{u^{\sigma}l_{\sigma}} - \frac{\dot{u}^{\sigma}l_{\sigma} u^{[\nu}\partial^{\mu]}\tau}{(u^{\sigma}l_{\sigma})^2} - \frac{u^{[\nu} u_{\sigma}\partial^{\mu]}l^{\sigma}}{(u^{\sigma}l_{\sigma})^2}]  \nonumber \\
-            &=& \frac{-2e}{(u^{\sigma}l_{\sigma})^2}l^{[\mu}[(a^{\nu]} - \frac{a_{\rho}l^{\rho}}{u^{\sigma}l_{\sigma}}u^{\nu]}) -S \frac{1}{u^{\sigma}l_{\sigma}}u^{\nu]}]  \nonumber \\
-            &=:&\frac{-2e}{(u^{\sigma}l_{\sigma})^2}l^{[\mu}[s^{\nu]} - \frac{1}{u^{\sigma}l_{\sigma}}u^{\nu]}],  \nonumber
+            &=& 2e[\frac{\dot{u}^{[\nu} \partial^{\mu]}\tau}{u^{\sigma}l_{\sigma}} - \frac{\dot{u}^{\sigma}l_{\sigma} u^{[\nu}\partial^{\mu]}\tau}{(u^{\sigma}l_{\sigma})^2} - \frac{u^{[\nu} u_{\sigma}\partial^{\mu]}l^{\sigma}}{(u^{\sigma}l_{\sigma})^2}]  \nonumber \\
+            &=& \frac{2e}{(u^{\sigma}l_{\sigma})^2}l^{[\mu}[(a^{\nu]} - \frac{a_{\rho}l^{\rho}}{u^{\sigma}l_{\sigma}}u^{\nu]}) - \frac{1}{u^{\sigma}l_{\sigma}}u^{\nu]}]  \nonumber \\
+            &=:&\frac{2e}{(u^{\sigma}l_{\sigma})^2}l^{[\mu}[s^{\nu]} + \frac{1}{u^{\sigma}l_{\sigma}}u^{\nu]}],  \nonumber
 \eeqarr 
 %
 where, $s^{\nu} := a^{\nu} - \frac{a_{\rho}l^{\rho}}{u^{\sigma}l_{\sigma}}u^{\nu}$.
@@ -644,7 +659,7 @@ while the corresponding magnetic field would vanish. Notice that for that part o
 %
 and so, since \ref{eqn:FSF-LW} also holds, there is a frame for which the field has only an electric part, namely the one referred above.
 
-We now analyze the term which depends on the acceleration is a pure electromagnetic wave, indeed, note that 
+We now analyse the term which depends on the acceleration. This term represents a pure electromagnetic wave, indeed, note that 
 
 \[
 s^{\nu}l_{\nu} = (a^{\nu} - \frac{a_{\rho}l^{\rho}}{u^{\sigma}l_{\sigma}}u^{\nu})l_{\nu} = 0,
@@ -663,15 +678,16 @@ So as $k_{\mu}$ was normal to the plane $u=k_{\mu}x^{\mu}$, here $l_{\mu}$ is no
 Since $s^{\rho}l_{\rho}=0$ we see that $\fve{s}$ is the unique linear combination of the acceleration $\fve{a}$ and the velocity $\fve{u}$ which is in the tangent plane of the cone. Since we can add to $\fve{s}$ any vector in the direction of $\fve{l}$ without changing the value of $\fve{F}$, and therefore of $\fve{T}$, $\fve{s}$ represents an equivalent class of tangent vectors at the cone. We can choose a particular one only when we choose a particular time direction. These are the different electric fields.
 
 
-As an example we compute now the radiation term of the electric field corresponding to an arbitrary observer $t^{\mu}$.
+As an example we compute now the radiation term of the electromagnetic field corresponding to an arbitrary observer $t^{\mu}$.
 For this observer the four--velocity is given by, $u^{\mu} = \gamma(t^{\mu} + \beta^{\mu})$ and the corresponding acceleration by,
 \[
  a^{\mu} = \frac{1}{c^2}\frac{du^{\mu}}{d\tau} = \frac{\gamma^2}{c^2}(\tilde{a}^{\mu} + \gamma (\beta^{\sigma} \tilde{a}_{\sigma}) u^{\mu})
 \]
 %
 where $\tilde{a}^{\mu}$ is the coordinate acceleration with null time-like component ($\tilde{a}_{\mu}t^{\mu}=0$).~\footnote{
-This comes about because $\frac{d}{d\tau}(\gamma(t^{\mu}+ \beta^{\mu})) = \frac{1}{c}(\gamma^2 \beta^{\rho}\tilde{a}_{\rho} u^{\mu} + \gamma \tilde{a}^{\rho})$. 
-The vector $\tilde{a}^{\mu}$ is not the time component of the acceleration vector $a^{\mu}$.} 
+This comes about because 
+$a^{\mu} := \frac{d}{d\tau}(\gamma(t^{\mu}+ \beta^{\mu})) = \frac{dt}{d\tau}\frac{d}{dt}(\gamma(1,\vec{\beta})) = \frac{\gamma^2}{c^2}(\gamma \beta^{\rho}\tilde{a}_{\rho} u^{\mu} + \tilde{a}^{\mu})$. 
+The vector $\tilde{a}^{\mu}$ is not the space component of the acceleration vector $a^{\mu}$.} 
 The $\gamma$ factors appear from the difference between proper time and coordinate time, each derivative contributing with one power.
 
 The null vector $l^{\mu}$ in the new frame has the same form, (since it is a null vector it remains so) 
@@ -682,12 +698,12 @@ l^{\mu}=\tilde{R}(t^{\mu} + n^{\mu}),
 %
  where now $n^{\mu}$ is a unit vector 
 in the simultaneity surface perpendicular to $t^{\mu}$ pointing in the direction from the observer to the particle in the retarded position, and 
-$\tilde{R}=-l^{\mu}t_{\mu}$ 
-the distance between observer and particle in that simultaneity surface, as it was $R=-l^{\mu}u_{\mu}$ in the particle rest frame.
+$\tilde{R} = l^{\mu}t_{\mu}$ 
+the distance between observer and particle in that simultaneity surface, as it was $R=l^{\mu}u_{\mu}$ in the particle rest frame.
 Contracting it with $u_{\mu}$ we have, 
 
 \[
- u_{\mu}l^{\mu}=-R=-\tilde{R}(1-n^{\mu}\beta_{\mu})\gamma
+ u_{\mu}l^{\mu}= R= \tilde{R}(1 + n^{\mu}\beta_{\mu})\gamma
 \]
 
 Contracting it with $a_{\mu}$ we get,
@@ -698,19 +714,21 @@ Contracting it with $a_{\mu}$ we get,
 The vector $s^{\mu}:= a^{\mu} - \frac{a_{\rho}l^{\rho}}{u^{\sigma}l_{\sigma}}u^{\mu}$ becomes then, 
 
 \[
- s^{\mu}= \frac{\gamma^2}{c^2}(\tilde{a}^{\mu} + \frac{n^{\sigma}\tilde{a}_{\sigma}}{\gamma(1-n^{\rho}\beta_{\rho})}u^{\mu}).
+ s^{\mu}= \frac{\gamma^2}{c^2}(\tilde{a}^{\mu} - \frac{n^{\sigma}\tilde{a}_{\sigma}}{\gamma(1 + n^{\rho}\beta_{\rho})}u^{\mu}).
 \]
 %
-Finally using that $s_{\mu}t^{\mu}=-\frac{\gamma^2}{c^2}\frac{n^{\sigma}\tilde{a}_{\sigma}}{1-n^{\rho}\beta_{\rho}}$, and $l^{\mu}t_{\mu}=-\tilde{R}$, we have,
+Finally using that $s_{\mu}t^{\mu}=-\frac{\gamma^2}{c^2}\frac{n^{\sigma}\tilde{a}_{\sigma}}{1 + n^{\rho}\beta_{\rho}}$, and 
+$l^{\mu}t_{\mu}=\tilde{R}$, we have,
 
 \beqarr
 E_{\mu}&:=&F_{\mu\nu}t^{\nu} \nonumber \\ 
-       &=& \frac{-e}{(u^{\sigma}l_{\sigma})^2}[l_{\mu}s_{\nu}t^{\nu} - s_{\mu}l^{\nu}t_{\nu}] \nonumber \\
-       &=& \frac{-e\tilde{R}\gamma^2}{c^2(u^{\sigma}l_{\sigma})^2}[-(t_{\mu}+n_{\mu})\frac{n^{\sigma}\tilde{a}_{\sigma}}{1-n^{\rho}\beta_{\rho}} + (\tilde{a}_{\mu} + \frac{n^{\sigma}\tilde{a}_{\sigma}}{\gamma(1-n^{\rho}\beta_{\rho})}u_{\mu})] \nonumber \\
-       &=& \frac{-e\tilde{R}\gamma^2}{c^2(u^{\sigma}l_{\sigma})^2}[-(t_{\mu}+n_{\mu})\frac{n^{\sigma}\tilde{a}_{\sigma}}{1-n^{\rho}\beta_{\rho}} + (\tilde{a}_{\mu} + \frac{n^{\sigma}\tilde{a}_{\sigma}}{1-n^{\rho}\beta_{\rho}}(t_{\mu}+\beta_{\mu})] \nonumber \\
-       &=& \frac{-e}{c^2\tilde{R}(1-n^{\rho}\beta_{\rho})^3}[-n_{\mu} n^{\sigma}\tilde{a}_{\sigma} +  \tilde{a}_{\mu} (1-n^{\rho}\beta_{\rho}) + n^{\sigma}\tilde{a}_{\sigma} \beta_{\mu}] \nonumber \\
-       &=& \frac{-e}{c^2\tilde{R}(1-n^{\rho}\beta_{\rho})^3}[(-n_{\mu} n^{\sigma}\tilde{a}_{\sigma} +  \tilde{a}_{\mu}) - (\tilde{a}_{\mu}n^{\rho}\beta_{\rho} - n^{\sigma}\tilde{a}_{\sigma} \beta_{\mu})] \nonumber \\
-       &=& \frac{e}{c^2\tilde{R}(1-n^{\rho}\beta_{\rho})^3}[(n_{\mu}-\beta_{\mu}) n^{\sigma}\tilde{a}_{\sigma} -  \tilde{a}_{\mu}(1 - n^{\rho}\beta_{\rho})] \nonumber \\
+       &=& \frac{e}{(u^{\sigma}l_{\sigma})^2}[l_{\mu}s_{\nu}t^{\nu} - s_{\mu}l^{\nu}t_{\nu}] \nonumber \\
+       &=& \frac{e\tilde{R}\gamma^2}{c^2(u^{\sigma}l_{\sigma})^2}[-(t_{\mu}+n_{\mu})\frac{n^{\sigma}\tilde{a}_{\sigma}}{1 
+       + n^{\rho}\beta_{\rho}} + (-\tilde{a}_{\mu} + \frac{n^{\sigma}\tilde{a}_{\sigma}}{\gamma(1 + n^{\rho}\beta_{\rho})}u_{\mu})] \nonumber \\
+       &=& \frac{e\tilde{R}\gamma^2}{c^2(u^{\sigma}l_{\sigma})^2}[-(t_{\mu}+n_{\mu})\frac{n^{\sigma}\tilde{a}_{\sigma}}{1 + n^{\rho}\beta_{\rho}} + (-\tilde{a}_{\mu} + \frac{n^{\sigma}\tilde{a}_{\sigma}}{1 + n^{\rho}\beta_{\rho}}(t_{\mu}+\beta_{\mu})] \nonumber \\
+       &=& \frac{e}{c^2\tilde{R}(1 + n^{\rho}\beta_{\rho})^3}[-n_{\mu} n^{\sigma}\tilde{a}_{\sigma} -  \tilde{a}_{\mu} (1 + n^{\rho}\beta_{\rho}) + n^{\sigma}\tilde{a}_{\sigma} \beta_{\mu}] \nonumber \\
+%       &=& \frac{e}{c^2\tilde{R}(1 + n^{\rho}\beta_{\rho})^3}[(-n_{\mu} n^{\sigma}\tilde{a}_{\sigma} +  \tilde{a}_{\mu}) - (\tilde{a}_{\mu}n^{\rho}\beta_{\rho} - n^{\sigma}\tilde{a}_{\sigma} \beta_{\mu})] \nonumber \\
+       &=& \frac{-e}{c^2\tilde{R}(1 + n^{\rho}\beta_{\rho})^3}[(n_{\mu}-\beta_{\mu}) n^{\sigma}\tilde{a}_{\sigma} +  \tilde{a}_{\mu}(1 + n^{\rho}\beta_{\rho})] \nonumber \\
 \eeqarr
 %
 which is the usual expression. Note that it is perpendicular to $n^{\mu}$. The magnetic field is perpendicular to it and to $n^{\mu}$.
@@ -731,7 +749,7 @@ This is in fact a Coulomb field corresponding to the particle as if it would be 
 The second term decays as $\mathcal{O}(\frac{1}{|\vex|})$, and represents radiation coming out of the particle due to its acceleration in the past.
 
 \ejer{Check that the first term corresponds to the Coulomb field of a charged particle moving at constant speed in the corresponding frame.
-Hint: realize that $\vex - \vey - \frac{|\vex - \vey|}{c} \vev = \vex - \vey - (t-\tau) \vev = \vex - (\vey + (t-\tau) \vev) $, is the vector connecting the observation point with the point
+Hint: realize that $\vex - \vey - \frac{|\vex - \vey|}{c} \vev = \vex - \vey - (t-\tilde{t}) \vev = \vex - (\vey + (t-\tilde{t}) \vev) $, is the vector connecting the observation point with the point
 where the particle would be were it moving at constant velocity ($\vev$). }
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

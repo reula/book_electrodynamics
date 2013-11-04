@@ -315,7 +315,7 @@ We shall explore now the reverse, namely what are all the implications and restr
 with $ G(\tilde{t}) $ smooth and bounded in $\tilde{t}$, or
 
 \[
- \label{eqn:EG}
+ \label{eqn:EG_KK}
 \eps(\omega) = 1 + \int_{0}^{\infty} G(t) e^{i\omega t}\; dt.
 \]
 
@@ -354,7 +354,7 @@ If we start with a  $G(t)$ and assume goes to a constant value, (and if we assum
 $\omega \neq 0$, real, but not for $\omega=0$, generating the simple pole found above.  Thus we can only assume $\eps(\omega)$ to be analytic on the upper half
 complex plane, including the real axis, except at zero.
 
-From \ref{eqn:EG} we see that 
+From \ref{eqn:EG-KK} we see that 
 
 \[
 \bar{\eps(\omega)} = \eps(-\bar{\omega}),
@@ -379,7 +379,7 @@ So
 \Re[\eps(\omega)]  = \Re[\eps(-\bar{\omega})] .
 \]
 %
-In particular, for $\omega$ real we see that the real part of $\eps(\omega)$ is an even function of $\omega$.
+So it is symmetric under reflexion across the imaginary axis. In particular, for $\omega$ real we see that the real part of $\eps(\omega)$ is an even function of $\omega$.
 Thus, taking into account possible poles, $\Re[\eps(\omega)]$, admits a Laurent power series expansion in term of $\omega^{2}$.
 But since the pole of $\eps(\omega)$ at $\omega=0$ could only be simple, it must be then that $\Re[\eps(\omega)]$ is analytic on the
 real axis and so by causality for $\Im[\omega] \geq 0$.
@@ -402,7 +402,8 @@ So,
  \Im[\eps(\omega)] = - \Im[\eps(-\bar{\omega})],
 \]
 %
-and odd function of $\Re[\omega]$. The analytic extension then has a Laurent power series with only odd powers of $\omega$. 
+and is antisymmetric under reflexion across the imaginary axis, so sn odd function of $\Re[\omega]$. 
+The analytic extension then has a Laurent power series with only odd powers of $\omega$. 
 For dielectrics , (no poles at the real axis), it is analytic, for $\Im[\omega] \geq 0$, for metals it has a simple pole at the origin.
 
 We shall now look for relations between the real and imaginary parts of $\eps$.
@@ -486,7 +487,7 @@ It is easy to see that,
 and so,
 
 \[
- \eps(\omega) = 1 + \frac{4\pi i \sigma}{\omega} 
+ \eps(\omega) = \eps_0 + \frac{4\pi i \sigma}{\omega} 
 \]
 %
 is a solution to the above relations.
@@ -494,7 +495,8 @@ is a solution to the above relations.
 \ejer{Check the assertion above.}
 
 Furthermore, one can check that if we choose any $\Im[\eps(\omega)]$ defined in $\omega \in [0,+\infty]$, odd and analytic, then the first relation defines a $\Re[\eps(\omega)]$
-even and analytic. If we plug this function in the second relation we get the original $\Im[\eps(\omega)]$, but corrected with a possible pole at the origin, that is a different $\sigma$. We can think of these relations as one being the inverse of the other, except that each one of them have a non-zero kernel and so they are not strict inverses. So they are linear transforms in the same sense as the Fourier one.
+even and analytic. If we plug this function in the second relation we get the original $\Im[\eps(\omega)]$, but corrected with a possible pole at the origin, that is a different $\sigma$, and $\eps_0$. 
+We can think of these relations as one being the inverse of the other, except that each one of them have a non-zero kernel and so they are not strict inverses. So they are linear transforms in the same sense as the Fourier one.
 
 From the experimental point of view these relations are very important for, for example the knowledge of $\Im [\eps(\omega)]$ from absorption experiments (energy losses) allows to infer $\Re[\eps(\omega)]$, and so $\eps(\omega)$. Or vise-versa, some times it is difficult to perform absorption experiments because the media is too opaque but reflexion experiments are easy and so one obtains the information that way.
 
@@ -587,14 +589,13 @@ and so $\eps(\omega)$ can not vanish. Therefore we could only have poles at $\Im
 }
 
 We now prove the theorem.
-
-Let $\u(0,x)$ be a smooth but otherwise arbitrary function with support on $x<0$. Thus, its Fourier transform, 
+Let $u(0,x)$ be a smooth but otherwise arbitrary function with support on $x<0$. Thus, its Fourier transform, 
 
 \[
  \hat{u}(k) := \frac{1}{2\pi} \int_{-\infty}^{\infty} u(0,x) e^{-ikx}\; dx,
 \]
 %
-is analytic for $\Im[k]>0$.
+since $\Re[-ikx] = \Im[k]x < 0$ the above function is analytic for $\Im[k]>0$.
 
 The solution then is, 
 
@@ -603,14 +604,14 @@ u(t,x) &=& \frac{1}{2\pi} \int_{-\infty}^{\infty} \hat{u}(k) e^{-i(\omega(k) t -
        &=& \frac{1}{2\pi} \int_{-\infty}^{\infty} \hat{u}(k) e^{-ik(ct/n - x)}\; dk \nonumber
 \eeqarr
 %
-Since $\hat{u}(k)$ and $n(k)^{-1}$ are analytic on the upper half of the plane we could deform the integration path as shown in the figure \ref{fig:28:intsupEC}.
+Since $\hat{u}(k)$ and $n(k)^{-1}$ are analytic on the upper half of the plane~\footnote{The relation between $\omega$ and $k$ is analytic also in this region, so $n(k)^{-1}$ is analytic if $n(\omega)^{-1}$ is.} we could deform the integration path as shown in the figure \ref{fig:28:intsupEC}.
 Then,
 
 \[
  u(t,x)= \lim_{\rho \to \infty} \int_{C_+(\rho)} \hat{u}(k) e^{-ik(ct/n - x)}\;dl.
 \]
 %
-But since $n(k) \to 1$ as $k\to \infty$, then the argument of the exponential has real negative part for $ct-x<0$ and goes to $-\infty$ as $k\to \infty$.
+But since $n(k) \to 1$ as $k\to \infty$, then, in the limit $\rho \to \infty$ the argument of the exponential has real negative part for $ct-x<0$ and goes to $-\infty$ as $k\to \infty$.
 Thus the integral vanishes and we have Einstein Causality. 
 
 
