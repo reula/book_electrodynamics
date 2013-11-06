@@ -164,14 +164,14 @@
 \contentsline {subsection}{\numberline {22.2.6}The intermediate radiation zone}{311}
 \contentsline {section}{\numberline {22.3}Spectral decomposition}{313}
 \contentsline {section}{\numberline {22.4}Lienard--Wiechert potentials.}{316}
-\contentsline {subsection}{\numberline {22.4.1}Alternative deduction for the potential}{321}
-\contentsline {subsection}{\numberline {22.4.2}Energy Momentum Tensor}{323}
-\contentsline {subsection}{\numberline {22.4.3}Power radiated}{323}
-\contentsline {subsection}{\numberline {22.4.4}Co--linear acceleration}{326}
-\contentsline {subsection}{\numberline {22.4.5}Centripetal acceleration}{327}
-\contentsline {section}{\numberline {22.5}Angular distribution of radiation}{327}
-\contentsline {subsection}{\numberline {22.5.1}Co-linear motion}{328}
-\contentsline {subsection}{\numberline {22.5.2}Circular motion}{332}
+\contentsline {subsection}{\numberline {22.4.1}Energy Momentum Tensor}{321}
+\contentsline {subsection}{\numberline {22.4.2}Power radiated}{322}
+\contentsline {subsection}{\numberline {22.4.3}Co--linear acceleration}{325}
+\contentsline {subsection}{\numberline {22.4.4}Centripetal acceleration}{325}
+\contentsline {section}{\numberline {22.5}Angular distribution of radiation}{326}
+\contentsline {subsection}{\numberline {22.5.1}Co-linear motion}{327}
+\contentsline {subsection}{\numberline {22.5.2}Circular motion}{329}
+\contentsline {subsection}{\numberline {22.5.3}Alternative deduction for the potential}{329}
 \contentsline {chapter}{\numberline {23}Quasi static fields, different time scales}{335}
 \contentsline {section}{\numberline {23.1}Introduction}{335}
 \contentsline {subsection}{\numberline {23.1.1}Example: The lowest decay of a magnetic field on a conducting sphere.}{337}

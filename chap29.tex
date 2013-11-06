@@ -741,8 +741,14 @@ So both fields can be written in a more compact vector calculus expression, in w
 \veB(t,\vex) &=& \hat{n} \wedge \veE(t,\vex), \label{eqn:radiation-magnetic-field}
 \eeqarr
 %
-where we have used that $(\hat{n} \cdot \vea)(\hat{n} - \vec{\beta}) - (1- \hat{n} \cdot \vec{\beta})\vea = \hat{n} \wedge ((\hat{n} - \vec{\beta}) \wedge \vea) $.
-We see that the magnetic and electric fields are always perpendicular, that is $F^{\mu\nu}{}^{\star}F_{\mu\nu}=0$.
+where we have used that 
+\[
+(\hat{n} \cdot \vea)(\hat{n} - \vec{\beta}) - (1- \hat{n} \cdot \vec{\beta})\vea 
+= (\hat{n} \cdot \vea)(\hat{n} - \vec{\beta}) - \hat{n}\cdot(\hat{n} - \vec{\beta})\vea  
+= \hat{n} \wedge ((\hat{n} - \vec{\beta}) \wedge \vea).
+\]
+%
+Once again we see that the magnetic and electric fields are perpendicular to each other, that is, $F^{\mu\nu}{}^{\star}F_{\mu\nu}=0$.
 
 The first term on the electric field decays at large distances (null or space--like) as $\mathcal{O}(\frac{1}{|\vex|^2})$ and depends only on the particle velocity.
 This is in fact a Coulomb field corresponding to the particle as if it would be moving at constant speed from the past to the point where it should be now. 
@@ -751,72 +757,6 @@ The second term decays as $\mathcal{O}(\frac{1}{|\vex|})$, and represents radiat
 \ejer{Check that the first term corresponds to the Coulomb field of a charged particle moving at constant speed in the corresponding frame.
 Hint: realize that $\vex - \vey - \frac{|\vex - \vey|}{c} \vev = \vex - \vey - (t-\tilde{t}) \vev = \vex - (\vey + (t-\tilde{t}) \vev) $, is the vector connecting the observation point with the point
 where the particle would be were it moving at constant velocity ($\vev$). }
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-\subsection{Alternative deduction for the potential}
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-The way we obtained the potential vector is neat and economical but not satisfactory. In principle the vector potential could depend also on the acceleration of the particle,
-or in details on how the limit to point particles is taken. Here we shall give another derivation based in the use of distributions and the retarded Green function.
-This alternative derivation is also not rigorous, for involves the product of two distributions, the one defining the particle times the Green function which, when expressed as
-an integral over space-time is also a distribution. I do not know of any rigorous derivation so the ultimate justification for the above expressions is the fact that they
-are reproduced in many experiments with extreme precision.
-
-We start with the four-dimensional definition of a distributional current, 
-
-\beq 
-j^{\mu}(x^{\sigma}) = e\int_{-\infty}^{\infty}\frac{dy^{\mu}}{ds} \delta(x^{\sigma}-y^{\sigma}(s)) \; ds,
-\eeq
-%
-where $y^{\mu}(s)$ is the particle trajectory and $s$ is any parameter used for expressing it. As always for vectorial integrals it is only valid when expressed in Cartesian coordinates.
-
-\ejer{Check that this definition is independent on the choice of parameter $s$. Check that it satisfies, $\partial_{\mu}j^{\mu} = 0$ in the distributional sense.}
-
-Since this is a four-dimensional distribution which needs to be inserted in Green's formula, \ref{eqn:retarded-Green}, it is convenient to write it as a four-dimensional integral,
-
-\beq
-\frac{1}{c} \int_{\re3} \frac{j^{\mu}(t - \frac{|\vex - \vex'|}{c},\vex')}{|\vex - \vex'|} \; d^{3}\vex 
-= \frac{1}{c} \int_{\refour} \frac{j^{\mu}(t',\vex')}{|\vex - \vex'|}\delta(t'-t +  \frac{|\vex - \vex'|}{c})\; d^{3}\vex\; dt.
-\eeq    
-
-Inserting in the above expression the distributional form for the particle trajectory we get, 
-
-\beqarr
-\label{eqn:L--W-1form}
-A^{\mu}(x^{\sigma}) &=& \frac{e}{c} \int_{\refour} \int_{-\infty}^{\infty}\frac{\frac{dy^{\mu}}{ds}}{|\vex - \vex'|}\delta(x'^{\sigma}-y^{\sigma}(s))\delta(t'-t +  \frac{|\vex - \vex'|}{c})\; d^{3}\vex\; dt\; ds \nonumber \\
-&=& \frac{e}{c} \int_{-\infty}^{\infty}\frac{\frac{dy^{\mu}}{ds}}{|\vex - \vey(s)|}\delta(\tau(s)-t +  \frac{|\vex - \vey(s)|}{c})\; ds \nonumber \\
-\eeqarr
-%
-where $\tau(s)=y^0(s)$, and in the second equality we have performed the four dimensional integral.
-
-In order to perform the last integral we need to use, that 
-
-
-\[
- \int_{-\infty}^{\infty} g(x) \delta(f(x)) \; dx = \sum_{i} \frac{g(x_i)}{|f'(x_i)|}, \;\; \forall \;\; \{x_i| f(x_i)=0\}
-\]
-%
-but
-
-\[
- \frac{d}{ds}(\tau(s)-t +  \frac{|\vex - \vey(s)|}{c}) = \frac{d\tau}{ds} - \frac{1}{c}\frac{d\vey(s)}{ds} \cdot \hat{n} = \frac{d\tau}{ds}(1-\frac{1}{c}\frac{d\vey(s)}{d\tau} \cdot \hat{n})
-\]
-%
-where as usual, $\hat{n}= \frac{\vex - \vey(s)}{|\vex - \vey(s)|}$.
-
-Thus, 
-
-\beqarr
-A^{\mu}(x^{\sigma}) &=&  \frac{e}{c} \int_{-\infty}^{\infty}\frac{\frac{dy^{\mu}}{ds}}{|\vex - \vey(s)|}\delta(\tau(s)-t +  \frac{|\vex - \vey(s)|}{c})\; ds \nonumber \\
-                    &=& \frac{e}{c} \frac{\frac{dy^{\mu}}{ds}}{|\vex - \vey(s)|} \frac{(\frac{d\tau}{ds})^{-1}}{(1-\frac{1}{c}\frac{d\vey(s)}{d\tau} \cdot \hat{n})} \nonumber \\
-                    &=& \frac{e}{c} \frac{\frac{dy^{\mu}}{d\tau}}{|\vex - \vey(s)|(1-\frac{1}{c}\frac{d\vey(s)}{d\tau} \cdot \hat{n})} \nonumber
-\eeqarr
-%
-which is the four-dimensional form of \ref{eqn:L--W-Potentials}.
-
-\ejer{Find $F^{\mu\nu}$ by first performing the derivatives in \ref{eqn:L--W-1form} and then performing the space-time derivatives.}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -830,7 +770,7 @@ which is the four-dimensional form of \ref{eqn:L--W-Potentials}.
 The energy-momentum tensor for the radiation field is
 
 \[
- T^{\mu\nu} = \frac{1}{8\pi}F^{\mu\sigma}F^{\nu}{}_{\sigma} = \frac{e^2}{4\pi (l^{\sigma}u_{\sigma})^4}l^{\mu}l^{\nu}s^{\rho}s_{\rho}
+ T^{\mu\nu} = \frac{-1}{4\pi}F^{\mu\sigma}F^{\nu}{}_{\sigma} = \frac{e^2}{4\pi (l^{\sigma}u_{\sigma})^4}l^{\mu}l^{\nu}s^{\rho}s_{\rho}
 \]
 %
 where, 
@@ -853,8 +793,8 @@ In the frame where the particle is at rest it is easy to compute the power radia
  \frac{dP}{d\Omega} := R^2 \veS\cdot \hat{n}
 \]
 %
-where $R$ is the distance to the surface where Poynting's vector ($-T_{\mu\nu}u^{\mu}=(e,\veS/c)$) is integrated, (actually $R^2$ is just part of the surface element, and $\hat{n}$ the unit normal to it).
-Contracting the energy momentum tensor with $u^{\mu}$ and $\hat{n}$ we get, (we are assuming $l^{\mu} = -u^{\sigma}l_{\sigma}(u^{\mu} + n^{\mu})$, $-u^{\sigma}l_{\sigma}=R=|\vex - \vex|$).
+where $R$ is the distance to the surface where Poynting's vector ($T_{\mu\nu}u^{\mu}=(e,\veS/c)$) is integrated, (actually $R^2$ is just part of the surface element, and $\hat{n}$ the unit normal to it).
+Contracting the energy momentum tensor with $u^{\mu}$ and $\hat{n}$ we get, (we are assuming $l^{\mu} = u^{\sigma}l_{\sigma}(u^{\mu} + n^{\mu})$, $u^{\sigma}l_{\sigma}=R=|\vex - \vex|$).
 
 \[
  \frac{dP}{d\Omega} = \frac{e^2c}{4\pi} s^{\rho}s_{\rho} = \frac{e^2c}{4\pi}(a^{\rho}a_{\rho} - (\frac{a_{\rho}l^{\rho}}{l_{\sigma}u^{\sigma}})^2) = \frac{e^2}{4\pi c^3}(\vea \cdot \vea - (\vea \cdot \hat{n})^2) = \frac{e^2}{4\pi c^3}|\vea|^2\sin(\theta)^2
@@ -879,20 +819,20 @@ This is the power output the particle will see in its  own frame. But this quant
 but it is instructive to see the following argument:
 From the figure \ref{fig:29_cuts} we see what would be this integral for two different observers. Using energy--momentum conservation we shall see that this integral is the 
 same for both surfaces. 
-First note that due to the particular form of the energy--momentum tensor, $-T_{\mu\nu}u^{\mu}n^{\nu} =  \frac{-1}{4}T_{\mu\nu}k^{\mu}k^{\nu}$, where $k^{\mu}:=u^{\mu} - n^{\mu}$,
-is a unique null vector,  $k^{\mu}k_{\mu}=0$, normal to the null surface ruled by $l^{\mu}$, and to the two dimensional surface, and normalized such that $k^{\mu}l_{\mu} = -2$.
+First note that due to the particular form of the energy--momentum tensor, $-T_{\mu\nu}u^{\mu}n^{\nu} =  \frac{1}{4}T_{\mu\nu}k^{\mu}k^{\nu}$, where $k^{\mu}:=u^{\mu} - n^{\mu}$,
+is a unique null vector,  $k^{\mu}k_{\mu}=0$, normal to the null surface ruled by $l^{\mu}$, and to the two dimensional surface, and normalised such that $k^{\mu}l_{\mu} = 2R$.
 Thus, 
 
 \[
- -T_{\mu\nu}u^{\mu}n^{\nu} =  \frac{-1}{4}T_{\mu\nu}k^{\mu}k^{\nu} = \frac{-1}{4} \frac{e^2c^2 }{4\pi (l^{\sigma}u_{\sigma})^4}l^{\mu}l^{\nu}s^{\rho}s_{\rho}.
+ T_{\mu\nu}u^{\mu}n^{\nu} =  \frac{-1}{4}T_{\mu\nu}k^{\mu}k^{\nu} = \frac{-1}{4} \frac{e^2c^2 }{4\pi (l^{\sigma}u_{\sigma})^2}s^{\rho}s_{\rho}.
 \]
 So this is the quantity to be integrated at a \textsl{cut}, $\mathcal{C}$, on the outgoing light cone of the particle at a given moment, obtained by intersecting any plane perpendicular to $u^{\mu}$.
 
 \[
-P(\tau) = \oint_{\mathcal{C}}  -T_{\mu}{}^{\nu}u^{\mu}n_{\nu} dS = \oint_{cut}  j^{\nu} n_{\nu} dS 
+P(\tau) = \oint_{\mathcal{C}}  T_{\mu}{}^{\nu}u^{\mu}n_{\nu} dS = \oint_{cut}  j^{\nu} n_{\nu} dS 
 \]
 %
-where we have defined the current $j^{\nu} = -T_{\mu}{}^{\nu}u^{\mu}$. Notice that $j^{\mu}l_{\mu} = 0$, so this is indeed a vector tangent to the light cone of the particle and so we can use 
+where we have defined the current $j^{\nu} = T_{\mu}{}^{\nu}u^{\mu}$. Notice that $j^{\mu}l_{\mu} = 0$, so this is indeed a vector tangent to the light cone of the particle and so we can use 
 Gauss theorem to transform the integral into a volume integral, between two different cuts, $\mathcal{C}$ and $\tilde{\mathcal{C}}$.
 
 Thus, 
@@ -901,11 +841,10 @@ Thus,
  P(\tau) = \oint_{\mathcal{C}}  j^{\nu} n_{\nu} dS  = \int_S \partial_{\mu} (j^{\mu} \sqrt{s}) \; d\Omega \; dr + \oint_{\tilde{\mathcal{C}}}  j^{\nu} n_{\nu} dS 
 \]
 %
-
 But,
 
 \[
- \partial_{\mu} (j^{\mu} \sqrt{s}) = -\partial_{\mu} (T_{\mu}{}^{\nu}u^{\mu}\sqrt{s}) = -\partial_{\mu} (T_{\mu}{}^{\nu})u^{\mu}\sqrt{s} - T_{\mu}{}^{\nu}\partial_{\mu} (u^{\mu})\sqrt{s} + j^{\mu}\partial_{\mu} \sqrt{s} = 0
+ \partial_{\mu} (j^{\mu} \sqrt{s}) = \partial_{\mu} (T_{\mu}{}^{\nu}u^{\mu}\sqrt{s}) = \partial_{\mu} (T_{\mu}{}^{\nu})u^{\mu}\sqrt{s}  T_{\mu}{}^{\nu}\partial_{\mu} (u^{\mu})\sqrt{s} + j^{\mu}\partial_{\mu} \sqrt{s} = 0
 \]
 where the first term vanishes because of Maxwell's equations (energy conservation), the second because we have extended the 4-velocity vector of the particle at time $\tau$ into a global frame, and the final one because the $T^{\mu\nu}$ has only components in the $l^{\mu}$ direction, and along that direction the determinant of the cone metric is constant.
 Thus, we see that the power output can be obtained by performing an integration on any 2-surface at the future light cone of the particle which includes the tip of it in its interior.
@@ -931,30 +870,30 @@ Since
 %
 we have,
 \[
- a^{\mu}a_{\mu} =  \frac{\gamma^4}{c^4}(\tilde{a}_{\mu}\tilde{a}^{\mu} - \gamma^2(\beta^{\sigma} \tilde{a}_{\sigma})^2 + 2\gamma(\beta^{\sigma} \tilde{a}_{\sigma})\tilde{a}_{\mu}u^{\mu})
-                =  \frac{\gamma^4}{c^4}(\tilde{a}_{\mu}\tilde{a}^{\mu} + \gamma^2(\beta^{\sigma} \tilde{a}_{\sigma})^2),
+ a^{\mu}a_{\mu} =  \frac{\gamma^4}{c^4}(\tilde{a}_{\mu}\tilde{a}^{\mu} + \gamma^2(\beta^{\sigma} \tilde{a}_{\sigma})^2 - 2\gamma(\beta^{\sigma} \tilde{a}_{\sigma})\tilde{a}_{\mu}u^{\mu})
+                =  \frac{\gamma^4}{c^4}(\tilde{a}_{\mu}\tilde{a}^{\mu} - \gamma^2(\beta^{\sigma} \tilde{a}_{\sigma})^2),
 \]
 %
 and therefore,
 
 \beqarr
-P &=& \frac{2e^{2}\gamma^4}{3c^{3}} a^{\rho}a_{\rho} \nonumber \\
+P &=& \frac{-2e^{2}c}{3} a^{\rho}a_{\rho} \nonumber \\
   &=& \frac{2e^{2}\gamma^4}{3c^{3}} [\vea \cdot \vea + \gamma^2(\vec{\beta}\cdot \vea)^2] \nonumber \\
   &=& \frac{2e^{2}\gamma^{6}}{3c^{3}} [|\vea|^{2}(1-\beta^2) + (\vec{\beta}\cdot \vea)^2] \nonumber \\
-  &=& \frac{2e^{2}\gamma^{6}}{3c^{3}} [|\vea|^{2} - |\vev \wedge \vea|^{2}],
+  &=& \frac{2e^{2}\gamma^{6}}{3c^{3}} [|\vea|^{2} - |\frac{\vev}{c} \wedge \vea|^{2}],
 \eeqarr
 %
 in terms of 3-velocities and 3-accelerations, or when the particles have a constant rest mass,
 
 \[
-P= \frac{2e^{2}}{3c^{3}m^{2}}\frac{dp^{\mu}}{d\tau}\frac{dp_{\mu}}{d\tau} 
+P= \frac{-2e^{2}c}{3m^{2}}\frac{dp^{\mu}}{d\tau}\frac{dp_{\mu}}{d\tau} 
 = \frac{2e^{2}}{3c^{3}m^{2}}[|\frac{d\vep}{d\tau}|^{2} - \frac{1}{c^{2}}(\frac{dE}{d\tau})^{2}] 
 = \frac{2e^{2}}{3c^{3}m^{2}}[|\frac{d\vep}{d\tau}|^{2} - \beta^{2}(\frac{dp}{d\tau})^{2}]
 \]
 %
-that is in terms of the applied external force to the particle.
+that is in terms of the applied external force to the particle, here $E:= \gamma m c^2$, and $\vep := \gamma m \vev$.
 
-\ejer{Check the above formula. Hint: from $p^{\mu}p_{\mu} = - \frac{E^2}{c^2} + p^2 =-m^2 c^2$, when measuring the momentum in time units,
+\ejer{Check the above formula. Hint: from $p^{\mu}p_{\mu} =  \frac{E^2}{c^2} - p^2 = m^2 c^2$, when measuring the momentum in time units,
 we get $E^2 = (p^2 + m^2 c^2)c^2 = m^2\gamma^2c^4$. Thus, $\frac{dE}{d\tau} = \frac{pc^2}{E}\frac{dp}{d\tau} = \beta \frac{dp}{d\tau}$.
 }
 
@@ -1035,25 +974,25 @@ To compute the total power radiated per solid angle we must compute Poynting's v
 Thus we shall obtain an integral of the form, 
 
 \[
- \mathcal{E}(t_2,t_1) = \int_{t_1}^{t_2} \veS \cdot \hat{n} R^2 d\Omega dt.
+ \mathcal{E}(t_2,t_1) = \int_{t_1}^{t_2} \veS \cdot \hat{n} R^2 \; d\Omega dt.
 \]
 %
-Since the all quantities in this expression depend on the retarded time, $\tau=t-|\vex-\vex'(\tau)|/c$ it is necessary to express it in terms of that time, since $\frac{dt}{d\tau}=(1-\vev \cdot \hat{n})$ the integral becomes,  
+Since the all quantities in this expression depend on the retarded time, $\tau=t-|\vex-\vex'(\tau)|/c$ it is necessary to express it in terms of that time, since $\frac{dt}{d\tau}=(1-\vec{\beta} \cdot \hat{n})$ the integral becomes,  
 
 \[
- \mathcal{E}(\tau_2,\tau_1) = \int_{\tau_1}^{\tau_2} \veS \cdot \hat{n} R^2 (1-\vev \cdot \hat{n}) d\Omega d\tau,
+ \mathcal{E}(\tau_2,\tau_1) = \int_{\tau_1}^{\tau_2} \veS \cdot \hat{n} R^2 (1-\vec{\beta} \cdot \hat{n}) \; d\Omega d\tau,
 \]
 %
 and it is clear that the relevant quantity to look for is
 \[
- \frac{dP(\tau)}{d\Omega} = \veS \cdot \hat{n} R^2 (1-\vev \cdot \hat{n})
+ \frac{dP(\tau)}{d\Omega} = \veS \cdot \hat{n}\; R^2 (1-\vec{\beta} \cdot \hat{n})
 \]
 which is the power radiated per unit solid angle and unit retarded time.
 
 Using the expressions above \ref{eqn:radiation-electric-field}, for the electric field, and noticing that the corresponding magnetic field has the same magnitude and is perpendicular to it, we have, 
 
 \[
- \frac{dP(\tau)}{d\Omega} = \frac{e^2}{4\pi c} \frac{|\hat{n} \wedge ((\hat{n}-\vec{\beta})\wedge \dot{\vec{\beta}})|^2}{(1-\vev \cdot \hat{n})^5}.
+ \frac{dP(\tau)}{d\Omega} = \frac{e^2}{4\pi c} \frac{|\hat{n} \wedge ((\hat{n}-\vec{\beta})\wedge \dot{\vec{\beta}})|^2}{(1-\vec{\beta} \cdot \hat{n})^5}.
 \]
 
 The main feature of this distribution is the relativistic factor in the denominator, for ultra--relativistic motion that term is very small and dominates the distribution.
@@ -1189,6 +1128,76 @@ Furthermore the maximum is along the particle motion.
 \end{figure}
 
 %\textbf{Falta finalizar: las notas de curso pueden ser complementadas con el Landau y el Jackson}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{Alternative deduction for the potential}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The way we obtained the potential vector is neat and economical but not satisfactory. In principle the vector potential could depend also on the acceleration of the particle,
+or in details on how the limit to point particles is taken. Here we shall give another derivation based in the use of distributions and the retarded Green function.
+This alternative derivation is also not rigorous, for involves the product of two distributions, the one defining the particle times the Green function which, when expressed as
+an integral over space-time is also a distribution. I do not know of any rigorous derivation so the ultimate justification for the above expressions is the fact that they
+are reproduced in many experiments with extreme precision.
+
+We start with the four-dimensional definition of a distributional current, 
+
+\beq 
+j^{\mu}(x^{\sigma}) = e\int_{-\infty}^{\infty}\frac{dy^{\mu}}{ds} \delta(x^{\sigma}-y^{\sigma}(s)) \; ds,
+\eeq
+%
+where $y^{\mu}(s)$ is the particle trajectory and $s$ is any parameter used for expressing it. As always for vectorial integrals it is only valid when expressed in Cartesian coordinates.
+
+\ejer{Check that this definition is independent on the choice of parameter $s$. Check that it satisfies, $\partial_{\mu}j^{\mu} = 0$ in the distributional sense.}
+
+Since this is a four-dimensional distribution which needs to be inserted in Green's formula, \ref{eqn:retarded-Green}, it is convenient to write it as a four-dimensional integral,
+
+\beq
+ \int_{\re3} \frac{j^{\mu}(t - \frac{|\vex - \vex'|}{c},\vex')}{|\vex - \vex'|} \; d^{3}\vex 
+=  \int_{\refour} \frac{j^{\mu}(t',\vex')}{|\vex - \vex'|}\delta(t'-t +  \frac{|\vex - \vex'|}{c})\; d^{3}\vex\; dt.
+\eeq    
+
+Inserting in the above expression the distributional form for the particle trajectory we get, 
+
+\beqarr
+\label{eqn:L--W-1form}
+A^{\mu}(x^{\sigma}) &=& \frac{e}{c} \int_{\refour} \int_{-\infty}^{\infty}\frac{\frac{dy^{\mu}}{ds}}{|\vex - \vex'|}\delta(x'^{\sigma}-y^{\sigma}(s))\delta(t'-t +  \frac{|\vex - \vex'|}{c})\; d^{3}\vex\; d(ct) \; ds \nonumber \\
+&=& \frac{e}{c} \int_{-\infty}^{\infty}\frac{\frac{dy^{\mu}}{ds}}{|\vex - \vey(s)|}\delta(\tilde{t}(s)-t +  \frac{|\vex - \vey(s)|}{c})\; ds \nonumber \\
+\eeqarr
+%
+where $c\tilde{t}(s)=y^0(s)$, and in the second equality we have performed the four dimensional integral.
+
+In order to perform the last integral we need to use, that 
+
+
+\[
+ \int_{-\infty}^{\infty} g(x) \delta(f(x)) \; dx = \sum_{i} \frac{g(x_i)}{|f'(x_i)|}, \;\; \forall \;\; \{x_i| f(x_i)=0\}
+\]
+%
+but
+
+\[
+ \frac{d}{ds}(\tilde{t}(s) - t +  \frac{|\vex - \vey(s)|}{c}) = \frac{d\tilde{t}}{ds} - \frac{1}{c}\frac{d\vey(s)}{ds} \cdot \hat{n} = \frac{d \tilde{t}}{ds}(1-\frac{1}{c}\frac{d\vey(s)}{d \tilde{t}} \cdot \hat{n})
+\]
+%
+where as usual, $\hat{n}= \frac{\vex - \vey(s)}{|\vex - \vey(s)|}$.
+
+Thus, 
+
+\beqarr
+A^{\mu}(x^{\sigma}) &=&  \frac{e}{c} \int_{-\infty}^{\infty}\frac{\frac{dy^{\mu}}{ds}}{|\vex - \vey(s)|}\delta(\tilde{t}(s)-t +  \frac{|\vex - \vey(s)|}{c})\; ds \nonumber \\
+                    &=& \frac{e}{c} \frac{\frac{dy^{\mu}}{ds}}{|\vex - \vey(s)|} \frac{(\frac{d\tilde{t}}{ds})^{-1}}{(1-\frac{1}{c}\frac{d\vey(s)}{d\tilde{t}} \cdot \hat{n})} \nonumber \\
+                    &=& \frac{e}{c} \frac{\frac{dy^{\mu}}{d\tilde{t}}}{|\vex - \vey(s)|(1-\frac{1}{c}\frac{d\vey(s)}{d\tilde{t}} \cdot \hat{n})} \nonumber \\
+                    &=& e \frac{\frac{dy^{\mu}}{d\tau}}{\gamma|\vex - \vey(s)|(1-\frac{1}{c}\frac{d\vey(s)}{d\tilde{t}} \cdot \hat{n})} \nonumber \\
+                    &=& e \frac{\frac{dy^{\mu}}{d\tau}}{\frac{dy^{\rho}}{d\tau} l_{\rho}} \nonumber \\
+\eeqarr
+%
+which is the four-dimensional form of \ref{eqn:L--W-Potentials}.
+
+\ejer{Find $F^{\mu\nu}$ by first performing the derivatives in \ref{eqn:L--W-1form} and then performing the space-time derivatives.}
+
 
 
 \end{document}

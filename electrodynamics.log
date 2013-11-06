@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013) (format=latex 2013.6.21)  2 NOV 2013 11:44
+This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013) (format=latex 2013.6.21)  6 NOV 2013 13:45
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -889,9 +889,9 @@ Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 CED BY CHARGE CURRENTS.
  []
 
-[322] [323] (./Figure/fig_29_cuts.pstex_t
+[322] (./Figure/fig_29_cuts.pstex_t
 File: Figure/fig_29_cuts.pstex Graphic file (type eps)
- <Figure/fig_29_cuts.pstex>)
+ <Figure/fig_29_cuts.pstex>) [323]
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 324 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
 CED BY CHARGE CURRENTS.
@@ -903,7 +903,7 @@ Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 CED BY CHARGE CURRENTS.
  []
 
-[326] [327]
+[326]
 File: Figure/P_gamma_2.eps Graphic file (type eps)
  <Figure/P_gamma_2.eps>
 File: Figure/P_gamma_10.eps Graphic file (type eps)
@@ -913,50 +913,51 @@ File: Figure/Power_co_linear_bp5_polar.eps Graphic file (type eps)
 <Figure/Power_co_linear_bp5_polar.eps>
 File: Figure/Power_co_linear_bp9_polar.eps Graphic file (type eps)
  <Figure/Power_co_linear_bp9_polar.eps>
-File: Figure/Power_solid_angle_bp4.eps Graphic file (type eps)
-
-<Figure/Power_solid_angle_bp4.eps>
-File: Figure/Power_solid_angle_bp9.eps Graphic file (type eps)
- <Figure/Power_solid_angle_bp9.eps>
+[327]
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 328 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
 CED BY CHARGE CURRENTS.
  []
 
-[328] [329]
-Overfull \hbox (40.09862pt too wide) has occurred while \output is active
-\T1/lmr/m/n/12 330 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
-CED BY CHARGE CURRENTS.
- []
-
-[330] [331] (./Figure/fig_29_circ_motion.pstex_t
+[328]
+File: Figure/Power_solid_angle_bp4.eps Graphic file (type eps)
+ <Figure/Power_solid_angle_bp4.eps>
+File: Figure/Power_solid_angle_bp9.eps Graphic file (type eps)
+ <Figure/Power_solid_angle_bp9.eps>
+(./Figure/fig_29_circ_motion.pstex_t
 File: Figure/fig_29_circ_motion.pstex Graphic file (type eps)
-
-<Figure/fig_29_circ_motion.pstex>)
+ <Figure/fig_29_circ_motion.pstex>)
 File: Figure/Power_solid_angle_perp_bp5.eps Graphic file (type eps)
- <Figure/Power_solid_angle_perp_bp5.eps>
+
+<Figure/Power_solid_angle_perp_bp5.eps>
 File: Figure/Power_solid_angle_perp_bp92.eps Graphic file (type eps)
 
 <Figure/Power_solid_angle_perp_bp92.eps>
 File: Figure/Power_solid_angle_perp_p92_cut.eps Graphic file (type eps)
 
-<Figure/Power_solid_angle_perp_p92_cut.eps>) (./chap30.tex
+<Figure/Power_solid_angle_perp_p92_cut.eps> [329]
+Overfull \hbox (40.09862pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 330 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
+CED BY CHARGE CURRENTS.
+ []
+
+[330] [331]
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 332 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
 CED BY CHARGE CURRENTS.
  []
 
-[332] [333]
+[332]) (./chap30.tex [333]
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 334 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
 CED BY CHARGE CURRENTS.
  []
 
-[334]
-Chapter 23.
-[335
+[334
 
-] [336]) (./prob_teo2.tex [337] [338
+]
+Chapter 23.
+[335] [336]) (./prob_teo2.tex [337] [338
 
 ]
 Chapter 24.
@@ -979,4 +980,4 @@ Here is how much of TeX's memory you used:
  957 hyphenation exceptions out of 8191
  32i,13n,24p,1052b,483s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on electrodynamics.dvi (343 pages, 1321620 bytes).
+Output written on electrodynamics.dvi (343 pages, 1322548 bytes).
