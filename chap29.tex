@@ -887,14 +887,14 @@ in terms of 3-velocities and 3-accelerations, or when the particles have a const
 
 \[
 P= \frac{-2e^{2}c}{3m^{2}}\frac{dp^{\mu}}{d\tau}\frac{dp_{\mu}}{d\tau} 
-= \frac{2e^{2}}{3c^{3}m^{2}}[|\frac{d\vep}{d\tau}|^{2} - \frac{1}{c^{2}}(\frac{dE}{d\tau})^{2}] 
-= \frac{2e^{2}}{3c^{3}m^{2}}[|\frac{d\vep}{d\tau}|^{2} - \beta^{2}(\frac{dp}{d\tau})^{2}]
+= \frac{2e^{2}}{3 c m^{2}}[|\frac{d\vep}{d\tau}|^{2} - \frac{1}{c^{2}}(\frac{dE}{d\tau})^{2}] 
+= \frac{2e^{2}}{3 c m^{2}}[|\frac{d\vep}{d\tau}|^{2} - \beta^{2}(\frac{dp}{d\tau})^{2}]
 \]
 %
 that is in terms of the applied external force to the particle, here $E:= \gamma m c^2$, and $\vep := \gamma m \vev$.
 
-\ejer{Check the above formula. Hint: from $p^{\mu}p_{\mu} =  \frac{E^2}{c^2} - p^2 = m^2 c^2$, when measuring the momentum in time units,
-we get $E^2 = (p^2 + m^2 c^2)c^2 = m^2\gamma^2c^4$. Thus, $\frac{dE}{d\tau} = \frac{pc^2}{E}\frac{dp}{d\tau} = \beta \frac{dp}{d\tau}$.
+\ejer{Check the above formula. Hint: from $p^{\mu}p_{\mu} =  \frac{E^2}{c^2} - p^2 = m^2 c^2$, we get 
+$E^2 = (p^2 + m^2 c^2)c^2 = (m^2 \beta^2 c^2 \gamma^2 + m^2 c^2) c^2 = m^2\gamma^2c^4$. Thus, $\frac{dE}{d\tau} = \frac{pc^2}{E}\frac{dp}{d\tau} = \beta \frac{dp}{d\tau}$.
 }
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -903,14 +903,14 @@ we get $E^2 = (p^2 + m^2 c^2)c^2 = m^2\gamma^2c^4$. Thus, $\frac{dE}{d\tau} = \f
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-In the case the acceleration is along the velocity, as is the case in linear particle accelerators, 
+In the case the acceleration is along the velocity, as is the case in linear particle accelerators, $|\frac{d\vep}{d\tau}| = |\frac{dp}{d\tau}|$, and so
 
 \[
-P=\frac{2e^{2}}{3c^{3}m^{2}}(1-\beta^{2})(\frac{dp}{d\tau})^{2} = \frac{2e^{2}}{3c^{3}m^{2}}(\frac{dp}{dt})^{2} =  \frac{2e^{2}}{3c^{3}m^{2}}(\frac{dE}{dx})^{2} ,
+P=\frac{2e^{2}}{3 c m^{2}}(1-\beta^{2})(\frac{dp}{d\tau})^{2} = \frac{2e^{2}}{3c^{3}m^{2}}(\frac{dp}{dt})^{2} =  \frac{2e^{2}}{3c^{3}m^{2}}(\frac{dE}{dx})^{2} ,
 \]
 %
 where in the last equality we have expressed the force as the change of energy per unit length. 
-Thus, the rate of power radiated to power supplied in the acceleration is,
+Thus, the rate of power radiated to power supplied ($\vev \cdot \veF = \vev \cdot \frac{dE}{dx} = \frac{dE}{dt}$), in the acceleration is,
 
 \[
 \frac{P}{\frac{dE}{dt}} =  \frac{2e^{2}}{3c^{3}m^{2}v}\frac{dE}{dx} \approx \frac{2}{3}\frac{\frac{e^{2}}{mc^{2}}}{mc^{2}} \frac{dE}{dx}
@@ -1105,7 +1105,7 @@ Furthermore the maximum is along the particle motion.
 \begin{figure}[htbp]
   \begin{center}
     \includegraphics[width=0.4\textwidth]{Figure/Power_solid_angle_perp_bp5.eps}
-    \caption{Power radiated by solid angle, case velocity perpendicular to acceleration, $\beta=0.5$, $\phi=0$ and $\phi=\pi/2$.}
+    \caption{Power radiated by solid angle, case velocity perpendicular to acceleration, $\beta=0.5$, $\phi=0$ (blue) and $\phi=\pi/2$ (violet).}
     \label{fig:Power_perp-bp5}
   \end{center}
 \end{figure}
