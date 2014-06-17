@@ -687,11 +687,170 @@ from which the proposition follows.
 
 
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The wave equation with sources, 
+
+\[
+\frac{1}{c^{2}} \frac{\partial^{2} \phi(t, \vex)}{\partial t^{2}} -
+\Delta \phi(t, \vex) = 4 \pi f(t, \vex) 
+\]
+has the general solution,
+ 
+\begin{eqnarray}
+\label{eqn:wave_with_sources}
+\phi(t, \vex) & = & \frac{\partial}{\partial t} (t M_{ct}
+(\phi_{0}(\vex))) + t M_{ct} (\phi_{1}(\vex))  \nonumber \\
+& + & 4 \pi c^2 \int_{0}^{t} \tilde{t} M_{c\tilde{t}} (f(t-\tilde{t}, \vex))d\tilde{t},
+\end{eqnarray}
+%
+with \(\phi(0, \vex) = \phi_{0}(\vex)\), \(\frac{\partial
+\phi}{\partial t}(t, \vex) \mid_{t=0} = \phi_{1}(\vex).\) 
+
+\ejer{Show that the inhomogeneous term can be re-writen, via a change of variables, 
+as 
+
+\begin{equation}
+ 4\pi \int_0^{tc} \int_{\Omega} r f(t-r/c,\vex + r \hatn)dr d\Omega
+\end{equation}
+%
+Draw the integration region.
+}
+
+
+\ejer{Check that in one dimension, the situation is different. Namely that the inhomogeneous solution to the
+corresponding wave equation,
+
+\begin{equation}
+ \frac{1}{c^2} \partial_{tt} \phi - \partial_{rr} \phi = 4\pi f(t,r)
+\end{equation}
+%
+is,
+
+\begin{equation}
+ \phi_I = 2\pi c \int_0^t \int_{r-c\tilde{t}}^{r+c\tilde{t}} f(\tilde{t},\tilde{r})\; d\tilde{r} d\tilde{t}
+\end{equation}
+%
+Draw the integration region.
+}
+
+\ejer{NOT AT ALL EASY! We have seen that the first two terms are solutions to the
+homogeneous (e.i. without sources) equations, with the correct initial
+data. Show that the third term is a solution to the inhomogeneous (e.i.
+with sources) wave equation with zero initial data.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\textbf{Supplementary discussion}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+This above formula can be also deduced from what it is called Duhamel's principle. 
+This principle says that if you have an equation of the form, 
+
+\[
+\frac{du}{dt} = A u,
+\]
+%
+where $u$ is a vector in some space and $A$ a linear operator independent of $t$, so that the solutions are of the form, 
+\[
+u(t) = P^t_s (\phi(s)).
+\]
+% 
+that is the unique solution with initial data $\phi(s)$ at time $t=s$. 
+So that, 
+\[
+\frac{d}{dt} P^t_s(\phi(s)) = A P^t_s(\phi(s)), \;\;\;\;\;\;\;\; \mbox{and} \;\;\;\;\;\;\;\;
+P^t_t = id
+\]
+%
+Then the solution to,
+
+\[
+\frac{du}{dt} = A u + f,
+\]
+%
+with homogeneous initial data is,
+
+\[
+v(t) = \int_0^t P^t_s (f(s))\; ds.
+\]
+%
+Indeed, 
+
+\begin{eqnarray*}
+\frac{d}{dt} v &=& P^t_t(f(t)) + \int_0^t \frac{d}{dt}P^t_s(f(s)) \; ds \\
+                    &=& f(t) + \int_0^t A P^t_s(f(s)) \; ds \\
+                    &=& f(t) + A \int_0^t P^t_s(f(s)) \; ds \\
+                    &=& f(t) + Av(t).
+\end{eqnarray*}
+%
+For the case at hand, we can write the wave equation as a first order system as,
+
+\[
+\frac{\partial}{\partial t} \left( \begin{array}{c}
+			\phi \\
+			\pi 
+			\end{array}
+			\right)
+			= 
+			 \left( \begin{array}{cc}
+			0 & 1\\
+			c^2 \Delta & 0
+			\end{array}
+			\right)\left( \begin{array}{c}
+			\phi \\
+			\pi 
+			\end{array}
+			\right)
+			+
+			\left( \begin{array}{c}
+			0 \\
+			4\pi c^2 f 
+			\end{array}
+			\right)
+\]			
+%
+For the homogeneous equation we have, 
+\[
+u(t) 
+= 
+P^t_0(u(0)) 
+=
+\left( \begin{array}{c}
+			\phi(t) \\
+			\pi(t) 
+	\end{array}
+\right)
+=
+\left( \begin{array}{c}
+			\partial_t(t M_{ct}(\phi(0))) + t M_{ct}(\pi(0)) \\
+			\partial_t (\partial_t(t M_{ct}(\phi(0))) + t M_{ct}(\pi(0)))
+	\end{array}
+\right). 
+\]
+%                    
+Thus, applying the above result we get, (the source $f$ has to be replaced for $\pi$),
+
+\[
+\phi(t) = 4\pi c^2 \int_0^t (t-s) M_{c(t-s)}(f(s))\; ds = 4\pi c^2 \int_0^t \tau M_{c\tau}(f(t-\tau))\; d\tau,
+\]
+%
+and we get the above result, (\ref{eqn:wave_with_sources}).
+                    
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \begin{center}
 {\bf End of detour}
 \end{center}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 
 We now continue with the proof of our lemma. Since each Cartesian
 component of \(\veY (t, \vex)\) satisfies the wave equation we can
@@ -1289,56 +1448,9 @@ a source:
 \frac{1}{c^{2}} \frac{\partial^{2}}{\partial t^{2}} \veB - \Delta \veB =
 \frac{4 \pi}{c} \grad \wedge \veJ
 \]
-The wave equation with sources, 
 
-\[
-\frac{1}{c^{2}} \frac{\partial^{2} \phi(t, \vex)}{\partial t^{2}} -
-\Delta \phi(t, \vex) = 4 \pi f(t, \vex) 
-\]
-has the general solution,
- 
-\begin{eqnarray*}
-\phi(t, \vex) & = & \frac{\partial}{\partial t} (t M_{ct}
-(\phi_{0}(\vex))) + t M_{ct} (\phi_{1}(\vex))  \\
-& + & 4 \pi c^2 \int_{0}^{t} \tilde{t} M_{c\tilde{t}} (f(t-\tilde{t}, \vex))d\tilde{t},
-\end{eqnarray*}
-%
-with \(\phi(0, \vex) = \phi_{0}(\vex)\), \(\frac{\partial
-\phi}{\partial t}(t, \vex) \mid_{t=0} = \phi_{1}(\vex).\) 
-
-\ejer{Show that the inhomogeneous term can be rewriten, via a change of variables, 
-as 
-
-\begin{equation}
- 4\pi \int_0^{tc} \int_{\Omega} r f(t-r/c,\vex + r \hatn)dr d\Omega
-\end{equation}
-%
-Draw the integration region.
-}
-
-
-\ejer{Check that in one dimension, the situation is different. Namely that the inhomogeneous solution to the
-corresponding wave equation,
-
-\begin{equation}
- \frac{1}{c^2} \partial_{tt} \phi - \partial_{rr} \phi = 4\pi f(t,r)
-\end{equation}
-%
-is,
-
-\begin{equation}
- \phi_I = 2\pi c \int_0^t \int_{r-c\tilde{t}}^{r+c\tilde{t}} f(\tilde{t},\tilde{r})\; d\tilde{r} d\tilde{t}
-\end{equation}
-%
-Draw the integration region.
-}
-
-\ejer{NOT AT ALL EASY! We have seen that the first two terms are solutions to the
-homogeneous (e.i. without sources) equations, with the correct initial
-data. Show that the third term is a solution to the inhomogeneous (e.i.
-with sources) wave equation with zero initial data.}
-
-Thus  using again the evolution equation for \(\veB(t, \vex)\) to express
+Thus,  using the formula for the solutions to the wave equation with sources, (\ref{eqn:wave_with_sources}), 
+and again the evolution equation for \(\veB(t, \vex)\) to express
 its time derivative in terms of \(\veE(t, \vex)\) at $t=0$, and so in
 terms of \(\veF(\vex)\) we get,
 
