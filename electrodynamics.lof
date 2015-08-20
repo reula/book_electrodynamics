@@ -1,6 +1,6 @@
 \select@language {english}
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {1.1}{\ignorespaces Set of points which influence the event $(t,\unhbox \voidb@x \hbox {$\mathaccent "017E\relax {x}$})$}}{23}
+\contentsline {figure}{\numberline {1.1}{\ignorespaces Set of points which influence the event $(t,\unhbox \voidb@x \hbox {$\mathaccentV {vec}17E{x}$})$}}{23}
 \contentsline {figure}{\numberline {1.2}{\ignorespaces The map between solutions and initial data sets}}{30}
 \contentsline {figure}{\numberline {1.3}{\ignorespaces Map between true solutions and constrained initial data sets}}{31}
 \addvspace {10\p@ }
@@ -13,7 +13,7 @@
 \contentsline {figure}{\numberline {4.3}{\ignorespaces Geometrical setting for theorem \ref {teo:uniqueness_cond} }}{65}
 \contentsline {figure}{\numberline {4.4}{\ignorespaces Point like charge outside a conducting sphere }}{66}
 \contentsline {figure}{\numberline {4.5}{\ignorespaces Contour plot on the $z=0$ plane of the potential of two charges as in the problem.}}{70}
-\contentsline {figure}{\numberline {4.6}{\ignorespaces A configuration of conductors }}{71}
+\contentsline {figure}{\numberline {4.6}{\ignorespaces A configuration of conductors }}{72}
 \addvspace {10\p@ }
 \contentsline {figure}{\numberline {5.1}{\ignorespaces A conducting box with only its upper face at non-zero potential.}}{74}
 \contentsline {figure}{\numberline {5.2}{\ignorespaces The value of the potential at z=c with 10 Fourier modes}}{76}
@@ -31,7 +31,7 @@
 \addvspace {10\p@ }
 \contentsline {figure}{\numberline {7.1}{\ignorespaces Two concentric spheres and a point charge in between}}{105}
 \contentsline {figure}{\numberline {7.2}{\ignorespaces The interface problem}}{108}
-\contentsline {figure}{\numberline {7.3}{\ignorespaces Homogeneously charged ring inside a sphere at zero potential}}{109}
+\contentsline {figure}{\numberline {7.3}{\ignorespaces Homogeneously charged ring inside a sphere at zero potential}}{110}
 \contentsline {figure}{\numberline {7.4}{\ignorespaces Uniformly charge rod inside a grounded sphere}}{110}
 \addvspace {10\p@ }
 \contentsline {figure}{\numberline {8.1}{\ignorespaces Charged sphere hanging form a spring }}{116}
@@ -40,7 +40,7 @@
 \contentsline {figure}{\numberline {8.4}{\ignorespaces Molecules in a solid }}{119}
 \contentsline {figure}{\numberline {8.5}{\ignorespaces Charge at the center of a dielectric sphere }}{123}
 \contentsline {figure}{\numberline {8.6}{\ignorespaces Pill box in a dielectric material}}{124}
-\contentsline {figure}{\numberline {8.7}{\ignorespaces Loop in a dielectric material}}{124}
+\contentsline {figure}{\numberline {8.7}{\ignorespaces Loop in a dielectric material}}{125}
 \contentsline {figure}{\numberline {8.8}{\ignorespaces Dielectric sphere on a constant external field}}{125}
 \addvspace {10\p@ }
 \contentsline {figure}{\numberline {9.1}{\ignorespaces Circular Current Loop}}{132}
@@ -53,45 +53,45 @@
 \contentsline {figure}{\numberline {9.8}{\ignorespaces Magnetic potential: path dependence}}{139}
 \contentsline {figure}{\numberline {9.9}{\ignorespaces A current wire}}{139}
 \contentsline {figure}{\numberline {9.10}{\ignorespaces Vector potential of a wire}}{140}
-\contentsline {figure}{\numberline {9.11}{\ignorespaces Magnetic potential}}{141}
+\contentsline {figure}{\numberline {9.11}{\ignorespaces Magnetic potential}}{142}
 \contentsline {figure}{\numberline {9.12}{\ignorespaces Magnetic potential}}{142}
 \contentsline {figure}{\numberline {9.13}{\ignorespaces Superconducting ring.}}{144}
-\contentsline {figure}{\numberline {9.14}{\ignorespaces Magnetic Flux}}{145}
+\contentsline {figure}{\numberline {9.14}{\ignorespaces Magnetic Flux}}{146}
 \contentsline {figure}{\numberline {9.15}{\ignorespaces Inductances}}{147}
-\contentsline {figure}{\numberline {9.16}{\ignorespaces Circuit and area differential}}{149}
+\contentsline {figure}{\numberline {9.16}{\ignorespaces Circuit and area differential}}{150}
 \contentsline {figure}{\numberline {9.17}{\ignorespaces The area differential}}{150}
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {10.1}{\ignorespaces Piece of surface with superficial current distribution.}}{153}
-\contentsline {figure}{\numberline {10.2}{\ignorespaces A wire distribution}}{154}
-\contentsline {figure}{\numberline {10.3}{\ignorespaces Boundary for $V$}}{156}
+\contentsline {figure}{\numberline {10.1}{\ignorespaces Piece of surface with superficial current distribution.}}{155}
+\contentsline {figure}{\numberline {10.2}{\ignorespaces A wire distribution}}{156}
+\contentsline {figure}{\numberline {10.3}{\ignorespaces Boundary for $V$}}{158}
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {11.1}{\ignorespaces Hysteresis curve}}{158}
-\contentsline {figure}{\numberline {11.2}{\ignorespaces Intersection of hysteresis curve and linear relation}}{164}
+\contentsline {figure}{\numberline {11.1}{\ignorespaces Hysteresis curve}}{160}
+\contentsline {figure}{\numberline {11.2}{\ignorespaces Intersection of hysteresis curve and linear relation}}{166}
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {13.1}{\ignorespaces The Lorentz map.}}{181}
-\contentsline {figure}{\numberline {13.2}{\ignorespaces How a square is transformed.}}{181}
+\contentsline {figure}{\numberline {13.1}{\ignorespaces The Lorentz map.}}{183}
+\contentsline {figure}{\numberline {13.2}{\ignorespaces How a square is transformed.}}{183}
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {14.1}{\ignorespaces Describing the event date.}}{184}
-\contentsline {figure}{\numberline {14.2}{\ignorespaces Idelized model.}}{184}
-\contentsline {figure}{\numberline {14.3}{\ignorespaces Events history of a hair.}}{185}
-\contentsline {figure}{\numberline {14.4}{\ignorespaces Aristotelian view}}{186}
-\contentsline {figure}{\numberline {14.5}{\ignorespaces Space in the Aristotelian view}}{187}
-\contentsline {figure}{\numberline {14.6}{\ignorespaces Galilean view}}{188}
-\contentsline {figure}{\numberline {14.7}{\ignorespaces Different causal relations among events: events $A$ and $B$ are space-related, events $A$ and $B$ are light-related, events $A$ and $D$ future-time-related, and event $A$ and $E$ past-time-related.}}{192}
-\contentsline {figure}{\numberline {14.8}{\ignorespaces Sum of future directed time-like vectors}}{194}
-\contentsline {figure}{\numberline {14.9}{\ignorespaces Different unit time-like vectors in a given coordinate system.}}{197}
-\contentsline {figure}{\numberline {14.10}{\ignorespaces Different frames and simultaneity hyper-surfaces}}{197}
-\contentsline {figure}{\numberline {14.11}{\ignorespaces Curve variations.}}{201}
-\contentsline {figure}{\numberline {14.12}{\ignorespaces Chalk decription and sizes.}}{203}
-\contentsline {figure}{\numberline {14.13}{\ignorespaces Volume contraction.}}{204}
-\contentsline {figure}{\numberline {14.14}{\ignorespaces Null planes and unit vectors. The number of planes the unit vector pierced through by the unit vector is proportional to the frequency the observer moving along it will measure.}}{207}
-\contentsline {figure}{\numberline {14.15}{\ignorespaces Doppler Effect}}{208}
-\contentsline {figure}{\numberline {14.16}{\ignorespaces Source-receiver Doppler Effect}}{208}
-\contentsline {figure}{\numberline {14.17}{\ignorespaces Aberration}}{210}
-\contentsline {figure}{\numberline {14.18}{\ignorespaces Relativistic Aberration}}{211}
-\contentsline {figure}{\numberline {14.19}{\ignorespaces Summing vectors at different times.}}{214}
-\contentsline {figure}{\numberline {14.20}{\ignorespaces Scattering situation, the sums are done before and after all interactions have finished.}}{215}
+\contentsline {figure}{\numberline {14.1}{\ignorespaces Describing the event date.}}{186}
+\contentsline {figure}{\numberline {14.2}{\ignorespaces Idelized model.}}{186}
+\contentsline {figure}{\numberline {14.3}{\ignorespaces Events history of a hair.}}{187}
+\contentsline {figure}{\numberline {14.4}{\ignorespaces Aristotelian view}}{188}
+\contentsline {figure}{\numberline {14.5}{\ignorespaces Space in the Aristotelian view}}{189}
+\contentsline {figure}{\numberline {14.6}{\ignorespaces Galilean view}}{190}
+\contentsline {figure}{\numberline {14.7}{\ignorespaces Different causal relations among events: events $A$ and $B$ are space-related, events $A$ and $B$ are light-related, events $A$ and $D$ future-time-related, and event $A$ and $E$ past-time-related.}}{194}
+\contentsline {figure}{\numberline {14.8}{\ignorespaces Sum of future directed time-like vectors}}{196}
+\contentsline {figure}{\numberline {14.9}{\ignorespaces Different unit time-like vectors in a given coordinate system.}}{199}
+\contentsline {figure}{\numberline {14.10}{\ignorespaces Different frames and simultaneity hyper-surfaces}}{199}
+\contentsline {figure}{\numberline {14.11}{\ignorespaces Curve variations.}}{203}
+\contentsline {figure}{\numberline {14.12}{\ignorespaces Chalk decription and sizes.}}{205}
+\contentsline {figure}{\numberline {14.13}{\ignorespaces Volume contraction.}}{206}
+\contentsline {figure}{\numberline {14.14}{\ignorespaces Null planes and unit vectors. The number of planes the unit vector pierced through by the unit vector is proportional to the frequency the observer moving along it will measure.}}{208}
+\contentsline {figure}{\numberline {14.15}{\ignorespaces Doppler Effect}}{209}
+\contentsline {figure}{\numberline {14.16}{\ignorespaces Source-receiver Doppler Effect}}{210}
+\contentsline {figure}{\numberline {14.17}{\ignorespaces Aberration}}{211}
+\contentsline {figure}{\numberline {14.18}{\ignorespaces Relativistic Aberration}}{212}
+\contentsline {figure}{\numberline {14.19}{\ignorespaces Summing vectors at different times.}}{216}
+\contentsline {figure}{\numberline {14.20}{\ignorespaces Scattering situation, the sums are done before and after all interactions have finished.}}{216}
 \addvspace {10\p@ }
 \contentsline {figure}{\numberline {15.1}{\ignorespaces Energy conservation}}{225}
 \contentsline {figure}{\numberline {15.2}{\ignorespaces Moving region}}{227}
@@ -101,7 +101,7 @@
 \addvspace {10\p@ }
 \contentsline {figure}{\numberline {18.1}{\ignorespaces Level surfaces of $s:= k_{\mu }x^{\mu } + s_{0}$ for a non-null vector $\unhbox \voidb@x \hbox {\relax \mathversion {bold}${k}$}$. }}{246}
 \contentsline {figure}{\numberline {18.2}{\ignorespaces Null plane waves $s:= k_{\mu }x^{\mu } + s_{0}$ }}{247}
-\contentsline {figure}{\numberline {18.3}{\ignorespaces The helicity plane, one dimension suppressed $\unhbox \voidb@x \hbox {\relax \mathversion {bold}${u}$} \equiv \unhbox \voidb@x \hbox {\relax \mathversion {bold}${\mathaccent "707E\relax {u}}$} := \unhbox \voidb@x \hbox {\relax \mathversion {bold}${u}$} + \alpha \unhbox \voidb@x \hbox {\relax \mathversion {bold}${k}$}$. }}{249}
+\contentsline {figure}{\numberline {18.3}{\ignorespaces The helicity plane, one dimension suppressed $\unhbox \voidb@x \hbox {\relax \mathversion {bold}${u}$} \equiv \unhbox \voidb@x \hbox {\relax \mathversion {bold}${\mathaccentV {tilde}07E{u}}$} := \unhbox \voidb@x \hbox {\relax \mathversion {bold}${u}$} + \alpha \unhbox \voidb@x \hbox {\relax \mathversion {bold}${k}$}$. }}{249}
 \contentsline {figure}{\numberline {18.4}{\ignorespaces Space view of plane waves. }}{251}
 \contentsline {figure}{\numberline {18.5}{\ignorespaces Plane wave reflexion. }}{253}
 \addvspace {10\p@ }
@@ -111,31 +111,31 @@
 \contentsline {figure}{\numberline {20.1}{\ignorespaces Relation between $\unhbox \voidb@x \hbox {$\varepsilon $}$ and $n$ in the complex plane.}}{277}
 \contentsline {figure}{\numberline {20.2}{\ignorespaces The incidence plane, 3 dimensional view.}}{281}
 \contentsline {figure}{\numberline {20.3}{\ignorespaces The incidence plane.}}{281}
-\contentsline {figure}{\numberline {20.4}{\ignorespaces $E_{I}$ and $E_{T}$ for the case where the electric field is tangent to the interface. Case ${\begingroup n'\endgroup \over n}<1$.}}{283}
-\contentsline {figure}{\numberline {20.5}{\ignorespaces $E_{I}$ and $E_{T}$ for the case where the electric field is tangent to the interface. Case ${\begingroup n'\endgroup \over n}>1$.}}{284}
+\contentsline {figure}{\numberline {20.4}{\ignorespaces $E_{I}$ and $E_{T}$ for the case where the electric field is tangent to the interface. Case $\frac {n'}{n}<1$.}}{283}
+\contentsline {figure}{\numberline {20.5}{\ignorespaces $E_{I}$ and $E_{T}$ for the case where the electric field is tangent to the interface. Case $\frac {n'}{n}>1$.}}{284}
 \contentsline {figure}{\numberline {20.6}{\ignorespaces Reflexion coefficient as a function of the incidence angle for the case $n' > n$. }}{286}
 \contentsline {figure}{\numberline {20.7}{\ignorespaces Reflexion coefficient as a function of the incidence for the case $n' < n$. }}{287}
 \contentsline {figure}{\numberline {20.8}{\ignorespaces $E_{I}$ and $E_{T}$ for a metal in the case where the incident electric field is tangent to the interface. }}{288}
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {21.1}{\ignorespaces Integration path for $\mathaccent "707E\relax {t}<0$. }}{296}
-\contentsline {figure}{\numberline {21.2}{\ignorespaces Integration path for $\mathaccent "707E\relax {t}>0$. }}{297}
+\contentsline {figure}{\numberline {21.1}{\ignorespaces Integration path for $\mathaccentV {tilde}07E{t}<0$. }}{296}
+\contentsline {figure}{\numberline {21.2}{\ignorespaces Integration path for $\mathaccentV {tilde}07E{t}>0$. }}{297}
 \contentsline {figure}{\numberline {21.3}{\ignorespaces Integration path for Kramers--Kroning relations. }}{300}
 \contentsline {figure}{\numberline {21.4}{\ignorespaces Measured extinction curves of F and M color centers in a KBr crystal at different temperatures (a); the corresponding changes of the refractive index are computed via Kramers-Kronig relation (b). The curves correspond to 1) 250 K, 2) 170 K, 3) 100 K, and 4) 35 K, with peaks becoming sharper at low temperature. Adapted from Peiponen et al. (1984).}}{302}
 \contentsline {figure}{\numberline {21.5}{\ignorespaces Path deformation for Einstein Causality argument.}}{304}
 \addvspace {10\p@ }
 \contentsline {figure}{\numberline {22.1}{\ignorespaces The Current Integral.}}{308}
-\contentsline {figure}{\numberline {22.2}{\ignorespaces First approximation, the integration region is at the surface $t=t-{\begingroup |\unhbox \voidb@x \hbox {$\mathaccent "017E\relax {x}$}|\endgroup \over c}$.}}{311}
+\contentsline {figure}{\numberline {22.2}{\ignorespaces First approximation, the integration region is at the surface $t=t-\frac {|\unhbox \voidb@x \hbox {$\mathaccentV {vec}17E{x}$}|}{c}$.}}{311}
 \contentsline {figure}{\numberline {22.3}{\ignorespaces Second approximation, the integration region is now along a null plane tangent to the cone.}}{312}
 \contentsline {figure}{\numberline {22.4}{\ignorespaces Dipolar antenna configuration.}}{316}
 \contentsline {figure}{\numberline {22.5}{\ignorespaces Dipole radiation. Power radiated by solid angle.}}{317}
-\contentsline {figure}{\numberline {22.6}{\ignorespaces Quadrupolar Radiation, case $a=1,b=1$. Power radiated by solid angle.}}{317}
+\contentsline {figure}{\numberline {22.6}{\ignorespaces Quadrupolar Radiation, case $a=1,b=1$. Power radiated by solid angle.}}{318}
 \contentsline {figure}{\numberline {22.7}{\ignorespaces Quadrupolar Radiation, case $a=1,b=-1$. Power radiated by solid angle.}}{318}
 \contentsline {figure}{\numberline {22.8}{\ignorespaces Lienard--Wiechert setting.}}{319}
 \contentsline {figure}{\numberline {22.9}{\ignorespaces Different cuts where the flux integration can be carried out.}}{326}
 \contentsline {figure}{\numberline {22.10}{\ignorespaces Power radiated by solid angle. Approximation for small angle for $\gamma =2$.}}{329}
-\contentsline {figure}{\numberline {22.11}{\ignorespaces Power radiated by solid angle. Approximation for small angle for $\gamma =10$.}}{329}
+\contentsline {figure}{\numberline {22.11}{\ignorespaces Power radiated by solid angle. Approximation for small angle for $\gamma =10$.}}{330}
 \contentsline {figure}{\numberline {22.12}{\ignorespaces Power radiated by solid angle in the co-linear case, $\beta =0.5$.}}{330}
-\contentsline {figure}{\numberline {22.13}{\ignorespaces Power radiated by solid angle in the co-linear case, $\beta =0.9$.}}{330}
+\contentsline {figure}{\numberline {22.13}{\ignorespaces Power radiated by solid angle in the co-linear case, $\beta =0.9$.}}{331}
 \contentsline {figure}{\numberline {22.14}{\ignorespaces Power radiated by solid angle, velocity and acceleration co-linear, $\beta =0.4$}}{331}
 \contentsline {figure}{\numberline {22.15}{\ignorespaces Power radiated by solid angle, velocity and acceleration co-linear, $\beta =0.9$.}}{332}
 \contentsline {figure}{\numberline {22.16}{\ignorespaces Angles definition for the circular motion.}}{333}

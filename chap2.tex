@@ -7,19 +7,19 @@
 
 \section{The Electromagnetic Field Energy}
 
-Energy and Momentum are very important concepts in physics, for their
+Energy and Momentum are very important concepts in physics, for their 
 conservation~\footnote{Some times they are not conserved, but even in many
 those cases they are useful for their variation can be computed without
 difficult calculations.} implies a limitation on the regions of phase space
-the system can visit along its evolution. For instance if we initially have
-a particle at $\vex_{o} = 0$, with velocity $\vev_{o},$ and we know the
-forces acting upon it  
+the system can visit along its evolution. 
+For instance if we initially have a particle at $\vex_{o} = 0$, with velocity 
+$\vev_{o},$ and we know the forces acting upon it  
 do not increase its kinetic energy, then we know that for all times we shall
 have \(\mid \vev_{t}\mid \leq \mid \vev_{o}\mid\) and so \(\mid \vex(t) \mid
 \leq \mid \vev_{o} \mid t\). That is, without doing any calculation we have
-obtained very usefull information about the system. Arguments of this
+obtained very useful information about the system. Arguments of this
 sort become more important the more complicated a dynamical system gets,
-that is, the more difficult to solve it becomes, for these arguments do
+that is, the more difficult to solve it becomes, since arguments like the one above do
 not  make use of the explicit knowledge of solutions.
 
 We already have used these arguments in electromagnetism when we show the
@@ -28,47 +28,30 @@ In that proof we used an expression which, we claim, is the energy stored
 in the electromagnetic configuration. To see this we now study the
 increase in energy caused by work done from outside the system. 
 
-We assume that this work is done by moving a charge differential, \(\delta
-\rho\), a displacement \(\delta \vex\) in the presence of an
-electromagnetic field. The force done to the field by the charge density, by the action-reaction 
-principle will be the opposite than the force done the field on the charges.
+We assume that at some given time we have a smooth current-charge distribution $(\rho, \veJ)$, and given smooth electric and magnetic
+fields $(\veE,\veB)$. The charges and currents are assumed to be fixed in space by some mechanical artifact.
+We suddenly remove such artifact and so the charges are free to move under the action of the electromagnetic field. 
+In doing so, a force will act upon them and so certain amount of work will be done. 
+Since the total energy of the system is constant (no external forces are acting) the work on the charges should be compensated by exactly the same
+amount as a decrease in the electromagnetic field energy. 
 
-Using the Lorentz force expression we have,
+Using the Lorentz force expression we can compute the total initial power transfer to the charge distribution,
 
-
-\[
-\delta W = \veF \cdot \delta \vex = - \delta \rho (\veE + \frac{\vev}{c}
-\wedge \veB) \cdot \delta \vex,
-\]
-
-where $\vev$ is the velocity of the charge differential. 
-So the power input is 
 
 \[
-\delta P = \frac{\delta W}{\delta t} = - \delta \rho (\veE + 
-\frac{\vev}{c} \wedge \veB) \cdot \frac{\delta \vex}{\delta t}
+P_{\textrm{To charges} }=  \int_{V} \rho (\veE + 
+\frac{\vev}{c} \wedge \veB) \cdot \vev \; d^3 \vex =  \int_{V}  \rho \veE \cdot \vev \; d^3 \vex. 
 \]
-
-But \(\vev = \frac{\delta \vex}{\delta t}\) and $ \delta \rho \vev = \delta  \veJ $. Since \((\frac{\vev}{c}
-\wedge \veB) \cdot \vev = 0\) we have, 
-
-\[
-\delta P = - \delta \rho \veE \cdot \vev = - \delta  \veJ \cdot \veE
-\]
-%
 Which includes the well known fact that the magnetic field does not exert
 work upon charges.
 
-The total power input will  then be the integral of the above expression
-over the whole space. 
+Using  $  \rho \vev =  \veJ $, the power released by the field would be,
 
 \[
-\label{total_power_input}
-P = - \int_{V} \veJ \cdot \veE d^{3} \vex
+P_{\textrm{From fields}} =  - \int_{V}   \veJ \cdot \veE \; d^3 \vex
 \]
-% 
-where se have used that $\delta \veJ = \veJ d^3\vex$.
-This should be equal to the time derivative of the total energy. Using now
+
+This should be equal to the time derivative of the total energy of the electromagnetic field configuration. Using now
 Maxwell's evolution equation for $\veE$,
 
 \[
@@ -79,11 +62,11 @@ Maxwell's evolution equation for $\veE$,
 to replace the $\veJ$ in the expression above we get, 
 
 \[
-P = \frac{1}{4 \pi} \int_{V} (\frac{\partial \veE}{\partial t} - c \grad
+P_{\textrm{From fields}} = \frac{1}{4 \pi} \int_{V} (\frac{\partial \veE}{\partial t} - c \grad
 \wedge \veB) \cdot \veE \;\; d^3 \vex 
 = 
 \frac{1}{8 \pi} \int_{V} \{ \frac{\partial }{\partial t}( \veE \cdot
-\veE) - 2 c (\grad \wedge \veB) \cdot \veE \} d^3 \vex 
+\veE) - 2 c (\grad \wedge \veB) \cdot \veE \} \; d^3 \vex 
 \]
 
 \noindent to handle the second term we use the identity, 
@@ -93,18 +76,22 @@ P = \frac{1}{4 \pi} \int_{V} (\frac{\partial \veE}{\partial t} - c \grad
 and obtain, 
 
 \[
-P = \frac{1}{8 \pi} \int_{v} \{  \frac{\partial}{\partial t}(\veE \cdot \veE) - 2 c 
+P_{\textrm{From fields}}= \frac{1}{8 \pi} \int_{v} \{  \frac{\partial}{\partial t}(\veE \cdot \veE) - 2 c 
 ((\grad \wedge \veE) \cdot \veB - \grad \cdot
-(\veE \wedge \veB))\} d^3 \vex 
+(\veE \wedge \veB))\} \; d^3 \vex 
 \]
 
 We now use the evolution equation for 
-\(\veB, \frac{\partial}{\partial t}\veB = - c \grad \wedge \veE\), 
+\(\veB\), 
+\[
+\frac{\partial}{\partial t}\veB = - c \grad \wedge \veE,
+\] 
+%
 and get, 
 
 \[
-P = \frac{1}{8 \pi} \int_{V} \{\frac{\partial}{\partial t} (\veE \cdot \veE +
-\veB \cdot \veB) + 2 c \grad \cdot (\veE \wedge \veB)\} d^3 \vex.
+P_{\textrm{From fields}} = \frac{1}{8 \pi} \int_{V} \{\frac{\partial}{\partial t} (\veE \cdot \veE +
+\veB \cdot \veB) + 2 c \grad \cdot (\veE \wedge \veB)\} \; d^3 \vex.
 \]
 
 Finally we integrate by parts the last term using Gauss theorem and take
@@ -112,17 +99,23 @@ out of the integral sign the time derivative to obtain:
 
 \begin{eqnarray*}
 \frac{d}{d t} {\cal E}(t) & = & \frac{d}{d t} \frac{1}{8 \pi} \int_{V}
-\{\veE \cdot \veE + \veB \cdot \veB\} d^3 \vex 
+\{\veE \cdot \veE + \veB \cdot \veB\} \; d^3 \vex 
 = 
-P - \int_{\partial V} \veS
+P_{\textrm{From fields}} - \int_{\partial V} \veS
 \cdot \ven d^2 \ves.\\
 & = & - \int_{V} \veJ \cdot \veE d^3 \vex - \int_{\partial V} \veS \cdot
  d^2 \ves 
 \end{eqnarray*} 
 
 \noindent
-where, we have introduced again the Poynting Vector, \(\veS = \frac{c}{4
-\pi} (\veE \wedge \veB)\), and $\partial V$ denote the boundary of the space
+where, we have introduced,
+\[
+{\cal E}(t) :=  \frac{1}{8 \pi} \int_{V}
+\{\veE \cdot \veE + \veB \cdot \veB\} \; d^3 \vex,
+\]
+%
+the volume energy of the electromagnetic field, 
+and, again, the Poynting Vector, \(\veS = \frac{c}{4 \pi} (\veE \wedge \veB)\).  $\partial V$ denotes the boundary of the space
 region, $V$. 
 
 There are several remarks about the above formula: 
@@ -191,18 +184,18 @@ is the role of the constraint equations. }
 To find out what is the expression for the total momentum carried by
 the electromagnetic fields we shall use the same strategy as with the
 energy.  
-We shall look for an analogon to the equation of motion of mechanics, 
+We shall look for an analog to the equation of motion of mechanics, 
 \(\frac{d \vep}{d t} = \veF\).
 
-On the right hand side we shall write Lorentz force, which when written
-for densities is,
+On the right hand side we shall write the total Lorentz force acting on the particles along a direction $\vek$, 
+
 \[
-\veF_{V} = -\int_{V} (\rho \veE + \veJ/c \wedge \veB) \; d^3\vex.
+\vek \cdot \veF_{V} = -\int_{V} (\rho \veE + \veJ/c \wedge \veB) \cdot \vek \; d^3\vex.
 \]
 %
-The minus sign is because is the force caused by the charge density upon the field.
+There is a minus sign because it is the force caused by the charge density upon the field.
 
-Thus, we want to find a $\veP_{V}$ such that, when contracted with any
+In analogy with the case for the energy, we want to find an expression $\veP_{V}$ such that, when contracted with any
 constant vector $\vek$, we get, 
 
 \[
@@ -210,7 +203,7 @@ constant vector $\vek$, we get,
 -\int_{V} (\rho \veE + \veJ/c \wedge \veB) \cdot \vek \;\; d^3 \vex 
 - \int_{\partial V} \veT_{\vek} \cdot \hat{n} \;\; d^2 S, 
 \]
-where \(\veT_{\vek}\) is a vector which depends linearly on $\vek$.
+where \(\veT_{\vek}\) is a vector which also depends linearly on $\vek$.
 
 The last term in the above equation, the surface term, will be needed, for
 radiation will not only take energy away, but also momentum. 
@@ -245,12 +238,12 @@ satisfies our desired equation:
                                        (\vek \cdot  \grad) (\veB) \cdot \veB - (\veB \cdot \grad)(\veB) \cdot \vek 
                                      + (\vek \cdot  \grad) (\veE) \cdot \veE - (\veE \cdot \grad)(\veE) \cdot \vek
                                                         \} 
-                                     - (\veJ/c \wedge \veB) \cdot \vek, \\
+                                     + (\veJ/c \wedge \veB) \cdot \vek, \\
                                  & = & \frac{-1}{4 \pi} \{
                                        \frac{1}{2} (\vek \cdot  \grad )(\veB \cdot \veB) - (\veB \cdot \grad) (\veB \cdot \vek)
                                      + \frac{1}{2} (\vek \cdot  \grad )(\veE \cdot \veE) - (\veE \cdot \grad) (\veE \cdot \vek)
                                                         \} 
-                                     - (\veJ/c \wedge \veB)\cdot \vek,
+                                     + (\veJ/c \wedge \veB)\cdot \vek,
 \end{eqnarray*}
 where we have used the identity \(\veU \wedge (\veV \wedge \veW) = \veV (\veU \cdot \veW) - \veW (\veU \cdot \veV)\),
 but keeing in mind that $\grad$ is a derivative and so must only on the terms where it is suposed to. 
@@ -267,7 +260,7 @@ with the divergences  of $\veE$ and $\veB$ we get,
 \frac{\partial \veP \cdot \vek}{\partial t} 
              & = & \frac{-1}{4 \pi} \{   \frac{1}{2}   (\vek \cdot \grad) (\veB \cdot \veB) - (\veB \cdot \grad) (\veB \cdot \vek) - (\veB \cdot \vek) (\grad \cdot \veB) + \\
              &   & \frac{1}{2} (\vek \cdot \grad) (\veE \cdot \veE) - (\veE \cdot \grad) (\veE \cdot \vek) - (\veE \cdot \vek)(\grad \cdot \veE) 
-               + 4 \pi \rho (\veE \cdot \vek)\} - (\veJ/c \wedge \veB)\cdot \vek).
+               + 4 \pi \rho (\veE \cdot \vek)\} + (\veJ/c \wedge \veB)\cdot \vek).
 \end{eqnarray*}
 %
 regrouping term we get,
@@ -275,7 +268,7 @@ regrouping term we get,
 \begin{eqnarray*}
 \frac{\partial \veP \cdot \vek}{\partial t} 
              & = & \frac{-1}{8 \pi}  \grad \cdot \{ \vek [(\veE \cdot \veE) + (\veB \cdot \veB)] - 2 [\veE (\veE \cdot \vek) + \veB (\veB \cdot \vek)] \}
-               - (\rho - \veJ/c \wedge \veB) \veE \cdot \vek).
+               - (\rho + \veJ/c \wedge \veB) \veE \cdot \vek).
 \end{eqnarray*}
 
 % We can use components, to clarify the structure of the terms, 
@@ -318,7 +311,7 @@ Using again indices we see that
 \]
 %
 The object \(T^{ij}\), whose contraction with a vector gives another
-vector, is called a 2-tensor, and it is a genuine geometrical, (i.e. physical),
+vector, is called a 2-tensor, and it is a genuinly geometrical, (i.e. physical),
 quantity.
 
 In an equilibrium situation, i.e. when there is no change in the momentum,
@@ -340,7 +333,7 @@ what is inside! The 2-tensor $\veT$ is called \underline{Maxwell's Stress
 tensor}. 
 
 Question: In a static situation, what is the value of the above expression when there are no sources around?
-Imagine a static situation in which one would still like to use the above expression.
+Imagine a static situation in which one could use the above expression to compute forces among systems parts.
 Is there any momentum transfer along a surface in between two parallel capacitor plates?
 
 
