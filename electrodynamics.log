@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013) (format=latex 2013.11.15)  20 AUG 2015 11:24
+This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013) (format=latex 2013.11.15)  20 AUG 2015 21:39
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -365,24 +365,20 @@ LaTeX Font Info:    Font shape `OMS/lmr/m/n' in size <12> not available
 ]
 Chapter 2.
 [39] [40] [41]
-Overfull \hbox (45.07391pt too wide) in alignment at lines 228--247
+Overfull \hbox (45.07391pt too wide) in alignment at lines 236--255
  [][][] []
  []
 
-
-Underfull \vbox (badness 1112) has occurred while \output is active []
-
- [42])
-(./chap3.tex [43] [44
+[42]) (./chap3.tex [43] [44
 
 ]
 Chapter 3.
 [45] (./Figure/fig3_1.pstex_t
 File: Figure/fig3_1.pstex Graphic file (type eps)
  <Figure/fig3_1.pstex>) [46] [47] [48] [49]
-[50] [51] (./Figure/fig3_2.pstex_t
+[50] [51] [52] (./Figure/fig3_2.pstex_t
 File: Figure/fig3_2.pstex Graphic file (type eps)
- <Figure/fig3_2.pstex>) [52] [53] [54])
+ <Figure/fig3_2.pstex>) [53] [54])
 (./chap4.tex [55] [56
 
 ]
@@ -1082,10 +1078,10 @@ LaTeX Warning: There were multiply-defined labels.
 Here is how much of TeX's memory you used:
  4103 strings out of 493316
  54447 string characters out of 6137929
- 116424 words of memory out of 5000000
+ 114424 words of memory out of 5000000
  7071 multiletter control sequences out of 15000+600000
  150342 words of font info for 116 fonts, out of 8000000 for 9000
  957 hyphenation exceptions out of 8191
  33i,14n,29p,1052b,488s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on electrodynamics.dvi (345 pages, 1321468 bytes).
+Output written on electrodynamics.dvi (345 pages, 1322568 bytes).

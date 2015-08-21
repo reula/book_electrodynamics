@@ -9,7 +9,7 @@
 \contentsline {subsection}{\numberline {1.2.2}Existence and Uniqueness}{34}
 \contentsline {chapter}{\numberline {2}Energy and Momentum of the Electromagnetic Field.}{39}
 \contentsline {section}{\numberline {2.1}The Electromagnetic Field Energy}{39}
-\contentsline {section}{\numberline {2.2}The Electromagnetic Field Momentum}{41}
+\contentsline {section}{\numberline {2.2}The Electromagnetic Field Momentum}{42}
 \contentsline {chapter}{\numberline {3}The Symmetries of Maxwell's Equations}{45}
 \contentsline {section}{\numberline {3.1}Time Translation}{45}
 \contentsline {section}{\numberline {3.2}Space Translations}{46}
@@ -18,8 +18,8 @@
 \contentsline {subsection}{\numberline {3.4.1}Time Inversion}{49}
 \contentsline {subsection}{\numberline {3.4.2}Space Inversion}{50}
 \contentsline {section}{\numberline {3.5}Galilean Transformations.}{51}
-\contentsline {subsection}{\numberline {3.5.1}The origin of the constant $c$ on Maxwell's equations}{53}
-\contentsline {section}{\numberline {3.6}Other Symmetries}{54}
+\contentsline {subsection}{\numberline {3.5.1}The origin of the constant $c$ on Maxwell's equations}{54}
+\contentsline {section}{\numberline {3.6}Other Symmetries}{55}
 \contentsline {chapter}{\numberline {4}Stationary Solutions: Electrostatics}{57}
 \contentsline {section}{\numberline {4.1}Stationary and Static Solutions}{57}
 \contentsline {section}{\numberline {4.2}Electrostatics}{58}

@@ -10,13 +10,16 @@
 \label{chap_SME}
 
 
-A very important tool for understanding the physics has been the study of
-its symmetries. 
+A very important tool for disentangling physics phenomena has been the study of
+their symmetries. Through Noether's theorem symmetries and conserved quantities are intimately related.
+Observable conserved charges on physical systems imply symmetries which put constraints in the possible mathematical
+models describing them.
+ 
 
 What is a symmetry? It is a property of the equations which allows to find
 more solutions once one is given. Some times, as we saw in the case of the
 wave equation, all solutions. More precisely, it is a map which sends solutions into solutions and
-preserves certain structure, the description of which is beyond the scope of this book.
+preserves certain structure, the precise description of which is beyond the scope of this book.
 
 \section{Time Translation}
 
@@ -47,7 +50,7 @@ and use the chain rule to obtain:
 \noindent
 %
 For the other equations the procedure is identical and is left as an
-exercise. 
+exercise. Time translation symmetry is associated to energy conservation.
 
 \ejer{To see that there are equations which do not have such a symmetry
 consider the equation \( \frac{\partial \veE}{\partial t} = t \grad \wedge
@@ -99,6 +102,7 @@ x^{i}} \frac{\partial \veB}{\partial x'{}^{j}} = \delta_i{}^j \frac{\partial
 
 \noindent
 and the result follow immediately. We attribute this symmetry to the homogeneity of space.
+It intimately related to momentum conservation.
 
 \section{Rotation}
 
@@ -215,8 +219,9 @@ and the result follows. We attribute this symmetry to the isotropy of space.
 {\cal E}^{lmn}\), for any matrix $R^{l}{}_i$; and that $det (R) = 1$ for
 rotations. Hint: for the last part use that any rotation can be given in
 term of five known consecutive transformations, each one of determinant
-one. Or realize that the final expression is independent of the coordinate system and choose the coordinates after giving
-the rotation so as to make it leave invariant one of the axis.} 
+one. 
+Or realize that the final expression is independent of the coordinate system and choose the coordinates after giving
+the rotation so as to leave invariant one of the axis.} 
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -354,8 +359,8 @@ m \frac{d^{2}\vex_1'}{d t^{2}} & = & m \frac{d^{2}}{d t^{2}} (\vex_1(t) - \vev t
                                & = & \veF(\vex_1'(t) - \vex_2'(t) ).
 \end{eqnarray*}
 
-\ejer{Check this for the case of two particles interacting through a spring of Hooke constant $k$, that is
-find the solution corresponding to the particles (and the spring) traveling with constant
+\ejer{Check this for the case of two particles interacting through a spring of Hooke constant $k$. 
+That is, find the solution corresponding to the particles (and the spring) traveling with constant
 velocity $\vev$.}
 
 In the case of electromagnetism this principle would imply, for instance,
@@ -390,7 +395,7 @@ both $\veE$ and $\veB$, for in the above example the capacitor plates would
 be moving and so generating currents, this in turn would generate magnetic
 fields which in turn would contribute to the total force.
 
-Let us see now if these new fields we have defined also satisfy Maxwell's
+Let us see now whether these new fields we have defined also satisfy Maxwell's
 equations. To simplify the calculation we consider only vacuum solutions
 (or just look at the solution in an empty region) and decouple them taking
 a time derivative to the solution equations to get, 
@@ -504,9 +509,9 @@ and $q'$ respectively is,
 \[
 F_{c} = k_{1} \frac{q q'}{r^{2}}
 \]
-where $r$ is the distance between them. From this we deduce, using Newton's equations,
+where $r$ is the distance between them. Thus,
 \[
-[k_{1}] = [F] \frac{L^2}{[q]^2} = \frac{ML}{T^2} \frac{L^{2}}{[q]^2}.
+[k_{1}] = [F] \frac{L^2}{[q]^2} .
 \]
 
 3.-) Amp\`{e}re's Law. The force between two parallel wires of length $l$
@@ -518,7 +523,7 @@ F_{A} = k_{2} I I' \frac{l}{d}
 From here we see that,
 
 \[
-[k_2] = \frac{[F_{A}]}{[I]^2} = \frac{[F_{A}] T^2}{[q]^2}.
+[k_2] = \frac{[F]}{[I]^2} = \frac{[F] T^2}{[q]^2}.
 \]
 %
 Therefore,
