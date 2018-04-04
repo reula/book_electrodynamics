@@ -54,13 +54,13 @@ The first equation now says,
 0 =  2k^{\mu}k_{[\mu} u_{\nu]} = k^{\mu}k_{\mu} u_{\nu} - k^{\mu}u_{\mu} k_{\nu}
 \end{equation}
 %
-since we don't one $k_{\nu}$ proportional to $u_{\nu}$ we must have, 
+since we don't want $k_{\nu}$ proportional to $u_{\nu}$ we must have, 
 
 \[
 k^{\mu}k_{\mu}=0  \;\;\;\; \mbox{and}\;\;\;\; k^{\mu}u_{\mu}=0
 \]
 %
-the first says $k_{\mu}$ is a null vector, the second $u_{\mu}$ is perpendicular to $k_{\mu}$. Notice that we still have the freedom of adding to $\fve{u}$ a vector in the $\fve{k}$ direction for 
+the first says that $k_{\mu}$ is a null vector, the second that $u_{\mu}$ is perpendicular to $k_{\mu}$. Notice that we still have the freedom of adding to $\fve{u}$ a vector in the $\fve{k}$ direction for 
 $\fve{k}$ is null.
 
 Thus we see that the general solution depends on two vectors, the vector $\fve{k}$ determining the plane, and we see that the plane has to be null, and another vector, $\fve{u}(s)$ 
@@ -121,7 +121,7 @@ So we see that this solutions are very special indeed.
 It is interesting to compute the energy-momentum tensor of this solution,
 
 \begin{equation}
- T^{\mu\nu} = \frac{-1}{2\pi}(k^{\mu} v^{\sigma} - k^{\sigma} v^{\mu})k^{\nu} v_{\sigma} = \frac{-1}{2\pi}k^{\mu}k^{\nu}v^{\sigma}v_{\sigma}.
+ T^{\mu\nu} = \frac{-1}{2\pi}(k^{\mu} v^{\sigma} - k^{\sigma} v^{\mu})(k^{\nu} v_{\sigma} - k_{\sigma} v^{\nu})= \frac{-1}{2\pi}k^{\mu}k^{\nu}v^{\sigma}v_{\sigma}.
 \end{equation}
 %
 Thus, the momentum any observer with 4-velocity $\fve{u}$ would assign to this solution is, 
@@ -132,8 +132,8 @@ Thus, the momentum any observer with 4-velocity $\fve{u}$ would assign to this s
 %
 So it is a null vector, $p^{\mu}p_{\mu}=0$. 
 Furthermore notice that $v^{\sigma}v_{\sigma} \leq 0$, vanishing only if $\fve{v}$ is proportional to $\fve{k}$ in which case $\fve{F}$ vanishes.
-So the waves always carry energy-momentum at it is on the form of a null four-vector.
-If $\fve{k}$ is future directed, then the speak about a plane wave moving into the future.
+So the waves always carry energy-momentum, and it is in the form of a null four-vector.
+If $\fve{k}$ is future directed, then we say the plane wave is moving into the future.
 
 Energy flux, which is proportional to Poynting vector, is given by the space component of $p^{\mu}$, namely, writing $k_{\mu} = \omega(u_{\mu} + \hat{k}_{\mu})$
 
@@ -421,7 +421,7 @@ We see then that the relation between the incoming and outgoing field strength i
 \ejer{Compute $F^{\mu\nu}F_{\mu\nu}$ and $F^{\mu\nu}{}^{\star}F_{\mu\nu}$ for the total field. 
 }
 
-\ejer{Use the boundary condition, \ref{eqn:covariant_boundary_condition}, and the expression of the energy momentum tensor in terms of ${}^{\star}\fve{F}$ to compute the momentum flux across the conductor boundary. It there any net momentum transfer for the normal component of it? Does it has a definite sign? Then imagine the conductor is a finite body with finite mass, if the wave transfers to it a finite momentum, how is that this is compatible with the fact that there is initially no energy flux across it?
+\ejer{Use the boundary condition, \ref{eqn:covariant_boundary_condition}, and the expression of the energy momentum tensor in terms of ${}^{\star}\fve{F}$ to compute the momentum flux across the conductor boundary. Is there any net momentum transfer for the normal component of it? Does it has a definite sign? Then imagine the conductor is a finite body with finite mass, if the wave transfers to it a finite momentum, how is that this is compatible with the fact that there is initially no energy flux across it?
 }
 
 

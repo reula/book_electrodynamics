@@ -341,18 +341,18 @@ Thus, the time averaged Poynting vector is given by,
 
 \[
  \langle \veS \rangle 
-= \frac{c^2}{8\pi\omega} \Re\{ \veE_{\omega} \wedge \veB^{\star}_{\omega}\} 
-= \frac{c}{8\pi}[\frac12 \{(\veE_{\omega} ^{\star}\cdot (\vek - \vek^{\star})) \veE_{\omega} - (\veE_{\omega} \cdot (\vek - \vek^{\star})) \veE_{\omega}^{\star}\} + \Re\{\vek\} |\veE_{\omega}|^2]
+= \frac{c}{8\pi} \Re\{ \veE_{\omega} \wedge \veB^{\star}_{\omega}\} 
+= \frac{c^2}{8\pi\omega}[\frac12 \{(\veE_{\omega} ^{\star}\cdot (\vek - \vek^{\star})) \veE_{\omega} - (\veE_{\omega} \cdot (\vek - \vek^{\star})) \veE_{\omega}^{\star}\} + \Re\{\vek\} |\veE_{\omega}|^2]
 \]
 
 In particular, along the real direction $\vel := -i(\vek - \vek^{\star})$ we have, 
 
 \[
  \langle \veS \rangle \cdot \vel 
-= \frac{c}{\omega}(\Re\{\vek\}\cdot \vel) |\veE_{\omega}|^2
+= \frac{c^2}{8\pi\omega}(\Re\{\vek\}\cdot \vel) |\veE_{\omega}|^2
 \]
 %
-It is necessary to remark that this expression for Poynting's vector is only valid for transparent media, $\kappa=0$. 
+Thus, we see that the standard expression for Poynting's vector is only valid for transparent media, $\kappa=0$. 
 %In general the more general setting we are now considering Poynting's vector can be defined as 
 
 \end{enumerate}
@@ -399,8 +399,8 @@ Since the jumps are fixed, we must have that the waves have all the same time de
 \begin{equation}
 \veE(t,\vex)  = \left\{ 
                 \begin{array}{ll}
-                \veE_I e^{i\omega t - k_I  z} + \veE_R e^{i\omega t - k_R  z}  & z < 0 \\
-                \veE_T e^{i\omega t - k_T  z}                                                      & z > 0
+                \veE_I e^{-i(\omega t - k_I  z)} + \veE_R e^{-i(\omega t - k_R  z)}  & z < 0 \\
+                \veE_T e^{-i(\omega t - k_T  z)}                                                      & z > 0
                 \end{array}
                 \right.
 \end{equation}
@@ -668,14 +668,18 @@ Thus we get,
 %
 As above, the second formulae are valid when the incidence medium is transparent, the third, in terms of incidence and transmission angles, are valid only when both media are transparent.
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \subsection{Reflexion Coefficients}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 
 The reflexion coefficients are defined as the ratio of the reflected power (normal component of Poynting vector) vs the incident power for each mode.
 That is, 
 
 \[
- R :=  \frac{\cos{\theta_R} |\veE_R||\bar{\veB_R}|}{\cos{\theta_I} |\veE_I||\bar{\veB_I}|} =  \frac{n \cos{\theta_R} |\veE_R|^2}{n \cos{\theta_I} |\veE_I|^2} = \frac{|\veE_R|^2}{|\veE_I|^2}
+ R :=  \frac{\cos{\theta_R} |\veE_R||\veB^{\star}_R |}{\cos{\theta_I} |\veE_I||\veB^{\star}_I|} =  \frac{n \cos{\theta_R} |\veE_R|^2}{n \cos{\theta_I} |\veE_I|^2} = \frac{|\veE_R|^2}{|\veE_I|^2}
 \]
 
 For transparent media they become,
@@ -723,7 +727,11 @@ where we have used \ref{eqn:snell}, and where $\theta_T$ is the transmission ang
 Therefore we see that $\theta_T = \frac{\pi}{2} - \theta_b$ so the incidence direction is perpendicular to the transmission direction.
 Notice that in this case the denominator in \ref{eqn:R||} for $R_{||}$ tends to infinity. So this coefficient indeed vanishes.
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 \subsection{Total Reflexion}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 Another interesting feature of the reflexion coefficients arises in the case in which the reflection media is less optically dense than the incidence media, $n'<n$. 
 As we saw, in this case, for angles bigger than $\theta_r$, those fields have the form,
@@ -785,18 +793,18 @@ n' \approx \sqrt{\frac{2\pi \sigma}{\omega}}(1+i),
 %
 If the wave length, $\lambda= k/2\pi$ of a wave incident in the metal surface is much longer than $\delta := \frac{c}{\sqrt{2\pi \sigma \omega}}$ the tangential component of the transmitted wave vector will be small compared with
 the normal component. 
-Thus, inside a metal we will have a wave vector given by $\vek \approx \frac{\sqrt{2\pi \sigma \omega}}{c}(1+i)\hat{k}$ and so will decays along that direction like 
-$e^{\frac{\sqrt{2\pi \sigma \omega}}{c}z}$, that is, at a distance,
+Thus, inside a metal we will have a wave vector given by $\vek \approx \frac{\sqrt{2\pi \sigma \omega}}{c}(1+i)\hat{k}$ and so will decay along that direction like 
+$e^{-\frac{\sqrt{2\pi \sigma \omega}}{c}z}$, that is, at a distance,
 
 \[
  \delta = \frac{c}{\sqrt{2\pi \sigma \omega}} = \frac{1}{2\pi}\sqrt{\frac{c}{\sigma}} \sqrt{\lambda n} = \frac{1}{2\pi}\sqrt{\delta_{\sigma}}\sqrt{\lambda n},
 \]
 %
 where $n$ is the index of the transparent medium, the field has decreased to half its value. 
-The fact that we have decay does not means there is absorption, it could means reflection, or in general, scattering. 
+The fact that we have decay does not mean there is absorption, it could mean reflection, or in general, scattering. 
 The skin effect is the fact that the electric fields penetrate a metal a length $\delta$ called the metal skin thickness.
 
-Thus, the derivatives which are really important in Maxwell's equations inside the metal are the normal derivatives. 
+We have seen that with the conditions above the derivatives which are really important in Maxwell's equations inside a metal are the normal derivatives. 
 Thus, inside the metal the solution would be approximately a plane wave perpendicular to the metal surface.
 That is, defining $\zeta = \frac{1}{n'}$,
 
@@ -848,8 +856,12 @@ For cooper we have a conductivity of, $\rho = 1.68 \times 10^{-8} \;\frac{Ohm}{m
 Defining $\delta_{\sigma} := \frac{c}{\sigma} = c\rho$, then the decay length is given by $\delta = \sqrt{\delta_{\sigma}\lambda}$, where $\lambda:=\frac{c}{\omega}$ is the vacuum wave length of the incident wave. While $|\zeta| = \sqrt{\frac{\delta_{\sigma}}{\lambda}}$. 
 For cooper we have, $\delta_{\sigma} \approx 10^{-2}nm$, while visible light has a wave length of the order of $\lambda = 100 nm$.
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \section{Energy losses in cavities and guides}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 
 In a good cavity the Ohmic looses will be very small, indeed, as seen above $\zeta_r \approx 10^{-2}$. Thus we can have a good measure of the rate energy is leaking by just computing the fields assuming the cavity is perfect and thus estimate it. To have a measure independent on the field mode strength we compute the rate of energy loss by unit energy, that is,
 

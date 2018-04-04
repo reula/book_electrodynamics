@@ -295,7 +295,7 @@ $f(q) = \tilde{f}((x^{0}(q),x^{1}(q), x^{2}(q),x^{3}(q)) \;\;\;\; \forall q \in 
 This is all what we need to have the arena where physics is played. This space-time is called the \textbf{Minkowski space-time}~\index{Minkowski space-time}.
 %
 The first two assumptions are though to be very basic. But they are just assumptions and so are constantly contested in modern physics, in particular the notion of a four dimensional space-time is abandoned in string theory, although these theories have not yet succeeded in describing more physics than before. 
-The third assumption is clearly false because implies the space-time geometry does not have any curvature, and we know that matter curves space-time, for instance it is know form Eddington expedition to the island of Príncipe near Africa to watch the solar eclipse of 29 May 1919 that sun's gravity pull bends light rays.  
+The third assumption is clearly false because implies the space-time geometry does not have any curvature, and we know that matter curves space-time, for instance it is know form Eddington expedition to the island of PrÃ­ncipe near Africa to watch the solar eclipse of 29 May 1919 that sun's gravity pull bends light rays.  
 Thus they do not travel along the straight lines a global coordinate system as the one above would imply.
 Nevertheless this assumption is a good first step in the sense that with it we can model many physical situations (where gravity is not important) with very high accuracy and with simple mathematical tools. In particular for this book this is enough. 
 
@@ -414,7 +414,7 @@ When appropriate, for vectors at a simultaneity space we shall write,
 \]
 and so make contact with the Galilean view.
 %
-% habría que ver una manera piola de probar esto.
+% habrÃ­a que ver una manera piola de probar esto.
 %
 
 It is useful to consider the following coordinate system:
@@ -906,9 +906,9 @@ We see that expression represents a function which is constant along the lines p
 %
 These hyperplanes are the level sets of $f$.
 
-The intersection of a simultaneity hyper-surfaces of this coordinate system with the level sets of $f$ consists the sum of a fixed (space) position vector plus an arbitrary vector perpendicular to $\vek$.
+The intersection of a simultaneity hyper-surface of this coordinate system with a level sets of $f$ consists the sum of a fixed (space) position vector plus an arbitrary vector perpendicular to $\vek$.
 That is on each simultaneity hyper-surface $f$ is constant along planes perpendicular to $\vek$. That is, the intersection of two hyper-planes is a 2-plane. 
-We can think of those space 2-planes as moving along the lines $(t=\frac{-\vek \cdot \vex}{\omega}, \vex)$.
+We can think of those space 2-planes as moving along the lines $(t, \vex=\frac{-\omega}{k^2}t)$.
 In the case that $f(s) := f_0 \; e^{is}$, $\omega$ is interpreted as the \textbf{wave frequency}~\index{wave frequency}
 that observer at rest in such a frame will see the wave has. 
 
@@ -976,11 +976,12 @@ For the observer at rest with our coordinate system $\fve{t} = (1,0,0,0)$ the fr
 %
 the speed of light here appears because $x^{0}=ct$.
 Like wise, for any other observer, 
-$\tilde{\fve{t}} = \gamma(\fve{t} + \fve{v}) = \gamma(1,\vec{v})$ the frequency will be,
+$\tilde{\fve{t}} = \gamma(\fve{t} + \fve{\beta})$ the frequency will be,
 
 \[
- \tilde{\omega} = \tilde{\fve{t}}(\fve{k})= \tilde{t}^{\mu}k_{\mu}= \gamma \omega (1+ \frac{\vec{v} \cdot \hat{k}}{c}),
-\]
+ \tilde{\omega} = c \eta(\tilde{\fve{t}}, \fve{k}) = \omega \gamma \eta ( \fve{t} + \fve{\beta},\fve{t} + \hat{ \fve{k}}) 
+                        = \omega \gamma (1 + \eta(\fve{\beta}, \hat{\fve{k}}))
+ \]
 %
 and so,
 
@@ -1086,16 +1087,16 @@ In term of these two vectors we have,
 \end{figure}
 
 \begin{eqnarray}
- \fve{k}_1 = \frac{\omega_1}{c}(\fve{t} + c\hat{k}_1) = \frac{\omega_1'}{c}(\fve{t}' + c\hat{k}_1') \nonumber \\
- \fve{k}_2 = \frac{\omega_2}{c}(\fve{t} + c\hat{k}_2) = \frac{\omega_2'}{c}(\fve{t}' + c\hat{k}_2') \nonumber
+ \fve{k}_1 = \frac{\omega_1}{c}(\fve{t} + \hat{\fve{k}}_1) = \frac{\omega_1'}{c}(\fve{t}' + \hat{\fve{k}}_1') \nonumber \\
+ \fve{k}_2 = \frac{\omega_2}{c}(\fve{t} + \hat{\fve{k}}_2) = \frac{\omega_2'}{c}(\fve{t}' + \hat{\fve{k}}_2') \nonumber
 \end{eqnarray}
 %
-where $\hat{k}_{i}$ ( $\hat{k}_{i}'$) are unit vectors perpendicular to $\fve{t}$ (respectively $\fve{t}'$).
+where $\hat{\fve{k}}_{i}$ ( $\hat{\fve{k}}_{i}'$) are unit vectors perpendicular to $\fve{t}$ (respectively $\fve{t}'$).
 %
 Therefore, 
 
 \[
- \fve{k}_1 \cdot \fve{k}_2 = \omega_1 \omega_2 (1 - \hat{k}_1 \cdot \hat{k}_2) = \omega_1' \omega_2' (1 - \hat{k}_1' \cdot \hat{k}_2')
+ \fve{k}_1 \cdot \fve{k}_2 = \frac{\omega_1 \omega_2}{c^2} (1 - \hat{k}_1 \cdot \hat{k}_2) = \frac{\omega_1' \omega_2' }{c^2}(1 - \hat{k}_1' \cdot \hat{k}_2')
 \]
 %
 from where we get,
@@ -1176,7 +1177,7 @@ and not coordinate time, which would be wrong here, for the above expression is 
 
 How this expression results in an arbitrary system?
 Consider then a system whose constant 4-velocity is $\fve{t}$, then with respect to this systems 
-$\fve{u} = \gamma(\fve{t} + \fve{v\beta})$, 
+$\fve{u} = \gamma(\fve{t} + \fve{\beta})$, 
 with 
 $\gamma = \fve{\eta}(\fve{t}, \fve{u}) = \frac{1}{\sqrt{1-\frac{v^2}{c^2}}}$. 
 

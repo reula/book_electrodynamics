@@ -156,14 +156,14 @@ Therefore, if
 \(\Delta \frac{1}{\mid \vex - \vex' \mid}\) 
 were a function of $\vex'$, as is for \(\vex \neq \vex'\), then the integral above would
 give zero~\footnote{The integral of a function which zero everywhere except at a point vanishes.}
- and we would have, \(\Delta \phi (\vex) = 0\)! Thus we conclude
-that \(\Delta \frac{1}{\mid \vex - \vex'\mid}\) is not a function, this
-is because we are trying to take derivatives of a functions
-\((\frac{1}{\mid \vex - \vex'\mid})\) where it is not differentiable.
+ and we would have, \(\Delta \phi (\vex) = 0\)! 
+Thus, we conclude that \(\Delta \frac{1}{\mid \vex - \vex'\mid}\) is not a function.
+The problem arises because  we are trying to take derivatives of a function,
+\((\frac{1}{\mid \vex - \vex'\mid})\), at points  where it is not differentiable.
 
 Thus we must proceed with certain care and treat the equation in the sense of distributions.
-That is, we think on it as applied to a smooth compactly supported test funcion $\psi(\vex)$.
-We define 
+That is, we think about it as applied to a smooth, compactly supported, test function $\psi(\vex)$.
+We define,
 
 \begin{equation}
  T_{K\rho}(\psi):= \int_{\re3} \int_{\re3} \frac{\rho(\vex') \psi(\vex)}{|\vex - \vex'|}\; d^3\vex'\; d^3\vex
@@ -205,9 +205,14 @@ and a multiple of it is called the
 
 \begin{equation}
 \label{eqn:Poisson_delta}
-\Delta(\frac{1}{\mid \vex - \vex'\mid}) := - 4 \pi \delta(\vex - \vex')
+\Delta(\frac{1}{\mid \vex - \vex'\mid}) := - 4 \pi \delta(\vex - \vex').
 \end{equation}
 
+Which has to be understood as above, namely,
+
+\begin{equation}
+\int_{\re3}  \frac{1}{|\vex - \vex'|} \Delta \psi(\vex')\; d^3\vex' = -4\pi \psi(\vex) \;\;\; \forall \; \mbox{smooth and compactly supported $\phi(\vex)$}
+\end{equation}
 
 Notice that the calculation done would imply (if the Dirac's Delta were a function),
 \[
@@ -220,6 +225,7 @@ some calculations, but many times leads to nonsense.
 
 %\ejer{Use eqn. (\ref{Poisson_other}) to reach the same conclusion without using distributions.}
 
+\subsection{Uniqueness}
 
 So far we have found a solution corresponding to an isolated system of
 charges, how unique is that solution? Are there more? The answer is that
@@ -304,6 +310,76 @@ Thus, \(\grad \varphi(\vex) = 0\) and since \(\varphi (\vex) \to 0\) as $r \to
 \remark{ The application of Gauss theorem above is called {\sl first Green
 Identity.}}
 
+
+\subsection{Existence of the Potential Function}
+
+We just finish showing that the solution found by Poison's formula is unique.
+But, is the electric field unique? If the electric field can only be expressed as minus the gradient of a function then it is unique.
+But how do we know that this is so? Could there be static electric fields which are not of that form?
+
+To se that this is not the case consider any smooth electric field in $\re3$, $\veE(\vex)$, any curve $\gamma(s) = \vex(s)$ and define,
+
+\[
+\phi(\vex) = -\int_0^t \veE(\vex(s)) \cdot \frac{d\vex(s)}{ds} \; ds.
+\]
+%
+If we take any vector field for doing the above construction then in general it would not result in a function of the point but actually a function of the curve.
+That is, the value of $\phi$ at $\vex$ would depend on the curve used it reaching the point. 
+But in the case the vector field satisfies that its curl vanishes the procedure  results in a well defined function. 
+Indeed, let consider two curves, $\gamma_1(s)$, and $\gamma_2(s)$, such that $\gamma_1(0)=\gamma_2(0)$ and $\gamma_1(t) = \gamma_2(t)=\vex$, 
+we want to see what is the value of:
+
+\begin{eqnarray*}
+\phi_{\gamma_1}(\vex) - \phi_{\gamma_2}(\vex) &=& -\int_0^t \veE(\vex(s)) \cdot \frac{d\vex(s)_{\gamma_1}}{ds} \; ds + \int_0^t \veE(\vex(s)) \cdot \frac{d\vex(s)_{\gamma_2}}{ds} \; ds \\
+&=& -\int_0^t  \veE(\vex(s)) \cdot \frac{d\vex(s)_{\gamma_1}}{ds} +  \veE(\vex(s)) \cdot \frac{d\vex(s)_{\gamma_2^{-1}}}{ds}\; ds \\
+&=& -\oint \veE(\vex(s)) \cdot \frac{d\vex(s)_{\gamma_2^{-1} * \gamma_1}}{ds} \;ds \\
+&=& -\int_{S} (\grad \wedge \veE)\cdot \hat{n}\; dS \\
+&=& 0
+\end{eqnarray*} 
+%
+where in the second line we have defined the inverse of a curve, namely the curve which runs in the oposite direction, from $\vex$ to the initial point. The union of the two curves results in a closed loop that we have called $\gamma_2^{-1} * \gamma_1$. It is the boundary of a surface, which we call $S$. Stokes theorem is used in the fourth line to express that circulation integral in terms of a surface integral of the curl of $\veE$. Finally the fact that $\veE$ is curl-free has been used to conclude that the difference vanishes. Thus we are constructing a well defined function.
+If we  take different curves so as to cover the whole of $\re3$ with them, all of them starting from the same point, we would get a function on the whole of $\re3$
+
+It remains to see that this function satisfies $\veE = -\grad \phi$. To see this connect any two nearby points by a curve, $\gamma(s)$, 
+ we then have,
+
+\[
+\phi(\vex+\delta \vex) - \phi(\vex) = -\int_0^{\delta t} \veE(\vex(s))\cdot \frac{d\vex(s)_{\gamma}}{ds} \; ds \approx \veE(\vex(s))\cdot \frac{d\vex(s)_{\gamma}}{ds}(0)\; ds.
+\]
+
+Therefore, 
+
+\[
+\grad \phi \cdot \frac{d\vex(s)_{\gamma}}{ds}(0) = -\veE(\vex(s))\cdot \frac{d\vex(s)_{\gamma}}{ds}(0).
+\]
+The fact that both, $\vex$ and $\delta \vex$ are arbitrary implies that the equality holds for any velocity vector and so we have that,
+
+\[
+\grad \phi(\vex) = - \veE(\vex),
+\]
+%
+and so that in $\re3$ we can always write a curl-free vector field as the gradient of a function.
+
+
+
+
+\subsection{Weak Solutions}
+
+There is an intermediate concept of solutions, where they are not considered as distributions but neither as twice differentiable solutions.
+This is the case if we consider that the solution has integrable derivatives, so we can differentiate once inside the integral.
+In that case we say that $\phi(\vex)$, with integrable first-derivative satisfies Poison's equation if for all first-derivative integrable functions $\psi$, 
+
+\[
+\int_{\re3} \grad \phi(\vex) \cdot \grad \psi(\vex) \; d^3 \vex = \int_{\re3} 4\pi \rho(\vex) \psi(\vex) \; d^3 \vex.
+\]
+%
+This concept is very useful both, for theoretically showing existence of solutions and for finding numerically those solutions.
+Boundary conditions are imposed by tailoring the functions defined to be in spaces satisfying the requested conditions so that 
+the integration by parts needed to be performed to obtain the classical expression does not contribute.
+
+
+
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \section{Conductors}
@@ -379,7 +455,7 @@ since in this case the curve is closed we have, $L = 0$. That is
 where we have split the integral into four ones, we now consider the limit
 when the curve approaches more and more the boundary of the conductor, in
 that case, $\gamma_{1} \to \gamma_{3}$ and $\gamma_{2} \to 0, \gamma_{4}
-\to 0$. Since we are assuming $\grad \phi$ discontinuous for finite we see
+\to 0$. Since we are assuming $\grad \phi$ discontinuous but finite, we see
 that the integrals along $\gamma_{2}$ and $\gamma_{4}$ go to zero, for
 $\gamma_{2}$ and $\gamma_{4}$ go to zero and so, 
 \[
@@ -387,12 +463,11 @@ $\gamma_{2}$ and $\gamma_{4}$ go to zero and so,
 \]
 where \((\grad \phi_{i}), (\grad \phi_{e})\) are the limiting value of
 \(\grad \phi\) from the inside and outside respectively. 
-Since the loop we
-were considering was arbitrary we conclude that \(\vel \cdot \grad
+Since the loop we were considering was arbitrary we conclude that \(\vel \cdot \grad
 \phi_{i} (\vex) = \vel \cdot \grad \phi_{e} (\vex)\), where $\vel$ is
 any tangential vector to the boundary and so that the tangential components
-of \(\grad \phi\) are continuous across the boundary of a conductor. Thus
-since inside \(\veE_{i} = - (\grad \phi)_{i} = 0\), we see that at the
+of \(\grad \phi\) are continuous across the boundary of a conductor. 
+Thus, since inside \(\veE_{i} = - (\grad \phi)_{i} = 0\), we see that at the
 boundary \((\grad \phi)_{e}\) can not have any tangential component. 
 This implies that $\phi_e$ at the boundary of the conductor is constant.
 This implies $\phi|_S = \phi_0$.
@@ -560,15 +635,6 @@ outside it.
 
 
 
-\begin{figure}[htbp]
-  \begin{center}
-    \input{Figure/fig4_3.pstex_t}
-    \caption{Point like charge outside a conducting sphere }
-    \label{fig:4_3}
-  \end{center}
-\end{figure}
-
-
 We know that at the surface's ball the electric field must be must be normal to it.
 That is, taking the coordinates's origin at the center of the ball, it must be radial so, 
 $\phi(\vex)|_{|\vex|=a} = \phi_0$, a constant.
@@ -711,7 +777,7 @@ zero inside them.
 Let us try to compute the potential field of a charge $q$ outside a
 conducting sphere at zero potential. We choose coordinate axis with
 origin at the center of the conducting sphere, which we assume has a
-radius $r = a$, and such that the point-like charge is located at
+radius $a$, and such that the point-like charge is located at
 coordinates \(\vex_{q} = (r, 0, 0)\). We notice that the problem has
 azimuthal symmetry around de x-axis, that is, symmetry under rotations
 along that axis, so the solution we are seeking should also have that
@@ -721,22 +787,36 @@ solution without that symmetry, which nevertheless vanishes at the surface
 of the sphere of radius $a$ and has a source at \(\vex = (r, 0, 0)\). If
 we rotate that solution along the symmetry axis, the resulting function
 would also be a solution to Poison's equations with a charge at \(\vex =
-(r, 0, 0)\) and would also vanish at the surface $r = a$. But there could
-be at most one solution with those characteristics, so the rotated
+(r, 0, 0)\) and would also vanish at the surface of radius $a$. 
+But there could be at most one solution with those characteristics, so the rotated
 solution must be the same as the original, thus it must have the required
 symmetry. 
+
+
+
+\begin{figure}[htbp]
+  \begin{center}
+    \input{Figure/fig4_3.pstex_t}
+    \caption{Point like charge outside a conducting sphere }
+    \label{fig:4_3}
+  \end{center}
+\end{figure}
+
+
 If we pretend to continue the solution inside the sphere, then at the symmetry axis
 the equipotential surfaces can only become points or cross orthonormal to it.
 This suggest that we look there for a
 solution with point-like sources along the symmetry axis. We try with just
-one charge there, say at the point \(\vex_{q'} (r', 0, 0)\). Then, the
+one charge there, say at the point \(\vex_{q'}= (r', 0, 0)\). Then, the
 potential due to these two charges is:
 \[
 \phi (\vex) = \frac{q}{\mid \vex - r \hat{x} \mid} + \frac{q'}{\mid \vex -
-r' \hat{x} \mid}.
+r' \hat{x} \mid},
 \]
+%
+where $\hat{x} = (1,0,0)$.
 
-At the surface of the sphere $r = a$ we have $\vex = a \hat{n}$ and so, 
+At the surface of the sphere we have $\vex = a \hat{n}$ and so, 
 
 \begin{eqnarray}
 \label{eqn:green_sphere}
@@ -831,7 +911,7 @@ If the charge distribution, $\rho$, and the boundary value, $f$, are
 sufficiently simple
 it is possible to find a distribution $\tilde{\rho}$ in $\re3 - V$ such
 that the solution to \(\Delta \phi = - 4 \pi (\rho + \tilde{\rho})$,
-$\phi(\vex) \to 0$, as $\mid \vex \mid \to \infty$ satisfies \(\phi
+$\phi(\vex) \to 0$, as $\mid \vex \mid \to \infty$ and furthermore satisfies \(\phi
 \mid_{\partial V} = f\). Notice that we already know the solution to this
 other problem, namely 
 

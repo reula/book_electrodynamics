@@ -245,7 +245,7 @@ it is the real four dimensional object behind the electromagnetic phenomena. It 
 Given, $F_{\mu\nu}$, $\eta_{\mu\nu}$, and $\eps^{\mu\nu\sigma\rho}$, how many independent scalars quantities can we make? They are important for, since they are
 coordinate independent can tell us quickly whether we are in presence of some type of solution or another. The quick answer is that there are just two basic invariants,
 all others are functions of them, 
-$F_{\mu\nu}F^{\mu\nu}=\eta^{\mu\rho}\eta^{\nu\sigma}{\mu\nu}F_{\mu\nu}F_{\sigma\rho}$, and 
+$F_{\mu\nu}F^{\mu\nu}=\eta^{\mu\rho}\eta^{\nu\sigma}F_{\mu\nu}F_{\sigma\rho}$, and 
 $F_{\mu\nu}{}^{\star}F^{\mu\nu}=\frac{1}{2}\eps^{\mu\nu\sigma\rho}F_{\mu\nu}F_{\sigma\rho}$.
 It is instructive, and we shall use this latter, to see their expression in terms of electric and magnetic fields a given observer sees.
 
@@ -368,10 +368,10 @@ that is, the 3-momentum is $\vec{P}=\frac{c}{4\pi}(\veE \wedge \veB)= \veS$, whe
 
 \proof{
 We have seen that its time component is positive, so it remains to see whether the vector is time-like or null.
-That is $p^{\mu}p_{\mu} \leq 0$.
+That is $p^{\mu}p_{\mu} \geq 0$.
 So we compute 
-$p^{\mu}p_{\mu} = -e^2 + \frac{\veP\cdot \veP}{c^2} = \frac{-1}{(8\pi)^2}(E^2+B^2)^2 + 4 |\veE \wedge \veB|^2)$.
-But $|\veE \wedge \veB| \leq |\veE||\veB|$, so $(E^2 + B^2) \geq 2 |\veE||\veB| \geq 2|\veE \wedge \veB|$ and $p^{\mu}p_{\mu} \leq 0$.
+$p^{\mu}p_{\mu} = e^2 - \frac{\veP\cdot \veP}{c^2} = \frac{1}{(8\pi)^2}((E^2+B^2)^2 - 4 |\veE \wedge \veB|^2)$.
+But $|\veE \wedge \veB| \leq |\veE||\veB|$, so $(E^2 + B^2) \geq 2 |\veE||\veB| \geq 2|\veE \wedge \veB|$ and $p^{\mu}p_{\mu} \geq 0$.
 }
 
 
