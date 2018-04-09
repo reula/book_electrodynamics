@@ -663,7 +663,7 @@ $\phi(r) = \frac{c}{r}$.
 To find the value for $c$ we must impose the condition on the total charge, namely,
 
 \[
- 4\pi Q = -\int_{S} \hat{n} \cdot \grad \phi \; d^2 S = -\int_{S} \partial_r(\frac{c}{r})|_{r=a} r^2 d^2 \Omega = 4\pi c
+ 4\pi Q =   -\int_{S} \hat{n} \cdot \grad \phi \; d^2 S = -\int_{S} \partial_r(\frac{c}{r})|_{r=a} r^2 d^2 \Omega = 4\pi c
 \]
 %
 Thus the solution is $\phi(\vex) = \frac{Q}{r}$. and the value of the potential at the boundary is $\phi_0=\frac{Q}{a}$.
@@ -759,7 +759,7 @@ Each one of thickness $l_1$ and $l_2$ respectible and charges $q_1$ and $q_2$.
 Show:
 
 \begin{itemize}
- \item The charge densities on each of the faces of each slab are equal and of opposite sign.
+ \item The charge densities on each of the internal faces of each slab are equal and of opposite sign.
  \item The charge densities on each of the two external faces are equal.
  \item The value of the fields and charge densities are independent of the length.
  \item What happens when the two charges are equal but opposite?
@@ -904,26 +904,41 @@ that is the force exerted by $a$ charge of strength $q$ at a distance of $2
 \Delta x$ of the charge $q$. This is in fact the force exerted by an
 infinite conducting plane at distance \(\Delta x\) of $q$.
 
-The general strategy of this method is as follows. Let us assume we have a
-region $V$ where we want to solve \(\Delta \phi = - 4 \pi \rho\), with
+The general strategy of this method is as follows. 
+Let us assume we have a region $V$ of $\re3$ where we want to solve \(\Delta \phi = - 4 \pi \rho\), with
 $\rho$ given and subject to a boundary condition \(\phi|_{\partial V}=f$. 
-If the charge distribution, $\rho$, and the boundary value, $f$, are 
-sufficiently simple
-it is possible to find a distribution $\tilde{\rho}$ in $\re3 - V$ such
-that the solution to \(\Delta \phi = - 4 \pi (\rho + \tilde{\rho})$,
-$\phi(\vex) \to 0$, as $\mid \vex \mid \to \infty$ and furthermore satisfies \(\phi
-\mid_{\partial V} = f\). Notice that we already know the solution to this
-other problem, namely 
+We first extend $\rho$ inside $V - \re3$ as vanishing there and use Poison's formula to obtain a $\phi^s$ solution to
+\(\Delta \phi^s= -4\pi \rho \) in the whole of $\re3$. 
+Of course  this solution in general would not satisfy the boundary condition.
+So we call $g = f - \phi^s |_{\partial V}$ and solve in $V$ \(\Delta \phi^e = 0\) subject to the boundary condition, \(\phi^e_{\partial V} = g\), and decaying to zero at infinity.
+Thus, in $V$ we have now the solution we were looking for, \(\phi = \phi^s + \phi^e \) satisfies both the equation and the boundary condition.
+We now extend the solution inside $V - \re3$. $\phi^s$ is already defined there by Poison's formula, while we can extend $\phi^e$ any way we want.
+Since there $\phi^e$ can be shown to be analytic we can extend it in a region inside also having vanishing Laplacian. But there would be a point where
+we can not extend it any longer as a smooth function without keeping its Laplacian vanishing. Thus we will have some deviation and that would produce
+some internal sources, \(\tilde{\rho} = \frac{-1}{4\pi}\Delta \phi^e\). Those are the mirror charges. 
 
-\[
-\phi (\vex) = \int_{\re3} \frac{\rho (\vex') + \tilde{\rho}(\vex')}{\mid
-\vex - \vex' \mid} \; d^3 \vex'.
-\]
 
-But this solution, when restricted to $V$ must be the sough solution, for there 
-\((\rho + \tilde{\rho}) \mid_{V} = \rho\) and it satisfies the required
-boundary condition.
-
+%They are not unique, there are many ways we can extend the functions inside, and each extension
+%gives different sources.
+%
+%
+%If the charge distribution, $\rho$, and the boundary value, $f$, are 
+%sufficiently simple
+%it is possible to find a distribution $\tilde{\rho}$ in $\re3 - V$ such
+%that the solution to \(\Delta \phi = - 4 \pi (\rho + \tilde{\rho})$,
+%$\phi(\vex) \to 0$, as $\mid \vex \mid \to \infty$ and furthermore satisfies \(\phi
+%\mid_{\partial V} = f\). Notice that we already know the solution to this
+%other problem, namely 
+%
+%\[
+%\phi (\vex) = \int_{\re3} \frac{\rho (\vex') + \tilde{\rho}(\vex')}{\mid
+%\vex - \vex' \mid} \; d^3 \vex'.
+%\]
+%
+%But this solution, when restricted to $V$ must be the sough solution, for there 
+%\((\rho + \tilde{\rho}) \mid_{V} = \rho\) and it satisfies the required
+%boundary condition.
+%
 
 Note that $\tilde{\rho}$ has no physical meaning on what counts for the
 problem inside region $V$. In fact it is by no means unique. Indeed suppose
