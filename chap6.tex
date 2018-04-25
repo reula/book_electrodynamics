@@ -196,12 +196,13 @@ We have already seen that there is at least one eigenvector,
 % 
 Consider the space $H_1 = \{V \in H, <V,U_1>=0\}$ that is the space of vectors perpendicular to $U_1$. This is a subspace of $H$ and
 $A:H_1 \to H_1$, indeed, \(<AV,U_1> = <V,AU_1> = \lambda_1<V,U_1>=0 \;\;\forall V \in H_1\).
-Thus, there exist an eigenvector-eigenvalue pair in this supspace, 
+Thus, there exist an eigenvector-eigenvalue pair in this subspace, 
 
 \[
  AU_2 = \lambda_2 U_2
 \]
 %
+Continuing that way we get a complete set of eigenvectors and eigenvalues pairs.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -276,7 +277,7 @@ define \( C^{N}_{i}(\lambda) = C^{N}_{i} + \lambda \delta_{i}\) and take the
 derivative of (for simplicity) the square of that error, it should vanish.
 
 \begin{eqnarray*}
-0 & = & \frac{d}{d \lambda} \parallel f - \sum^{N}_{i = 1} C^{N\lambda}_{i}
+0 & = & \frac{d}{d \lambda} \parallel f - \sum^{N}_{i = 1} C^{N}_{i}(\lambda)
 U_{i} \parallel^{2} \mid_{\lambda = 0} \\
 & = & \frac{d}{d \lambda} < f -
 \sum^{N}_{i =1} C^{N}_{i}(\lambda) U_{i}, f - \sum^{N}_{j = 1} C^{N}_{j}(\lambda)
@@ -979,12 +980,12 @@ where $Q$ is the total charge,
  Q := \int_{V} \rho(\vex)\; d^3\vex.
 \]
 %
-Thus there can ony be a solution when,
+Thus there can only be a solution when,
 
-\[
+\begin{equation}
 \label{eqn:integrability_condition}
  \int_{\partial V} g d^2S = -4\pi Q.
-\]
+\end{equation}
 % 
 How do we see this form our construction? The problem,
 \[
@@ -992,7 +993,7 @@ How do we see this form our construction? The problem,
 \]
 %
 has a eigenfunction with zero eigenvalue, $U_0 = 1/\sqrt{vol(V)}$. 
-This is the unique one, indeed asumme $U$ is an eigenfunction with zero eigenvector, then  $\Delta U = 0$, so, integrating
+This is the unique one, indeed assume $U$ is an eigenfunction with zero eigenvector, then  $\Delta U = 0$, so, integrating
 over the volumen $U\delta U$, integrating by parts, and using the boundary condition we find that $\grad U =0$ from which we
 conclude that $U$ is constant.
 
@@ -1025,19 +1026,19 @@ For those pairs $(\rho,g)$ the solution will be given by,
 \begin{eqnarray}
  \delta \phi(\vex) &=& \int_V \psi(\vex,\vex') \tilde{\rho}(\vex') \; d^3\vex' \nonumber \\
                    &=& \int_V \psi(\vex,\vex') (\rho(\vex') + \frac{1}{4\pi}\Delta \tilde{\phi}) \; d^3\vex' \nonumber \\
-                   &=& \int_V \psi(\vex,\vex') \rho(\vex') + \frac{1}{4\pi}\Delta \psi(\vex,\vex') \tilde{\phi}) \; d^3\vex' %\nonumber \\
+                   &=& \int_V \psi(\vex,\vex') \rho(\vex') + \frac{1}{4\pi}\Delta \psi(\vex,\vex') \tilde{\phi} \; d^3\vex' %\nonumber \\
                    %& & 
                       + \frac{1}{4\pi} \oint_{\partial V} [\psi\hat{n}\cdot \grad \tilde{\phi} - \tilde{\phi}\hat{n}\cdot \grad \psi] \; d^2S \nonumber \\
-                   &=&  \int_V \psi(\vex,\vex') \rho(\vex') - \tilde{\phi(\vex)} 
-                    + \frac{1}{4\pi} \oint_{\partial V} \psi\hat{n}\cdot \grad \tilde{\phi}  d^2S
+                   &=&  \int_V \psi(\vex,\vex') \rho(\vex') - \tilde{\phi}(\vex) 
+                    + \frac{1}{4\pi} \oint_{\partial V} \psi\hat{n}\cdot \grad \tilde{\phi}  \;d^2S
 \end{eqnarray}
 %
 where in the second and the last line we have used the properties of Green's functions, and on the third Green's identity.
-Thus we reach to the known expression for this class of problems, but knowing that it sis only valid when the integrability condition 
+Thus we reach to the known expression for this class of problems, but knowing that it is only valid when the integrability condition 
 (\ref{eqn:integrability_condition}) is satisfied.
 
 If the condition is not satisfied, the above expression will give some function, but it will not satisfy the equations for the $\rho$ and $g$ given, 
-but rather for a pair proyected into a subspace where the condition holds. 
+but rather for a pair projected into a subspace where the condition holds. 
 
 
 

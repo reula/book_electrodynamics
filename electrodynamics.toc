@@ -24,9 +24,10 @@
 \contentsline {section}{\numberline {4.1}Stationary and Static Solutions}{57}
 \contentsline {section}{\numberline {4.2}Electrostatics}{58}
 \contentsline {subsection}{\numberline {4.2.1}The General Solution for Isolates Systems}{58}
-\contentsline {subsection}{\numberline {4.2.2}Uniqueness}{61}
-\contentsline {subsection}{\numberline {4.2.3}Existence of the Potential Function}{62}
-\contentsline {subsection}{\numberline {4.2.4}Weak Solutions}{63}
+\contentsline {subsection}{\numberline {4.2.2}The Weak Form}{61}
+\contentsline {subsection}{\numberline {4.2.3}Uniqueness}{61}
+\contentsline {subsection}{\numberline {4.2.4}Existence of the Potential Function}{62}
+\contentsline {subsection}{\numberline {4.2.5}Weak Solutions}{64}
 \contentsline {section}{\numberline {4.3}Conductors}{64}
 \contentsline {subsection}{\numberline {4.3.1}The principle of superposition}{69}
 \contentsline {subsection}{\numberline {4.3.2}Example: [Method of Images]}{70}

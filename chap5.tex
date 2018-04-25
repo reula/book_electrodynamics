@@ -914,8 +914,8 @@ component of the electric field at a surface $r=R$ surrounding the sources, that
  4\pi Q &=& \int_{\re3} 4\pi \rho(\vex)\; d^3\vex = -\int_{\re3} \Delta \phi(\vex) \; d^3\vex \nonumber \\
         &=& - \oint_{S(R)} \grad \phi \cdot d\ves = - \oint_{S^2} \partial_r \phi|_{r=R} R^2\; d\Omega \nonumber \\
         &=& \oint_{S^2} \sum_{l=0}^{\infty} \sum_{m=-l}^l \; \frac{4\pi}{2l+1} \; C_{lm}\; (l+1)R^{-(l+2)}Y_{lm}(\theta,\varphi)R^2\; d\Omega \nonumber \\
-        &=& \oint_{S^2} \sum_{l=0}^{\infty} \sum_{m=-l}^l \; \frac{{4\pi}^{\frac{3}{2}}}{2l+1} \; C_{lm}\; (l+1)R^{-l}Y_{lm}(\theta,\varphi) Y*_{00}(\theta,\varphi) \; d\Omega \nonumber \\
-        &=& \sqrt{4\pi}\;C_{00}
+        &=& \oint_{S^2} \sum_{l=0}^{\infty} \sum_{m=-l}^l \; \frac{{(4\pi)}^{\frac{3}{2}}}{2l+1} \; C_{lm}\; (l+1)R^{-l}Y_{lm}(\theta,\varphi) Y*_{00}(\theta,\varphi) \; d\Omega \nonumber \\
+        &=& {(4\pi)}^{\frac{3}{2}} \; C_{00}
 \end{eqnarray}
 %
 Where in the last step we have included $Y^*_{00}(\theta,\varphi)=\frac{1}{\sqrt{4\pi}}$ and use the orthogonality relations among spherical harmonics.
@@ -1182,7 +1182,7 @@ A_{l m} = \frac{4 \pi}{ 2 l + 1} Y^{\star}_{l m} (\theta', \varphi'),
 and the result follows.
 
 The above identity allows to expand the function \(\frac{1}{\mid \vex -
-\vex' \mid}\) with respect to arbitrary axis:
+\vex' \mid}\) with respect to arbitrary axes:
 
 
 \[

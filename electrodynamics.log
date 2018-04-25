@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.16 (TeX Live 2015) (preloaded format=latex 2015.10.19)  6 APR 2018 17:45
+This is pdfTeX, Version 3.14159265-2.6-1.40.16 (TeX Live 2015) (preloaded format=latex 2015.10.19)  24 APR 2018 23:57
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -385,31 +385,27 @@ File: Figure/fig3_2.pstex Graphic file (type eps)
 
 ]
 Chapter 4.
-[57] [58] [59] [60] [61]
-Underfull \vbox (badness 4595) has occurred while \output is active []
-
- [62]
-[63] (./Figure/fig4_1.pstex_t
+[57] [58] [59] [60] [61] [62] [63] (./Figure/fig4_1.pstex_t
 File: Figure/fig4_1.pstex Graphic file (type eps)
- <Figure/fig4_1.pstex>) [64]
-(./Figure/fig4_2.new.pstex_t
+
+<Figure/fig4_1.pstex>) [64] (./Figure/fig4_2.new.pstex_t
 File: Figure/fig4_2.new.pstex Graphic file (type eps)
- <Figure/fig4_2.new.pstex>) [65] [66]
-(./Figure/fig4_4.pstex_t
+
+<Figure/fig4_2.new.pstex>) [65] [66] (./Figure/fig4_4.pstex_t
 File: Figure/fig4_4.pstex Graphic file (type eps)
- <Figure/fig4_4.pstex>) [67] [68] [69]
+
+<Figure/fig4_4.pstex>) [67] [68] [69]
 LaTeX Font Info:    Font shape `OMS/lmr/m/sl' in size <12> not available
-(Font)              Font shape `OMS/lmsy/m/n' tried instead on input line 770.
-
-(./Figure/fig4_3.pstex_t
+(Font)              Font shape `OMS/lmsy/m/n' tried instead on input line 794.
+ [70] (./Figure/fig4_3.pstex_t
 File: Figure/fig4_3.pstex Graphic file (type eps)
- <Figure/fig4_3.pstex>) [70]
+
+<Figure/fig4_3.pstex>) [71]
 File: Figure/images_method_sphere.eps Graphic file (type eps)
-
-<Figure/images_method_sphere.eps> [71] [72] (./Figure/fig4_5.pstex_t
+ <Figure/images_method_sphere.eps> [72]
+(./Figure/fig4_5.pstex_t
 File: Figure/fig4_5.pstex Graphic file (type eps)
-
-<Figure/fig4_5.pstex>) [73]) (./chap5.tex [74]
+ <Figure/fig4_5.pstex>) [73]) (./chap5.tex [74]
 Chapter 5.
 (./Figure/box_potential.pstex_t
 File: Figure/box_potential.pstex Graphic file (type eps)
@@ -460,7 +456,7 @@ Chapter 7.
 
 ]
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <17.28> on input line 443.
+(Font)              <17.28> on input line 444.
  (./Figure/fig6_1.pstex_t
 File: Figure/fig6_1.pstex Graphic file (type eps)
  <Figure/fig6_1.pstex>) [106]
@@ -470,7 +466,7 @@ T1/lmr/m/sl/12 IS THE UNION OF TWO CONCENTRIC SPHERES. \T1/lmr/m/n/12 107
  []
 
 [107]
-Overfull \hbox (3.62025pt too wide) in paragraph at lines 573--579
+Overfull \hbox (3.62025pt too wide) in paragraph at lines 574--580
 \T1/lmr/m/n/12 where $\OML/lmm/m/it/12 @[] \OT1/lmr/m/n/12 (\OML/lmm/m/it/12 r;
  r[]; ^^R; ^^R[]; '; '[]\OT1/lmr/m/n/12 )[] = \OML/lmm/m/it/12 lim[]@[] \OT1/lm
 r/m/n/12 (\OML/lmm/m/it/12 r; r[]; ^^R; ^^R[]; '; '[]\OT1/lmr/m/n/12 )(\OML/lmm
@@ -479,7 +475,7 @@ OT1/lmr/m/n/12 ))$\T1/lmr/m/n/12 . Af-
  []
 
 
-Overfull \hbox (5.45206pt too wide) in alignment at lines 579--588
+Overfull \hbox (5.45206pt too wide) in alignment at lines 580--589
  [][][] []
  []
 
@@ -1081,10 +1077,10 @@ LaTeX Warning: There were multiply-defined labels.
 Here is how much of TeX's memory you used:
  4135 strings out of 493090
  54936 string characters out of 6134867
- 118525 words of memory out of 5000000
+ 118519 words of memory out of 5000000
  7136 multiletter control sequences out of 15000+600000
  150342 words of font info for 116 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  33i,14n,29p,1052b,488s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on electrodynamics.dvi (347 pages, 1333404 bytes).
+Output written on electrodynamics.dvi (347 pages, 1334276 bytes).

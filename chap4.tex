@@ -134,6 +134,7 @@ $\rho$, and a new variable \(\vex' = \vex - r\ven\), we get,
                              &=& \int_{\re3} 4 \pi \frac{\rho(\vex - \vey)}{|\vey|} \;d^3\vey \label{Poisson_other} \\
                              &=& \int_{\re3} \frac{\rho (\vex')}{\mid \vex - \vex' \mid} \;\; d^3 \vex' \nonumber
 \end{eqnarray}
+%
 and this, we claim, is the general solution to Poison's equation in
 $\re3$. It is instructive to check this directly, we do that next:
 \[
@@ -154,15 +155,16 @@ if \(\vex \neq \vex'\).
 
 Therefore, if 
 \(\Delta \frac{1}{\mid \vex - \vex' \mid}\) 
-were a function of $\vex'$, as is for \(\vex \neq \vex'\), then the integral above would
+were a function at $\vex = \vex'$, as is for \(\vex \neq \vex'\), then the integral above would
 give zero~\footnote{The integral of a function which zero everywhere except at a point vanishes.}
  and we would have, \(\Delta \phi (\vex) = 0\)! 
 Thus, we conclude that \(\Delta \frac{1}{\mid \vex - \vex'\mid}\) is not a function.
 The problem arises because  we are trying to take derivatives of a function,
-\((\frac{1}{\mid \vex - \vex'\mid})\), at points  where it is not differentiable.
+\((\frac{1}{\mid \vex - \vex'\mid})\), at a point  where it is not differentiable, and then we further pretend to integrate is
+as if it were.
 
 Thus we must proceed with certain care and treat the equation in the sense of distributions.
-That is, we think about it as applied to a smooth, compactly supported, test function $\psi(\vex)$.
+That is, we think about it as a map, as applied to a smooth, compactly supported, test function $\psi(\vex)$, into the reals.
 We define,
 
 \begin{equation}
@@ -207,23 +209,45 @@ and a multiple of it is called the
 \label{eqn:Poisson_delta}
 \Delta(\frac{1}{\mid \vex - \vex'\mid}) := - 4 \pi \delta(\vex - \vex').
 \end{equation}
-
+%
 Which has to be understood as above, namely,
 
 \begin{equation}
 \int_{\re3}  \frac{1}{|\vex - \vex'|} \Delta \psi(\vex')\; d^3\vex' = -4\pi \psi(\vex) \;\;\; \forall \; \mbox{smooth and compactly supported $\phi(\vex)$}
 \end{equation}
-
+%
 Notice that the calculation done would imply (if the Dirac's Delta were a function),
 \[
 \int_{\re3} \delta(\vex - \vex') \rho(\vex') \; d^3 \vex' = \rho(\vex),
 \]
+%
 for $\rho(\vex)$ sufficiently smooth. This is a convenient abuse of notation for doing
 some calculations, but many times leads to nonsense.
 
 \ejer{Show directly (\ref{eqn:Poisson_delta}).}
 
+\subsection{The Weak Form}
+
+Actually there is an intermediate treatment of the Poisson equation which does not need to use Dirac's distributions, but milder ones, it is called the weak form of the equation: A solution is an element of the space $H^1(\re3)$ such that,
+
+\begin{equation}
+\int_{\re3} [\grad \psi \cdot \grad \phi  + 4\pi \rho \; \psi ] \; d^3\vex = 0 \;\;\; \forall \;\; \psi \; \in H^1(\re3)
+\end{equation}
+%
+where the space $H^1(\re3)$ is the Hilbert space of functions with the norm:
+
+\[
+|| \phi ||^2_{H^1} = \int [\frac{\phi^2}{1+r^2} + |\grad \phi|^2]\; d^3\vex.
+\]
+
+This weak, or variational form, is very important to devise numerical methods to solve the equations and allows a nice theory of existence and uniqueness of solutions. It is found in many different context in physics and mathematics.
+
+
+
 %\ejer{Use eqn. (\ref{Poisson_other}) to reach the same conclusion without using distributions.}
+
+
+
 
 \subsection{Uniqueness}
 
