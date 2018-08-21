@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.16 (TeX Live 2015) (preloaded format=latex 2015.10.19)  24 APR 2018 23:57
+This is pdfTeX, Version 3.14159265-2.6-1.40.16 (TeX Live 2015) (preloaded format=latex 2015.10.19)  3 MAY 2018 23:22
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -502,28 +502,27 @@ File: Figure/fig7_1.pstex Graphic file (type eps)
 ] (./Figure/fig7_2.pstex_t
 File: Figure/fig7_2.pstex Graphic file (type eps)
 
-<Figure/fig7_2.pstex>) [118] [119] (./Figure/fig7_4.pstex_t
+<Figure/fig7_2.pstex>) [118] [119] [120] (./Figure/fig7_4.pstex_t
 File: Figure/fig7_4.pstex Graphic file (type eps)
 
-<Figure/fig7_4.pstex>) [120] (./Figure/fig7_3.pstex_t
+<Figure/fig7_4.pstex>) (./Figure/fig7_3.pstex_t
 File: Figure/fig7_3.pstex Graphic file (type eps)
  <Figure/fig7_3.pstex>)
-[121] [122] [123] (./Figure/fig7_5.pstex_t
+Underfull \vbox (badness 1043) has occurred while \output is active []
+
+ [121]
+[122] [123] (./Figure/fig7_5.pstex_t
 File: Figure/fig7_5.pstex Graphic file (type eps)
- <Figure/fig7_5.pstex>) [124]
+ <Figure/fig7_5.pstex>) [124] [125]
 (./Figure/fig7_11.pstex_t
 File: Figure/fig7_11.pstex Graphic file (type eps)
- <Figure/fig7_11.pstex>) [125]
-(./Figure/fig7_10.pstex_t
+ <Figure/fig7_11.pstex>) (./Figure/fig7_10.pstex_t
 File: Figure/fig7_10.pstex Graphic file (type eps)
- <Figure/fig7_10.pstex>) (./Figure/fig7_6.pstex_t
+
+<Figure/fig7_10.pstex>) (./Figure/fig7_6.pstex_t
 File: Figure/fig7_6.pstex Graphic file (type eps)
-
-<Figure/fig7_6.pstex>) [126] [127]
-Underfull \vbox (badness 1337) has occurred while \output is active []
-
- [128]
-[129]) (./chap8.tex [130]
+ <Figure/fig7_6.pstex>)
+[126] [127] [128] [129]) (./chap8.tex [130]
 Chapter 9.
 [131
 
@@ -1075,12 +1074,12 @@ LaTeX Warning: There were multiply-defined labels.
 
  ) 
 Here is how much of TeX's memory you used:
- 4135 strings out of 493090
- 54936 string characters out of 6134867
- 118519 words of memory out of 5000000
- 7136 multiletter control sequences out of 15000+600000
+ 4136 strings out of 493090
+ 54958 string characters out of 6134867
+ 118537 words of memory out of 5000000
+ 7137 multiletter control sequences out of 15000+600000
  150342 words of font info for 116 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  33i,14n,29p,1052b,488s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on electrodynamics.dvi (347 pages, 1334276 bytes).
+Output written on electrodynamics.dvi (347 pages, 1335784 bytes).

@@ -356,7 +356,7 @@ well approximated by eigenfunctions of self adjoint operators.
 One of our first results in electrostatics was the general solution to
 Poisson's equation for isolated systems,
 \[
-\phi (\vex) = \int_{\re3} \frac{\rho (\vex')}{| \vex - \vex'|} d^3
+\phi (\vex) = \int_{\re3} \frac{\rho (\vex')}{| \vex - \vex'|} \; d^3
 \vex'.
 \]
 
@@ -372,8 +372,8 @@ presence of a conducting body? The answer is yes, and the machinery to
 find them is based in the following identity, called the second Green
 Identity: 
 \[
-\int_{V} (\psi \Delta \phi - \phi \Delta \psi) d^3 \vex = \oint_{\partial
-V} [\psi \hat{n} \cdot \nabla \phi - \phi \hat{n} \nabla \psi] dS,
+\int_{V} (\psi \Delta \phi - \phi \Delta \psi)\; d^3 \vex = \oint_{\partial
+V} [\psi \hat{n} \cdot \nabla \phi - \phi \hat{n} \nabla \psi] \; dS,
 \]
 which follows easily by integration by parts and application of Gauss
 theorem. 
@@ -394,14 +394,14 @@ the second Green identity gives,
 & \int_{V} & [\psi (\vex, \vex') (- 4 \pi \rho (\vex)) + 4 \pi \phi
 (\vex) \delta (\vex - \vex') d^3 \vex = \\
 & = & \int_{\partial V} [ \psi (\vex, \vex') \hat{n} \cdot \grad \phi
-(\vex) - \phi (\vex) \hat{n} \cdot \nabla \psi (\vex, \vex')] dS. 
+(\vex) - \phi (\vex) \hat{n} \cdot \nabla \psi (\vex, \vex')] \; dS. 
 \end{eqnarray*}
 
 That is 
 \[
-\phi (\vex') = \int_{V} \psi (\vex, \vex') \rho (\vex) d^3 \vex +
+\phi (\vex') = \int_{V} \psi (\vex, \vex') \rho (\vex)\; d^3 \vex +
 \frac{1}{4 \pi} \oint_{\partial V}[\psi (\vex, \vex') \hat{n} \cdot \grad \phi (\vex) -
-\phi (\vex) \hat{n} \cdot \nabla \psi (\vex, \vex')] dS.
+\phi (\vex) \hat{n} \cdot \nabla \psi (\vex, \vex')]\; dS.
 \]
 
 Notice that this is not yet a formula for a solution, for it is still an
@@ -416,9 +416,9 @@ of \(\phi (\vex)\) at \(\partial V, \phi (\vex) |_{\partial V} = f(\vex)\),
 we would choose \(F (\vex, \vex')\) such that \(\psi (\vex, \vex')
 |_{\partial V} = 0\) and so we would then have,
 \[
-\phi (\vex') = \int_{V} \psi (\vex, \vex') \rho (\vex) d^3 \vex -
+\phi (\vex') = \int_{V} \psi (\vex, \vex') \rho (\vex)\; d^3 \vex -
 \frac{1}{4 \pi} \oint_{\partial V} f (\vex) \hat{n} \cdot \grad \psi
-(\vex, \vex') dS. 
+(\vex, \vex')\; dS. 
 \]
 
 We call this function, \(\psi (\vex, \vex') \) the \underline{Green function of the
@@ -713,9 +713,7 @@ Recall that if we have Green's function for Dirichlet boundary conditions,
 then 
 
 \[
-\phi (\vex) = \int_{V} \rho (\vex') \psi (\vex, \vex') d^3 \vex' -
-\frac{1}{4 \pi} \oint_{\partial V} V(\vex') \hat{n} \cdot
-\grad_{\vex'} \psi (x , \vex') d^2 S,
+\phi (\vex) = \int_{V} \rho (\vex') \; \psi (\vex, \vex')\;  d^3 \vex' - \frac{1}{4 \pi} \oint_{\partial V} V(\vex') \hat{n} \cdot \grad_{\vex'}\; \psi (x , \vex') \; d^2 S,
 \]
 %
 where  is the volume inside the sphere of radius $b$, satisfies 
@@ -742,9 +740,8 @@ study interior (to the sphere) problems we have,
 Since in this case \(r' = b\), and therefore \( \;\;\; r < r' \), it suffices to compute 
 \[
 \frac{d}{d r'} (\frac{1}{b} (\frac{r' r}{b^{2}})^{l} -
-\frac{r^{l}}{(r')^{(l + 1)}}) 
-= ( \frac{l}{b r'} (\frac{r'r}{b^{2}})^{l} + \frac{l + 1}{r'} \frac{r^{l}}{(r')^{(l + 1)}}|_{r' =
-b}) = \frac{2 l + 1}{b^{l + 2}} r^{l},
+\frac{r^{l}}{(r')^{(l + 1)}}) |_{r' = b} 
+= ( \frac{l}{b r'} (\frac{r'r}{b^{2}})^{l} + \frac{l + 1}{r'} \frac{r^{l}}{(r')^{(l + 1)}})|_{r' = b}  = \frac{2 l + 1}{b^{l + 2}} r^{l},
 \]
 so
 \[
@@ -846,7 +843,7 @@ Let
 
  \[
  I_l = \int^{b}_{0} [\frac{1}{b} (\frac{r r'}{b^2})^{l} - \frac{r^{l}_{<}}{r^{l + 1}_{>}}] \; d r' 
-     = \int^{b}_{0} [\frac{1}{b} (\frac{r r'}{b^2})^{l} \; d r' - \int^{r}_{0} \frac{r^{l}}{(r')^{l + 1}}] \; d r' - \int^{b}_{r} \frac{(r')^{l}}{r^{l + 1}}]\; d r' ,
+     = \int^{b}_{0} [\frac{1}{b} (\frac{r r'}{b^2})^{l} \; d r' - \int^{r}_{0} \frac{(r')^{l}}{r^{l + 1}}] \; d r' - \int^{b}_{r} \frac{r^{l}}{(r')^{l + 1}}]\; d r' ,
 \]
 %
 then for $l \neq 0$,
@@ -854,11 +851,10 @@ then for $l \neq 0$,
 
 \begin{eqnarray*}
 I_{l} & = & \frac{r^{l}}{b^{2 l + 1}} \frac{b^{l +
-1}}{l + 1} - \frac{1}{l + 1} \frac{r^{l + 1}}{r^{l + 1}} + \frac{r^{l}}{l}
-r^{1 (- l)} \mid^{b}_{r} \\
+1}}{l + 1} - \frac{1}{l + 1} \frac{r^{l + 1}}{r^{l + 1}} + \frac{1}{l}\frac{r^{l}}
+{r'^l} \mid^{b}_{r} \\
 & = & (\frac{r}{b})^{l} \frac{1}{l + 1} - \frac{1}{l + 1} +
-(\frac{r}{b})^l \frac{1}{l} - \frac{1}{l} = [(\frac{r}{b})^{l} - 1 ]
-\frac{2 l + 1}{l (l + 1)},
+         (\frac{r}{b})^l \frac{1}{l} - \frac{1}{l} = [(\frac{r}{b})^{l} - 1 ] \frac{2 l + 1}{l (l + 1)},
 \end{eqnarray*}
 while,
 \begin{eqnarray*}
@@ -944,7 +940,7 @@ U_{i} (\vex)}{\lambda_{i}} \;\;\;\lambda_{i} \neq 0
 but now only be able to find solutions for sources which do not have
 components along $U_0$, that is, sources such that:
 \[
-\int_{V} U_{0} (\vex) \rho (\vex) d^3 \vex = 0
+\int_{V} U_{0} (\vex) \rho (\vex)\;  d^3 \vex = 0
 \]
 
 If this condition, called an \underline{obstruction}, is not satisfied,
@@ -971,7 +967,7 @@ a physical interpretation to it.}
 Answer: according to Gauss theorem,
 
 \[
- \int_{\partial V} \hat{n} \cdot \grad \phi d^2S = -4\pi Q
+ \int_{\partial V} \hat{n} \cdot \grad \phi  \; d^2S = -4\pi Q
 \]
 %
 where $Q$ is the total charge,
@@ -984,7 +980,7 @@ Thus there can only be a solution when,
 
 \begin{equation}
 \label{eqn:integrability_condition}
- \int_{\partial V} g d^2S = -4\pi Q.
+ \int_{\partial V} g \; d^2S = -4\pi Q.
 \end{equation}
 % 
 How do we see this form our construction? The problem,
@@ -1005,7 +1001,7 @@ Thus the obstruction is that
 for the homogeneous boundary condition.
 
 We shall see now how to proceed when the boundary condition is not homogeneous. For that we first define
-$\delta \phi (\vex) = \phi - \tilde{\phi}$, where $\tilde{\phi}$ is any smooth solution defined in $V$ such that 
+$\delta \phi (\vex) = \phi - \tilde{\phi}$, where $\tilde{\phi}$ is any smooth function defined in $V$ such that 
 $\hat{n}\cdot \tilde{\phi}|_{\partial V} = g$. 
 Thus we have now the homogeneous problem,
 
@@ -1028,7 +1024,7 @@ For those pairs $(\rho,g)$ the solution will be given by,
                    &=& \int_V \psi(\vex,\vex') (\rho(\vex') + \frac{1}{4\pi}\Delta \tilde{\phi}) \; d^3\vex' \nonumber \\
                    &=& \int_V \psi(\vex,\vex') \rho(\vex') + \frac{1}{4\pi}\Delta \psi(\vex,\vex') \tilde{\phi} \; d^3\vex' %\nonumber \\
                    %& & 
-                      + \frac{1}{4\pi} \oint_{\partial V} [\psi\hat{n}\cdot \grad \tilde{\phi} - \tilde{\phi}\hat{n}\cdot \grad \psi] \; d^2S \nonumber \\
+                      + \frac{1}{4\pi} \oint_{\partial V} [\psi\; \hat{n}\cdot \grad \tilde{\phi} - \tilde{\phi}\; \hat{n}\cdot \grad \psi] \; d^2S \nonumber \\
                    &=&  \int_V \psi(\vex,\vex') \rho(\vex') - \tilde{\phi}(\vex) 
                     + \frac{1}{4\pi} \oint_{\partial V} \psi\hat{n}\cdot \grad \tilde{\phi}  \;d^2S
 \end{eqnarray}

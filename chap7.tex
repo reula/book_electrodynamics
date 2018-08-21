@@ -8,34 +8,34 @@
 
 \section{The Nature of the Problem}
 
-So far we have solved two types of electrostatic problems and its linear
-combinations: 
+So far we have solved two types of electrostatic problems (and their linear
+combinations): 
 
 1.) Fixed charges problems.
 
 2.) Completely free charges inside conductors.
 
-For the first case, we know some distribution $\rho (\vex)$ and look for
+For the first case, we give some charge distribution $\rho (\vex)$ and look for
 solutions to Poisson's equation for that distribution, which can be done,
-for instance using appropriate Green functions. For the second, the
+for instance using the appropriate Green function. For the second, the
 property of charges to move freely translate into conditions the potential must 
-satisfy at the boundary of the conductor. 
+satisfy at the boundaries of the conductors. In some simple cases the Green functions can 
+be computed and then used to solve the problems, or one can use series expansions in
+simple solutions to construct the complete solution.
 
-We want to discuss now a case in between these two, which allows to treat
+We want to discuss now a case in between these two, which shall allows to treat
 many situations of practical interest. It is the case where the sources
 are almost fixed and only react weakly to the presence of an external
-field. We 
-want to find the extra electric field that this small reaction produces.
+field. We  want to find the extra electric field that this small reaction produces.
 
 
-To fix ideas we consider the following simple case: the ones we shall be
-considering as external. 
+To fix ideas we consider the following simple case: 
 
-\underline{Example:} Uniformly charged sphere hanging from a spring in an
+\underline{Example:} Uniformly charged sphere hanging from a spring in the presence of an
 external electric field.
 
-We consider a uniformly charged sphere of radius a hanging from a spring
-in an external field which is also along the vertical direction.
+We consider a uniformly charged sphere of radius $a$ hanging from a spring
+in an external field which is also directed along the vertical direction.
 
 Before applying the external field, and choosing the equilibrium position
 as the coordinate origin the initial electric field is:
@@ -64,27 +64,30 @@ When we apply the external field $\veE_0$ we exert a net force on the sphere of
 strength \(\veF_1 = Q \veE_0\), and correspondingly there will be a displacement
 of the sphere a distance \(d = \frac{Q E_{0}}{k}\), where $k$ is the
 spring constant. That displacement means that if the initial charge
-density was \(\rho_{0} (\vex)\) it is now \(\rho (\vex) = \rho_{0} (\vex -
-\ved)\). We want to know the field configuration after this displacement.
+density was \(\rho_{0} (\vex)\) it is now 
+\(\rho (\vex) = \rho_{0} (\vex - \ved)\). 
+We want to know the field configuration after this displacement.
+To avoid having the fields of the original charge configuration we shall assume the we
+have two spheres superimposed with charges $\frac{Q}{2}$ and $\frac{-Q}{2}$ respectively, 
+so that initially the field they produce cancel each other and so the total field due to the charges vanishes.
+
 
 Of course the answer is simple, the new configuration is the sum of the
-external field and of the field corresponding to the sphere of uniform
-charge in the new position, $\ved = \frac{Q \veE_{0}}{k}$. But we want to
-find it as a departure from the original one, and just in first
-approximation. To do that we notice that the difference between the final
-configuration and the initial one,
- \(\delta \veE = \veE_{f} - \veE_{i}\), satisfies: 
+external field and of the fields corresponding to the two sphere of uniform
+charge in the their new positions, $\ved = \pm \frac{Q \veE_{0}}{k}$. 
+To first order the new field satisfies: 
 
-\begin{eqnarray*}
+\begin{eqnarray}
+\label{eqn:chap7_div_deltaE}
 \grad \cdot \delta \veE(\vex) & = & 4 \pi [\rho_{0} (\vex - \ved) -
-\rho_{0} (\vex)] \\
-& \simeq & - 4 \pi \ved \cdot \grad \rho_{0} (\vex) \\
-& \simeq & - 4 \pi \grad \cdot (\ved \rho_{0} (\vex)), 
-\end{eqnarray*}
+\rho_{0} (\vex + \ved)] \\
+& \simeq & - 8 \pi \ved \cdot \grad \rho_{0} (\vex) \\
+& \simeq & - 8 \pi \grad \cdot (\ved \rho_{0} (\vex)), 
+\end{eqnarray}
 or
 \begin{eqnarray*}
 \Delta \delta \phi (\vex) 
-& = & 4 \pi \ved \cdot \grad \rho_{0} (\vex) \\
+& = & 8 \pi \ved \cdot \grad \rho_{0} (\vex) \\
 & = & \frac{ - 3Q}{a^3} \delta (r - a) \ved \cdot \hat{n} \\
 & = & - 4 \pi \sigma (\vex) \delta ( r - a), \\
 \mbox{with} \;\;\;\; \sigma (\vex) & := & \frac{+ 3 Q}{4 \pi a^3} \ved
@@ -107,11 +110,11 @@ outside the sphere, with the boundary conditions:
 \begin{eqnarray*}
 \hat{n} \cdot \grad (\delta \phi_{out} - \delta \phi_{in}) |_{r = a} & = &
 - 4 \pi \sigma \\
-(\delta \phi_{out} - \delta \phi_{in} |_{r = a} = 0.
+(\delta \phi_{out} - \delta \phi_{in} ) |_{r = a} = 0.
 \end{eqnarray*}
 %
 Since the solution must depend linearly on $\ved$, the only possible
-combinations of the Laplace's equation solutions which are allowed are: 
+combinations of solutions to the Laplace equation which are allowed are: 
 \begin{eqnarray*}
 \delta \phi_{out} (\vex) & = &  B \frac{\ved \cdot
 \vex}{r^3}, \\
@@ -140,7 +143,7 @@ $\veE_{0}$,
 \end{array}
 \right.
 \]
-or
+or, adding to it the external field contribution:
 
 \[
 \phi = \left\{ \begin{array}{ll}
@@ -151,33 +154,51 @@ or
 \right.
 \]
 
+
 We see that outside the sphere the electric field difference, besides the
-constant field, a dipolar field corresponding to a dipole \( \veP =
+constant field, a dipolar field corresponding to a dipole \( \vep =
 \frac{- Q^2 \veE_{0}}{k}\), while inside the constant field has
 diminished its strength due to the presence of an extra constant field
 \(\frac{- Q^2 }{k a^3} \veE_{0}\). 
+
+The total field is (again  dismissing the field of the initial charge configuration):
+
+\[
+\veE = \left\{ \begin{array}{ll}
+\veE_{0}  +  3\frac{Q^2}{k} \frac{\veE_{0} \cdot \ven \; \ven - \veE_{0}}{r^3} & r
+> a    \\
+(1 - \frac{Q^2}{k a^3}) \veE_{0} & r < a
+\end{array}
+\right.
+\]
+
 
 \remark{ 
 
 1.) If we  define 
 
 \begin{eqnarray*}
-\veP (\vex) & = & \ved \rho_{0} (\vex) \\
+\veP (\vex) & = & 2 \ved \rho_{0} (\vex) \\
 & = & \frac{Q}{k} \rho_{0} (\vex) \veE_{0}, \\
 & = & \frac{3 Q^2}{4 \pi k a^3} \veE_{0} \theta (a - r)
 \end{eqnarray*}
-then \(\veD = \veE (\vex) + 4 \pi \veP (\vex)\) satisfies,
+%
+then it follows from \ref{eqn:chap7_div_deltaE} that,
+\(\veD = \veE (\vex) + 4 \pi \veP (\vex)\) 
+satisfies,
+
 \[
-\grad \cdot \veD = 4 \pi \rho_{0} (\vex).
+\grad \cdot \veD =  0.
 \]
 
 This field, called the \underline{electric displacement vector} has a
 continuous radial component, but the angular components have jumps across
 \(r = a\). 
+To see this, contract the electric field with the normal to the sphere $(r=a)$ both inside and outside it and compare.
 
 2.) Note that $\veE$ and $\veP$ are linear in $\veE_{0}$, to the
-approximation we are working with, and so $\veP$ is linear in $\veE$. We
-define the electric susceptibility $\chi_{e}$ by the relation:
+approximation we are working with, and so $\veP$ is linear in $\veE$. 
+We define \underline{the electric ~susceptibility} $\chi_{e}$ by the relation:
 \[
 \veP = \chi_{e} \veE
 \]
