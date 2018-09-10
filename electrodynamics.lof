@@ -1,4 +1,4 @@
-\select@language {english}
+\babel@toc {english}{}
 \addvspace {10\p@ }
 \contentsline {figure}{\numberline {1.1}{\ignorespaces Set of points which influence the event $(t,\unhbox \voidb@x \hbox {$\mathaccentV {vec}17E{x}$})$}}{23}
 \contentsline {figure}{\numberline {1.2}{\ignorespaces The map between solutions and initial data sets}}{30}
@@ -106,7 +106,7 @@
 \contentsline {figure}{\numberline {18.5}{\ignorespaces Plane wave reflexion. }}{255}
 \addvspace {10\p@ }
 \contentsline {figure}{\numberline {19.1}{\ignorespaces A resonant cavity.}}{260}
-\contentsline {figure}{\numberline {19.2}{\ignorespaces A wave guide.}}{264}
+\contentsline {figure}{\numberline {19.2}{\ignorespaces A wave guide.}}{265}
 \addvspace {10\p@ }
 \contentsline {figure}{\numberline {20.1}{\ignorespaces Relation between $\unhbox \voidb@x \hbox {$\varepsilon $}$ and $n$ in the complex plane.}}{279}
 \contentsline {figure}{\numberline {20.2}{\ignorespaces The incidence plane, 3 dimensional view.}}{283}

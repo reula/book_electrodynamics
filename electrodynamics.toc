@@ -1,4 +1,4 @@
-\select@language {english}
+\babel@toc {english}{}
 \contentsline {part}{I\hspace {1em}First Course}{13}
 \contentsline {chapter}{\numberline {1}Maxwell's Equations: An overview}{15}
 \contentsline {section}{\numberline {1.1}Maxwell's equations in vacuum}{15}
@@ -130,11 +130,11 @@
 \contentsline {subsection}{\numberline {19.1.1}Monochromatic solutions}{260}
 \contentsline {subsection}{\numberline {19.1.2}Rectangular hole}{262}
 \contentsline {section}{\numberline {19.2}Wave Guides}{264}
-\contentsline {subsection}{\numberline {19.2.1}Case 1: Transversal (T) waves, $E_z=B_z=0$.}{265}
+\contentsline {subsection}{\numberline {19.2.1}Case 1: Transversal (T) waves, $E_z=B_z=0$.}{266}
 \contentsline {subsection}{\numberline {19.2.2}Case 2: Transverse Magnetic (TM) waves, $B_z=0$.}{267}
 \contentsline {subsection}{\numberline {19.2.3}Case 3: Transverse Electric (TE) waves, $E_z=0$.}{269}
-\contentsline {subsection}{\numberline {19.2.4}Energy Flux}{269}
-\contentsline {section}{\numberline {19.3}Cavities with constant section}{270}
+\contentsline {subsection}{\numberline {19.2.4}Energy Flux}{270}
+\contentsline {section}{\numberline {19.3}Cavities with constant section}{271}
 \contentsline {subsection}{\numberline {19.3.1}T modes}{271}
 \contentsline {subsection}{\numberline {19.3.2}TE}{271}
 \contentsline {subsection}{\numberline {19.3.3}TM}{272}

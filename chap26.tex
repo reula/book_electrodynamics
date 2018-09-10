@@ -87,10 +87,10 @@ We need to solve then the following eigenvalue-eigenfunctions system,
 
 
 \beqarr
- \grad \wedge \veE_{\omega} &=& \frac{-i\omega}{c} \veB_{\omega}  \nonumber \\
- \grad \wedge \veB_{\omega} &=& \frac{i\omega}{c} \veE_{\omega}  \nonumber \\
- \grad \cdot \veE_{\omega}  &=& 0 \nonumber \\
- \grad \cdot \veB_{\omega}  &=& 0 \nonumber \\
+ \grad \wedge \veE_{\omega} &=& \frac{-i\omega}{c} \veB_{\omega}   \label{eq:CR:curlE} \\
+ \grad \wedge \veB_{\omega} &=& \frac{i\omega}{c} \veE_{\omega}   \label{eq:CR:curlB} \\
+ \grad \cdot \veE_{\omega}  &=& 0   \label{eq:CR:divE} \\
+ \grad \cdot \veB_{\omega}  &=& 0 \label{eq:CR:divB} \\
  \hat{n} \wedge \veE_{\omega} |_{\partial V} &=& 0
 \eeqarr
 
@@ -140,12 +140,19 @@ This assertion is based in the following observations:
 \item With the above boundary condition the operator $\fve{A}$ is formally self adjoint in $\mathcal{H}$.
 
 \begin{eqnarray}
- \langle(\veE_2,\veB_2), \fve{A}(\veE_1,\veB_1)\rangle &=& \int_V(-i \bar{\veE_2}\cdot \grad \wedge \veB_1 + i\bar{\veB_2} \cdot \grad \wedge \veE_1) \; dV \nonumber \\ 
-                                                                    &=& \int_{\Sigma}[-i \veB_1 \cdot \grad \wedge \bar{\veE_2} + i \veE_1 \cdot \grad \wedge \bar{\veB_2} \nonumber \\
-                                                                    &+& i \grad \cdot (\bar{\veE_2} \wedge \veB_1 + \veE_1 \wedge \bar{\veB_2}) ]\;  dV \nonumber \\
-                                                                    &=& \int_{\Sigma} [\bar{-i (\grad \wedge \veB_2)} \cdot \veE_1 + \bar{i (\grad \wedge \veE_2) } \cdot \veB_1] \; dV \nonumber \\
-                                                                    &+& i \oint_{\partial V} \hat{n} \cdot [\bar{\veE_2} \wedge \veB_1 + \veE_1 \wedge \bar{\veB_2}] \; d\Sigma \nonumber \\
-                                                                    &=& \langle \fve{A}(\veE_2,\veB_2), (\veE_1,\veB_1) \rangle.
+ \langle(\veE_2,\veB_2), \fve{A}(\veE_1,\veB_1)\rangle 
+ &=& 
+ \int_V(-i \bar{\veE}_2 \cdot \grad \wedge \veB_1 + i \bar{\veB}_2 \cdot \grad \wedge \veE_1) \; dV \nonumber \\ 
+ &=& 
+ \int_{\Sigma}[-i \veB_1 \cdot \grad \wedge \bar{\veE}_2 + i \veE_1 \cdot \grad \wedge \bar{\veB}_2 \nonumber \\
+ &+& 
+ i \grad \cdot (\bar{\veE}_2 \wedge \veB_1 + \veE_1 \wedge \bar{\veB}_2) ]\;  dV \nonumber \\
+&=& 
+\int_{\Sigma} [\overline{-i (\grad \wedge \veB_2)} \cdot \veE_1 + \overline{i (\grad \wedge \veE_2) } \cdot \veB_1] \; dV \nonumber \\
+&+& 
+i \oint_{\partial V} \hat{n} \cdot [\bar{\veE}_2 \wedge \veB_1 + \veE_1 \wedge \bar{\veB}_2] \; d\Sigma \nonumber \\
+&=& 
+\langle \fve{A}(\veE_2,\veB_2), (\veE_1,\veB_1) \rangle.
 \end{eqnarray}
 %
 where in the last step we have used the boundary condition.
@@ -188,6 +195,18 @@ where in the last step we have used the boundary condition.
 % %
 % where the divergence free condition has been traded by an extra boundary value condition which ensures it through the equations.
 %  
+
+Alternatively we can take the curl of \ref{eq:CR:curlE} and use \ref{eq:CR:curlB} to get, 
+
+\beqarr
+\grad \wedge ( \grad \wedge \veE_{\omega}) &=& \omega^2 \veE   \label{eq:CR:curlcurlE} \\
+ \hat{n} \wedge \veE_{\omega} |_{\partial V} &=& 0
+\eeqarr
+% 
+Notice that if $\omega \neq 0$ then any solution to this eigen-equation automatically satisfies $\grad \cdot \veE = 0$. 
+This system is often used in numerical calculations, it is of course also a well posed (hermitian - elliptic) system. 
+
+
 
 \ejer{Check that using that $i\omega \veB_{\omega} = c \grad \wedge \veE_{\omega}$ that the other boundary condition, $\veB_{\omega}\cdot \hat{n}|_{\partial V}=0$ is also satisfied. 
 }
@@ -238,8 +257,8 @@ E^2_{\omega} &=& (E^2_+ e^{i k_y y} + E^2_- e^{-i k_y y})\sin(k_x x) \sin(k_z z)
 E^3_{\omega} &=& (E^3_+ e^{i k_z z} + E^3_- e^{-i k_z z})\sin(k_x x) \sin(k_y y) \nonumber \\
 \eeqarr
 %
-where for each solution we have, in principle, a different pair of wave vectors $\vek = (k_x,k_y,k_z)$ each one of them satisfying the above dispersion 
-relation \ref{eqn:disp_rel_RC_WG}, and furthermore for the first, $k_y=\frac{\pi n}{b}$, and $k_z = \frac{\pi m}{c}$, etc.
+where for each solution we have, in principle, different wave vectors $\vek = (k_x,k_y,k_z)$ each one of them satisfying the above dispersion 
+relation \ref{eqn:disp_rel_RC_WG}, and furthermore for $E^1_{\omega}$,  $k_y=\frac{\pi n}{b}$, and $k_z = \frac{\pi m}{c}$, etc.
 
 It remains now to impose the divergence free condition,
 
@@ -247,8 +266,9 @@ It remains now to impose the divergence free condition,
 (\partial_x X^1) Y^1Z^1 + X^2 (\partial_y Y^2) Z^2 + X^3 Y^3 (\partial_z Z^3) = 0
 \eeq
 %
-dividing by $Y^1 Z^1$ we find that $\partial_x X^1$, $X^2$, and, $X^3$ are proportional among each other. Likewise for the $Y$ and $Z$ functions, so we see that
-all the vectors $\vek$ must be the same, and furthermore, $E^i_+ = E^i_-$, and so the general solution has the form,
+dividing by $Y^1 Z^1$ we find that $\partial_x X^1$, $X^2$, and, $X^3$ must proportional among each other. 
+Likewise for the $Y$ and $Z$ functions. 
+It is not difficult to see that all the vectors $\vek$ must actually be the same, and furthermore, $E^i_+ = E^i_-$, and so the general solution has the form,
 
 \beq
 \veE_{\omega} = \left(
@@ -280,8 +300,7 @@ Since
 %
 we see that it is real and there are a countable infinite number of them. For each vector $\vek_{lmn}$ there are at most two linearly independent solutions for we have also to satisfy \ref{eqn:div-cond-RC-WG}. 
 To do that we can choose, for instance, any two vectors perpendicular to $\vek_{lmn}$,  
-except for the case where one of the integers vanish,
-in that case the vector direction is completely determined. 
+except for the case where one of the integers vanish, in that case the vector direction is completely determined. 
 For instance if $l=0$ then the vector is 
 
 \beq
