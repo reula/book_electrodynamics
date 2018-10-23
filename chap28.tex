@@ -164,8 +164,13 @@ $\Delta x(t) = L(t)=   L\sqrt{1+\frac{a^4t^2}{L^4}}$. The peak gets smaller in h
 
 \end{itemize}
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 
 \section{Group Velocity}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 
 To see how the group velocity appears in a generic case let us assume we have an initial data, $u(x)$, whose Fourier transform, $\hat{u}(k)$ has a peak at $k_0$, with a width $\Delta k_0$. 
 Expanding in Taylor series the dispersion relation,
@@ -241,11 +246,11 @@ with,
 %
 the two roots of the denominator in \ref{eqn:simple_model}. Notice that both roots are complex (recall that $\gamma \geq 0$). 
 If $\omega_0^2 > \gamma^2/4$ both are equidistant from the $\Re[\omega]=0$ axis and have $\Im[\omega_{\pm}]=-i\gamma/2$. 
-If $\omega_0^2 < \gamma^2/4$ $\nu_0$ becomes pure imaginary and both roots are in the $\Re[\omega]=0$, in the limit $\omega_0 \to 0$ one of them goes to $i\gamma$ while the
+If $\omega_0^2 < \gamma^2/4$, the discriminant, $\nu_0$, becomes pure imaginary and both roots are in the $\Re[\omega]=0$, in the limit $\omega_0 \to 0$ one of them goes to $i\gamma$ while the
 other goes to zero.
 
 Since $\eps(\omega)$ is a meromorphic function on the complex plane we can compute the above integral using techniques from complex analysis: 
-Since $\Re[-i\omega \tilde{t}] = Im[\omega]\tilde{t}$ we have that $\Re[-i\omega \tilde{t}]<0$ whenever $\tilde{t}<0$ and $Im[\omega]>0$. So for $\tilde{t}<0$ we can deform
+Since $\Re[-i\omega \tilde{t}] = \Im[\omega]\tilde{t}$ we have that $\Re[-i\omega \tilde{t}]<0$ whenever $\tilde{t}<0$ and $\Im[\omega]>0$. So for $\tilde{t}<0$ we can deform
 the integration along the $\Im[\omega]=0$ axis into the path $C_+(\rho)$ shown in the figure \ref{fig:28:sup_integral}, since no pole is encounter along the deformation the value of the 
 integral along the deformed path does not change. But when $\rho \to \infty$ the argument on the exponent has real part going to $-\infty$ and so the integral goes to zero.
 Thus it must vanish at all paths and so at the original one.
@@ -266,7 +271,7 @@ We reach the conclusion that $\eps(\tilde{t}) = 0 \;\;\;\; \forall  \tilde{t} < 
 %
 and the relation is \textbf{causal}.
 
-If $\tilde{t}>0$ then $\Re[-i\omega \tilde{t}]<0$ whenever $Im[\omega]<0$ so we can deform the integral along the path $C_-(\rho)$ shown in the figure \ref{fig:28:inf_integral}
+If $\tilde{t}>0$ then $\Re[-i\omega \tilde{t}]<0$ whenever $\Im[\omega]<0$ so we can deform the integral along the path $C_-(\rho)$ shown in the figure \ref{fig:28:inf_integral}
 
 \begin{figure}[htbp]
   \begin{center}
@@ -326,7 +331,8 @@ so its Taylor series converges.
 \textbf{JUSTIFY THIS BETTER}
 If we assume $G(t) \to 0$ as $t \to \infty$ sufficiently fast then the integral, and its derivatives are also finite and bounded for $\Im[\omega]=0$
 and analyticity also follows there. 
-But there are cases of physical interest for which this last assumption can not be made. This is the case of metals, where the presence of free electrons 
+But there are cases of physical interest for which this last assumption can not be made. 
+This is the case of metals, where the presence of free electrons 
 imply in our simple model that $\omega_{0}=0$. In that limit $\omega_{-} \to -i\gamma$ while $\omega_{+} \to 0$, so we have a simple pole at the origin.
 In terms of $G(t)$ this indicates $G(t) \to 4\pi \sigma$ as $t\to \infty$. Indeed, in the case $G(t) = 4\pi \sigma$, 
 
@@ -350,7 +356,7 @@ with an Ohmic current given by
 \veJ = \frac{4\pi \sigma}{c}\veE.
 \]
 %
-If we start with a  $G(t)$ and assume goes to a constant value, (and if we assume $\veE(t)$ goes to zero sufficiently fast when $t \to -\infty$), the integral converges for 
+If we start with a  $G(t)$ and assume it goes to a constant value, (and if we assume $\veE(t)$ goes to zero sufficiently fast when $t \to -\infty$), the integral converges for 
 $\omega \neq 0$, real, but not for $\omega=0$, generating the simple pole found above.  Thus we can only assume $\eps(\omega)$ to be analytic on the upper half
 complex plane, including the real axis, except at zero.
 
@@ -402,7 +408,7 @@ So,
  \Im[\eps(\omega)] = - \Im[\eps(-\bar{\omega})],
 \]
 %
-and is antisymmetric under reflexion across the imaginary axis, so sn odd function of $\Re[\omega]$. 
+and is antisymmetric under reflexion across the imaginary axis, so an odd function of $\Re[\omega]$. 
 The analytic extension then has a Laurent power series with only odd powers of $\omega$. 
 For dielectrics , (no poles at the real axis), it is analytic, for $\Im[\omega] \geq 0$, for metals it has a simple pole at the origin.
 
@@ -538,6 +544,9 @@ This effect can be easily seen in the following experimental result, \ref{fig:28
 
 \section{Einstein's Causality}
 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 We have seen that there are two kinds of velocities in wave propagation, the phase velocity, 
 
 \[
@@ -550,7 +559,7 @@ the speed at which individual waves of wave number $\vek$ moves, and the group v
 \vev_{g} :=\frac{\partial \omega}{\partial \vek} = \frac{\partial}{\partial \vek}(\frac{ck}{n(k)}) = v_{p}(\hat{k} - \frac{k}{n}\frac{\partial n}{\partial \vek})
 \]
 %
-the velocity at which a peaked wave packet moves in first approximation. For many substances $n(\vek)>1$ and $|\frac{\partial n}{\partial \vek}|$, and both velocities are smaller than the speed of light. But there are cases in which this is not so, nevertheless, under very generic conditions, which we spell in detail below, and which have clear physical meaning the systems remains Einstein causal, that is, no propagation speed exceeds $c$. The scope of this proof is not so wide, as is stands only works for wave packets where all the waves have the same propagation direction, but it is simple and adds a lot of understanding on the subject.
+the velocity at which a peaked wave packet moves in first approximation. For many substances $n(\vek)>1$ and $|\frac{\partial n}{\partial \vek}|$, and both velocities are smaller than the speed of light. But there are cases in which this is not so, nevertheless, under very generic conditions, which we spell in detail below, and which have clear physical meaning, the systems remains Einstein causal, that is, no propagation speed exceeds $c$. The scope of this proof is not so wide, as is stands only works for wave packets where all the waves have the same propagation direction, but it is simple and adds a lot of understanding on the subject.
 
 \begin{theo}
 Let $n(\omega)$ be real analytic in $\omega$, so it admits  a unique extension to the complex plane which we also denote with $n(\omega)$. Let such an extension satisfies:
@@ -589,13 +598,15 @@ and so $\eps(\omega)$ can not vanish. Therefore we could only have poles at $\Im
 }
 
 We now prove the theorem.
-Let $u(0,x)$ be a smooth but otherwise arbitrary function with support on $x<0$. Thus, its Fourier transform, 
+Let $u(0,x)$ be a smooth and bounded, but otherwise arbitrary, function with support on $x<0$. 
+We shall proof that it vanishes for $x > ct$. Thus, there is no propagation faster than light. 
+Its Fourier transform, is
 
 \[
- \hat{u}(k) := \frac{1}{2\pi} \int_{-\infty}^{\infty} u(0,x) e^{-ikx}\; dx,
+ \hat{u}(k) := \frac{1}{2\pi} \int_{-\infty}^{\infty} u(0,x) e^{-ikx}\; dx.
 \]
 %
-since $\Re[-ikx] = \Im[k]x < 0$ the above function is analytic for $\Im[k]>0$.
+Since $\Re[-ikx] = \Im[k]x < 0$ the above function is analytic for $\Im[k]>0$.
 
 The solution then is, 
 

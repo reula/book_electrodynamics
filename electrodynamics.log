@@ -1,6 +1,7 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2018) (preloaded format=latex 2018.6.7)  9 SEP 2018 22:15
+This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2018) (preloaded format=latex 2018.6.7)  23 OCT 2018 15:47
 entering extended mode
  restricted \write18 enabled.
+ file:line:error style messages enabled.
  %&-line parsing enabled.
 **electrodynamics.tex
 (./electrodynamics.tex
@@ -878,12 +879,12 @@ File: Figure/Reflexion_coeff_01.eps Graphic file (type eps)
 
 <Figure/Reflexion_coeff_01.eps> [288] [289]
 File: Figure/metal.eps Graphic file (type eps)
- <Figure/metal.eps> [290])
-(./chap28.tex [291] [292
+ <Figure/metal.eps> [290] [291])
+(./chap28.tex [292]
+Chapter 21.
+[293
 
 ]
-Chapter 21.
-[293]
 Overfull \hbox (23.68346pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 294 \T1/lmr/m/sl/12 CHAPTER 21.  WAVE PACKETS, KRAMERS--KRONING 
 RELATIONS AND CAUSALITY
@@ -908,7 +909,7 @@ RELATIONS AND CAUSALITY
 
 [298] [299]
 
-LaTeX Warning: Reference `eqn:EG-KK' on page 300 undefined on input line 357.
+LaTeX Warning: Reference `eqn:EG-KK' on page 300 undefined on input line 363.
 
 
 Overfull \hbox (23.68346pt too wide) has occurred while \output is active
@@ -935,7 +936,7 @@ RELATIONS AND CAUSALITY
 
 [304]
 LaTeX Font Info:    Font shape `OMS/lmr/m/it' in size <12> not available
-(Font)              Font shape `OMS/lmsy/m/n' tried instead on input line 558.
+(Font)              Font shape `OMS/lmsy/m/n' tried instead on input line 567.
  [305] (./Figure/fig_28_intsup-EC.pstex_t
 File: Figure/fig_28_intsup-EC.pstex Graphic file (type eps)
  <Figure/fig_28_intsup-EC.pstex>)) (./chap29.tex
@@ -1133,4 +1134,4 @@ Here is how much of TeX's memory you used:
  1141 hyphenation exceptions out of 8191
  36i,14n,29p,1052b,494s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on electrodynamics.dvi (347 pages, 1336732 bytes).
+Output written on electrodynamics.dvi (347 pages, 1337944 bytes).

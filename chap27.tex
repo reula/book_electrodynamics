@@ -242,13 +242,13 @@ To obtain the eigenvectors we proceed in a similar way, taking the vector produc
   using now the second equation on the left and the fourth equation on   right we get,
 
 \beq
- \frac{-\omega^2 \mu \eps}{c} \veB_{\omega} = -(\vek \cdot \vek) \veB_{\omega},
+ \frac{-\omega^2 \mu \eps}{c^2} \veB_{\omega} = -(\vek \cdot \vek) \veB_{\omega},
 \eeq
 %
 from which it follows that 
 
 \beq
- \frac{\omega^2 \mu \eps}{c} = \vek \cdot \vek
+ \frac{\omega^2 \mu \eps}{c^2} = \vek \cdot \vek
 \eeq
 %
 or defining $n^{2} := \mu\eps$, and $k^{2}= \vek \cdot \vek$,
@@ -625,6 +625,15 @@ The other components of the electric field, namely those at the incidence plane,
 
 \ejer{Consider the equations for these other components, show that they form a linear homogeneous system and compute its determinant.}
 
+\ejer{Compute the total averaged Poynting vector along the interface normal, both, on the left and on the right of the interface, and show that they are given by:
+
+\[
+\hat{n} \cdot <\veS>_T = \frac{1}{2\pi} \frac{ \Re{k_{Tz}}|k_{Iz}|^2}{|k_I + k_T|^2} |E_I|^2
+\]
+%
+Note: On each side compute the Poynting vector corresponding to the total electromagnetic field.
+}
+
 %%%%%%%%%%%%%%%%%%%
 
 \subsection{Electric field at the incidence plane}
@@ -691,7 +700,15 @@ R_{||} &=& \frac{\tan^2{(\theta_T-\theta_R)}}{\tan^2{(\theta_T+\theta_I)}} \labe
 
 \ejer{From this coefficients, and energy conservation find a bound for the power of the transmitted power as a function of the incident power.}
 
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
 \subsection{Total Polarization Angle or Brewster angle}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 
 Note that the numerator in the expression for $B_{Ry}$ in the case the incidence medium is transparent can be made to vanish for a given angle.
 In this case we will also have $R_{||}=0$. 
@@ -791,20 +808,23 @@ and so,
 n' \approx \sqrt{\frac{2\pi \sigma}{\omega}}(1+i),
 \]
 %
-If the wave length, $\lambda= k/2\pi$ of a wave incident in the metal surface is much longer than $\delta := \frac{c}{\sqrt{2\pi \sigma \omega}}$ the tangential component of the transmitted wave vector will be small compared with
-the normal component. 
-Thus, inside a metal we will have a wave vector given by $\vek \approx \frac{\sqrt{2\pi \sigma \omega}}{c}(1+i)\hat{k}$ and so will decay along that direction like 
-$e^{-\frac{\sqrt{2\pi \sigma \omega}}{c}z}$, that is, at a distance,
+We shall now study the behavior of a plane wave traveling in a non-absorbing media when it reaches a metallic surface. 
+In this case we have two length scales: $\lambda= \frac{2\pi}{k}$ of a wave incident in the metal surface, and the length scale built out of the metal resistivity, $\lambda_{\sigma} = \frac{c}{\sigma}$.
+We shall consider situations in which $\lambda >> \lambda_{\sigma}$. 
+In this case we have that,
 
 \[
- \delta = \frac{c}{\sqrt{2\pi \sigma \omega}} = \frac{1}{2\pi}\sqrt{\frac{c}{\sigma}} \sqrt{\lambda n} = \frac{1}{2\pi}\sqrt{\delta_{\sigma}}\sqrt{\lambda n},
+ \delta := \frac{c}{\sqrt{2\pi \sigma \omega}} = \frac{1}{2\pi}\sqrt{\frac{c}{\sigma}} \sqrt{\lambda n} = \frac{1}{2\pi}\sqrt{\delta_{\sigma}}\sqrt{\lambda n} << \lambda
 \]
 %
-where $n$ is the index of the transparent medium, the field has decreased to half its value. 
+where $n$ is the index of the transparent medium.
+Thus, using the continuity of the tangential component of the wave vector at the media/metal interface we conclude that  inside the metal we will have a wave vector given by $\vek \approx \frac{\sqrt{2\pi \sigma \omega}}{c}(1+i)\hat{k}$ and so will decay along that direction like 
+$e^{-\frac{\sqrt{2\pi \sigma \omega}}{c}z}$. That is, at a distance, $\delta$
+ the field decreases to half its value. 
 The fact that we have decay does not mean there is absorption, it could mean reflection, or in general, scattering. 
 The skin effect is the fact that the electric fields penetrate a metal a length $\delta$ called the metal skin thickness.
 
-We have seen that with the conditions above the derivatives which are really important in Maxwell's equations inside a metal are the normal derivatives. 
+We have seen that with the conditions above the derivatives which are really important in Maxwell's equations inside a metal are just the normal derivatives. 
 Thus, inside the metal the solution would be approximately a plane wave perpendicular to the metal surface.
 That is, defining $\zeta = \frac{1}{n'}$,
 
@@ -836,7 +856,7 @@ The condition is stable, and so allowed, if the energy leaks from the interface 
 
 \[
 \label{eqn:metalEL}
- \langle \veS \cdot \hat{k} \rangle := \frac{c}{8\pi}\real (\veE_T \wedge \veH^{\star}_T) = \frac{c}{8\pi} \zeta_r |\veH_T|^2 \geq 0.
+ \langle \veS \cdot \hat{k} \rangle := \frac{c}{8\pi}\Re{ (\veE_T \wedge \veH^{\star}_T)} = \frac{c}{8\pi} \zeta_r |\veH_T|^2 \geq 0.
 \]
 
 So \ref{eqn:metalBC} is a good boundary condition  provided that,
@@ -875,7 +895,7 @@ where we have already used that the energy is equiparted among the electric and 
 \frac{\frac{d\mathcal{E}}{dt}}{\mathcal{E}} = \frac{\omega \zeta_r \int_{\partial V} |\veH|^2 dS}{\int_{\partial V}[|\veH|^2  - |\veE|^2]dV} := \frac{-\omega}{\mathcal{Q}}
 \]
 %
-The dimensional quantity $\mathcal{Q}$ is called the quality factor of the cavity, it depends on the geometry of the cavity and on the conductivity of its walls. It counts the cavity's attenuation rate in periods of the mode that has been exited. 
+The a-dimensional quantity $\mathcal{Q}$ is called the quality factor of the cavity, it depends on the geometry of the cavity and on the conductivity of its walls. It counts the cavity's attenuation rate in periods of the mode that has been exited. 
 
 Similar expressions are valid for wave guides, in that case the relevant quantity is the attenuation rate per unit energy flux across the guide section. In this case the final integral is a line integral along the section contour. 
 

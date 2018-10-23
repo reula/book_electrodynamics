@@ -148,7 +148,7 @@
 \contentsline {subsection}{\numberline {20.4.3}Reflexion Coefficients}{287}
 \contentsline {subsection}{\numberline {20.4.4}Total Polarization Angle or Brewster angle}{287}
 \contentsline {subsection}{\numberline {20.4.5}Total Reflexion}{288}
-\contentsline {section}{\numberline {20.5}Skin effect and the surface impedance of metals}{289}
+\contentsline {section}{\numberline {20.5}Skin effect and the surface impedance of metals}{288}
 \contentsline {section}{\numberline {20.6}Energy losses in cavities and guides}{291}
 \contentsline {chapter}{\numberline {21}Wave Packets, Kramers--Kroning relations and Causality}{293}
 \contentsline {section}{\numberline {21.1}Propagation of wave packets}{293}
