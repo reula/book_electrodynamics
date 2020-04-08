@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2018) (preloaded format=latex 2018.6.7)  23 OCT 2018 15:47
+This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2018) (preloaded format=latex 2018.6.7)  7 APR 2020 21:42
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -899,77 +899,69 @@ RELATIONS AND CAUSALITY
 [296] [297] (./Figure/fig_28_intsup.pstex_t
 File: Figure/fig_28_intsup.pstex Graphic file (type eps)
  <Figure/fig_28_intsup.pstex>)
-(./Figure/fig_28_intinf.pstex_t
-File: Figure/fig_28_intinf.pstex Graphic file (type eps)
- <Figure/fig_28_intinf.pstex>)
 Overfull \hbox (23.68346pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 298 \T1/lmr/m/sl/12 CHAPTER 21.  WAVE PACKETS, KRAMERS--KRONING 
 RELATIONS AND CAUSALITY
  []
 
-[298] [299]
-
-LaTeX Warning: Reference `eqn:EG-KK' on page 300 undefined on input line 363.
-
-
+[298] (./Figure/fig_28_intinf.pstex_t
+File: Figure/fig_28_intinf.pstex Graphic file (type eps)
+ <Figure/fig_28_intinf.pstex>) [299]
 Overfull \hbox (23.68346pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 300 \T1/lmr/m/sl/12 CHAPTER 21.  WAVE PACKETS, KRAMERS--KRONING 
 RELATIONS AND CAUSALITY
  []
 
-[300] (./Figure/fig_28_intclosed.pstex_t
-File: Figure/fig_28_intclosed.pstex Graphic file (type eps)
- <Figure/fig_28_intclosed.pstex>)
-[301]
+[300] [301]
+File: Figure/KK.eps Graphic file (type eps)
+ <Figure/KK.eps>
 Overfull \hbox (23.68346pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 302 \T1/lmr/m/sl/12 CHAPTER 21.  WAVE PACKETS, KRAMERS--KRONING 
 RELATIONS AND CAUSALITY
  []
 
 [302]
-File: Figure/KK.eps Graphic file (type eps)
- <Figure/KK.eps> [303]
+LaTeX Font Info:    Font shape `OMS/lmr/m/it' in size <12> not available
+(Font)              Font shape `OMS/lmsy/m/n' tried instead on input line 493.
+ [303] (./Figure/fig_28_intsup-EC.pstex_t
+File: Figure/fig_28_intsup-EC.pstex Graphic file (type eps)
+ <Figure/fig_28_intsup-EC.pstex>)) (./chap29.tex
 Overfull \hbox (23.68346pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 304 \T1/lmr/m/sl/12 CHAPTER 21.  WAVE PACKETS, KRAMERS--KRONING 
 RELATIONS AND CAUSALITY
  []
 
 [304]
-LaTeX Font Info:    Font shape `OMS/lmr/m/it' in size <12> not available
-(Font)              Font shape `OMS/lmsy/m/n' tried instead on input line 567.
- [305] (./Figure/fig_28_intsup-EC.pstex_t
-File: Figure/fig_28_intsup-EC.pstex Graphic file (type eps)
- <Figure/fig_28_intsup-EC.pstex>)) (./chap29.tex
-Overfull \hbox (23.68346pt too wide) has occurred while \output is active
-\T1/lmr/m/n/12 306 \T1/lmr/m/sl/12 CHAPTER 21.  WAVE PACKETS, KRAMERS--KRONING 
-RELATIONS AND CAUSALITY
- []
-
-[306]
 Chapter 22.
-[307
+[305
 
 ]
+Overfull \hbox (40.09862pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 306 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
+CED BY CHARGE CURRENTS.
+ []
+
+[306] (./Figure/fig_29_cone_cutted.pstex_t
+File: Figure/fig_29_cone_cutted.pstex Graphic file (type eps)
+ <Figure/fig_29_cone_cutted.pstex>)
+[307]
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 308 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
 CED BY CHARGE CURRENTS.
  []
 
-[308] (./Figure/fig_29_cone_cutted.pstex_t
-File: Figure/fig_29_cone_cutted.pstex Graphic file (type eps)
- <Figure/fig_29_cone_cutted.pstex>)
-[309]
-Overfull \hbox (40.09862pt too wide) has occurred while \output is active
-\T1/lmr/m/n/12 310 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
-CED BY CHARGE CURRENTS.
- []
-
-[310] [311] (./Figure/fig_29_approx.pstex_t
+[308] [309] (./Figure/fig_29_approx.pstex_t
 File: Figure/fig_29_approx.pstex Graphic file (type eps)
  <Figure/fig_29_approx.pstex>)
 (./Figure/fig_29_approx_2.pstex_t
 File: Figure/fig_29_approx_2.pstex Graphic file (type eps)
  <Figure/fig_29_approx_2.pstex>)
+Overfull \hbox (40.09862pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 310 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
+CED BY CHARGE CURRENTS.
+ []
+
+[310] [311]
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 312 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
 CED BY CHARGE CURRENTS.
@@ -981,34 +973,28 @@ Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 CED BY CHARGE CURRENTS.
  []
 
-[314] [315]
+[314] [315] (./Figure/fig_29_antena.pstex_t
+File: Figure/fig_29_antena.pstex Graphic file (type eps)
+ <Figure/fig_29_antena.pstex>)
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 316 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
 CED BY CHARGE CURRENTS.
  []
 
-[316] [317] (./Figure/fig_29_antena.pstex_t
-File: Figure/fig_29_antena.pstex Graphic file (type eps)
- <Figure/fig_29_antena.pstex>)
-Overfull \hbox (40.09862pt too wide) has occurred while \output is active
-\T1/lmr/m/n/12 318 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
-CED BY CHARGE CURRENTS.
- []
-
-[318]
+[316]
 File: Figure/Dipolar_radiation.eps Graphic file (type eps)
  <Figure/Dipolar_radiation.eps>
 File: Figure/PowRadQ11.eps Graphic file (type eps)
  <Figure/PowRadQ11.eps>
 File: Figure/PowRadQm11.eps Graphic file (type eps)
 
-<Figure/PowRadQm11.eps> [319]
+<Figure/PowRadQm11.eps> [317]
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
-\T1/lmr/m/n/12 320 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
+\T1/lmr/m/n/12 318 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
 CED BY CHARGE CURRENTS.
  []
 
-[320] (./Figure/fig_29_lienard.pstex_t
+[318] (./Figure/fig_29_lienard.pstex_t
 File: Figure/fig_29_lienard.pstex Graphic file (type eps)
  <Figure/fig_29_lienard.pstex>)
 Overfull \hbox (3.47441pt too wide) in paragraph at lines 3--558
@@ -1018,7 +1004,13 @@ Overfull \hbox (3.47441pt too wide) in paragraph at lines 3--558
 
 Underfull \vbox (badness 1242) has occurred while \output is active []
 
- [321]
+ [319]
+Overfull \hbox (40.09862pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 320 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
+CED BY CHARGE CURRENTS.
+ []
+
+[320] [321]
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 322 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
 CED BY CHARGE CURRENTS.
@@ -1030,30 +1022,24 @@ Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 CED BY CHARGE CURRENTS.
  []
 
-[324] [325]
+[324] (./Figure/fig_29_cuts.pstex_t
+File: Figure/fig_29_cuts.pstex Graphic file (type eps)
+ <Figure/fig_29_cuts.pstex>)
+Underfull \vbox (badness 1077) has occurred while \output is active []
+
+ [325]
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 326 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
 CED BY CHARGE CURRENTS.
  []
 
-[326] (./Figure/fig_29_cuts.pstex_t
-File: Figure/fig_29_cuts.pstex Graphic file (type eps)
- <Figure/fig_29_cuts.pstex>)
-Underfull \vbox (badness 1077) has occurred while \output is active []
-
- [327]
+[326] [327]
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 328 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
 CED BY CHARGE CURRENTS.
  []
 
-[328] [329]
-Overfull \hbox (40.09862pt too wide) has occurred while \output is active
-\T1/lmr/m/n/12 330 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
-CED BY CHARGE CURRENTS.
- []
-
-[330]
+[328]
 File: Figure/P_gamma_2.eps Graphic file (type eps)
  <Figure/P_gamma_2.eps>
 File: Figure/P_gamma_10.eps Graphic file (type eps)
@@ -1063,18 +1049,18 @@ File: Figure/Power_co_linear_bp5_polar.eps Graphic file (type eps)
 <Figure/Power_co_linear_bp5_polar.eps>
 File: Figure/Power_co_linear_bp9_polar.eps Graphic file (type eps)
  <Figure/Power_co_linear_bp9_polar.eps>
-[331]
+[329]
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
-\T1/lmr/m/n/12 332 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
+\T1/lmr/m/n/12 330 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
 CED BY CHARGE CURRENTS.
  []
 
-[332]
+[330]
 File: Figure/Power_solid_angle_bp4.eps Graphic file (type eps)
  <Figure/Power_solid_angle_bp4.eps>
 File: Figure/Power_solid_angle_bp9.eps Graphic file (type eps)
  <Figure/Power_solid_angle_bp9.eps>
-[333] (./Figure/fig_29_circ_motion.pstex_t
+[331] (./Figure/fig_29_circ_motion.pstex_t
 File: Figure/fig_29_circ_motion.pstex Graphic file (type eps)
  <Figure/fig_29_circ_motion.pstex>)
 File: Figure/Power_solid_angle_perp_bp5.eps Graphic file (type eps)
@@ -1087,37 +1073,37 @@ File: Figure/Power_solid_angle_perp_p92_cut.eps Graphic file (type eps)
 
 <Figure/Power_solid_angle_perp_p92_cut.eps>
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 332 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
+CED BY CHARGE CURRENTS.
+ []
+
+[332] [333]
+Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 334 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
 CED BY CHARGE CURRENTS.
  []
 
-[334] [335]
+[334]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [335])
+(./chap30.tex
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 336 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
 CED BY CHARGE CURRENTS.
  []
 
 [336]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [337])
-(./chap30.tex
-Overfull \hbox (40.09862pt too wide) has occurred while \output is active
-\T1/lmr/m/n/12 338 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODU
-CED BY CHARGE CURRENTS.
- []
-
-[338]
 Chapter 23.
-[339
+[337
 
-] [340]) (./prob_teo2.tex [341] [342
+] [338]) (./prob_teo2.tex [339] [340
 
 ]
 Chapter 24.
-[343] [344]) (./electro-bib.tex [345] [346
+[341] [342]) (./electro-bib.tex [343] [344
 
-]) [347] (./electrodynamics.aux)
+]) [345] (./electrodynamics.aux)
 
 LaTeX Warning: There were undefined references.
 
@@ -1126,12 +1112,12 @@ LaTeX Warning: There were multiply-defined labels.
 
  ) 
 Here is how much of TeX's memory you used:
- 4806 strings out of 492650
- 68724 string characters out of 6129649
- 139324 words of memory out of 5000000
- 8165 multiletter control sequences out of 15000+600000
+ 4802 strings out of 492650
+ 68586 string characters out of 6129649
+ 139343 words of memory out of 5000000
+ 8164 multiletter control sequences out of 15000+600000
  150342 words of font info for 116 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  36i,14n,29p,1052b,494s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on electrodynamics.dvi (347 pages, 1337944 bytes).
+Output written on electrodynamics.dvi (345 pages, 1332668 bytes).

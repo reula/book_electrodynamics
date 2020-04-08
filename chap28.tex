@@ -24,8 +24,8 @@ A generic Cartesian component of the electric and magnetic field have then the f
  u(t,\vex) = \frac{1}{\sqrt{2}\pi} \int_{-\infty}^{\infty} \hat{u}(k)e^{-i(\omega(k)t - kx)} \; dk,
 \]
  %
-where $\hat{uu}(k)$ is the number density of waves between wave number $k$ and wave number $k=k+dk$.
-For simplicity we just integrate over the whole k-space although we are thinking in adding contributions from a narrow frequency band, this will be evident from the form of $\hat{uu}(k)$, which we shall assume smooth and of compact support.
+where $\hat{u}(k)$ is the number density of waves between wave number $k$ and wave number $k=k+dk$.
+For simplicity we just integrate over the whole k-space although we are thinking in adding contributions from a narrow frequency band, this will be evident from the form of $\hat{u}(k)$, which we shall assume smooth and of compact support.
 
 For Maxwell equations, and in fact for all second order systems, frequencies come into pairs, or alternatively we can think that for each frequency there are two wave numbers for each wave propagation direction,
 
@@ -52,7 +52,7 @@ determine $\hat{u}(k)_+ $ and $ \hat{u}(k)_-$ in terms of the initial data.
 
 }
 
-We shall consider now propagation of wave packets, that is where the initial data is of compact support, initially spatially centred around a point, and such that they Fourier coefficients are also centred around a given, dominant, frequency.
+We shall consider now propagation of wave packets, that is where the initial data is of compact support, initially spatially centred around a point, and such that they Fourier coefficients are also centered around a given, dominant, frequency.
 
 \subsection{Non-dispersive Waves}
 
@@ -122,13 +122,13 @@ to compute this integral we also use the same trick as before and complete squar
 Calling $R$ the exponent inside the integral we have, 
 
 \[
- R = A + 2kB -K^2 C = (A+\frac{B^2}{C}) - (\frac{B}{\sqrt{C}} + \sqrt{C}k)^2 
+ R = A + 2kB -k^2 C = (A+\frac{B^2}{C}) - (\frac{B}{\sqrt{C}} + \sqrt{C}k)^2 
 \]
 %
 which we use with 
 
 \[
- A = -i\omega_0 t - k_0^2L^2/2 \;\;\;\;\;\; B = \frac{-1}{2}(i(vt-k) + k_0L^2 \;\;\;\;\;\; C=\frac{L^2}{2}(1+\frac{1a^2t}{L^2}),
+ A = -i\omega_0 t - k_0^2L^2/2 \;\;\;\;\;\; B = \frac{-i}{2}(vt-x) + k_0L^2) \;\;\;\;\;\; C=\frac{L^2}{2}(1+\frac{i a^2t}{L^2}),
 \]
 %
 Defining $l:=\frac{B}{\sqrt{C}} + \sqrt{C}k$, $dl = \sqrt{C}dk$, we get,
@@ -240,13 +240,14 @@ For the case at hand now
 \]
 %
 with,
-\[
- \omega_{\pm} := \frac{-i\gamma \mp \sqrt{4\omega_0^2 - \gamma^2}}{2} = -\frac{i\gamma}{2} \mp \nu_0 \;\;\;\;\;\;\; \nu_0:=\sqrt{\omega_0^2 - \gamma^2/4}
-\]
+\begin{eqnarray}
+ \omega_{\pm} &:=& \frac{-i\gamma \pm \sqrt{4\omega_0^2 - \gamma^2}}{2} = -\frac{i\gamma}{2} \pm \nu_0 \;\;\;\;\;\;\; \nu_0:=\sqrt{\omega_0^2 - \gamma^2/4} ,\;\;\;\; \omega_0^2 > \gamma^2/4  \\
+ \omega_{\pm} &:=& -i \gamma \frac{1 \pm \sqrt{1 - \frac{4\omega_0^2}{\gamma^2}}}{2} ,   \;\;\;\;  \;\;\;\;  \;\;\;\;  \omega_0^2 < \gamma^2/4
+\end{eqnarray}
 %
 the two roots of the denominator in \ref{eqn:simple_model}. Notice that both roots are complex (recall that $\gamma \geq 0$). 
 If $\omega_0^2 > \gamma^2/4$ both are equidistant from the $\Re[\omega]=0$ axis and have $\Im[\omega_{\pm}]=-i\gamma/2$. 
-If $\omega_0^2 < \gamma^2/4$, the discriminant, $\nu_0$, becomes pure imaginary and both roots are in the $\Re[\omega]=0$, in the limit $\omega_0 \to 0$ one of them goes to $i\gamma$ while the
+If $\omega_0^2 < \gamma^2/4$, the discriminant, $\nu_0$, becomes pure imaginary and both roots are in the $\Re[\omega]=0$, in the limit $\omega_0 \to 0$ one of them goes to $-i\gamma$ while the
 other goes to zero.
 
 Since $\eps(\omega)$ is a meromorphic function on the complex plane we can compute the above integral using techniques from complex analysis: 
@@ -307,33 +308,9 @@ with,
  G(\tilde{t},\vex) = \frac{i2\omega_p(\vex)^2 \pi}{\nu_0}\frac{1}{\sqrt{2\pi}} \theta(\tilde{t}) e^{-\frac{\gamma\tilde{t}}{2}} \sin(\nu_0 \tilde{t}).
 \]
 
-Thus, we not only see that the relation is causal, but also that it depends on the past behaviour on a time intervals of the order of $\gamma^{-1}$, which in normal materials is of the order of $10^{-10}$ seconds.
+Thus, we not only see that the relation is causal, but also that it depends on the past behavior on a time intervals of the order of $\gamma^{-1}$, which in normal materials is of the order of $10^{-10}$ seconds.
 
-From the above calculation it is clear that always that the poles of $\eps(\omega)$ are in the lower half plane we shall have a causal relation between $\veD$, and $\veE$.
-
-We shall explore now the reverse, namely what are all the implications and restrictions that the causality conditions imposes on $\eps(\omega)$. They are called the Kramers-Kroning relations. They appear in many places in physics and more generally in information theory, every time we have a relation between two quantities which is causal, and linear,
-
-\[
- \veD(t) = \veE(t) + \int_{0}^{\infty} G(\tilde{t})\veE(t-\tilde{t}) \; d\tilde{t},
-\]
-%
-with $ G(\tilde{t}) $ smooth and bounded in $\tilde{t}$, or
-
-\[
- \label{eqn:EG_KK}
-\eps(\omega) = 1 + \int_{0}^{\infty} G(t) e^{i\omega t}\; dt.
-\]
-
-We have seen that it is useful to extend the above definition for complex values of $\omega$. 
-Since $t\geq 0$ in the integral, and $G(t)$ is bounded, we conclude that $\eps(\omega)$ is analytic for $\Im[\omega]>0$. 
-This is so because all derivatives of $\eps(\omega)$ are bounded as follows, $|\frac{d^n \eps(\omega)}{d\omega^n}| \leq |\omega|^n$ and
-so its Taylor series converges.
-\textbf{JUSTIFY THIS BETTER}
-If we assume $G(t) \to 0$ as $t \to \infty$ sufficiently fast then the integral, and its derivatives are also finite and bounded for $\Im[\omega]=0$
-and analyticity also follows there. 
-But there are cases of physical interest for which this last assumption can not be made. 
-This is the case of metals, where the presence of free electrons 
-imply in our simple model that $\omega_{0}=0$. In that limit $\omega_{-} \to -i\gamma$ while $\omega_{+} \to 0$, so we have a simple pole at the origin.
+In the case of metals, where the presence of free electrons imply in our simple model that $\omega_{0}=0$, we obtain, in this limit $\omega_{-} \to -i\gamma$ while $\omega_{+} \to 0$, that is the case where we have a simple pole at the origin.
 In terms of $G(t)$ this indicates $G(t) \to 4\pi \sigma$ as $t\to \infty$. Indeed, in the case $G(t) = 4\pi \sigma$, 
 
 \[
@@ -356,133 +333,84 @@ with an Ohmic current given by
 \veJ = \frac{4\pi \sigma}{c}\veE.
 \]
 %
-If we start with a  $G(t)$ and assume it goes to a constant value, (and if we assume $\veE(t)$ goes to zero sufficiently fast when $t \to -\infty$), the integral converges for 
-$\omega \neq 0$, real, but not for $\omega=0$, generating the simple pole found above.  Thus we can only assume $\eps(\omega)$ to be analytic on the upper half
-complex plane, including the real axis, except at zero.
 
-From \ref{eqn:EG-KK} we see that 
 
-\[
-\bar{\eps(\omega)} = \eps(-\bar{\omega}),
-\] 
+From the above calculation it is clear that always that the poles of $\eps(\omega)$ are in the lower half plane we shall have a causal relation between $\veD$, and $\veE$.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%
 %
-we shall use this to find some interesting properties of $\eps(\omega)$. 
-
-We get,
-
-\[
-2\Re[\eps(\omega)] = \eps(\omega) + \bar{\eps(\omega)} = \eps(\omega)  +  \eps(-\bar{\omega})
-\]
+%     versión nueva de KC
 %
-while,
+%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+We shall explore now the reverse, namely what are all the implications and restrictions that the causality conditions imposes on $\eps(\omega)$. They are called the Kramers-Kroning relations. They appear in many places in physics and more generally in information theory, every time we have a relation between two quantities which is causal, and linear,
 
 \[
-2\Re[\eps(-\bar{\omega})] = \eps(-\bar{\omega}) + \bar{\eps(-\bar{\omega})} = \eps(-\bar{\omega}) + \eps(\omega). 
+ \veD(t) = \veE(t) + \int_{0}^{\infty} G(\tilde{t})\veE(t-\tilde{t}) \; d\tilde{t},
 \]
 %
-So
+with $ G(\tilde{t}) $ smooth and bounded. We shall study properties of this function. 
+We shall follow the simpler argument given in \cite{Blundellx2} which does not use Cauchy's theorem and so 
+does not assume the involved functions to be meromorphic. 
+Its Fourier transform is:
+
+\begin{equation}
+ \label{eqn:EG_KK}
+\hat{G}(\omega) := \eps(\omega) - 1 = \int_{0}^{\infty} G(t) e^{i\omega t}\; dt.
+\end{equation}
+
+%We have seen that it is useful to extend the above definition for complex values of $\omega$. 
+
+For simplicity in the argument we now extend $G(t)$ to all of $t$ and write is as,
+
+\begin{equation}
+\label{eqn:EG_product}
+G(t) := G_{\frac{E}{O}}(t) \; \theta(t), 
+\end{equation}
+%
+with $\theta(t)$ the step function whose value is $1$ for $t>0$, and otherwise vanishes. 
+For $G_{\pm}(t)$ we mean an extension of $G(t)$ to negative values of $t$ as $G_{\pm}(t) = \pm G_{\pm}(|t|)$, that is an even and an odd extension.
+
+With this extension it is easy to compute $\hat{G}(\omega)$ using the convolution formula for the Fourier transform of a product in equation (\ref{eqn:EG_product}):
+
 \[
-\Re[\eps(\omega)]  = \Re[\eps(-\bar{\omega})] .
+\hat{G}(\omega) =\frac{1}{2\pi} \int_{-\infty}^{\infty} \hat{G}_{\pm}(\tilde{\omega}) \hat{\theta}(\tilde{\omega} - \omega) \; d\tilde{\omega}.
+\]
+
+Now, the Fourier transform of the step function is given by:
+
+\[
+\hat{\theta}(\omega) = \pi \delta(\omega) - \frac{i}{\omega}.
 \]
 %
-So it is symmetric under reflexion across the imaginary axis. In particular, for $\omega$ real we see that the real part of $\eps(\omega)$ is an even function of $\omega$.
-Thus, taking into account possible poles, $\Re[\eps(\omega)]$, admits a Laurent power series expansion in term of $\omega^{2}$.
-But since the pole of $\eps(\omega)$ at $\omega=0$ could only be simple, it must be then that $\Re[\eps(\omega)]$ is analytic on the
-real axis and so by causality for $\Im[\omega] \geq 0$.
-
-On the other hand, 
+Thus, using it in the previous expression we arrive at the following relation: 
 
 \[
-2i \Im[\eps(\omega)] = \eps(\omega) - \bar{\eps(\omega)} = \eps(\omega)  -  \eps(-\bar{\omega})
+\hat{G}(\omega) = \frac{1}{2} \hat{G}_{\pm}(\omega) 
+			+ \frac{-i}{2\pi}\mathcal{PV}\int_{-\infty}^{\infty} \frac{\hat{G}_{\pm}(\omega)}{ \tilde{\omega} - 				\omega} \; d\tilde{\omega}.
 \]
-%
-and,
+
+Consider first the case in of the even extension $G_E(t)$, notice that its Fourier transform is real, so we get:
 
 \[
-2i \Im[\eps(-\bar{\omega})] = \eps(-\bar{\omega}) - \bar{\eps(-\bar{\omega})} = \eps(-\bar{\omega}) - \eps(\omega). 
+\Re[\hat{G}(\omega)] = \frac{1}{2} \hat{G_+}(\omega)  \;\;\;\;\;\;\;\; \Im[\hat{G}(\omega)] = \frac{-1}{2\pi}\mathcal{PV}\int_{-\infty}^{\infty} \frac{\hat{G}_{+}(\omega)}{ \tilde{\omega} - 				\omega} \; d\tilde{\omega}.
 \]
-%
-So, 
+
+Substituting we arrive at the first Kramers--Kroning relation,
 
 \[
- \Im[\eps(\omega)] = - \Im[\eps(-\bar{\omega})],
+\Im[\hat{G}(\omega)] = \frac{-1}{\pi}\mathcal{PV}\int_{-\infty}^{\infty} \frac{\Re[\hat{G}(\omega)]}{ \tilde{\omega} - 				\omega} \; d\tilde{\omega}.
 \]
-%
-and is antisymmetric under reflexion across the imaginary axis, so an odd function of $\Re[\omega]$. 
-The analytic extension then has a Laurent power series with only odd powers of $\omega$. 
-For dielectrics , (no poles at the real axis), it is analytic, for $\Im[\omega] \geq 0$, for metals it has a simple pole at the origin.
 
-We shall now look for relations between the real and imaginary parts of $\eps$.
-To do that we compute now, 
+\ejer: Using the odd extension get the other relation, namely, 
 
 \[
-\int_{C[\rho]} \frac{\eps(\omega) - 1}{\omega - \omega_{0}} \; d\omega
-\]
-%
-where the path $C[\rho]$ is given in the figure \ref{fig:28:closed_integral}.
-
-\begin{figure}[htbp]
-  \begin{center}
-    \input{Figure/fig_28_intclosed.pstex_t}
-    \caption{Integration path for Kramers--Kroning relations. }
-    \label{fig:28:closed_integral}
-  \end{center}
-\end{figure}
-
-Since $\eps(\omega)$ is analytic in the region enclosed by $C[\rho]$ this integral vanishes. On the other hand, since for all reasonable materials
-$\eps(\omega) \to 1$ as $|\omega| \to \infty$ something we shall assume from now on, in the limit $\rho \to \infty$ the contribution to the outer side of the 
-path does not contribute and so we have, 
-
-\beqarr
-0 &=& \int_{C[\rho]} \frac{\eps(\omega) - 1}{\omega - \omega_{0}} \; d\omega \nonumber \\
-  &=& -i\pi[\eps(\omega_{0}) - 1] -i\pi[\frac{4\pi i \sigma}{-\omega_{0}}]  \nonumber \\
-  &+& \int_{-\infty}^{-\delta}  \frac{\eps(\omega) - 1}{\omega - \omega_{0}} \; d\omega 
-  + \int_{+\delta}^{\omega_{0}-\delta} \frac{\eps(\omega) - 1}{\omega - \omega_{0}} \; d\omega 
-  + \int_{\omega_{0}+\delta}^{\infty} \frac{\eps(\omega) - 1}{\omega - \omega_{0}} \; d\omega \nonumber
-\eeqarr
-%
-where we have assumed $\eps(\omega) \approx \frac{4\pi i \sigma}{\omega}$ near zero, and used the residues formula.
-Letting $\delta \to 0$ and changing variables, $\omega \to x$, $\omega_{0} \to \omega$, we get,
-
-
-\[
-\eps(\omega) - 1 = \frac{4\pi i \sigma}{\omega} - \frac{i}{\pi}\mathcal{PV}\int_{-\infty}^{\infty} \frac{\eps(x) - 1}{x - \omega} \; dx
-\]
-%
-where $\mathcal{PV}$ indicates the principal value of the integral. This is the relation we were seeking a relation among the imaginary and real part
-of the function $\eps(\omega)$. More explicitly, splitting into real and imaginary parts, 
-
-
-\[
-\Re[\eps(\omega)] = 1 + \frac{\mathcal{PV}}{\pi}\int_{-\infty}^{\infty} \frac{\Im[\eps(x)]}{x - \omega} \; dx
+\Re[\hat{G}(\omega)] = \frac{1}{\pi}\mathcal{PV}\int_{-\infty}^{\infty} \frac{\Im[\hat{G}(\omega)]}{ \tilde{\omega} - 				\omega} \; d\tilde{\omega}.
 \]
 
-\[
-\Im[\eps(\omega)] = \frac{4\pi  \sigma}{\omega} - \frac{\mathcal{PV}}{\pi}\int_{-\infty}^{\infty} \frac{\Re[\eps(x)] - 1}{x - \omega} \; dx
-\]
-
-Since $\Re[\eps(\omega)]$ is even and $\Im[\eps(\omega)]$ odd we can further simplify to,
-
-\[
- \int_{-\infty}^{\infty} \frac{\Im[\eps(x)]}{x - \omega} \; dx 
-= \int_{0}^{\infty} \frac{\Im[\eps(x)]}{x - \omega} \; dx - \int_{0}^{\infty} \frac{\Im[\eps(x)]}{-x - \omega} \; dx = \int_{0}^{\infty} \frac{2x\Im[\eps(x)]}{x^2 - \omega^2} \; dx
-\]
-
-\[
- \int_{-\infty}^{\infty} \frac{\Re[\eps(x)]-1}{x - \omega} \; dx 
-= \int_{0}^{\infty} \frac{\Re[\eps(x)]-1}{x - \omega} \; dx + \int_{0}^{\infty} \frac{\Re[\eps(x)]-1}{-x - \omega} \; dx = \int_{0}^{\infty} \frac{2\omega\Re[\eps(x)]-1}{x^2 - \omega^2} \; dx
-\]
-%
-and we arrive at the final form of the Kramers--Kroning relations, 
-
-
-\[
- \Re[\eps(\omega) -1] = \frac{2\mathcal{PV}}{\pi}\int_{0}^{\infty} \frac{x\Im[\eps(x)]}{x^2 - \omega^2} \; dx
-\]
-
-\[
- \Im[\eps(\omega)] = \frac{4\pi  \sigma}{\omega} - \frac{2\omega\mathcal{PV}}{\pi}\int_{0}^{\infty} \frac{\Re[\eps(x)]-1}{x^2 - \omega^2} \; dx
-\]
+So, we see that these relations assert that knowing the real part we can determine the imaginary one and viceversa. 
+That is there is a relation between the dissipation part of the relation (the imaginary part) and the propagation part (the real part). 
 %
 It is easy to see that,
 
@@ -506,7 +434,7 @@ We can think of these relations as one being the inverse of the other, except th
 
 From the experimental point of view these relations are very important for, for example the knowledge of $\Im [\eps(\omega)]$ from absorption experiments (energy losses) allows to infer $\Re[\eps(\omega)]$, and so $\eps(\omega)$. Or vise-versa, some times it is difficult to perform absorption experiments because the media is too opaque but reflexion experiments are easy and so one obtains the information that way.
 
-Consider the extreme (limiting) case of a line absorption,
+Consider the extreme (limiting) case of a unique absorption line,
 
 \[
  \Im[\eps(\omega)] = K\delta(\omega - \omega_0) + \Im[\tilde{\eps}(\omega)]
@@ -520,8 +448,6 @@ with $\tilde{\eps}(\omega) $ some analytic extra part. In this case we get,
 \]
 %
 This effect can be easily seen in the following experimental result, \ref{fig:28:KK}
-
-
 
 
 
@@ -635,3 +561,150 @@ Thus the integral vanishes and we have Einstein Causality.
 \end{figure}
 
 \end{document}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%    version vieja de Kramer-Croning
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%If we assume $G(t) \to 0$ as $t \to \infty$ sufficiently fast so that the integral of its absolute value is finite, then, 
+%since $t\geq 0$ in the integral, we conclude that $\eps(\omega)$ is analytic for $\Im[\omega]>0$. 
+%This is so because all derivatives of $\eps(\omega)$ are bounded as follows, 
+%
+%\[
+%|\frac{d^n \eps(\omega)}{d\omega^n}| \leq C |\omega|^n, \;\;\;\;\;\;\; C = \int_0^{\infty}|G(t)| dt
+%\]
+%
+% and so its Taylor series has a finite convergent radius.
+% 
+%If we start with a  $G(t)$ and assume it goes to a constant value, (and if we assume $\veE(t)$ goes to zero sufficiently fast when $t \to -\infty$), the integral converges for 
+%$\omega \neq 0$, real, but not for $\omega=0$, generating the simple pole found above.  
+%Thus to allow for a metal component we can assume $\eps(\omega)$ to be analytic on the upper half
+%complex plane, including the real axis, except at zero.
+%
+%From \ref{eqn:EG_KK} we see that 
+%
+%\[
+%\bar{\eps}(\omega) = \eps(-\bar{\omega}),
+%\] 
+%%
+%we shall use this to find some interesting properties of $\eps(\omega)$. 
+%
+%We get,
+%
+%\[
+%2\Re[\eps(\omega)] = \eps(\omega) + \bar{\eps}(\omega) = \eps(\omega)  +  \eps(-\bar{\omega})
+%\]
+%%
+%while,
+%
+%\[
+%2\Re[\eps(-\bar{\omega})] = \eps(-\bar{\omega}) + \bar{\eps}(-\bar{\omega}) = \eps(-\bar{\omega}) + \eps(\omega). 
+%\]
+%%
+%So
+%\[
+%\Re[\eps(\omega)]  = \Re[\eps(-\bar{\omega})] .
+%\]
+%%
+%So it is symmetric under reflexion across the imaginary axis. In particular, for $\omega$ real we see that the real part of $\eps(\omega)$ is an even function of $\omega$.
+%Thus, taking into account possible poles, $\Re[\eps(\omega)]$, admits a Laurent power series expansion in term of $\omega^{2}$.
+%But since the pole of $\eps(\omega)$ at $\omega=0$ could only be simple, it must be then that $\Re[\eps(\omega)]$ is analytic on the
+%real axis and so by causality for $\Im[\omega] \geq 0$.
+%
+%On the other hand, 
+%
+%\[
+%2i \Im[\eps(\omega)] = \eps(\omega) - \bar{\eps}(\omega) = \eps(\omega)  -  \eps(-\bar{\omega})
+%\]
+%%
+%and,
+%
+%\[
+%2i \Im[\eps(-\bar{\omega})] = \eps(-\bar{\omega}) - \bar{\eps}(-\bar{\omega}) = \eps(-\bar{\omega}) - \eps(\omega). 
+%\]
+%%
+%So, 
+%
+%\[
+% \Im[\eps(\omega)] = - \Im[\eps(-\bar{\omega})],
+%\]
+%%
+%and is antisymmetric under reflexion across the imaginary axis, so an odd function of $\Re[\omega]$. 
+%The analytic extension then has a Laurent power series with only odd powers of $\omega$. 
+%For dielectrics , (no poles at the real axis), it is analytic, for $\Im[\omega] \geq 0$, for metals it has a simple pole at the origin.
+%
+%We shall now look for relations between the real and imaginary parts of $\eps$.
+%To do that we compute now, 
+%
+%\[
+%\int_{C[\rho]} \frac{\eps(\omega) - 1}{\omega - \omega_{0}} \; d\omega
+%\]
+%%
+%where the path $C[\rho]$ is given in the figure \ref{fig:28:closed_integral}.
+%
+%\begin{figure}[htbp]
+%  \begin{center}
+%    \input{Figure/fig_28_intclosed.pstex_t}
+%    \caption{Integration path for Kramers--Kroning relations. }
+%    \label{fig:28:closed_integral}
+%  \end{center}
+%\end{figure}
+%
+%Since $\eps(\omega)$ is analytic in the region enclosed by $C[\rho]$ this integral vanishes. On the other hand, since for all reasonable materials
+%$\eps(\omega) \to 1$ as $|\omega| \to \infty$ something we shall assume from now on, in the limit $\rho \to \infty$ the contribution to the outer side of the 
+%path does not contribute and so we have, 
+%
+%\beqarr
+%0 &=& \int_{C[\rho]} \frac{\eps(\omega) - 1}{\omega - \omega_{0}} \; d\omega \nonumber \\
+%  &=& -i\pi[\eps(\omega_{0}) - 1] -i\pi[\frac{4\pi i \sigma}{-\omega_{0}}]  \nonumber \\
+%  &+& \int_{-\infty}^{-\delta}  \frac{\eps(\omega) - 1}{\omega - \omega_{0}} \; d\omega 
+%  + \int_{+\delta}^{\omega_{0}-\delta} \frac{\eps(\omega) - 1}{\omega - \omega_{0}} \; d\omega 
+%  + \int_{\omega_{0}+\delta}^{\infty} \frac{\eps(\omega) - 1}{\omega - \omega_{0}} \; d\omega \nonumber
+%\eeqarr
+%%
+%where we have assumed $\eps(\omega) \approx \frac{4\pi i \sigma}{\omega}$ near zero, and used the residues formula.
+%Letting $\delta \to 0$ and changing variables, $\omega \to x$, $\omega_{0} \to \omega$, we get,
+%
+%
+%\[
+%\eps(\omega) - 1 = \frac{4\pi i \sigma}{\omega} - \frac{i}{\pi}\mathcal{PV}\int_{-\infty}^{\infty} \frac{\eps(x) - 1}{x - \omega} \; dx
+%\]
+%%
+%where $\mathcal{PV}$ indicates the principal value of the integral. This is the relation we were seeking a relation among the imaginary and real part
+%of the function $\eps(\omega)$. More explicitly, splitting into real and imaginary parts, 
+%
+%
+%\[
+%\Re[\eps(\omega)] = 1 + \frac{\mathcal{PV}}{\pi}\int_{-\infty}^{\infty} \frac{\Im[\eps(x)]}{x - \omega} \; dx
+%\]
+%
+%\[
+%\Im[\eps(\omega)] = \frac{4\pi  \sigma}{\omega} - \frac{\mathcal{PV}}{\pi}\int_{-\infty}^{\infty} \frac{\Re[\eps(x)] - 1}{x - \omega} \; dx
+%\]
+%
+%Since $\Re[\eps(\omega)]$ is even and $\Im[\eps(\omega)]$ odd we can further simplify to,
+%
+%\[
+% \int_{-\infty}^{\infty} \frac{\Im[\eps(x)]}{x - \omega} \; dx 
+%= \int_{0}^{\infty} \frac{\Im[\eps(x)]}{x - \omega} \; dx - \int_{0}^{\infty} \frac{\Im[\eps(x)]}{-x - \omega} \; dx = \int_{0}^{\infty} \frac{2x\Im[\eps(x)]}{x^2 - \omega^2} \; dx
+%\]
+%
+%\[
+% \int_{-\infty}^{\infty} \frac{\Re[\eps(x)]-1}{x - \omega} \; dx 
+%= \int_{0}^{\infty} \frac{\Re[\eps(x)]-1}{x - \omega} \; dx + \int_{0}^{\infty} \frac{\Re[\eps(x)]-1}{-x - \omega} \; dx = \int_{0}^{\infty} \frac{2\omega\Re[\eps(x)]-1}{x^2 - \omega^2} \; dx
+%\]
+%%
+%and we arrive at the final form of the Kramers--Kroning relations, 
+%
+%
+%\[
+% \Re[\eps(\omega) -1] = \frac{2\mathcal{PV}}{\pi}\int_{0}^{\infty} \frac{x\Im[\eps(x)]}{x^2 - \omega^2} \; dx
+%\]
+%
+%\[
+% \Im[\eps(\omega)] = \frac{4\pi  \sigma}{\omega} - \frac{2\omega\mathcal{PV}}{\pi}\int_{0}^{\infty} \frac{\Re[\eps(x)]-1}{x^2 - \omega^2} \; dx
+%\]
+%
