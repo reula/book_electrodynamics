@@ -42,7 +42,7 @@ we see that the independence of the solution on the time variable imply
 \(\veB(\vex) = \veJ(\vex) = 0\), and so only the two equations for $\veE$
 remain. 
 %
-We shall call this solutions \textbf{static} solutions, and their study
+We shall call these solutions \textbf{static} solutions, and their study
 \textbf{electrostatics}.
 %
 The study of the stationary solution is completed by studying the
@@ -156,14 +156,14 @@ if \(\vex \neq \vex'\).
 Therefore, if 
 \(\Delta \frac{1}{\mid \vex - \vex' \mid}\) 
 were a function at $\vex = \vex'$, as is for \(\vex \neq \vex'\), then the integral above would
-give zero~\footnote{The integral of a function which zero everywhere except at a point vanishes.}
+give zero,~\footnote{The integral of a function which zero everywhere except at a point vanishes.}
  and we would have, \(\Delta \phi (\vex) = 0\)! 
 Thus, we conclude that \(\Delta \frac{1}{\mid \vex - \vex'\mid}\) is not a function.
 The problem arises because  we are trying to take derivatives of a function,
 \((\frac{1}{\mid \vex - \vex'\mid})\), at a point  where it is not differentiable, and then we further pretend to integrate is
 as if it were.
 
-Thus we must proceed with certain care and treat the equation in the sense of distributions.
+Thus, we must proceed with certain care and treat the equation in the sense of distributions.
 That is, we think about it as a map, as applied to a smooth, compactly supported, test function $\psi(\vex)$, into the reals.
 We define,
 
@@ -197,7 +197,7 @@ We now perform a change of variables to $\vey = \vex - \vex'$, $d^3\vey = d^3\ve
                        &=& -4\pi \int_{\re3} \rho(\vex')\psi(\vex') \; d^3\vex' \nonumber \\
 \end{eqnarray}
 %
-where we have used that $\ven\cdot \grad \psi = \partial_r \psi$, and again that $\psi$ is compactly supported to elliminate one term in performing the radial integration. We finally have used that the solid angle integral gives $4\pi$.
+where we have used that $\ven\cdot \grad \psi = \partial_r \psi$, and again that $\psi$ is compactly supported to eliminate one term in performing the radial integration. We finally have used that the solid angle integral gives $4\pi$.
 
 
 Even when it is clear that \(\Delta (\frac{1}{\mid \vex - \vex'\mid})\) is
@@ -240,7 +240,8 @@ where the space $H^1(\re3)$ is the Hilbert space of functions with the norm:
 || \phi ||^2_{H^1} = \int [\frac{\phi^2}{1+r^2} + |\grad \phi|^2]\; d^3\vex.
 \]
 
-This weak, or variational form, is very important to devise numerical methods to solve the equations and allows a nice theory of existence and uniqueness of solutions. It is found in many different context in physics and mathematics.
+This weak, or variational form, is very important to devise numerical methods to solve the equations and allows a nice theory of existence and uniqueness of solutions. 
+It is found in many different contexts in physics and mathematics.
 
 
 
@@ -253,9 +254,9 @@ This weak, or variational form, is very important to devise numerical methods to
 
 So far we have found a solution corresponding to an isolated system of
 charges, how unique is that solution? Are there more? The answer is that
-clearly there are lot of solutions, any solution to Laplace's equation
+clearly there are lots of solutions, any solution to Laplace's equation
 (the homogeneous, i.e. vacuum, Poison's equation) can be also added to the
-one already found and the result will also be a solution. For instance we
+one already found and the result will also be a solution. For instance, we
 could add: 
 \begin{eqnarray*}
 \phi_{0} (\vex) & = & \phi_{0} = cnst ,\\
@@ -269,17 +270,16 @@ where, \( \phi_{0}, a, b, c, a_1, a_2, a_3, \tilde{a}_{1},
 \ejer{ Show that in the class \(\phi_{2}(\vex)\) there are only five
 linearly independent terms.}
 
-\ejer{ Find all (linearly independent) solutions which are cubic in the
-combination \(x, y, z,\) that is terms with $x^{\alpha},
+\ejer{ Find all (linearly independent) solutions which are cubic in the combination \(x, y, z,\) that is terms with $x^{\alpha},
 y^{\beta}, z^{\gamma}$ and 
 \(\alpha + \beta + \gamma = 3,\) with \(\alpha, \beta, \gamma \) positive
 or null integers.} 
 
 Thus, to single out a unique solution one must impose \textbf{boundary
-conditions}, in this case asymptotic conditions, which are given by the
+conditions}, in this case, asymptotic conditions, which are given by the
 physics of the problem. As we already saw, the condition in this case
-should be: $\phi(\vex) \to 0$ as $\mid \vex \mid \to \infty$. If we impose
-it we do get uniqueness.
+should be: $\phi(\vex) \to 0$ as $\mid \vex \mid \to \infty$. 
+If we do impose them, we do get uniqueness.
 
 \btheo
 \label{teo:uniqueness_Poisson}
@@ -288,7 +288,7 @@ If $\phi(\vex)$ decays sufficiently fast at infinity, and satisfies
 Poisons equation~\footnote{ Some conditions are needed on $\rho(\vex)$ to
 ensure this, basically the source must be smooth enough and decay at
 infinity fast enough so that the solution behaves in such a way that all
-integrals in the proof that follows are well defined. The decay condition,
+integrals in the proof that follows are well-defined. The decay condition,
 \(\mid \rho(\vex) \mid < \frac{c}{\mid \vex \mid^{3}}\), is sufficient.}, 
 \[
 \Delta \phi(\vex) = 4 \pi \rho(\vex).
@@ -341,7 +341,7 @@ We just finish showing that the solution found by Poison's formula is unique.
 But, is the electric field unique? If the electric field can only be expressed as minus the gradient of a function then it is unique.
 But how do we know that this is so? Could there be static electric fields which are not of that form?
 
-To se that this is not the case consider any smooth electric field in $\re3$, $\veE(\vex)$, any curve $\gamma(s) = \vex(s)$ and define,
+To see that this is not the case consider any smooth electric field in $\re3$, $\veE(\vex)$, any curve $\gamma(s) = \vex(s)$ and define,
 
 \[
 \phi(\vex) = -\int_0^t \veE(\vex(s)) \cdot \frac{d\vex(s)}{ds} \; ds.
@@ -349,7 +349,7 @@ To se that this is not the case consider any smooth electric field in $\re3$, $\
 %
 If we take any vector field for doing the above construction then in general it would not result in a function of the point but actually a function of the curve.
 That is, the value of $\phi$ at $\vex$ would depend on the curve used it reaching the point. 
-But in the case the vector field satisfies that its curl vanishes the procedure  results in a well defined function. 
+But in the case the vector field satisfies that its curl vanishes the procedure  results in a well-defined function. 
 Indeed, let consider two curves, $\gamma_1(s)$, and $\gamma_2(s)$, such that $\gamma_1(0)=\gamma_2(0)$ and $\gamma_1(t) = \gamma_2(t)=\vex$, 
 we want to see what is the value of:
 
@@ -361,8 +361,9 @@ we want to see what is the value of:
 &=& 0
 \end{eqnarray*} 
 %
-where in the second line we have defined the inverse of a curve, namely the curve which runs in the oposite direction, from $\vex$ to the initial point. The union of the two curves results in a closed loop that we have called $\gamma_2^{-1} * \gamma_1$. It is the boundary of a surface, which we call $S$. Stokes theorem is used in the fourth line to express that circulation integral in terms of a surface integral of the curl of $\veE$. Finally the fact that $\veE$ is curl-free has been used to conclude that the difference vanishes. Thus we are constructing a well defined function.
-If we  take different curves so as to cover the whole of $\re3$ with them, all of them starting from the same point, we would get a function on the whole of $\re3$
+where in the second line we have defined the inverse of a curve, namely the curve which runs in the opposite direction, from $\vex$ to the initial point. The union of the two curves results in a closed loop that we have called $\gamma_2^{-1} * \gamma_1$. It is the boundary of a surface, which we call $S$. Stokes theorem is used in the fourth line to express that circulation integral in terms of a surface integral of the curl of $\veE$. 
+Finally, the fact that $\veE$ is curl-free has been used to conclude that the difference vanishes. Thus, we are constructing a well-defined function.
+If we  take different curves, so as to cover the whole of $\re3$ with them, all of them starting from the same point, we would get a function on the whole of $\re3$.
 
 It remains to see that this function satisfies $\veE = -\grad \phi$. To see this connect any two nearby points by a curve, $\gamma(s)$, 
  we then have,
@@ -376,7 +377,7 @@ Therefore,
 \[
 \grad \phi \cdot \frac{d\vex(s)_{\gamma}}{ds}(0) = -\veE(\vex(s))\cdot \frac{d\vex(s)_{\gamma}}{ds}(0).
 \]
-The fact that both, $\vex$ and $\delta \vex$ are arbitrary implies that the equality holds for any velocity vector and so we have that,
+The fact that both, $\vex$ and $\delta \vex$ are arbitrary implies that the equality holds for any velocity vector, and so we have that,
 
 \[
 \grad \phi(\vex) = - \veE(\vex),
@@ -411,7 +412,7 @@ the integration by parts needed to be performed to obtain the classical expressi
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 So far we have shown that given a system or distribution of charges in an
-isolated region of space we have a unique solution and we have an explicit
+isolated region of space we have a unique solution, and we have an explicit
 formula for it. One could think that now it is a question of just doing
 the integral for the given source. Unfortunately this is not so for in
 most cases we do not know where the charges are, for charges, if not
@@ -427,7 +428,7 @@ the charges would move in its interior until all electric field inside
 vanishes, that is, until all forces upon them vanish, which is in this case
 the equilibrium configuration. 
 
-So this problem can not be solved using the formulae we gave. Although it
+So this problem can not be solved using the formulas we gave. Although it
 will satisfy the equations! 
 
 
@@ -550,7 +551,7 @@ In the present case, \((\grad \phi)_{i} = 0 \) and so we have,
 \veE \; d^2 S = -4 \pi \int_{S} \sigma (\vex_{s}) \; d^2 S.
 \]
 
-Since the box was arbitrary we see that 
+Since the box was arbitrary, we see that 
 \(\hat{n} \cdot \veE \mid_{S} = 4 \pi \sigma \mid_{S}\). 
 Thus, the normal component of $\veE$, and so of
 $\grad \phi$, at the boundary of the box is given by the charge density
@@ -609,7 +610,7 @@ $c_{1}$ and $c_{2}$ two constants, and
 \int_{S} \hat{n} \cdot \grad \phi_{i} \; d^2 S = -4\pi q.
 \]
 % 
-Thus \(\varphi = \phi_{1} - \phi_{2}\)
+Thus, \(\varphi = \phi_{1} - \phi_{2}\)
 satisfies \(\varphi \mid_{s} = c = c_{1} - c_{2} , \int_{s} \hat{n} \cdot
 \grad \varphi = 0\) and \(\varphi(\vex) \to 0\) as \(\mid \vex \mid \to
 \infty\), and furthermore~\footnote{ Note that
@@ -652,15 +653,13 @@ and so
 \ejem{Conducting ball with charge Q}
 
 
-
-
-We are given a ball of radious $a$, say, and charge $Q$ and ask to find the potential 
+We are given a ball of radius $a$, say, and charge $Q$ and ask to find the potential 
 outside it. 
 
 
 
-We know that at the surface's ball the electric field must be must be normal to it.
-That is, taking the coordinates's origin at the center of the ball, it must be radial so, 
+We know that at the surface's ball the electric field must be normal to it.
+That is, taking the coordinates origin at the center of the ball, it must be radial so, 
 $\phi(\vex)|_{|\vex|=a} = \phi_0$, a constant.
 
 Thus the exterior problem is:
@@ -677,8 +676,9 @@ and it has a unique solution.
 The uniqueness of the solution and the symmetry of the problem imply the electric field
 is radial everywhere. Indeed, assume for contradiction that at some point $\vex_0$ it would
 not be radially pointing. Then performing a rotation which keeps $\vex_0$ fixed we would find another solution
-[for $R\veE(\vex_0)$ will then be different than $\veE(\vex_0)$]. But since the boundary conditions are not changed
-by a rotation the solution should not change and we  reach a contradiction.
+[for $R\veE(\vex_0)$ will then be different from $\veE(\vex_0)$]. 
+But since the boundary conditions are not changed
+by a rotation the solution should not change, and we  reach a contradiction.
 
 Thus, everywhere we must have $\phi(\vex) = \phi(r)$. But the only solution to Laplace's equation which only depend on the 
 radial coordinate are any linear combination of $\phi(r) = \phi_0$, a constant solution, and $\phi(r) = \frac{1}{r}$
@@ -690,7 +690,7 @@ To find the value for $c$ we must impose the condition on the total charge, name
  4\pi Q =   -\int_{S} \hat{n} \cdot \grad \phi \; d^2 S = -\int_{S} \partial_r(\frac{c}{r})|_{r=a} r^2 d^2 \Omega = 4\pi c
 \]
 %
-Thus the solution is $\phi(\vex) = \frac{Q}{r}$. and the value of the potential at the boundary is $\phi_0=\frac{Q}{a}$.
+Thus the solution is $\phi(\vex) = \frac{Q}{r}$, and the value of the potential at the boundary is $\phi_0=\frac{Q}{a}$.
 Notice that the relation among the potential and the charge is $Q\;=\;a \phi_0$ so the sphere capacity is $C=a$.
 
 
@@ -713,15 +713,13 @@ Notice that the relation among the potential and the charge is $Q\;=\;a \phi_0$ 
 $S$.}
 
 
-\ejer{ Find an example that shows that, even if $\phi$ is known everywhere
-outside a surface $S$, we do not know its value inside, nor can determine
-$\rho$ inside. This is particularly strange because if $\rho$ were an
+\ejer{ Find an example that shows that, even if $\phi$ is known everywhere outside a surface $S$, we do not know its value inside, nor can determine $\rho$ inside. 
+This is particularly strange because if $\rho$ were an
 analytic function, then $\phi$ would be analytic also, and so the
 knowledge of $\phi$ in an arbitrary open neighborhood of any point would
 determine completely $\phi$ everywhere.}
 
-\ejer{ Show that nevertheless some knowledge about $\rho$ inside $S$ we can
-obtain from the knowledge of $\phi$ at $S$, although indirectly. Hint: Use
+\ejer{ Show that nevertheless some knowledge about $\rho$ inside $S$ we can obtain from the knowledge of $\phi$ at $S$, although indirectly. Hint: Use
 Coulomb's Law.}
 
 
@@ -734,11 +732,11 @@ Coulomb's Law.}
 
 \subsection{The principle of superposition}
 
-Since Maxwell's equations are linear to any solution to the system one can add
+Since Maxwell's equations are linear, to any solution to the system one can add
 a homogeneous solution and obtain a new one (in general with different initial and
-boundary conditions). This is very helpfull! We illustrate this here:
+boundary conditions). This is very helpful! We illustrate this here:
 
-Supose we have the following configuration (see figure) of fixed charge density $\rho$, and
+Suppose we have the following configuration (see figure) of fixed charge density $\rho$, and
 conductors $\{S_i\}$, $i=1..N$, each with charges $\{Q_i\}$.
 Thus we are looking for a solution satisfying:
 
@@ -765,7 +763,8 @@ We then solve the following set of equations:
  \item $\Delta \phi_j = 0$ 
 \end{enumerate}
 %
-They also have unique solutions, $\phi(\vex)_i$. We now scale them by the constants $\phi_0^i$ so that they satisfy the required boundary conditions. Then
+They also have unique solutions, $\phi(\vex)_i$. We now scale them by the constants $\phi_0^i$ so that they satisfy the required boundary conditions. 
+Then,
 
 \[
  \phi(\vex) = \phi_I(\vex) + \sum_i \phi_0^i \phi_i(\vex) 
@@ -774,12 +773,12 @@ They also have unique solutions, $\phi(\vex)_i$. We now scale them by the consta
 satisfy the required boundary conditions for the first problem.
 Shortly we shall see how to do it when the total charges at each conductor is given.
 
-We could have also splitted the sources in simpler ones and solve a problem for each one of them
+We could have also split the sources in simpler ones and solve a problem for each one of them
 and then sum all of them together. This is also very handy in solving some problems.
 
 \ejer{Show using these techniques, and Gauss theorem the solution to the following situation: There are two infinite
 flat conducting slabs held parallel to each other at a distance $L$. 
-Each one of thickness $l_1$ and $l_2$ respectible and charges $q_1$ and $q_2$. 
+Each one of thickness $l_1$ and $l_2$ respectively and charges $q_1$ and $q_2$. 
 Show:
 
 \begin{itemize}
@@ -829,7 +828,7 @@ symmetry.
 
 If we pretend to continue the solution inside the sphere, then at the symmetry axis
 the equipotential surfaces can only become points or cross orthonormal to it.
-This suggest that we look there for a
+This suggests that we look there for a
 solution with point-like sources along the symmetry axis. We try with just
 one charge there, say at the point \(\vex_{q'}= (r', 0, 0)\). Then, the
 potential due to these two charges is:
@@ -881,7 +880,7 @@ solution to the problem outside the sphere is unique.
 What we have done is to mimic the effect of the surface charge density
 at the surface of the conducting sphere with a point-like source in its
 interior, by giving to it a special location and strength. 
-Indeed we can now use the formula \(+ 4 \pi \sigma = - \hat{n} \cdot \grad
+Indeed, we can now use the formula \(+ 4 \pi \sigma = - \hat{n} \cdot \grad
 \phi \mid_{S}\) to compute such distribution. 
 
 \ejer{Compute $\sigma$ using the formula above and check that 
@@ -903,8 +902,7 @@ namely
 F = \frac{- q^2 a}{ r \mid r - a^2/r \mid^2} = \frac{- q^2 r a }{(r^2 - a^2)^2} 
 \]
 
-\ejer{Use the principle of action-reaction to compute the total force
-exerted by the charge $q$ on the conducting sphere. 
+\ejer{Use the principle of action-reaction to compute the total force exerted by the charge $q$ on the conducting sphere. 
 Compare with the result obtained using Maxwell stress tensor.}
 
 
@@ -922,7 +920,7 @@ F  =  \frac{-q^2 a (a + \Delta x)}{((a + \Delta x)^2 - a^2)^2} = \frac{-
 q^2 a (a+ \Delta x)}{(2 a \Delta x + (\Delta x)^2)^2} \to \frac{- q^2}{4
 (\Delta x)^2}, 
 \]
-
+%
 \noindent
 that is the force exerted by $a$ charge of strength $q$ at a distance of $2
 \Delta x$ of the charge $q$. This is in fact the force exerted by an
@@ -1029,6 +1027,15 @@ This matrix, called the \index{capacities} \textbf{capacities} matrix, can only 
 distribution.
 
 \ejer{Show that this matrix in invertible by setting the problem of fixing the charges and finding the potentials.}
+
+\ejer{Show that the matrix is symmetric, that is, $C_{ij} = C_{ji}$. Hint: choose any pair of conductors,  say the $i-th$ and the $j-th$, solve the potential problem for the boundary conditions $\{V^i = 1, v^k = 0, k \neq i\}$ call that solution $\phi^i$. Do the same for the $j-th$ conductor and call the solution so obtained, $\phi^j$. 
+We then have, for the $j-th$ solution, 
+
+\begin{equation}
+C_{ik}V^k = C_{ij}V^j = C_{ij} = \frac{1}{4\pi} \int_{S_i} \hat{n} \cdot \grad \phi^j \; dS^2 = \frac{1}{4\pi} \int_{S_i} \phi^i \hat{n} \cdot \grad \phi^j \; dS^2,
+\end{equation}
+where in the last equality we have used that $\phi^i|_{S_i} = 1$. Find a similar formula for $C_{ji}$, subtract the first from the second and use the divergence theorem to convert the two surface integrals in a volume one. Finally show that the volume integral vanishes. 
+}
 
 
 

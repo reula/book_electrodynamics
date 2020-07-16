@@ -21,13 +21,13 @@ Recall that the equations satisfied by the stationary solutions are:
 We shall assume that  \( \rho (t, \vex) = \rho(\vex), \veJ (t, \vex) = \veJ (\vex)\) , with \(\grad \cdot \veJ (\vex) = 0\), are given.
 
 We already know how to solve the first pair of equations, so we now concentrate
-in the second pair, called the magnetostatic equations: 
+in the second pair, called the magnetostatics equations: 
 
 \begin{eqnarray}
 \grad \wedge \veB & = & \frac{4 \pi}{c} \veJ \label{MS1}\\
 \grad \cdot \veB & = & 0,  \label{MS2}
 \end{eqnarray}
-
+%
 \noindent
 where $\veJ (t, \vex) = \veJ (\vex)$, with $ \grad \cdot \veJ (\vex) = 0$, is given.
 
@@ -36,15 +36,15 @@ identity \(\grad \cdot (\grad \wedge \veV) = 0\) applied to the first
 equation above implies it.
 
 Notice that in contrast with the static equations the sources in this
-case have vectorial character and so they appear in the vectorial equation and not
+case have vectorial character, and so they appear in the vectorial equation and not
 in the scalar one as in the static case. 
 
-As in the electrostatic case our strategy shall be to first find a way to solve trivially the sourceless equation, in this case the scalar one,  and then
+As in the electrostatic case our strategy shall be to first find a way to solve trivially the source-less equation, in this case the scalar one,  and then
 concentrate in the other one. To do that we introduce the vector
-potential, $\veA$, that is assume the magnetic field is of the form \(\veB
+potential, $\veA$, that is, assume the magnetic field is of the form \(\veB
 = \grad \wedge \veA.\) 
 
-With this ansatz, then the second equation, the sourceless one, is
+With this ansatz, then the second equation, the source-less one, is
 identically satisfied, as follows from the vector calculus identity
 mentioned above. 
 The curl equation becomes now,
@@ -58,7 +58,7 @@ where we have used the vector calculus identity
 The above equation can not be considered a system of three equations, one
 for each component of $\veJ$, for three unknown, each component of $\veA$,
 for they are not independent equations. Indeed, if we take the divergence of the
-left hand side we get identically zero. In fact it is easy to see that the
+left-hand side we get identically zero. In fact, it is easy to see that the
 above equation does not determine uniquely $\veA$, for if $\veA$ is a
 solution for a given $\veJ$, then \(\veA' = \veA + \grad \lambda\) is
 also a solution, for any given smooth function $\lambda$, for 
@@ -66,7 +66,7 @@ also a solution, for any given smooth function $\lambda$, for
 \lambda) - \Delta \grad \lambda = 0\).
 
 The lack of uniqueness of $\veA$ does not affect the uniqueness of $\veB$
-as solutions to the magnetostatic equations, for 
+as solutions to the magnetostatics equations, for 
 \[
 \veB' = \grad \wedge \veA' = \grad \wedge \veA + \grad \wedge (\grad
 \lambda) = \grad \wedge \veA = \veB. 
@@ -84,20 +84,20 @@ In this case the equation for $\veA$ becomes,
 \label{eqn:Poisson_A}
 \Delta \veA (\vex) = - \frac{4 \pi}{c} \veJ (\vex), 
 \end{equation}
-
+%
 \noindent
-which, if we express the vectors in cartesian components, is a system of
+which, if we express the vectors in Cartesian components, is a system of
 three decoupled Poisson equations. In cases where this equation has a unique
 solution we obtain a unique vector potential \(\veA (\vex)\).
 
 Can one always find a gauge where  \(\grad \cdot \veA = 0\)? 
-The answer in most cases is affirmative, supose you have a solution in some other gauge, that is an
+The answer in most cases is affirmative, suppose you have a solution in some other gauge, that is a
 $\veA'$ such that its divergence is not zero, then one can solve 
 \(\Delta \lambda = -  \grad \cdot \veA'\) for some field $\lambda$ (provided $\grad \cdot \veA'$ decays sufficiently fast asymptotically),
 and so the new potential, 
 \(\veA = \veA' + \grad \lambda \)
 will have, 
-\(\grad \cdot \veA = \grad \cdot \veA' + \Delta \lambda = 0\) and so will be divergenceless.
+\(\grad \cdot \veA = \grad \cdot \veA' + \Delta \lambda = 0\) and so will be divergence-less
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -112,14 +112,14 @@ In particular for isolated systems we already know the solution to the above equ
 \veA (\vex) = \frac{1}{c} \int_{\re3} \frac{\veJ (\vey) d^{3}
 \vey}{| \vex - \vey|},
 \]
-{\it provided that $\veA$ and $\veJ$ are expressed in cartesian
+{\it provided that $\veA$ and $\veJ$ are expressed in Cartesian
 coordinates.} 
 
 \ejer{Show that $\veA$, as defined by the above integral, satisfies $\grad \cdot \veA = 0$.}
 
 
 
-But, do we get by this procedure all solution to the original magnetostatic
+But, do we get by this procedure all solution to the original magnetostatics
 equations?
 For isolated systems this is so, as the following theorem asserts: 
 
@@ -153,7 +153,7 @@ on the right and get,
 \[
 \Delta \delta \veB = 0.
 \]
-Expressed in cartesian coordinates this is a decoupled system of three
+Expressed in Cartesian coordinates this is a decoupled system of three
 Poisson equations and from their uniqueness, for the case that the magnetic field decays asymptotically, it follows that $\delta \veB
 = 0$.
 Thus, if we show that $\veB' := \grad \wedge \veA$ also satisfies the
@@ -283,7 +283,7 @@ contribution will come from the first non-null term, that is,
 & \equiv & \frac{\pi I a^2}{c r^3} ( - y \hat{e}_x + x \hat{e}_y) \\
 & \equiv & \frac{\vem \wedge \vex}{r^3},
 \end{eqnarray*}
-
+%
 \noindent
 with \(\vem := \frac{\pi a^2 I}{c} \hat{k} = (\mbox{Area of circular loop})
 \frac{I}{c} \hat{k}\). To this approximation the magnetic field is,
@@ -296,9 +296,9 @@ with \(\vem := \frac{\pi a^2 I}{c} \hat{k} = (\mbox{Area of circular loop})
 \vem}{r^3} - \frac{\vem}{r^3} \\
 & \equiv & \frac{- 3}{r^5} (\vem (\vex \cdot \vex) - \vex (\vex \cdot
 \vem)) + \frac{2 \vem}{r^3} \\
-& \equiv & \frac{3 (\hat{n} \cdot \vem) \hat{n} - \vem}{r^3}
+& \equiv & \frac{3 (\hat{n} \cdot \vem) \hat{n} - \vem}{r^3},
 \end{eqnarray*}
-
+%
 \noindent
 which in analogy with the electrostatic expression is called a magnetic
 dipole. 
@@ -306,7 +306,7 @@ dipole.
 
 \section{Boundary Conditions - Super conductors}
 
-In magnetostatics superconductors play a similar role to the one ordinary
+In magnetostatics, superconductors play a similar role to the one ordinary
 conductors play in electrostatics. For our purposes a superconductor
 can be defined as a body inside of which no magnetic field can be present.
 
@@ -361,8 +361,7 @@ that \(\veB = \grad \wedge \veA\) is the solution sought.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\ejem{Super conducting sphere of radius a in the presence of a constant
-magnetic field.}{
+\ejem{Super conducting sphere of radius a in the presence of a constant magnetic field.}{
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -390,7 +389,7 @@ This field has a vector potential given by
 \[
 \veA_{0} (\vex) = \frac{B_{0}}{2} (\hat{k} \wedge \vex),
 \]
-
+%
 indeed,
 \begin{eqnarray*}
 \grad \wedge \veA_{0} (\vex) & = & \frac{B_{0}}{2} \grad \wedge (\hat{k}
@@ -420,7 +419,7 @@ of them perpendicular to the $\hat{k}$ direction, these in turn would
 generate a vector potential, which as in the case of the single circular
 current loop, would have only component along the $\hat{e_{\varphi}}$ direction.
 %
-Thus the induced vector potential would have the form:
+Thus, the induced vector potential would have the form:
 \[
 \veA_{I} (\vex) = A_{I} (r, \theta) (\hat{k} \wedge \vex).
 \]
@@ -440,7 +439,7 @@ The other boundary condition then implies,
 \]
 but then \(A_{I} (a, \theta) = - \frac{B_{0}}{2}\), independent of
 $\theta$. 
-But we have already found a solution with these characteristics, namely
+But we have already found a solution with these characteristics, namely,
 
 \[
 \veA_{I} (\vex) = \frac{\vem \wedge \vex}{r^3},
@@ -451,7 +450,7 @@ The total solution is then,
 
 \[
 \veA (\vex) = (\hat{k} \wedge \vex) (\frac{B_{0}}{2} - \frac{B_{0} a^3}{2
-r^3}) 
+r^3}),
 \]
 and
 \[
@@ -476,7 +475,8 @@ B_{0} (\hat{k} \wedge \hat{n} - \frac{3}{2} (\hat{n} \cdot \hat{k})(\hat{n} \wed
 
 The problem on the last example can be also solved in the following alternative way. 
 Outside the sphere we are in vacuum and therefore we have \(\grad \wedge
-\veB = 0\). Therefore in that region there will also be an scalar
+\veB = 0\). 
+Therefore, in that region there will also be an scalar
 potential, \(\varphi_{m} (\vex)\), called the magnetic potential, such
 that, \(\veB = - \grad \varphi_{m}\). So now we must solve for
 \[
@@ -556,7 +556,7 @@ Indeed,
 \veE \cdot d \vel - \int_{\tilde{\gamma}} \veE \cdot d \vel \\
 & = & \oint_{\tilde{\gamma}^{- 1} \gamma} \veE \cdot d \vel,
 \end{eqnarray*}
-
+%
 \noindent
 where $\tilde{\gamma}^{-1}$ is the curve ``going backwards" of
 $\tilde{\gamma}$, i.e.  if $\tilde{\gamma}$ is given by \(\tilde{\vex}
@@ -569,6 +569,7 @@ Using Stokes theorem we then have,
 \phi_{\gamma} (\vex) - \phi_{\tilde{\gamma}} (\vex) = \int_{S} (\grad
 \wedge \veE) \cdot \hat{n}\;\; dS = 0,
 \]
+%
 where $S$ is any surface having as boundary the curve \(\tilde{\gamma}^{-
 1}\gamma \), [see figure], and we have used the electrostatic equation, \(\grad
 \wedge \veE = 0\).
@@ -587,16 +588,14 @@ where $S$ is any surface having as boundary the curve \(\tilde{\gamma}^{-
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
-\ejer{Choose families of curves which go along the three coordinate axis
-to show that \(\grad \phi = - \veE\).}
+\ejer{Choose families of curves which go along the three coordinate axis to show that \(\grad \phi = - \veE\).}
 
 
-Thus we conclude that the electrostatic potential is always well
-defined on $\re3$. On the contrary this is not the case for the magnetic
-potential, for, if we similarly define
+Thus, we conclude that the electrostatic potential is always well-defined on $\re3$. On the contrary this is not the case for the magnetic potential, for, if we similarly define
 \[
 \varphi_{m \gamma} (\vex) = - \int_{\gamma} \veB \cdot d  \vel,
 \]
+%
 then it is clear from the above argument that if currents are somewhere
 present, then the potential does depends on the loop. To see this consider
 the following current distribution,
@@ -637,10 +636,10 @@ that is, proportional to the total current along the loop.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-We consider now the idealization of an infinitly thin current loop,
+We consider now the idealization of an infinitely thin current loop,
 that is a \textbf{current line} o wire. If the current circulates along a closed 
 loop \(\gamma: [0, 1]\), given, say, by \(\vex (s): [0, 1] \to \real\) with $\vex(1)=\vex(0)$.
-Then a current density is a distribution given by
+Then a current density is a distribution given by:
 
 \[\veJ (\vex) = \int_{0}^{1} I \frac{d \vex (s)}{d s}  \delta
 (\vex - \vex (s))\;ds, 
@@ -649,8 +648,8 @@ Then a current density is a distribution given by
 where $I$ is a constant denoting the total current
 flowing along the loop, and $\frac{d \vex (s)}{d s}$ is the circulation velocity
 of the chosen parametrization of the curve. On the above expression only the tangency
-of that velocity is relevant, for one can see that the integral does not depends on the parametrization
-choosen to describe the curve.
+of that velocity is relevant, for one can see that the integral does not depend on the parametrization
+chosen to describe the curve.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -686,7 +685,7 @@ for all smooth functions $\varphi$ of compact support, but
 s = I \int^{1}_{0} \frac{d \varphi (\vex (s))}{d s} \;ds\\
 & = & I [\varphi (\vex (0)) - \varphi (\vex (1))] = 0,
 \end{eqnarray*}
-
+%
 \noindent
 since \(\vex(0) = \vex (1)\).
 
@@ -712,7 +711,7 @@ where we have defined \(d \vel = \frac{d \vex (s)}{d s} d s\).
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-Similarly 
+Similarly,
 \[
 \veB (\vex) = \grad \wedge \veA (\vex) = \frac{-I}{c} \oint_{\gamma}
 \frac{(\vex - \vey) \wedge d \vel}{|\vex - \vey|^{3}},
@@ -753,7 +752,7 @@ and so,
 & = & 
 	\frac{-I}{c} \grad_{\vex} [\int_{S} \hat{n} \cdot \grad_{\vey} (\frac{1}{|\vex - \vey|})\; dS]
 \end{eqnarray*}
-
+%
 \noindent
 where in the second step we have used that, 
 \(\Delta (\frac{1}{|\vex - \vey|}) = -4 \pi \delta (\vex - \vey)\), 
@@ -838,7 +837,7 @@ The above expression is just a short-hand for,
 and this distribution is not so wild that one can even apply to other distributions, in particular to surface distributions. Among surface distributions
 is $\hat{n}_S$ which has support just  on a smooth surface $S$ and there is its unit normal. When applied to a smooth compactly supported test
 vector $l^i$ it gives the flux of such a vector across $S$. 
-We claim that $J^i(\hat{n}_i) = I$ and so represents the integral flux of $\veJ$ accross $S$.
+We claim that $J^i(\hat{n}_i) = I$ and so represents the integral flux of $\veJ$ across $S$.
 To see this consider a thickening of the surface $S$ and the following distributional normal,
 
 \begin{equation}
@@ -850,7 +849,7 @@ To see this consider a thickening of the surface $S$ and the following distribut
                   \right.
 \end{equation}
 %
-where $r$ is the distance from $S$ into a neighborhood of it, and we are taking $\eps$ small enough so that that distance is well defined and smooth.  
+where $r$ is the distance from $S$ into a neighborhood of it, and we are taking $\eps$ small enough so that the distance is well-defined and smooth.  
 In the limit $\eps \to 0$ this gives a good integral representation of $\hat{n}_S$.
 
 But, 
@@ -859,7 +858,7 @@ J^i(\hat{n}^{\eps}_i) = \frac{I}{2\eps} \int_{s(\eps)_-}^{s(\eps)_+}  \frac{d \v
 \]
 %
 where $s(\eps)_{\pm}$ is the value of $s$ for which $r(\vex(s))=\eps$ before and after the loop goes into the region where $r<\eps$.
-If $\eps$ is small enough the relation $r=r(\vex(s))$ can be inverted and we can define $s(r)$, so after using $r$ as variable in the above
+If $\eps$ is small enough the relation $r=r(\vex(s))$ can be inverted, and we can define $s(r)$, so after using $r$ as variable in the above
 integral we get, 
 
 \[
@@ -878,8 +877,8 @@ Thus we can take the limit $\eps \to 0$ and get the correct result.
 The use of a magnetic potential allows to quickly conclude that,
 in the absence of an external field, for the superconducting sphere
 the only possible solution is $\veB \equiv 0$.
-Indeed, in this case the potential is well defined everywhere outside
-the sphere and so we have the problem,
+Indeed, in this case the potential is well-defined everywhere outside
+the sphere, and so we have the problem,
 
 \begin{eqnarray}
   \label{eq:mag_pot_sphere}
@@ -893,7 +892,7 @@ space outside the sphere, and assuming the fields decay at infinity we
 find
 that $\phi_m = cons$, and so that $\veB \equiv 0$.
 The same argument follows for any superconductor body whose topology
-implies that $\phi_m$ is well defined everywhere outside it.
+implies that $\phi_m$ is well-defined everywhere outside it.
 But this is true provided any closed loop outside the body can be
 continuously deformed to zero. Bodies with this property are called
 \index{simply connected} \textbf{simply connected}. 
@@ -901,12 +900,14 @@ What happens in the case of bodies which are not
 simply connected? As is the case of a superconducting ring?
 
 Physically it is reasonable that we can have configurations where a
-current of arbitrary total intensity flows along the ring. In fact we
-shall show latter how to build such a configuration. Thus we expect in
+current of arbitrary total intensity flows along the ring. 
+In fact, we
+shall show latter how to build such a configuration. 
+Thus, we expect in
 this case to have many non-trivial solutions.
 
 Mathematically we can look for these solutions in the following way:
-Since the magnetic potential will necessarily have discontinuities 
+Since the magnetic potential will necessarily have discontinuities, 
 --but we can choose where they are going to be-- we set the following
 boundary value problem (see figure):
 
@@ -981,16 +982,17 @@ But then,
     & - & \int_D \delta \phi^+ (\hat{n} \cdot \grad \delta \phi^+ 
                                - \hat{n} \cdot \grad \delta \phi^-)
     \;d^2\veS, \\
-    & = & \int_V |\grad \delta \phi|^2 \;d^3\vex.
+    & = & \int_V |\grad \delta \phi|^2 \;d^3\vex,
 \end{eqnarray}
 where in the third equality it was used that at the disk,
 $\delta \phi^+ = \delta \phi^-$, and in the fourth that at the disk
-both gradients were also the same and we have taken the normal to be the one incoming into the upper disk. 
+both gradients were also the same, and we have taken the normal to be the one incoming into the upper disk. 
 This shows that 
 $\grad \delta \phi = 0$, and since
 $\delta \phi \to 0$ as $|\vex| \to \infty$,
-we conclude $\delta \phi = 0$ everywhere. Thus the total current flow
-suffices to determine uniquely the solution.~\footnote{In fact one could have avoided this calculation since $\delta \phi$ is smooth at the disk surface and so we can extend the Gauss surface pass that surface and just wrap up the superconductor, but at that surface we just use $\hat{n} \cdot \grad \delta \phi|_S = 0$ to finish the argument.}
+we conclude $\delta \phi = 0$ everywhere. 
+Thus, the total current flow
+suffices to determine uniquely the solution.~\footnote{In fact one could have avoided this calculation since $\delta \phi$ is smooth at the disk surface, and so we can extend the Gauss surface pass that surface and just wrap up the superconductor, but at that surface we just use $\hat{n} \cdot \grad \delta \phi|_S = 0$ to finish the argument.}
 
 }
 
@@ -999,11 +1001,11 @@ suffices to determine uniquely the solution.~\footnote{In fact one could have av
 
 
 
-In electrostatics we saw that we could give either the potential $V$
+In electrostatics, we saw that we could give either the potential $V$
 or the total charge $Q$ on a conductor (or the corresponding arrays
 of potential or charges in the case of an array of conductors) and
 that --together with the geometry of the bodies-- would determine a
-unique solution. Does there exists in the case of superconductors
+unique solution. Does there exist in the case of superconductors
 another quantity  that one could specify and so determine a unique
 solution? 
 The answer is affirmative and the other quantity is the total 
@@ -1036,7 +1038,7 @@ Using that $\veB = \grad \wedge \veA$, and Stokes theorem we get,
 \end{figure}
 
 
-Notice that this can be take as an integral condition on the magnetic
+Notice that this can be taken as an integral condition on the magnetic
 field, and so it is, in some sense, like the condition that the integral
 of the normal to the electric field on the surface of a conductor is
 the total charge it contains. In fact, it is the total flux which is
@@ -1060,8 +1062,8 @@ calculation,
 Since the last integral is along the border of the superconductor and
 there $\veE$ can only have normal component. Since this calculation is
 valid for any one of the bodies it shows that the flux on each one of
-them is constant in time and so they will not change if we change the
-superconductors configuration.
+them is constant in time, and so they will not change if we change the
+superconductor configuration.
 
 This constancy is used to induce currents in superconductors, in
 particular in superconducting electromagnets: One takes a ring in its
@@ -1099,7 +1101,7 @@ geometrical configuration of the system.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
-\section{Multipolar expansion of the magnetostatic field}
+\section{Multipolar expansion of the magnetostatics field}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -1111,7 +1113,7 @@ Recall that for isolated systems of currents we have the formula,
 \veA (\vex) = \frac{1}{c} \int_{\re3} \frac{\veJ (\vey) }{| \vex - \vey|}\;d^{3} \vey,
 \]
 %
-valid in cartesian coordinates, 
+valid in Cartesian coordinates, 
 or contracting with an arbitrary constant vector $\vek$, 
 
 \[
@@ -1146,7 +1148,7 @@ But $\grad \cdot (\veJ (\vek \cdot \vex)) = (\vek \cdot \vex) \grad \cdot \veJ +
 %
 since the sources are assumed to have compact support. Thus, since $-\grad(\frac{1}{|\vex|}) = \frac{\hat{n}}{|\vex|^2}$, we have the very important fact that the magnetostatic field does not have any monopole contribution, that is, it decays one order (in $\frac{1}{r}$) faster than the electric field, as we go away from the sources.
 
-The divergence free property of $\veJ$ can also be used to write in a more trasparent way the subsequent terms in the series. To do that notice that in general,
+The divergence free property of $\veJ$ can also be used to write in a more transparent way the subsequent terms in the series. To do that, notice that in general,
 
 \[
  \grad \cdot (\veJ f) = f \grad \cdot \veJ + \veJ \cdot \grad f = \veJ \cdot \grad f.
@@ -1185,7 +1187,7 @@ and its density,
 \veM(\vex):=  -\frac{1}{2c}\veJ \wedge \vex
 \]
 %
-ussually called \textbf{magnetization} \index{magnetization}.
+usually called \textbf{magnetization} \index{magnetization}.
 
 The first non identically null term in the series is then,
 
@@ -1262,7 +1264,7 @@ and so,
  \vem = \frac{1}{2c} \sum_i q_i(\vex_i \wedge \vev_i).
 \]
 %
-If the charges have mass $m_i$ and therefore angular momentum 
+If the charges have mass $m_i$ and therefore angular momentum, 
 
 \[
  \veL_i = m_i(\vex_i \wedge \vev_i),
@@ -1281,7 +1283,7 @@ In the case of identical particles, or in the more general  case of particles wi
 \]
 %
 where $\veL$ is the total angular momentum of the system.
-This relation is called the giromagnetic momenta. It works well for even orbital electrons, if we do not take into account their intrinsic angular momentum or spin. For their intrinsic angular momentum this relation fails in the sense that the numerical factor (in the case above $\frac12$) takes another value.
+This relation is called the giro-magnetic momenta. It works well for even orbital electrons, if we do not take into account their intrinsic angular momentum or spin. For their intrinsic angular momentum this relation fails in the sense that the numerical factor (in the case above $\frac12$) takes another value.
 
 \end{document}
 

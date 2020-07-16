@@ -29,7 +29,7 @@ We shall them use
 that formula to obtain the general solution to Maxwell's equations.
 Second we shall define the energy of electromagnetic fields, and use its
 conservation in time to show that the solution obtained is the only
-solution with the prescribed values at $t=0$.
+one with the prescribed values at $t=0$.
 
 
 In the last part of the chapter we shall consider sources for Maxwell
@@ -74,7 +74,7 @@ They shall be called the {\bf evolution equations}.
 
 \item The other two are
 equations relating different space derivatives of the fields at the same 
-time, that is they constraint the possible value the electric and magnetic 
+time, that is they constrain the possible value the electric and magnetic 
 fields can have at
 any given time, and so shall be called the {\bf constraint equations}.
 
@@ -82,13 +82,12 @@ any given time, and so shall be called the {\bf constraint equations}.
 $(\veE_{2}, \veB_{2})$ are two solutions, then 
 $(\veE_1 + \alpha \veE_2, \veB_1 + \alpha \veB_2)$, where $\alpha$ 
 is any constant, is also a solution. 
-This property is very useful since it allows  to find
-complicated solutions as sum of simpler ones.
+This property is very useful since it allows finding complicated solutions as sum of simpler ones.
 
 \item There is an asymmetric under interchange of \(\veE\) and \(\veB\) on
 the evolution equations, [a sign difference between \ref{eq:Edot} and \ref{eq:Bdot}].
-This asymmetric on the evolution equations is crucial: Without it the
-equations would be inconsistent, not just because they would give a
+This asymmetric on the evolution equations is crucial: Without it they
+would be inconsistent, not just because they would give a
 different evolution than the one observed, but because they would -- for
 generic values of \(\veE\) and \(\veB\) at any given initial time -- give no
 evolution  at all! We shall come back to this point later in this chapter.
@@ -161,7 +160,7 @@ solution to the evolution equations corresponding to the given initial
 data, \(\veE (0, \vex)\) and \(\veB (0, \vex)\) and which depends continuously
 under arbitrary variations on that initial data. This argument is in general
 misleading, for in each step we must take spatial derivatives. 
-If we trace the formulae to the bare dependence on initial data we
+If we trace the formulas to the bare dependence on initial data we
 see that if we are taking \(n\) steps to reach \(T\), then the values of
 \(\veE\) and $\veB$ there depend on \(n\) space derivatives of the initial
 data. 
@@ -278,8 +277,7 @@ and furthermore;
 In the above formulae:
 
 \[
-M_{t} (f(\vex)) = \frac{1}{4 \pi} \int_{\Omega} f(\vex + t \hatn) d
-\Omega), 
+M_{t} (f(\vex)) = \frac{1}{4 \pi} \int_{\Omega} f(\vex + t \hatn)\; d\Omega, 
 \]
 where \(\Omega \)
 is the sphere of unit radius, that is, 
@@ -340,7 +338,7 @@ We see then that \(\veY\) satisfies the {\bf wave equation},
 \eeq   
 
 
-If we express \(\veY\) and the above equation in cartesian coordinates it is
+If we express \(\veY\) and the above equation in Cartesian coordinates it is
 easy to see that each individual component of \(\veY\), \(Y^{k}\), satisfies
 the scalar wave equation:
 
@@ -353,7 +351,7 @@ Y^{k} = 0,
 \]
 
 \noindent
-where by \(Y^{k}\) we are denoting the cartesian component of \(\veY\)
+where by \(Y^{k}\) we are denoting the Cartesian component of \(\veY\)
 along the axis, \(\vex^k\), and 
 
 \[
@@ -586,7 +584,7 @@ implies that any time derivative of a solution is also a solution.
 
 But any solution of the wave equation can be expressed in the above form, 
 since any two solutions which coincide and have the same time derivatives at $t=0$,
-necesarily also coincide in the whole space. We shall not proof that this statement, 
+necessarily also coincide in the whole space. We shall not proof that this statement, 
 since, although the proof is not difficult, it is very similar to the one we shall give for 
 Maxwell's equations,  and we shall not need it in what follows. 
 Notice that since all solutions have this form we can ``classify" 
@@ -663,7 +661,7 @@ The last term above is just an integral on a sphere of radius $t$ of the gradien
                           &=& \frac{1}{t^2} \int_0^t \Delta_x M_\tau(\tilde{\phi}(\vex)\; \tau^2\;  d\tau 
 \end{eqnarray}
 %
-where $B_t(\vex)$ is a ball of radius $t$ centered at $\vex$, in the second line we change to the Laplacian with respect to $\vex$ (just a coordinate change), and   in the tird line we had writen the integral in spherical coordinates. Finally we re-write the expression in terms of spherical means.
+where $B_t(\vex)$ is a ball of radius $t$ centered at $\vex$, in the second line we change to the Laplacian with respect to $\vex$ (just a coordinate change), and   in the third line we had written the integral in spherical coordinates. Finally we re-write the expression in terms of spherical means.
 Thus, multiplying by $t^2$ and taking a derivative we get,
 
 \[
@@ -706,7 +704,7 @@ has the general solution,
 with \(\phi(0, \vex) = \phi_{0}(\vex)\), \(\frac{\partial
 \phi}{\partial t}(t, \vex) \mid_{t=0} = \phi_{1}(\vex).\) 
 
-\ejer{Show that the inhomogeneous term can be re-writen, via a change of variables, 
+\ejer{Show that the inhomogeneous term can be re-written, via a change of variables, 
 as 
 
 \begin{equation}
@@ -740,41 +738,43 @@ with sources) wave equation with zero initial data.}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\textbf{Supplementary discussion}
+\textbf{Supplementary discussion: Duhamel's principle}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
-This above formula can be also deduced from what it is called Duhamel's principle. 
-This principle says that if you have an equation of the form, 
+The previous formula can be also deduced from what it is called \textsl{Duhamel's principle}. 
+This very general \textsl{principle} applies to the case when one has an equation of the form, 
 
 \[
 \frac{du}{dt} = A u,
 \]
 %
-where $u$ is a vector in some space and $A$ a linear operator independent of $t$, so that the solutions are of the form, 
+where $u$ is a vector in some space and $A$ a linear operator independent of $t$. 
+The solutions are then of the form, 
 \[
-u(t) = P^t_s (\phi(s)).
+u(t) = P^t_s (\phi(s))
 \]
 % 
-that is the unique solution with initial data $\phi(s)$ at time $t=s$. 
-So that, 
+That is, this is the unique solution with initial data $\phi(s)$ at time $t=s$,
+where the operator $P^t_s$ satisfies the equation, 
 \[
-\frac{d}{dt} P^t_s(\phi(s)) = A P^t_s(\phi(s)), \;\;\;\;\;\;\;\; \mbox{and} \;\;\;\;\;\;\;\;
+\frac{d}{dt} P^t_s(\phi(s)) = A P^t_s(\phi(s)), \;\;\;\;\;\;\;\; \mbox{with initial condition} \;\;\;\;\;\;\;\;
 P^t_t = id
 \]
 %
-Then the solution to,
+We can use this solution representation to find the solutions to the inhomogeneous equation,
 
 \[
 \frac{du}{dt} = A u + f,
 \]
 %
-with homogeneous initial data is,
+with homogeneous initial data. They are given by,
 
-\[
+\begin{equation}
+\label{eqn:Duhamel}
 v(t) = \int_0^t P^t_s (f(s))\; ds.
-\]
+\end{equation}
 %
 Indeed, 
 
@@ -980,7 +980,7 @@ B(t, \vex) & = & \veB_{1}(t,\vex) - \veB_{2}(t, \vex).
 Since Maxwell's equations are linear these differences are also a solution,
 and 
 \[
-\veE(t_{0}, \vex) = \veB(t_{0}, \vex) = 0
+\veE(t_{0}, \vex) = \veB(t_{0}, \vex) = 0.
 \]
 
 \noindent
@@ -1062,8 +1062,8 @@ energy.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \ejer{Give an argument, using the fact that the solutions propagate at finite
-speed to show,  first the if the initial data vanishes in, say, inside ball of radious R, 
-then after some interval $\delta t $ it vanishes in a ball of radious $R-c\delta t$,
+speed to show,  first the if the initial data vanishes in, say, inside ball of radius R, 
+then after some interval $\delta t $ it vanishes in a ball of radius $R-c\delta t$,
 and second that the requirement of the fields decaying at infinity of the previous result
 is superfluous.}
 
@@ -1257,7 +1257,7 @@ Thus if this relation between the charge density and the charge current
 is not satisfied, then there can not be solutions to Maxwell's equations.
 
 The continuity equation has a simple interpretation, it just says that 
-charge can not just disappear from a given volume, if it decreases there it has
+charge can not just disappear from a given volume, if it decreases there, it has
 to be because it leaves the boundaries of that volume as a current thought
 it boundaries. Indeed taking a fix volume, $V$, the total charge enclosed on
 it is,
@@ -1305,7 +1305,7 @@ asserts,
 \[
 \rho(t,\vex) = \rho_0(\vex) - \int_0^t \grad \cdot \veJ(\tilde{t},\vex) d\tilde{t}.
 \]
-This fact is sometimes usefull in constructing consistent sources for 
+This fact is sometimes useful in constructing consistent sources for 
 Maxwell's equations.
 
 
@@ -1469,6 +1469,8 @@ for all times.
 equation for \(\veE(t, \vex)\), using its constraint equation, and see that
 one arrives to the same results.}
 
+\ejer{Use Duhamel's formula, \ref{eqn:Duhamel}, and the homogeneous solution to Maxwell's equations (in terms of $\veE$, and $\veB$) to find the inhomogeneous solution directly.}
+
 \remark{ We see now that the solution has two different type of terms: One
 type only depends on the initial data, and are vacuum (homogeneous)
 solutions with the sought initial data. The other is a solution to the
@@ -1487,7 +1489,7 @@ $\Phi = \Phi_{{\veJ}}$.
 
 Even taking into account the discussion at the beginning of this section
 warning the reader that this type of sources are very special, it would
-seems we have made a big break through into Maxwell's theory and it would
+seem we have made a big break through into Maxwell's theory and it would
 only remain just to explicitly display the set \(ID(\rho_{0})\), which in
 fact can be done quite easily. 
 This is not so for various reasons:
@@ -1499,7 +1501,7 @@ the electromagnetic fields they generate or are acted upon from the
 outside. This includes all macroscopic media discussions. 
 
 \item The presence of sources brings into the problem different time and space
-scales. In general it is necessary to use some extra physical arguments to say in
+scales. In general, it is necessary to use some extra physical arguments to say in
 which scale the equations are to hold. We shall see this when we study
 continuous media. 
 
@@ -1509,7 +1511,7 @@ were taken into account, (something which probably could be done in a few
 years thanks to the ever growing computer power) it is very difficult to
 extract physically relevant information from general solutions, or
 \textsl{``tables of solutions"} as the computers would generate. 
-As we shall see in the following chapters Maxwell's equations have an incredible richness
+As we shall see in the following chapters, Maxwell's equations have an incredible richness
 which hardly could be extracted by these methods. 
 Such richness is best discovered by studying the equation (rather than the
 specific solutions), and by studying many simple solutions, which in turn

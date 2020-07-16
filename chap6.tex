@@ -21,8 +21,8 @@ called eigenfunctions, such that
 A U_{i} = \lambda_{i} U_{i}.
 \]
 
-In our examples $A$ was \(\frac{d^2}{d x^2}\) or \((1 - x^2) \frac{d^2}{d
-x^2} - 2 x \frac{d}{d x}\).
+In our examples $A$ was \(\frac{d^2}{d x^2}\), \((1 - x^2) \frac{d^2}{d
+x^2} - 2 x \frac{d}{d x}\), or the Laplacian on the sphere.
 
 $\bullet$ We found that solutions to the specific problems we had satisfied
 an orthogonality relation:
@@ -34,9 +34,10 @@ integral.
 
 In our examples,
 \begin{eqnarray*}
-< U_{i}, U_{j}>_{\frac{d^2}{d x^2}} & = & \int^{a}_{0} \bar{U_{i}} U_{j} d x, \\ 
+< U_{i}, U_{j}>_{\frac{d^2}{d x^2}} & = & \int^{a}_{0} \bar{U_{i}} U_{j} \; d x, \;\;\;\;\;\;\; U_j = \sin(\frac{2\pi j}{a})\\ 
 < U_{i}, U_{j}>_{(1 - x^2) \frac{d^2}{d x^2} - 2 x \frac{d}{d x}} & = &
-\int^1_{- 1} \bar{U_{i}} U_{j} d x.
+\int^1_{- 1} \bar{U_{i}} U_{j}\; d x, \;\;\;\;\;\;\; U_j = P_l(x)\\
+< U_{i}, U_{j}>_{S^2} & = & \int_{S^2} \bar{U_{i}} U_{j}\; d\Omega, \;\;\;\;\;\;\; U_j = Y_{lm}(\theta,\phi)
 \end{eqnarray*}
 
 $\bullet$ We found a large enough number of solution such that we could
@@ -45,7 +46,7 @@ examples we found the trigonometric functions, \(U_{n} (x) = \sin
 (\frac{\pi n x}{a})\), and the theory of Fourier Series granted us that
 using them we could expand an arbitrary continuous function in the interval
 $[0, a]$, provided it vanished on the extremes. In the second example the
-fact that we got polynomials of arbitrary order and Wierstrass
+fact that we got polynomials of arbitrary order and Weierstrass
 approximation theorem granted us similar expansions properties. 
 
 We shall see now that these three phenomena are deeply related, and are
@@ -72,7 +73,7 @@ or
 \[ 
 D_{\lambda} U = 0,
 \]
-with $D_{\lambda} := A - \lambda I$ where $A$ is the identity matrix.
+with $D_{\lambda} := A - \lambda I$ where $I$ is the identity matrix.
 Clearly eigenvectors are only determined up to a factor, if $U$ is one, so is $cU$, with the same eigenvalue.
 
 Using the fundamental theorem of
@@ -85,7 +86,7 @@ Now this determinant is a polynomial of degree $n$ in $\lambda$, and so we
 know it has at least one solution, $\lambda_0$. Thus we conclude:
 
 \textbf{\noindent There is at least one pair \((\lambda_{0}, U_{0})\) solution to the above
-eigenvalue - eigenvector problem.}
+eigenvalue -- eigenvector problem.}
 
 \vspace{.5cm}
 
@@ -95,12 +96,12 @@ U_{j})\). If \(\lambda_{i} \neq \lambda_{j}\), then
 \lambda_{j}) <U_{i}, U_{j}> = <A U_{i}, U_{j}> - <U_{i}, A U_{j}>
 \]
  and so
-for them to be orthogonal it is necessary that the right hand side
+for them to be orthogonal it is necessary that the right-hand side
 vanishes. This is automatically satisfied if \(<A U, V> = <U, A V>\), in
-that case we say that $A$ is \textbf{self adjoint}. Notice that this
-property depends on what scalar product we are taking, with the
-conventional one the self adjoint matrices are the symmetric ones. Most
-of the operators which appear in physics are selfadjoint, so we restrict
+that case we say that $A$ is \textbf{self-adjoint}. Notice that this
+property depends on what scalar product we are using, with the
+conventional one the self-adjoint matrices are the symmetric ones. Most
+of the operators which appear in physics are self-adjoint, so we restrict
 the discussion to them form now on.
 
 What happens if there are several eigenvectors with identical eigenvalues?
@@ -109,18 +110,19 @@ same
 $\lambda$ as eigenvalue. Then any linear combination of then is also an
 eigenvector with the same eigenvalue, indeed,
 \[
-A (\sum^{m}_{i = 1} C_{i} U_{i}) = \sum^{m}_{i = 1} C_i A U_i =
-\sum^{m}_{i = 1} C_i \lambda U_i = \lambda \sum^{m}_{i = 1} C_i U_i.
+A (\sum^{m}_{i = 1} c^{i} U_{i}) = \sum^{m}_{i = 1} c^i A U_i =
+\sum^{m}_{i = 1} c^i \lambda U_i = \lambda \sum^{m}_{i = 1} c^i U_i.
 \]
 
-Thus we can use the Gram - Schmidt procedure to get a orthonormal base for
-the subspace expanded by the original ones. Thus we conclude: The
-eigenvectors of an arbitrary selfadjoint matrix $A$, can be chosen to be
+Thus, we can use the Gram - Schmidt procedure to get a orthonormal base for
+the subspace expanded by the original ones. 
+Thus, we conclude: The
+eigenvectors of an arbitrary self-adjoint matrix $A$, can be chosen to be
 orthonormal. 
 
 We turn now to the question of completeness, namely whether the above set
-of eigenvectors suffices to expand any vector in $\ren$. In finite
-dimensions this is simple, we only must check that we have $n$ linearly
+of eigenvectors suffices to expand any vector in $\ren$. 
+In finite dimensions this is simple, we only must check that we have $n$ linearly
 independent eigenvectors. Again this is true if $A$ is self adjoint with
 respect to some scalar product, $<, >$.
 
@@ -130,8 +132,8 @@ f (U) = \frac{<U, A U>}{< U, U>}.
 \]
 
 Notice that, \(f (\sigma U) = f (U)\), for any \(\sigma \epsilon \real\), so
-we can think of this function as defined in the sphere in $\ren$, $S^n$.
-Since $S^n$ is compact and since $f$ is continuous there we know it must
+we can think of this function as defined in the unit sphere in $\ren$, $S^n$.
+Since $S^n$ is compact, and since $f$ is continuous there, we know it must
 reach its minimum at a point of $S^n$, say $U_{0}$. We call that minimum
 value $\lambda_0$, that is,
 \(\lambda_{0} := f (U_{0})\). 
@@ -139,8 +141,7 @@ value $\lambda_0$, that is,
 Since \(f (U_{0})\) is a minimum and $f$ is differentiable we must have
 that the derivative of $f$ at the point $U_0$, along any direction, must
 vanish. 
-
-So, defining \(U_{\lambda} = U_{0} + \lambda \delta U\), with $\delta U$ 
+Thus, defining \(U_{\lambda} = U_{0} + \lambda \delta U\), with $\delta U$ 
 an arbitrary vector we must have, 
 \begin{eqnarray*}
 0 = \frac{d}{d \lambda} f(U_{\lambda}) \mid_{\lambda = 0} & = &
@@ -152,17 +153,17 @@ U_{0}>^{2}} \\
 U, U_{0}>] \\
 & = & \frac{2}{<U_{0}, U_{0}>} <\delta U, A U_{0} - \lambda_{0} U_{0}>.
 \end{eqnarray*}
-
+%
 Since $\delta U$ is arbitrary we can take it to be \(\delta U = A U_{0} -
 \lambda_{0} U_{0}\) and then the positive definiteness of a scalar 
 product implies \(A U_{0} - \lambda_{0} U_{0} = 0\). 
-
-Thus we have found an eigenvector corresponding to the lower eigenvalue.
+%
+Thus, we have found an eigenvector corresponding to the lower eigenvalue.
 But now we consider the subspace of $\ren$ perpendicular $(w. r. t. <, >)$
 to \(U_{0}, H_{1} = \{ U_{0}\}^{\perp} = \{U\;|\; <U,U_0>=0\;\}\) and restrict $f$ to that space. Again
 $f$ takes value in the unit sphere on \(H_{1}, S^{n - 1},\) and reaches
 there its minimum value, $\lambda_1$, at some point $U_{1}$. 
-
+%
 Repeating the calculation as before we see that this vector $U_{1}$ is an
 eigenvector with eigenvalue \(\lambda_{1} = f (U_{1})\). 
 Repeating the above procedure with \(H_{2} = \{ U_{0}, U_{1}\}^{\perp},
@@ -171,35 +172,35 @@ set of $n$ orthonormal eigenvectors. Its linear independence implies that
 any vector $U$ can be written as linear combination of them,
 
 \[
-U = \sum^{n}_{i = 1} a_{i} U_{i}, 
+U = \sum^{n}_{i = 1} a^{i} U_{i}, 
 \]
 with
 \[
-a_{i} = < U_{i}, U >.
+a^{i} = < U_{i}, U >.
 \]
 
-\ejer{Find a $2 \times 2$ matrix where this is not true, namely a matrix which has only a single l.i. 
-eigenvector.}
+\ejer{Find a $2 \times 2$ matrix where this is not true, namely a matrix which has only a single l.i. eigenvector.}
 
 
 Alternative to the proof given above we have the following, which admits an easy generalization to infinite
 dimensional vector spaces:
 
-Let $(H,<,>)$ a vector space with scalar product, and $A: H \to H$ a linear map which is selfadjoint, $<V,AU> = <AV,U>$.
-Then their eigenvectors form  an ortonormal base which expands the space.
+Let $(H,<,>)$ a vector space with scalar product, and $A: H \to H$ a linear map which is self-adjoint, $<V,AU> = <AV,U>$.
+Then their eigenvectors form  an orthonormal base which expands the space.
 
 We have already seen that there is at least one eigenvector,
 
 \[
- AU_1 = \lambda_1 U_1
+ AU_0 = \lambda_0 U_0
 \]
 % 
-Consider the space $H_1 = \{V \in H, <V,U_1>=0\}$ that is the space of vectors perpendicular to $U_1$. This is a subspace of $H$ and
-$A:H_1 \to H_1$, indeed, \(<AV,U_1> = <V,AU_1> = \lambda_1<V,U_1>=0 \;\;\forall V \in H_1\).
-Thus, there exist an eigenvector-eigenvalue pair in this subspace, 
+Consider the space $H_0 = \{V \in H, <V,U_0>=0\}$ that is the space of all vectors perpendicular to $U_0$. 
+This is a subspace of $H$ and
+$A:H_0 \to H_0$, indeed, \(<AV,U_0> = <V,AU_0> = \lambda_0<V,U_0>=0 \;\;\forall V \in H_0\). Thus, $AV \in H_0$. 
+Therefore, by the same argument as above, there exist an eigenvector-eigenvalue pair in this subspace, 
 
 \[
- AU_2 = \lambda_2 U_2
+ AU_1 = \lambda_1 U_1.
 \]
 %
 Continuing that way we get a complete set of eigenvectors and eigenvalues pairs.
@@ -216,8 +217,9 @@ We turn now to the infinite dimensional case.
 
 Here we include the functions as a possible case of vectors in an infinite
 dimensional space, for we can think of a function as an infinite list of
-components, \(f (\vex)\), one for each point \(\vex\) of $\ren$. In this
-case it is natural to take as a scalar product an integral, the most common
+components, \(f (\vex)\), one for each point \(\vex\) of $\ren$. 
+Functions form vector spaces, for we can add them and multiply them for any real number. 
+In this case it is natural to take as a scalar product an integral, the most common
 being the $L^2$ scalar product,
 \[
 <f, g>_{L^2} = \int^{\infty}_{- \infty} f^{\star} g \; d x ,
@@ -232,23 +234,21 @@ exist vectors whose norm is infinite! So the first step is to exclude them
 from consideration: From now on we consider only classes of functions whose
 norms are finite $w. r. t.$ the scalar product under consideration. 
 
-
 There are other very important differences with the finite dimensional
-case but they are subtle and we shall not discuss them here. 
-
+case, but they are subtle, and we shall not discuss them here. 
 In the infinite dimensional case, linear differential operators can be
-taken as our $A$ operator in the eigenvalue - eigenfunction problem. $A$
-straight forward generalization of self adjoint operators follows.
+taken as our $A$ operator in the eigenvalue - eigenfunction problem. 
+A straight forward generalization to self adjoint operators follows.
 Repeating the proof of orthonormality we made for eigenvectors, we also
 obtain in this case the orthogonality of eigenfunctions as a consequence
-of selfadjointness of the operator under consideration. 
+of the selfadjointness of the operator under consideration. 
 
 We now turn to the problem of completeness of eigenfunctions. The first
-difference here is that since the expression
+difference here is that, since the expression
 \[
-f (x) = \sum^{\infty}_{l = 0} a_{l} U_{l} (x) 
+f (x) = \sum^{\infty}_{l = 0} a^{l} U_{l} (x) := \lim_{N \to \infty}\sum^{N}_{l = 0} a^{l} U_{l} (x),
 \]
-involves a limiting procedure, it is not well defined until we give the
+involves a limiting procedure, it is not well-defined until we give the
 norm with respect to which the limiting procedure holds. 
 
 There are at least two important norms which one should consider:
@@ -263,49 +263,49 @@ given by
 \]
 
 For this norm we say that the set \(\{U_{i}\}\) expands $f$ if given
-$\epsilon > 0$ there exists $N$, and $N$ coefficients \(\{C^{N}_{i} \}\;\;
+$\epsilon > 0$ there exists $N$, and $N$ coefficients \(\{c^{N}_{i} \}\;\;
 i=1...N \)
 such that 
 \[
-\parallel f - \sum^{N}_{i = 1} C^{N}_{i} U_{i} \parallel_{L^{2}} <
+\parallel f - \sum^{N}_{i = 1} c^{N}_{i} U_{i} \parallel_{L^{2}} <
 \epsilon 
 \]
 
 It is interesting to see what is the best choice of coefficients
-\(\{C^{N}_{i}\}\). Since the best choice would minimize the error, if we
-define \( C^{N}_{i}(\lambda) = C^{N}_{i} + \lambda \delta_{i}\) and take the
+\(\{c^{N}_{i}\}\). Since the best choice would minimize the error, if we
+define \( c^{N}_{i}(\lambda) = c^{N}_{i} + \lambda \delta_{i}\) and take the
 derivative of (for simplicity) the square of that error, it should vanish.
 
 \begin{eqnarray*}
-0 & = & \frac{d}{d \lambda} \parallel f - \sum^{N}_{i = 1} C^{N}_{i}(\lambda)
+0 & = & \frac{d}{d \lambda} \parallel f - \sum^{N}_{i = 1} c^{N}_{i}(\lambda)
 U_{i} \parallel^{2} \mid_{\lambda = 0} \\
 & = & \frac{d}{d \lambda} < f -
-\sum^{N}_{i =1} C^{N}_{i}(\lambda) U_{i}, f - \sum^{N}_{j = 1} C^{N}_{j}(\lambda)
+\sum^{N}_{i =1} c^{N}_{i}(\lambda) U_{i}, f - \sum^{N}_{j = 1} c^{N}_{j}(\lambda)
 U_{j} > \mid_{\lambda = 0} \\
 & = & 
 - \sum_{i = 1}^{N} \delta^{\star}_{i} <U_{i}, f - \sum^{N}_{j = 1}
-C^{N}_{j} U_{j}> - \sum^{N}_{j = 1} \delta_{j} <f - \sum^{N}_{i = 1} C^{N}_{i}
+c^{N}_{j} U_{j}> - \sum^{N}_{j = 1} \delta_{j} <f - \sum^{N}_{i = 1} c^{N}_{i}
 U_{i}, U_{j}> \\
 & = & 
-- \sum^{N}_{i = 1} \delta^{\star}_{i} (<U_{i}, f> -\; C^{N}_{i}) +
+- \sum^{N}_{i = 1} \delta^{\star}_{i} (<U_{i}, f> -\; c^{N}_{i}) +
 complex \;\;\; conjugate.
 \end{eqnarray*}
-since the $\delta_{i}$'s were arbitrary we conclude that \(C^{N}_{i} =
-C_i = < U_i, f>\) is the best choice.
+since the $\delta_{i}$'s were arbitrary we conclude that \(c^{N}_{i} =
+c_i = < U_i, f>\) is the best choice.
 
-Note then that in this case the best choice of coefficient does not depend
-on $N$, thus if we would have done the computation for a given $N$ and
+Note that in this case the best choice of coefficient does not depend
+on $N$, thus, if we had done the computation for a given $N$ and
 then needed to do it for a larger integer $N'$ we would have needed just to compute
-the extra coefficients, \(C_{N + 1} \ldots C_{N'}\).
+the extra coefficients, \(c_{N + 1} \ldots c_{N'}\).
 
 Note also that for this choice,
 \[
-\parallel f - \sum^{N}_{i = 1} C_i U_{i} \parallel^2 = \parallel f
-\parallel^{2}_{L^{2}} - \sum^{N}_{i = 1} \mid C_{i} \mid^{2},
+\parallel f - \sum^{N}_{i = 1} c_i U_{i} \parallel^2 = \parallel f
+\parallel^{2}_{L^{2}} - \sum^{N}_{i = 1} \mid c_{i} \mid^{2},
 \]
-and one can compute just the right hand side to estimate the error made.
+and one can compute just the right-hand side to estimate the error made.
 
-With this norm and assuming that:
+With this norm, and assuming that:
 
 \begin{itemize}
  \item $A$ is self adjoint $w. r. t.$ this norm.
@@ -326,7 +326,7 @@ $L^2$ norm is finite.
 \subsection{Point-wise Norm}
 
 In this case the distance between two functions $f (x)$ and $g (x)$ is
-given by
+given by,
 \[
 \parallel f (x) - g (x) \parallel_{0} := sup_{x \epsilon \real} \mid f (x) -
 g (x) \mid,
@@ -334,10 +334,10 @@ g (x) \mid,
 which is the distance which one is more used to.
 
 Here we shall say that $f (x)$ can be approximated by the set of functions
-\(\{ U_{i} \}\) constants if given any $\epsilon > 0$ there exists $N > 0$
-and constants $C^{N}_{i}$ such that
+\(\{ U_{i} \}\),if given any $\epsilon > 0$ there exists $N > 0$
+and constants $c^{N}_{i}$ such that
 \[
-\parallel f - \sum^{N}_{i = 1} C^{N}_{i} U_{i} \parallel_{0} < \epsilon.
+\parallel f - \sum^{N}_{i = 1} c^{N}_{i} U_{i} \parallel_{0} < \epsilon.
 \]
 
 In this norm is not so clear what the best choice of coefficients is, but
@@ -353,23 +353,24 @@ well approximated by eigenfunctions of self adjoint operators.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-One of our first results in electrostatics was the general solution to
-Poisson's equation for isolated systems,
+One of our first results in electrostatics was the general solution to Poisson's equation for isolated systems,
+
 \[
 \phi (\vex) = \int_{\re3} \frac{\rho (\vex')}{| \vex - \vex'|} \; d^3
 \vex'.
 \]
 
-We shall call \(\psi (\vex, \vex') = \frac{1}{| \vex - \vex'|}\) the
-Green function of the problem and notice that 
+We shall call \(\psi (\vex, \vex') = \frac{1}{| \vex - \vex'|}\) the Green function of the problem and notice that,
+
 \[
 \Delta \psi (\vex, \vex') = -4 \pi \delta (\vex - \vex').
 \]
 
+So, the function which one integrates to obtain de general solution is just the solution corresponding to a point source at point $\vex'$. Thus, if we know those solutions for all points where the sources can be, we can integrate and obtain the generic solution. 
 Can one find general solutions for other boundaries conditions, for
 instance and to fix ideas, for arbitrary distributions of charges in the
-presence of a conducting body? The answer is yes, and the machinery to
-find them is based in the following identity, called the second Green
+presence of a conducting body? 
+The answer is yes, and the machinery to find them is based in the following identity, called the second Green
 Identity: 
 \[
 \int_{V} (\psi \Delta \phi - \phi \Delta \psi)\; d^3 \vex = \oint_{\partial
@@ -378,8 +379,8 @@ V} [\psi \hat{n} \cdot \nabla \phi - \phi \hat{n} \nabla \psi] \; dS,
 which follows easily by integration by parts and application of Gauss
 theorem. 
 
-Taking \(\psi (\vex) = \psi (\vex, \vex')$ such that $\Delta_{\vex} \psi (\vex, \vex') = -4 \pi \delta (\vex - \vex')$ 
-[which is satisfied by any funcion of the form 
+Fixing $\vex'$, and taking \(\psi (\vex) = \psi (\vex, \vex')$ such that $\Delta_{\vex} \psi (\vex, \vex') = -4 \pi \delta (\vex - \vex')$ 
+[which is satisfied by any function of the form 
 \(\psi (\vex, \vex') = \frac{1}{| \vex - \vex'|} + F (x, x')\) 
 with 
 \(F (\vex, \vex')\) 
@@ -397,19 +398,16 @@ the second Green identity gives,
 (\vex) - \phi (\vex) \hat{n} \cdot \nabla \psi (\vex, \vex')] \; dS. 
 \end{eqnarray*}
 
-That is 
+That is,
 \[
 \phi (\vex') = \int_{V} \psi (\vex, \vex') \rho (\vex)\; d^3 \vex +
 \frac{1}{4 \pi} \oint_{\partial V}[\psi (\vex, \vex') \hat{n} \cdot \grad \phi (\vex) -
 \phi (\vex) \hat{n} \cdot \nabla \psi (\vex, \vex')]\; dS.
 \]
 
-Notice that this is not yet a formula for a solution, for it is still an
-equation, since \( \phi (\vex')\) appears in both sides of the
-expression. But we can transform it into a formula for a solution if we
+Notice that this is not yet a formula for a solution, for it is still an equation, since \( \phi (\vex')\) appears in both sides of the expression. But we can transform it into a formula for a solution if we
 choose conveniently $\psi (\vex, \vex') $, that is \(F (\vex, \vex')\) as to cancel, with the help of the 
-boundary conditions we want to impose on \(\phi (\vex)\), the boundary
-integrals. 
+boundary conditions we want to impose on \(\phi (\vex)\), the boundary integrals. 
 
 For instance, if we would want to give as a boundary condition the value
 of \(\phi (\vex)\) at \(\partial V, \phi (\vex) |_{\partial V} = f(\vex)\),
@@ -422,8 +420,7 @@ we would choose \(F (\vex, \vex')\) such that \(\psi (\vex, \vex')
 \]
 
 We call this function, \(\psi (\vex, \vex') \) the \underline{Green function of the
-Dirichlet problem} for $V$, and notice that it depends on $V$ and its
-boundary. 
+Dirichlet problem} for $V$, and notice that it depends on $V$ and its boundary. 
 
 Notice that this function satisfies:
 \begin{eqnarray*}
@@ -435,7 +432,7 @@ one at $\vex'$ with homogeneous boundary conditions.
 
 \ejer{Show that \(\psi (\vex, \vex')\) is unique.}
 
-In a similar way we can find other Green functions adapted to other
+Similarly, we can find other Green functions adapted to other
 boundary problems. 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -502,12 +499,12 @@ Indeed,
 For the Dirichlet Problem \(\psi (\vey, \vex) \mid_{\vey \epsilon \partial
 V} = 0 \), therefore the surface term vanishes and so the result follows. 
 It is clear that this is also true for the homogeneous Neumann problem.
-Had we have considered complex green functions, then the result would have 
+Had we had considered complex green functions, then the result would have 
 been, $\psi(\vex',\vex)=\bar{\psi}(\vex,\vex')$.
 
 We now return to the problem at hand. It is clear that it is convenient to
-write all expressions in spherical coordinates. We already know the expression for the 
-right hand side,
+write all expressions in spherical coordinates. 
+We already know the expression for the right-hand side,
 
 \begin{eqnarray}
   \delta (\vex - \vex')  
@@ -515,9 +512,6 @@ right hand side,
 &=&   \delta (r - r') \frac{1}{r^2}\sum^{\infty}_{l = 0}  \sum^{l}_{m = -l} Y_{l m} (\theta, \varphi) Y^{\star}_{l m} (\theta', \varphi')\nonumber \\
 &:=& \delta (r - r') \sigma(r,\theta,\theta', \varphi,\varphi'),
 \end{eqnarray}
-
-
-
 %
 where we can think of $\sigma(r,\theta,\theta', \varphi,\varphi')$ as a surface distribution.
 We also know the general expression for a solution to Laplace's equation, which will be valid
@@ -528,7 +522,7 @@ at all points where $\vex \neq \vex'$,
 \sum^{\infty}_{l = 0} \sum^{l}_{m = - l} [A_{lm} (r', \theta', \varphi')r^l + B_{lm} (r', \theta' \varphi') r^{-(l+1)}] Y_{l m} (\theta, \varphi). 
 \end{eqnarray*}
 %
-It will be discontinuous at $\vex = \vex'$, so we expect the solution to have a given form for for $r<r'$ and a different one for $r>r'$
+It will be discontinuous at $\vex = \vex'$, so we expect the solution to have a given form for $r<r'$ and a different one for $r>r'$
 Since $\psi(\vex, \vex')|_{r=a} = \psi(\vex, \vex')|_{r=b} = 0$ these expressions must be,
 
 \begin{eqnarray*}
@@ -576,7 +570,7 @@ So we must have,
 where 
 $\partial_r \psi(r,r',\theta,\theta', \varphi,\varphi')^{-(+)} = 
 lim_{r \nearrow r'}\partial_r \psi(r,r',\theta,\theta', \varphi,\varphi')  (lim_{r \searrow r'}\partial_r \psi(r,r',\theta,\theta', \varphi,\varphi'))$.
-After cancelling all the $(\theta,\varphi)$ angular part --using ortogonality of the spherical harmonics--  we get,
+After canceling all the $(\theta,\varphi)$ angular part --using orthogonality of the spherical harmonics--  we get,
 \begin{eqnarray*}
 & & lim_{r'\to r} E_{lm}(r', \theta', \varphi')  [(r'^l - \frac{b^{2l+1}}{r'^{l+1}})(lr^{l-1} + (l+1) \frac{a^{2l+1}}{r^{l+2}})
                       -(lr^{l-1} + (l+1) \frac{b^{2l+1}}{r^{l+2}})(r'^{l} - \frac{a^{2l+1}}{r'^{l+1}})  
@@ -625,7 +619,7 @@ There are  several limiting cases of interest:
 Y^{\star}_{l m} (\theta', \varphi') \\
 & = & \frac{1}{| \vex - \vex'|},
 \end{eqnarray*}
-
+%
 \noindent
 and we recuperate the Green function for isolated systems. 
 
@@ -642,13 +636,11 @@ and we recuperate the Green function for isolated systems.
 & = & 
 \frac{- b}{| \vex || \vex' - \frac{b^2 \vex}{| \vex |^{2}}|} + \frac{1}{| \vex - \vex'|},
 \end{eqnarray*}
-
+%
 \noindent
 which was the result already obtained by the method of images.
 
-\ejer{ Use the expansion of \(\frac{1}{| \vex - \vex'|}\) and the
-substitution \(r,r' \to r, b^2 \to r'\) and \(r < r'\) to check the
-last line in the above deduction.} 
+\ejer{ Use the expansion of \(\frac{1}{| \vex - \vex'|}\) and the substitution \(r,r' \to r, b^2 \to r'\) and \(r < r'\) to check the last line in the above deduction.} 
 
 \underline{Case 3:} ~a fixed, \(b \to \infty\), or exterior problem
 
@@ -681,9 +673,10 @@ It remains one boundary condition to be settled. One could imagine using it to s
 first derivatives equal at $r = r'$, but that can not be done, unless all
 boundary conditions are taken to be zero, for the only solution to the homogeneous
 equation with zero boundary conditions at $r = a$ and $r = b$ is the zero
-solution. The last parameter has to be chosen then to regulated the
+solution. 
+The last parameter has to be chosen then as to regulate the
 strength of the source of the equation, it sets the jump on first
-derivatives. See figure
+derivatives. See figure.
 
 
 \begin{figure}[htbp]
@@ -788,17 +781,20 @@ See figure.
 
 \[
 \phi (\vex) = \int_{V} \rho (\vex') \psi (\vex, \vex') d^3 \vex' =
-\frac{Q}{2 \pi} ( - 4 \pi) \sum^{\infty}_{l = 0} (\frac{1}{b} (\frac{ra}{b^2})^{l} - \frac{r^{l}_{<}}{r^{l + 1}_{>}})  P_{l} (\cos \theta) P_{l} (0).
+\frac{Q}{2 \pi} ( - 4 \pi) \sum^{\infty}_{l = 0} (\frac{1}{b} (\frac{ra}{b^2})^{l} - \frac{r^{l}_{<}}{r^{l + 1}_{>}})  P_{l} (\cos \theta) P_{l} (0),
 \]
 %
 with $r_{>} = \max \{ a,r \}$, $r_{<} = \min \{a,r\}$.
 
 But
 \[
- P_{l} (0) = \left\{  \begin{array}{ll}
-0                                           &  l \;\;\;\;    \mbox{odd} \\
-\frac{(- 1)^{l/2} (l - 1) !!}{2^{l/2} (l/2) !}  & l \;\;\;\;  \mbox{even} 
-\end{array} \right.
+ P_{l} (0) = 
+ \left\{  
+ 	\begin{array}{ll}
+		0  &  l \;\;\;\;    \mbox{odd} \\
+		\frac{(- 1)^{l/2} (l - 1) !!}{2^{l/2} (l/2) !}  & l \;\;\;\;  \mbox{even} 
+	\end{array} 
+ \right.
 \]
 so,
 \[
@@ -836,7 +832,7 @@ Using the Green function of the problem we obtain,
 \[
 \phi (\vex) = \frac{- Q}{b} \sum^{\infty}_{l = 0} [P_{l} (1) + P_{l}(-1)]
 P_{l} (\cos \theta) \int^{b}_{0} [\frac{1}{b} (\frac{r r'}{b^{2}})^{l}
-- \frac{r^{l}_{<}}{r^{l + 1}_{>}}] d r' 
+- \frac{r^{l}_{<}}{r^{l + 1}_{>}}] d r' .
 \]
 
 Let
@@ -907,7 +903,7 @@ B_x U_i (\vex) & = & 0 \;\;\;\;\;\;\mbox{in} \;\;\; \partial V.
 That is, the eigenvalue - eigenfunction problem for $A_x$ with the same
 boundary conditions as we want for the Green function.
 
-If $A_x$ is selfadjoint for these boundary conditions, then the set of
+If $A_x$ is self-adjoint for these boundary conditions, then the set of
 eigenfunctions, $\{U_i\}$ $i=0,\dots$ form a complete set and therefore the Green function, as a
 function of $\vex$, can be expanded as:
 \[
@@ -918,7 +914,8 @@ for some coefficients $a_i (\vex)$, but then
 A_x \psi (\vex, \vex') = - \sum^{\infty}_{i = 0} \lambda_{i} a_{i}
 (\vex') U_{i} (\vex) = - 4 \pi \delta (\vex - \vex').
 \]
-multiplying by $\veU_{j} (\vex)$, integrating over $V$ and using the
+%
+Multiplying by $\veU_{j} (\vex)$, integrating over $V$ and using the
 orthonormality relations for the $U_{j}'s$ we obtain:
 \[
 a_{j} (\vex') \lambda_{j} =  -4 \pi U^*_{j} (\vex')
@@ -929,9 +926,7 @@ and so
 (U^*_{j} (\vex') U_{j} (\vex)).
 \]
 
-\remark{For this formula to be valid the operator $A_x$ does not have to
-have an eigenfunction with zero eigenvalue for the required boundary
-conditions. 
+\remark{For this formula to be valid the operator $A_x$ does not have to have an eigenfunction with zero eigenvalue for the required boundary conditions. 
 If there is an eigenfunction $U_0$ with zero eigenvalue, then we can consider
 \[
 \psi (\vex, \vex') = 4 \pi \sum^{\infty}_{i = 1} \frac{U^*_{i} (\vex')
@@ -945,19 +940,17 @@ components along $U_0$, that is, sources such that:
 
 If this condition, called an \underline{obstruction}, is not satisfied,
 then there is no solution to the problem.
-Note also that solutions are now not unique, if $\phi$ is a solution to our problem, then $\phi + U_0$ is
-also a solution.
+Note also that solutions are now not unique, if $\phi$ is a solution to our problem, then $\phi + U_0$ is also a solution.
 }
 
 
 
-\remark{If the operator $A_x$ is selfadjoint for the boundary conditions
+\remark{If the operator $A_x$ is self-adjoint for the boundary conditions
 $B_x$, then if $U_i$ is an eigenfunction, so is $\bar{U}_i$, and both for the
 same real eigenvalue. This implies that $\psi (\vex, \vex')$ is real and
 so that \(\psi (\vex, \vex') = \psi (\vex', \vex)\).}
 
-\remark{For most selfadjoint operators in compact sets the set of eigenvalues do not accumulate around any finite value and so 
-the number of obstructions are finite.}
+\remark{For most self-adjoint operators in compact sets the set of eigenvalues do not accumulate around any finite value and so the number of obstructions are finite.}
  
 
 \ejer{Analyze the obstruction for the Neumann problem $\Delta \phi = -4\pi \rho$
@@ -976,7 +969,7 @@ where $Q$ is the total charge,
  Q := \int_{V} \rho(\vex)\; d^3\vex.
 \]
 %
-Thus there can only be a solution when,
+Thus, there can only be a solution when,
 
 \begin{equation}
 \label{eqn:integrability_condition}
@@ -990,12 +983,12 @@ How do we see this form our construction? The problem,
 %
 has a eigenfunction with zero eigenvalue, $U_0 = 1/\sqrt{vol(V)}$. 
 This is the unique one, indeed assume $U$ is an eigenfunction with zero eigenvector, then  $\Delta U = 0$, so, integrating
-over the volumen $U\delta U$, integrating by parts, and using the boundary condition we find that $\grad U =0$ from which we
+over the volume $U\delta U$, integrating by parts, and using the boundary condition we find that $\grad U =0$ from which we
 conclude that $U$ is constant.
 
-Thus the obstruction is that 
+Thus, the obstruction is that 
 \[
- \int_V \rho U_0 = \frac{Q}{\sqrt{vol(V)}} = 0
+ \int_V \rho\; U_0 = \frac{Q}{\sqrt{vol(V)}} = 0
 \]
 %
 for the homogeneous boundary condition.
@@ -1011,7 +1004,8 @@ Thus we have now the homogeneous problem,
 \end{eqnarray}
 %
 So we can apply our Green's function construction.
-Indeed if (\ref{eqn:integrability_condition}) holds, then 
+Indeed, if (\ref{eqn:integrability_condition}) holds, then
+
 \[
  \int_V \tilde{\rho} \; d^3\vex = 0.
 \]
@@ -1024,13 +1018,13 @@ For those pairs $(\rho,g)$ the solution will be given by,
                    &=& \int_V \psi(\vex,\vex') (\rho(\vex') + \frac{1}{4\pi}\Delta \tilde{\phi}) \; d^3\vex' \nonumber \\
                    &=& \int_V \psi(\vex,\vex') \rho(\vex') + \frac{1}{4\pi}\Delta \psi(\vex,\vex') \tilde{\phi} \; d^3\vex' %\nonumber \\
                    %& & 
-                      + \frac{1}{4\pi} \oint_{\partial V} [\psi\; \hat{n}\cdot \grad \tilde{\phi} - \tilde{\phi}\; \hat{n}\cdot \grad \psi] \; d^2S \nonumber \\
+                      + \frac{1}{4\pi} \oint_{\partial V} [\psi \; \hat{n}\cdot \grad \tilde{\phi} - \tilde{\phi} \; \hat{n}\cdot \grad \psi] \; d^2S \nonumber \\
                    &=&  \int_V \psi(\vex,\vex') \rho(\vex') - \tilde{\phi}(\vex) 
                     + \frac{1}{4\pi} \oint_{\partial V} \psi\hat{n}\cdot \grad \tilde{\phi}  \;d^2S
 \end{eqnarray}
 %
 where in the second and the last line we have used the properties of Green's functions, and on the third Green's identity.
-Thus we reach to the known expression for this class of problems, but knowing that it is only valid when the integrability condition 
+Thus, we reach to the known expression for this class of problems, but knowing that it is only valid when the integrability condition 
 (\ref{eqn:integrability_condition}) is satisfied.
 
 If the condition is not satisfied, the above expression will give some function, but it will not satisfy the equations for the $\rho$ and $g$ given, 

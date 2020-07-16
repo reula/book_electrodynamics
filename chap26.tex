@@ -46,7 +46,7 @@ In this region the electromagnetic field will satisfy Maxwell vacuum equations,
 \end{figure}
 
 
-In the approximation were the conductor is perfect (something which depends on the frequency of the waves, but that here we assume
+In the approximation where the conductor is perfect (something which depends on the frequency of the waves, but that here we assume
 valid for all frequencies) we have that at the boundary the electric field must be perpendicular to it,
 
 \beq
@@ -65,8 +65,8 @@ We add to it equation \ref{eq:divE-RC_WG}. Given as initial data, $\veE(0,\vex)=
 Once the electric field is computed, the magnetic field is obtained
 by integrating in time equation \ref{eq:Bdot-RC_WG} with arbitrary initial conditions  $\veB=\veG$ satisfying \ref{eq:divB-RC_WG}.
 
-We shall not prove this assertion, but it follows from the fact that with this boundary conditions the electromagnetic energy inside de cavity is conserved (the Poynting vector is tangent to the surface).
-The applied boundary condition can be expressed as the condition that the normal to the surface outgoing plane waves are equal to the normal incoming plane waves (normal reflexion) and this is an admissible boundary condition from the point of view of the mathematical theory behind this assertion.
+We shall not prove this assertion, but it follows from the fact that with this boundary conditions the electromagnetic energy inside the cavity is conserved (the Poynting vector is tangent to the surface).
+The applied boundary condition can be expressed as the condition that the normal to the surface outgoing plane waves are equal to the normal incoming plane waves (normal reflection) and this is an admissible boundary condition from the point of view of the mathematical theory behind this assertion.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -94,12 +94,11 @@ We need to solve then the following eigenvalue-eigenfunctions system,
  \hat{n} \wedge \veE_{\omega} |_{\partial V} &=& 0
 \eeqarr
 
-Note that the divergence equations are consisten with the first two equations.
+Note that the divergence equations are consistent with the first two equations.
 
 We now assert:
 \textsl{
-There is a  countable, and infinite set of real frequencies, $\{\omega_i\}, \;\; i=0..\infty$ for which this system of equations has solutions $(\veE^{l_i}_{\omega_i},\veB^{l_i}_{\omega_i})$, 
-the $l_i$ supra-index meaning that in general there will be two solutions for each $\omega_i$. 
+There is a  countable, and infinite set of real frequencies, $\{\omega_i\}, \;\; i=0..\infty$, for which this system of equations has solutions $(\veE^{l_i}_{\omega_i},\veB^{l_i}_{\omega_i})$, the $l_i$ supra-index meaning that in general there will be two solutions for each $\omega_i$. 
 Given an arbitrary initial data set $(\veE_0(\vex),\veB_0(\vex)$, satisfying $\grad \cdot E_0=0$, $\grad \cdot B_0=0$, and the boundary condition, \ref{eqn:boundary-condition-RC_WG}, the resulting solution can be expressed 
 as a linear combination of the above monochromatic solutions.
 }
@@ -155,7 +154,7 @@ i \oint_{\partial V} \hat{n} \cdot [\bar{\veE}_2 \wedge \veB_1 + \veE_1 \wedge \
 \langle \fve{A}(\veE_2,\veB_2), (\veE_1,\veB_1) \rangle.
 \end{eqnarray}
 %
-where in the last step we have used the boundary condition.
+Where, in the last step, we have used the boundary condition.
 
 
 
@@ -196,7 +195,7 @@ where in the last step we have used the boundary condition.
 % where the divergence free condition has been traded by an extra boundary value condition which ensures it through the equations.
 %  
 
-Alternatively we can take the curl of \ref{eq:CR:curlE} and use \ref{eq:CR:curlB} to get, 
+Alternatively we can take the curl of \ref{eq:CR:curlE}, and use \ref{eq:CR:curlB}, to get, 
 
 \beqarr
 \grad \wedge ( \grad \wedge \veE_{\omega}) &=& \omega^2 \veE   \label{eq:CR:curlcurlE} \\
@@ -301,7 +300,7 @@ Since
 we see that it is real and there are a countable infinite number of them. For each vector $\vek_{lmn}$ there are at most two linearly independent solutions for we have also to satisfy \ref{eqn:div-cond-RC-WG}. 
 To do that we can choose, for instance, any two vectors perpendicular to $\vek_{lmn}$,  
 except for the case where one of the integers vanish, in that case the vector direction is completely determined. 
-For instance if $l=0$ then the vector is 
+For instance if $l=0$ then the vector is:
 
 \beq
 (E^1 \sin(k_y y) \sin(k_z z), 0, 0).
@@ -310,7 +309,7 @@ For instance if $l=0$ then the vector is
 In the general case it is simple to take these two vectors to be also perpendicular among each other, we shall call them $\veE_{lmn}^{+}$ and $\veE_{lmn}^{-}$.~\footnote{Actually is better to choose a complex vector, $\veE^{+} + i\veE^{-}$ for performing calculations.}
 
 Notice that all these eigenfunctions are orthogonal among each others (in the square integral norm) and one can show that they form a complete set.
-Thus the general solution can be written in terms of them,
+Thus, the general solution can be written in terms of them,
 
 \beq
 \veE(t,\vex) = \sum_{l,n,m} [
@@ -318,7 +317,8 @@ Thus the general solution can be written in terms of them,
 	(C^{+-}_{lmn} e^{i\omega_{lmn}t} + C^{--}_{lmn}e^{-i\omega_{lmn}t})\veE^{-}_{lmn}(\vex)]
 \eeq   
 %
-Notice that these are all standing waves, namely waves which do not propagate, their nodes remain at fixed points in space. Nevertheless they can describe 
+Notice that these are all standing waves, namely waves which do not propagate, their nodes remain at fixed points in space. 
+Nevertheless, they can describe 
 general solutions which can travel along the cavity bouncing off their walls. 
 
 \ejer{Check that given initial data $(\veE_0,\veB_0)$ satisfying the constraint equations we can construct a solution.  Find the explicit values for $C^{\pm\pm}_{lmn}$.} 
@@ -332,10 +332,10 @@ general solutions which can travel along the cavity bouncing off their walls.
 \]
 
 Hint: use $-i\omega \veB_{\omega} = \grad \wedge \veE_{\omega}$ and then $\frac{\omega^2}{c^2} \veE_{\omega} + \Delta \veE_{\omega} = 0$.
-This is a type of energy equipartition theorem. 
+This is a type of energy-equipartition theorem. 
 }
 
-%\subsection{Cilindrical Resonant Cavity}
+%\subsection{Cylindrical Resonant Cavity}
 
 
 
@@ -379,8 +379,8 @@ with,
 k^2:= \frac{\omega^2}{c^2} - k_z^2,
 \eeq
 %
-where $\Delta_{\Sigma}:= \partial_x^2 + \partial_y^2$ is the two dimensional Laplacian in the guide section, $\Sigma$.
-We recall that not all components are independent since the divergence of the both fields must vanish and we have the evolution equations which give one of the field
+where $\Delta_{\Sigma}:= \partial_x^2 + \partial_y^2$ is the two-dimensional Laplacian in the guide section, $\Sigma$.
+We recall that not all components are independent since the divergence of the both fields must vanish, and we have the evolution equations which give one of the field
 by time integration when the other is known.
 
 
@@ -471,7 +471,7 @@ in the guide section. Since we are assuming the conductor is perfect at its boun
 Thus, the boundary condition implies that on each connected component of the boundary,
 
 \beq
-\phi|_{\Sigma_i} = \phi_{i} = const.
+\phi|_{\Sigma_i} = \phi_{i} = cons
 \eeq
 %
 From the uniqueness of solutions to the Laplace equations we see that in order to have nontrivial solutions we need at
@@ -523,14 +523,14 @@ that is,
 \partial_y E_z = [ik_z + i\frac{\omega}{c}(\frac{-\omega}{k_zc})]E_y = ik_z[1-\frac{\omega^2}{c^2k_z^2}]E_y = \frac{k^2}{ik_z}E_y.
 \eeq 
 %
-If $k^2=0$ then $\partial_y E_z=0$ and the boundary condition $E_z|_{\Sigma}=0$ implies $E_z=0$ in the whole section and we are back to Case 1. 
-So we consider $k^2 \neq 0$. In this case then $E_y$ is completely determined buy $E_z$, 
+If $k^2=0$ then $\partial_y E_z=0$ and the boundary condition $E_z|_{\Sigma}=0$ implies $E_z=0$ in the whole section, and we are back to Case 1. 
+So we consider $k^2 \neq 0$. In this case then $E_y$ is completely determined by $E_z$, 
 
 \beq 
 E_y = \frac{ik_z}{k^2} \partial_y E_z
 \eeq
 
-Similarly we obtain, 
+Similarly, we obtain, 
 
 \beq
 E_x = \frac{ik_z}{k^2} \partial_x E_z
@@ -543,7 +543,7 @@ So,
 \eeq 
 %
 %
-where the label $\Sigma$ means projection into the two dimensional section $\Sigma$.
+where the label $\Sigma$ means projection into the two-dimensional section $\Sigma$.
 
 
 The other equations are identical as those in Case 1, so we get, 
@@ -603,14 +603,16 @@ Multiplying both sides of \ref{eqn:eigenvalue_CR-WG} by $-E_z$ and integrating o
                                      &\geq 0 \nonumber.
 \eeqarr
 %
-Thus $k^2 \geq 0$. The case $k^2=0$ reduces to the Case 1, for the above equation implies $\grad E_z=0$ and then the boundary condition implies $E_z=0$. Thus, we take $k^2>0$, thus $k$ is real and we have traveling waves. We also have,
+Thus, $k^2 \geq 0$. The case $k^2=0$ reduces to the Case 1, for the above equation implies $\grad E_z=0$ and then the boundary condition implies $E_z=0$. Thus, we take $k^2>0$, thus $k$ is real, and we have traveling waves. 
+We also have,
 
 \beq 
 \frac{\omega^2}{c^2} = k^2 + k_z^2 > k_z^2,
 \eeq 
 %
-so the phase speed of these waves, $v_{p}:=\frac{\omega}{k_{z}}$, is greater than $c$. Nevertheless the group velocity, $\frac{d\omega}{dk_z} =  \frac{c^2k_z}{\omega} \leq c$. 
-Since the eigenvalues are numerable and they can at most accumulate at infinity, there is a minimal one,
+so the phase speed of these waves, $v_{p}:=\frac{\omega}{k_{z}}$, is greater than $c$. 
+Nevertheless, the group velocity, $\frac{d\omega}{dk_z} =  \frac{c^2k_z}{\omega} \leq c$. 
+Since the eigenvalues are numerable, and they can at most accumulate at infinity, there is a minimal one,
 $k_{min} \approx \frac{1}{L}$ where $L$ is the maximal transversal length of $\Sigma$, and therefore a minimal frequency, $\omega_{min} = k_{min} c$ bellow which 
 there can not be transmission of TM waves.
 
@@ -661,7 +663,7 @@ Since $\hat{n}\cdot \hat{k} = 0$ we see that we can satisfy both boundary condit
 \]
 %
 In this case we also have an infinite number of wave modes. 
-They are obviously different than those found on the other cases.
+They are obviously different from those found on the other cases.
 
 \ejer{By an argument similar to the one employed for the TM waves, see that $k^2\geq 0$.}
  
@@ -744,7 +746,7 @@ k_z = \pi n / z_0.
 % 
 So, as expected, we get only discrete modes.
 
-We can now analyse each case:
+We can now analyze each case:
 
 %%%%%%%%%%%%%%
 
@@ -787,7 +789,7 @@ E_z^{ni}(t,\vex) = E_z^i (x,y) e^{i \omega_{ni}t} \sin(\frac{\pi n z}{z_0}).
 
 %%%%%%%%%%%%%%
 
-In this case we must make sure $E_z$ vanishes at the boundary. We solve \ref{eqn:eigenvalue_CR-WG-B} with Neumann homogeneous boundary conditions, since $B_z=0$~\footnote{One could consider $B_z=const.$ at the extremes, but this just generates the trivial solution.} at the extremes would mean $E_{\Sigma} = 0$ there we again use the same $k_z$ as in the other cases and the same form for the standing waves.
+In this case we must make sure $E_z$ vanishes at the boundary. We solve \ref{eqn:eigenvalue_CR-WG-B} with Neumann homogeneous boundary conditions, since $B_z=0$~\footnote{One could consider $B_z=cons$ at the extremes, but this just generates the trivial solution.} at the extremes would mean $E_{\Sigma} = 0$ there. We again use the same $k_z$ as in the other cases and obtain the same form for the standing waves.
 
 
 \ejer{Check that all these modes are present are the same as those we found for the case of the cubical resonant cavity.}

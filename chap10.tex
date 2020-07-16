@@ -7,25 +7,23 @@
 \chapter{Magnetic Materials}
 \label{Magnetic_Materials}
 
-In this chapter we treat macroscopics fields resulting from averages upon
+In this chapter we treat macroscopic fields resulting from averages upon
 materials which interact with magnetic fields producing changes which can 
 be accounted by defining new averaged fields and a constitutive relation 
 among them.
 
-As in the treatment of macroscopic fields on electrically suceptible materials 
+As in the treatment of macroscopic fields on electrically susceptible materials 
 we start with the microscopic equations,
 
 \begin{eqnarray}
  \grad \wedge \veB &=& \frac{4\pi}{c} \veJ \\
- \grad \cdot \veB &=& 0
+ \grad \cdot \veB &=& 0,
 \end{eqnarray}
 %
-and take averages, since them conmute with derivatives the only efect on the equations is
+and take averages, since them commute with derivatives the only effect on the equations is
 to change the sources, in this case the currents. We won't go into the details of that calculation
 for two reasons, first because the one that can be done it is very similar to the one performed for
-dielectrics, second because in magnetic materials most of the efect is quantum in nature, basically
-due to the presence of spins on electrons and orbitals which get only discrete values and all of then
-nonvanishing, thus, having an influence even in the absense of external fields.
+dielectrics, second because in magnetic materials most of the effect is quantum in nature, basically due to the presence of spins on electrons and orbitals which get only discrete values, and all of them non-vanishing, thus, having an influence even in the absence of external fields.
 
 On making the calculations one obtains to first order on the field strength,
 
@@ -47,12 +45,12 @@ given by:
  \vem \cdot \vek = \frac{I}{2c} \oint (\vex \wedge d\vel) \cdot \vek = \frac{I}{c} Area_k,
 \end{equation}
 %
-where $Area_k =$ proyected area of current loop on the plane normal to $\vek$
+where $Area_k =$ projected area of current loop on the plane normal to $\vek$
 
 It is convenient to define a new field,
 
 \begin{equation}
- \veH \equiv \veB - 4\pi \veM
+ \veH \equiv \veB - 4\pi \veM,
 \end{equation}
 %
 and write the equations as:
@@ -63,7 +61,7 @@ and write the equations as:
  \grad \cdot \veB &=& 0
 \end{eqnarray}
 %
-where we have droped the average indicator.
+where we have dropped the average indicator.
 
 To solve the system we need a constitutive relation between $\veH$ and $\veB$.
 In practice there are two types of relations which are good at describing many interesting
@@ -76,8 +74,8 @@ situations:
 
 The first relation applies to normal materials and is only valid for small values of the fields,
 the second has a saturation range, which is expected of many materials but also has two more special
-features, one is that gives a noncero value for $\veB$ even when there is no $\veH$, that is, it describe
-magnets. The other is that it is not a single valued function, the value of $\veB$ depends on the history
+features, one is that gives a nonzero value for $\veB$ even when there is no $\veH$, that is, it describes magnets. 
+The other is that it is not a single valued function, the value of $\veB$ depends on the history
 of the material.
 
 
@@ -97,7 +95,7 @@ of the material.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-We shall assume now we are at an interface bewteen two materials of different magnetic properties.
+We shall assume now we are at an interface between two materials of different magnetic properties.
 From similar arguments as the ones used for dielectrics, using Gauss theorem in a pill box on the interface
 and Stokes theorem on a loop also at the interface, using the equations above (\ref{eqn:HB}) we get,
 
@@ -106,8 +104,8 @@ and Stokes theorem on a loop also at the interface, using the equations above (\
  (\veH_2 - \veH_1) \wedge \hat{n}|_S = \frac{4\pi}{c} \vek_l
 \end{eqnarray}
 %
-where $\vek_l$ is a possible free current on the interface. We see that the normal component of $\veB$ is continuos
-while the tangential components of $\veH$ have a jup proportional to the possible free current distributions there.
+where $\vek_l$ is a possible free current on the interface. We see that the normal component of $\veB$ is continuous
+while the tangential components of $\veH$ have a jump proportional to the possible free current distributions there.
 
 If the relation is linear, $\veB = \mu \veH$, and there is no superficial free currents, then we have,
 
@@ -123,7 +121,7 @@ or
  (\veH_2 - \veH_1) \wedge \hat{n}|_S = 0
 \end{eqnarray}
 %
-if one preffers to work with the $\veH$ field.
+if one prefers to work with the $\veH$ field.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -189,7 +187,7 @@ where $\vem \equiv \int_{\re3} \veM(\vey) d^3\vey$ is the
 \index{total magnetic moment} \textbf{total magnetic moment} of the magnetic source.
 
 If $\veM$ is discontinuous, as is the case if the material ends
-abruptly at a surface $S$, some of the formulae above are  incorrect and
+abruptly at a surface $S$, some of the formulas above are  incorrect, and
 we have to proceed with care, for in this case $\grad \cdot \veM$ is
 only a distribution. In this case we interpret equation
 (\ref{eq:Mag_pot})
@@ -210,10 +208,11 @@ But this set of equations in turn are equivalent to:
   \label{eq:Mag_pot_distr2}
   \int_{\re3} [\Delta u(\vex) \phi_m(\vex) + 4 \pi \grad u(\vex) \cdot
                        \veM(\vex)] d^3 \vex = 0, 
-                       \mbox{\textsl{for all smooth $u(\vex)$ of compact support.}}
+                       \mbox{\textsl{for all smooth $u(\vex)$ of compact support,}}
 \end{equation}
 %
-Where we have just integrated by parts. But these expressions make
+where we have just integrated by parts. 
+But these expressions make
 sense even when $\veM$, and $\phi_m$ are discontinuous, so we
 interpret the above equation for discontinuous $\veM$'s as these set
 of relations. That is, as distributions.
@@ -293,7 +292,6 @@ and so,
   \Delta \veA = - \frac{4 \pi}{c} \veJ_M,
 \end{equation}
 %
-
 with $\veJ_M = c \grad \wedge \veM$. 
 Thus, if $\veM$ is smooth,
 
@@ -312,7 +310,7 @@ potential is,
                \frac{1}{|\vex - \vey|}) d^3 \vey,
 \end{equation}
 %
-and, in the presense of a surface discontinuity,
+and, in the presence of a surface discontinuity,
 
 \begin{equation}
   \veA(\vex) = \int_{\re3 - S} \frac{\grad \wedge \veM(\vey)}{
@@ -354,7 +352,7 @@ direction, ($\veM = \hat{k} M$), and only linearly, we must have,
   \phi_m^{out} & = & A^{out} \frac{\hat{k} \cdot \hat{n}}{r^2}.
 \end{eqnarray}
 %
-Therefore continuity implies,
+Therefore, continuity implies,
 
 \begin{equation}
   \label{eq:first_eq}
@@ -397,8 +395,7 @@ Inside the sphere,
 
 
 
-\ejer{Use the previously found formulae for $\phi_m$, and $\veA$ to
-  solve this problem by direct integration.}
+\ejer{Use the previously found formulae for $\phi_m$, and $\veA$ to solve this problem by direct integration.}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -407,7 +404,7 @@ Inside the sphere,
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
-If we would place a sphere in a constant magnetic field we know that the
+If we place a sphere in a constant magnetic field we know that the
 material out of which it is made would react to it creating some
 magnetization vector field, $\veM$, which, like the external field is
 constant inside the sphere.~\footnote{This is a property of the sphere
@@ -628,14 +625,14 @@ $0 = \Delta \delta^i{}_k = \Delta(C^{-1})^{ij}C_{jk} +
 and
 $Q_k = C_{kj} V^j$.
 
-Thus we see that if in some circumstances it is simpler to compute
+Thus, we see that if in some circumstances it is simpler to compute
 $(\frac{{\cal{E}}}{\pa \vex})_V$
 than to compute
 $(\frac{{\cal{E}}}{\pa \vex})_Q$,
 we can go ahead and compute it, and then use the relation above to
 compute $\frac{\pa{\cal{E}}_T}{\pa \vex}$ using 
 $(\frac{\pa{\cal{E}}}{\pa  \vex})_Q$.
-This is ussually formalized by introducing the free energy,
+This is usually formalized by introducing the free energy,
 ${\cal{F}} = {\cal{E}} - Q_i V^i = \frac{-1}{2}C_{ij}V^i V^j$.
 For then $\frac{\partial{\cal{F}}}{\partial x}|_V = \frac{{\cal{E}}_T}{\partial x}$.
 
@@ -643,7 +640,8 @@ For then $\frac{\partial{\cal{F}}}{\partial x}|_V = \frac{{\cal{E}}_T}{\partial 
 
 We consider now the case of circuits. Here we have a similar situation
 with currents and vector potentials (or fluxes) instead of charges and
-potentials, and inductances instead of capacities. Thus the following
+potentials, and inductances instead of capacities. 
+Thus, the following
 relation must also hold,
 
 \begin{equation}
@@ -674,14 +672,14 @@ opposite sign-- the work of the circuit. Thus,
 
 The other way to reach this conclusion is to replace the original
 circuit by a superconducting one. In order for this not to change
-significatively the configuration we imagine replacing the original
+significantly the configuration we imagine replacing the original
 circuit for a bunch of very thin superconducting wires, thus modeling
 more and more precisely, in the limit when the section of the wires
 goes to zero, the original current distribution. But for
 superconducting circuits the magnetic flux is constant under
 displacements, and so is the vector potential at the surface.
-Therefore this is the natural quantity to keep constant in the
-adiabatic variation
+Therefore, this is the natural quantity to keep constant in the
+adiabatic variation.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -741,7 +739,7 @@ and then,
 %
 Thus, for calculations it is equivalent to know ${\cal{F}}$ as a
 function of $\veJ$, than to know ${\cal{E}}$ as a function of $\veA$. 
-But
+But,
 
 \begin{eqnarray}
   \frac{\delta {\cal{F}}}{\delta \veJ}(\delta \veJ) & = & 
@@ -755,7 +753,7 @@ But
 We can use now this expression to integrate and obtain ${\cal{F}}(\veJ)$ 
 adding infinitesimal currents, even in the case that the
   relation between $\veJ$, and $\veA$ is not linear, as often occurs
-  in the presense of magnetic materials.
+  in the presence of magnetic materials.
 
 For this we consider now $\veA$, and $\veJ$ as averaged quantities and using
 $\grad \wedge \veH = \frac{-4 \pi}{c} \veJ$,
@@ -778,7 +776,7 @@ When $\veB = \mu \veH$, then
        - \frac{1}{8 \pi} \int_{\re3} \veB \cdot \veH \; d^3 \vex.
 \end{equation}
 %
-In the case that $\veB = \veB(\veH)$, then
+In the case that $\veB = \veB(\veH)$, 
 
 \begin{equation}
   \Delta {\cal{F}}  =  

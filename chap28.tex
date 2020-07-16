@@ -16,7 +16,7 @@ at a finite number of them, given by the dispersion relation,
 this last being the way we are going to use it. We shall assume $n(\omega)$ real, that is a transparent medium, otherwise the wave dissipate and the effects get confused.   
 This relation provides the information from the evolution equation we are solving, and, in the case of electromagnetism, information about the medium across which the wave moves.
 We shall consider now a wave packet, that is a solution made out from contributions from many monochromatic plane waves. 
-For simplicity we shall consider plane waves along a single
+For simplicity, we shall consider plane waves along a single
 direction, $\hat{x}$, we shall comment on the fact that when waves have finite extent this is no longer the case and further dispersion occurs.
 A generic Cartesian component of the electric and magnetic field have then the form,
 
@@ -25,7 +25,7 @@ A generic Cartesian component of the electric and magnetic field have then the f
 \]
  %
 where $\hat{u}(k)$ is the number density of waves between wave number $k$ and wave number $k=k+dk$.
-For simplicity we just integrate over the whole k-space although we are thinking in adding contributions from a narrow frequency band, this will be evident from the form of $\hat{u}(k)$, which we shall assume smooth and of compact support.
+For simplicity, we just integrate over the whole k-space although we are thinking in adding contributions from a narrow frequency band, this will be evident from the form of $\hat{u}(k)$, which we shall assume smooth and of compact support.
 
 For Maxwell equations, and in fact for all second order systems, frequencies come into pairs, or alternatively we can think that for each frequency there are two wave numbers for each wave propagation direction,
 
@@ -52,7 +52,7 @@ determine $\hat{u}(k)_+ $ and $ \hat{u}(k)_-$ in terms of the initial data.
 
 }
 
-We shall consider now propagation of wave packets, that is where the initial data is of compact support, initially spatially centred around a point, and such that they Fourier coefficients are also centered around a given, dominant, frequency.
+We shall consider now propagation of wave packets, that is where the initial data is of compact support, initially spatially centered around a point, and such that they Fourier coefficients are also centered around a given, dominant, frequency.
 
 \subsection{Non-dispersive Waves}
 
@@ -61,7 +61,7 @@ Let first consider the case
  \omega(k) = \frac{\pm k}{c}.
 \]
 %
-in this case, corresponding in Maxwell theory to the vacuum case, $\mu\eps=1$, or the hight frequency limit of generic materials, all phase speeds are the same, $v_p:=\frac{\omega}{k}=c$ and so we expect the wave packet to move undistorted, indeed, the solution is in this case,
+In this case, corresponding in Maxwell theory to the vacuum case, $\mu\eps=1$, or the hight frequency limit of generic materials, all phase speeds are the same, $v_p:=\frac{\omega}{k}=c$ and so we expect the wave packet to move undistorted, indeed, the solution is in this case,
 
 \[
  u(t,\vex) = \frac{1}{\sqrt{2}\pi} \int_{-\infty}^{\infty} \{ \hat{u}(k)_- e^{-ik(ct - x)} + \hat{u}(k)_+ e^{ik(ct + x)} \}\; dk,
@@ -109,7 +109,7 @@ Taking as variable $y := \frac{-i(k-k_0)L}{\sqrt{2}} + \frac{x}{L\sqrt{2}}$, $dy
 \eeqarr
 %
 So $\hat{u}(k)$ has two peaks, one at $k_0$ and the other at $-k_0$, both have with $\delta k = \frac{\sqrt{2}}{L}$. We shall compute the time evolution of this data.
-For simplicity we shall concentrate in the term corresponding to the peak at $k=k_0$, which we shall call $u_-(t,\vex)$, the other is obtained by substituting $k_0 \to -k_0$ on the expressions we shall derive.
+For simplicity, we shall concentrate in the term corresponding to the peak at $k=k_0$, which we shall call $u_-(t,\vex)$, the other is obtained by substituting $k_0 \to -k_0$ on the expressions we shall derive.
 
 We have, 
 
@@ -158,9 +158,9 @@ Note that the more spread is the initial packet in physical space the more peake
 This is a general effect and it is phrased saying that the product of both widths is constant, $\Delta x \Delta k \geq 1$.
 
  \item In Fourier space the width of the peak does not change under evolution, $\Delta k = \frac{1}{L}$. But in physical space it does gets enlarged, 
-$\Delta x(t) = L(t)=   L\sqrt{1+\frac{a^4t^2}{L^4}}$. The peak gets smaller in hight as the square root of $L(t)$. So that peak squared (intensity) times its area keeps about constant. The solution disperses as its components move with different speeds (no dissipation is present in this model). 
+$\Delta x(t) = L(t)=   L\sqrt{1+\frac{a^4t^2}{L^4}}$. The peak gets smaller in high as the square root of $L(t)$. So that peak squared (intensity) times its area keeps about constant. The solution disperses as its components move with different speeds (no dissipation is present in this model). 
 
-\item For long times, $t >> \frac{L^2}{a^2}$, $L(t) \approx \frac{a^2 t}{L}$ so a dispersion speed can be defines by  $\frac{a^2}{L}$.
+\item For long times, $t >> \frac{L^2}{a^2}$, $L(t) \approx \frac{a^2 t}{L}$ so a dispersion speed can be defined by  $\frac{a^2}{L}$.
 
 \end{itemize}
 
@@ -247,14 +247,13 @@ with,
 %
 the two roots of the denominator in \ref{eqn:simple_model}. Notice that both roots are complex (recall that $\gamma \geq 0$). 
 If $\omega_0^2 > \gamma^2/4$ both are equidistant from the $\Re[\omega]=0$ axis and have $\Im[\omega_{\pm}]=-i\gamma/2$. 
-If $\omega_0^2 < \gamma^2/4$, the discriminant, $\nu_0$, becomes pure imaginary and both roots are in the $\Re[\omega]=0$, in the limit $\omega_0 \to 0$ one of them goes to $-i\gamma$ while the
-other goes to zero.
+If $\omega_0^2 < \gamma^2/4$, the discriminant, $\nu_0$, becomes pure imaginary and both roots are in the line $\Re[\omega]=0$. In the limit $\omega_0 \to 0$ one of them goes to $-i\gamma$ while the other goes to zero.
 
 Since $\eps(\omega)$ is a meromorphic function on the complex plane we can compute the above integral using techniques from complex analysis: 
 Since $\Re[-i\omega \tilde{t}] = \Im[\omega]\tilde{t}$ we have that $\Re[-i\omega \tilde{t}]<0$ whenever $\tilde{t}<0$ and $\Im[\omega]>0$. So for $\tilde{t}<0$ we can deform
 the integration along the $\Im[\omega]=0$ axis into the path $C_+(\rho)$ shown in the figure \ref{fig:28:sup_integral}, since no pole is encounter along the deformation the value of the 
 integral along the deformed path does not change. But when $\rho \to \infty$ the argument on the exponent has real part going to $-\infty$ and so the integral goes to zero.
-Thus it must vanish at all paths and so at the original one.
+Thus, it must vanish at all paths and so at the original one.
 
 \begin{figure}[htbp]
   \begin{center}
@@ -272,7 +271,7 @@ We reach the conclusion that $\eps(\tilde{t}) = 0 \;\;\;\; \forall  \tilde{t} < 
 %
 and the relation is \textbf{causal}.
 
-If $\tilde{t}>0$ then $\Re[-i\omega \tilde{t}]<0$ whenever $\Im[\omega]<0$ so we can deform the integral along the path $C_-(\rho)$ shown in the figure \ref{fig:28:inf_integral}
+If $\tilde{t}>0$ then $\Re[-i\omega \tilde{t}]<0$ whenever $\Im[\omega]<0$, so we can deform the integral along the path $C_-(\rho)$ shown in the figure \ref{fig:28:inf_integral}
 
 \begin{figure}[htbp]
   \begin{center}
@@ -282,7 +281,7 @@ If $\tilde{t}>0$ then $\Re[-i\omega \tilde{t}]<0$ whenever $\Im[\omega]<0$ so we
   \end{center}
 \end{figure}
 
-This time the path crossed the two points where the $\eps(\omega)$ has poles and so we pick these contributions. Noticing that the limiting path ($\rho \to \infty$) does not
+This time the path crossed the two points where the $\eps(\omega)$ has poles, and so we pick these contributions. Noticing that the limiting path ($\rho \to \infty$) does not
 contribute we get,
 
 \beqarr
@@ -327,7 +326,7 @@ and so
 \eeqarr
 %
 where in the last step we have assumed no initial electric field is present ($\veE(-\infty)=0$). We see that this way recuperate Maxwell's vacuum equations
-with an Ohmic current given by
+with an Ohmic current given by,
 
 \[
 \veJ = \frac{4\pi \sigma}{c}\veE.
@@ -409,7 +408,7 @@ Substituting we arrive at the first Kramers--Kroning relation,
 \Re[\hat{G}(\omega)] = \frac{1}{\pi}\mathcal{PV}\int_{-\infty}^{\infty} \frac{\Im[\hat{G}(\omega)]}{ \tilde{\omega} - 				\omega} \; d\tilde{\omega}.
 \]
 
-So, we see that these relations assert that knowing the real part we can determine the imaginary one and viceversa. 
+So, we see that these relations assert that knowing the real part we can determine the imaginary one and vice versa 
 That is there is a relation between the dissipation part of the relation (the imaginary part) and the propagation part (the real part). 
 %
 It is easy to see that,
@@ -430,9 +429,10 @@ is a solution to the above relations.
 
 Furthermore, one can check that if we choose any $\Im[\eps(\omega)]$ defined in $\omega \in [0,+\infty]$, odd and analytic, then the first relation defines a $\Re[\eps(\omega)]$
 even and analytic. If we plug this function in the second relation we get the original $\Im[\eps(\omega)]$, but corrected with a possible pole at the origin, that is a different $\sigma$, and $\eps_0$. 
-We can think of these relations as one being the inverse of the other, except that each one of them have a non-zero kernel and so they are not strict inverses. So they are linear transforms in the same sense as the Fourier one.
+We can think of these relations as one being the inverse of the other, except that each one of them have a non-zero kernel, and so they are not strict inverses. So they are linear transforms in the same sense as the Fourier one.
 
-From the experimental point of view these relations are very important for, for example the knowledge of $\Im [\eps(\omega)]$ from absorption experiments (energy losses) allows to infer $\Re[\eps(\omega)]$, and so $\eps(\omega)$. Or vise-versa, some times it is difficult to perform absorption experiments because the media is too opaque but reflexion experiments are easy and so one obtains the information that way.
+From the experimental point of view these relations are very important for, for example the knowledge of $\Im [\eps(\omega)]$ from absorption experiments (energy losses) allows to infer $\Re[\eps(\omega)]$, and so $\eps(\omega)$. 
+Or vise-versa, some times it is difficult to perform absorption experiments because the media is too opaque but reflection experiments are easy and so one obtains the information that way.
 
 Consider the extreme (limiting) case of a unique absorption line,
 
@@ -503,7 +503,7 @@ Then the propagation is Einstein causal.
 \answer{In our simple model,
 
 \[
- \eps(\omega) = 1 + 4\pi\frac{e^2 N}{m} \frac{1}{\omega_0^2 - \omega^2 - i\gamma \omega}, \;\;\;\; \gamma \geq 0.
+ \eps(\omega) = 1 + 4\pi\frac{e^2 N}{m} \frac{1}{\omega_0^2 - \omega^2 - i\gamma \omega}, \;\;\;\; \gamma \geq 0,
 \]
 %
 so it is real analytic. $n^{-1}(\omega)$ could have singularities only at points where $\eps(\omega)$ vanishes, for that we need the denominator to be real.
@@ -520,7 +520,8 @@ that is,
 \]
 %
 At $\Re[\omega]=0$ the denominator is positive ($\Re[\omega_0^2 - \omega^2 - i\gamma \omega]= \omega_0^2 - \Re[\omega]^2 + \Im[\omega]^2 + \gamma \Im[\omega]$)
-and so $\eps(\omega)$ can not vanish. Therefore we could only have poles at $\Im[\omega]<0$.
+and so $\eps(\omega)$ can not vanish. 
+Therefore, we could only have poles at $\Im[\omega]<0$.
 }
 
 We now prove the theorem.
@@ -549,7 +550,7 @@ Then,
 \]
 %
 But since $n(k) \to 1$ as $k\to \infty$, then, in the limit $\rho \to \infty$ the argument of the exponential has real negative part for $ct-x<0$ and goes to $-\infty$ as $k\to \infty$.
-Thus the integral vanishes and we have Einstein Causality. 
+Thus, the integral vanishes and we have Einstein Causality. 
 
 
 \begin{figure}[htbp]

@@ -8,9 +8,9 @@
 \section{Introduction}
 
 In the $3+1$ dimensional treatment of Maxwell's equations it is very useful to introduce {\sl potentials} so that certain set of equations are
-solved automatically and so one can concentrate in the rest. This idea can be further carried on in the four dimensional formalism but here
+solved automatically and so, one can concentrate in the rest. This idea can be further carried on in the four dimensional formalism but here
 it acquires a different and more profound meaning. The potentials are not merely a simple way of obtaining solutions or solving some equations,
-but have a geometrical meaning as curvature carriers for a whole set of theories, called en general Gauge Theories or Yang Mills theories.
+but have a geometrical meaning as curvature carriers for a whole set of theories, called en general Gauge theories or Yang Mills theories.
 In their more extended version they represent all force fields (bosonic fields) in the Standard Model of particle physics, which, of course,
 includes among them the electromagnetic forces.
 
@@ -28,8 +28,8 @@ and
  \partial_{\nu} {}^{\star}F^{\nu\mu} = 0.
 \end{equation}
 %
-While there has be numerous experiments trying to detect sources for the second equations, notably magnetic monopoles, none of them have give any positive
-result. The tendency of theoretical physicists is to think about the second equation as intrinsically sourceless and in that case as acting as a {\sl integrability
+While there has been numerous experiments trying to detect sources for the second equations, notably magnetic monopoles, none of them have give any positive
+result. The tendency of theoretical physicists is to think about the second equation as intrinsically source-less and in that case as acting as a {\sl integrability
 condition} or {\sl compatibility condition} to the existence of another field of a more fundamental character than the tensor $\fve{F}$, namely the existence
 of a 4-vector, $\fve{A}$, such that 
 \begin{equation}
@@ -43,8 +43,7 @@ Indeed, it easily follows, from the fact that partial derivatives commute, that
  \partial_{[\mu} F_{\nu\rho]} = 2\partial_{[\mu}\partial_{\nu} A_{\rho]} =0
 \]
 %
-and we have seen that this equation is equivalent to \ref{eqn:Max_sFree}, so that this way we have already {\sl solved} one of Maxwell's equations and
-we can concentrate on the other. 
+and we have seen that this equation is equivalent to \ref{eqn:Max_sFree}, so that this way we have already {\sl solved} one of Maxwell's equations, and we can concentrate on the other. 
 
 It can be further shown that if a field $F_{\mu\nu}$ satisfies,
 
@@ -62,14 +61,15 @@ Suppose now we have an $F_{\mu\nu}$ and we have a potential for it, $A_{\nu}$, t
  2\partial_{[\nu} \tilde{A}_{\mu]} = 2[\partial_{[\nu}A_{\mu]} + \partial_{[\nu}\partial_{\mu]} \lambda] =  2\partial_{[\nu}A_{\mu]} = F_{\nu\mu},
 \]
 %
-since partial derivatives commute. Thus we see that given $\fve{F}$ there is no unique $\fve{A}$. How big is this freedom of choosing different $\fve{A}$'s?
+since partial derivatives commute. 
+Thus, we see that given $\fve{F}$ there is no unique $\fve{A}$. How big is this freedom of choosing different $\fve{A}$'s?
 It can be shown that it is just the one shown above, namely the addition of the differential of a function.
 This freedom is called the {\sl gauge freedom} and fields with this indeterminacy are called {\sl gauge fields}.
 So the physical field is not the 4-vector $\fve{A}$ but an \textbf{equivalence class} of fields, where we say that field $\fve{A}$ is equivalent to field $\fve{\tilde{A}}$,
 if their difference is the gradient of some function, $A_{\mu} - \tilde{A}_{\mu} = \partial_{\mu} \lambda$. 
 So we arrive at something new in physics, a physically relevant entity is not a tensor field, but an equivalent class of them. To some extent we have a similar situation for the 
 scalar potential in electrostatics, since it was defined at the energy difference needed to carry a charge between two points it has an indeterminacy of an overall constant.
-Here the indeterminacy depends from point to point, it is not the 4-vector $\fve{A}$ which has a meaning, but only the equivalent class to which it corresponds.
+Here the indeterminacy is different at each point of space-time, it is not the 4-vector $\fve{A}$ which has a meaning, but only the equivalent class to which it corresponds.
 All physically relevant quantities we measure have to be independent of this freedom, that is, they have to be functions on the equivalent class.
 
 \ejer{Given a constant unit time-like vector $\fve{t}$ define $A^{\mu} = -\phi t^{\mu} + \tilde{A}^{\mu}$ that is, $\phi=A^{0}=\fve{A}\cdot\fve{t}=A_{0}$ and 
@@ -81,10 +81,10 @@ Check that,
 %
 and
 \[
- E_{\mu} = \partial_{\mu} \phi -  t_{\mu} \partial_{0}\phi - \partial_{0} \tilde{A}_{\mu} = \tilde{\partial}_{\mu} \phi - \partial_{0} \tilde{A}_{\mu} .
+ E_{\mu} = \partial_{\mu} \phi -  t_{\mu} \partial_{0}\phi - \partial_{0} \tilde{A}_{\mu} = \tilde{\partial}_{\mu} \phi - \partial_{0} \tilde{A}_{\mu},
 \]
 %
-Where $\tilde{}$ means projection to the simultaneity surface. 
+where $\tilde{}$ means projection to the simultaneity surface. 
 Check explicitly that both vectors are gauge invariant. Notice that with this definition $\veE = -\grad \phi$, consistent with the usual definition.
 }
 
@@ -97,11 +97,12 @@ We now concentrate in the remaining Maxwell equation, \ref{eqn:Max-s}, which in 
  \partial^{\mu} F_{\mu\nu} = \partial^{\mu}(\partial_{\mu} A_{\nu} - \partial_{\nu}A_{\mu}) = \bo A_{\nu} - \partial_{\nu}(\partial^{\mu}A_{\mu}) = 4\pi J_{\nu}
 \end{equation}
 %
-This equation is not an evolution equation in the sense discussed for Maxwell's equations in the three dimensional formulation. This follows easily from the fact that
+This equation is not an evolution equation in the sense discussed for Maxwell's equations in the three-dimensional formulation. This follows easily from the fact that
 $\fve{A}$ has a gauge freedom, or indeterminacy, indeed if we substitute $A_{\nu}$ by $A_{\nu}+\partial_{\nu}\lambda$ where $\lambda$ is any arbitrary function in space-time, we obtain the same 
-tensor $\fve{F}$ and so if  $A_{\nu}$ satisfied the above equation so does $A_{\nu}+\partial_{\nu}\lambda$. Since $\lambda$ is arbitrary it can not be determined from any initial data given at any $t=t_0$ hypersurface. 
-Indeed,  choosing a $\lambda$ function which is identically zero in a whole neighbourhood of such hypersurface but is non-vanishing latter in time we obtain two potential vectors which are identical in a whole neighbourhood of the hypersurface $t=t_0$, but differ at late times.
-Thus, to obtain a deterministic evolution equation, an evolution equation which will give a unique solutions for given initial data, we must find a way to eliminate the gauge freedom, that is fix a gauge. 
+tensor $\fve{F}$ and so if  $A_{\nu}$ satisfied the above equation so does $A_{\nu}+\partial_{\nu}\lambda$. 
+Since $\lambda$ is arbitrary, it can not be determined from any initial data given at any $t=t_0$ hypersurface. 
+Indeed,  choosing a $\lambda$ function which is identically zero in a whole neighborhood of such hypersurface but is non-vanishing latter in time we obtain two potential vectors which are identical in a whole neighborhood of the hypersurface $t=t_0$, but differ at late times.
+Thus, to obtain a deterministic evolution equation, an evolution equation which will give a unique solution for given initial data, we must find a way to eliminate the gauge freedom, that is fix a gauge. 
 There are at least three interesting ways of doing this, and we shall see them in the sections that follow.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -131,7 +132,7 @@ So we can solve for $\lambda$ the equation,
 %
 and the new potential would satisfy Lorentz gauge.
  
-Notice that this  does not fixes completely the gauge freedom, the arbitrariness is the same as the set of solutions of the wave equation, namely we
+Notice that this  does not fix completely the gauge freedom, the arbitrariness is the same as the set of solutions of the wave equation, namely we
 can prescribe the value of $\lambda$ and of $\partial_0 \lambda$ at some $t=t_0$ hypersurface.
 
 For this choice of gauge Maxwell's equations reduces to just the  wave equation, 
@@ -153,7 +154,7 @@ To see that take the 4-divergence of the above equation to obtain,
 %
 So if we can prescribe initial data so that $\partial_{\mu}A^{\mu}=0$ and $\partial_0\partial_{\mu}A^{\mu}=0$ at $t=t_0$, then uniqueness of the solutions to the 
 wave equation would imply that $\partial_{\mu}A^{\mu}=0$ everywhere in space-time, and so we would have checked consistency of the gauge choice.
-Thus consistency of the gauge fixing implies that not all initial data can be prescribed arbitrarily, in particular we must have,
+Thus, consistency of the gauge fixing implies that not all initial data can be prescribed arbitrarily, in particular we must have,
 
 \begin{eqnarray}
  \partial_0 A^0|_{t=t_0} &=& -(\partial_i A^i) |_{t=t_0} =- \partial_i (A^i|_{t=t_0}) \nonumber \\
@@ -215,7 +216,7 @@ and so, in components we have,
  \bo A^i - \partial^i (\partial_0A^0) &=&  4\pi j^i 
 \end{eqnarray}
 %
-In this gauge one solves for $A^0$  at each time slice, $t=const.$ using the first equation above and then plugs the result into the second equations as a source to
+In this gauge one solves for $A^0$  at each time slice, $t=cons.$, using the first equation above and then plugs the result into the second equations as a source to
 solve for $A^i$.
 
 The consistency of the gauge fixing condition is granted by requiring for the initial conditions for the second equation $(A^i, \partial_0 A^i)|_{t=t_0}$

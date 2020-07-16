@@ -7,7 +7,7 @@
 \section{Introduction}
 
 In many situations in electromagnetism, in particular when we want to study fields near sources, we have to different time scales: 
-the time that takes a wave to transverse the sources, that is $\tau_c = L/c$, where $L$ is the sources length, and some other time scales coming from the sources.
+the time that takes a wave to transverse the sources, that is $\tau_c = L/c$, where $L$ is the source's length, and some other time scales coming from the sources.
 In particular there appears one which is related to the adjustment of the sources to the effect of electromagnetic fields through Ohmic effects. 
 If the first time scale is very short compared with the second, then we can consider the fields as
 statics at each instant of time. If they are comparable, then radiation effects must be taken into account.
@@ -33,7 +33,7 @@ It can be seen that the omitted term are zero if appropriate boundary conditions
 An important theorem for systems with different time scales states that if the initial data is such that the time derivatives up to some order are 
 initially bounded then they remain so for subsequent times. So the requirement that there would be solutions which are regular in the time variable is
 actually a restriction on the set of possible initial data sets, we are restricting the solution not to have waves and so to be quasi-static or quasi-Coulombic.
-So see what type of solutions we are getting we plug the terms of the ansatz on the equation and to lowest order we get,
+So see what type of solutions we are getting we plug the terms of the ansatz on the equation and to the lowest order we get,
 
 \beqarr
 \partial_t \veE_0 &=& \grad \wedge \veB_0 - 4\pi \veJ \label{eqn:QSF_1}\\
@@ -63,9 +63,10 @@ But actually it does not need to be solved in the present form. Taking its curl,
 \eeq 
 %
 So we can solve this elliptic equation with appropriate boundary conditions and have a solution at each time. We have recuperated the magneto-static
-equations. But since this equations are now valid at each instant of time and we can allow for source variations their field of applications is much wider.
+equations. But since these equations are now valid at each instant of time, and we can allow for source variations their field of applications is much wider.
 
-Consider for instance the case in which Ohm's law is valid. Then 
+Consider for instance the case in which Ohm's law is valid. 
+Then,
 
 \[
  \veJ = \sigma \veE, 
@@ -80,14 +81,14 @@ and we have,
            &=& \frac{4\pi\sigma}{c^2} \partial_t B_0 \nonumber
 \eeqarr
 %
-and we get a parabolic equation for the magnetic field to this order. Thus the magnetic field will diffuse itself in a time scale given by
+and we get a parabolic equation for the magnetic field to this order. 
+Thus, the magnetic field will diffuse itself in a time scale given by
 \[
  \tau_{\sigma} = \frac{4\pi \sigma L^2}{c^2}
 \]
 %
-where $L$ is the system size. This time scale is in general much larger than the radiation time scale, related to the time the light spend in 
-transversing the object, $\tau_c=L/c$. For instance, if we consider the earth core, then $L\approx 10^3 Km$, $\sigma \approx 10^{17}s^{-1}$ and so, 
-$\tau_{\sigma} \approx 10^{12}s$ which is of the order of tens of thousand years.
+where $L$ is the system size. This time scale is in general much larger than the radiation time scale, related to the time the light spend in transversing the object, $\tau_c=L/c$. For instance, if we consider the earth core, then $L\approx 10^3 Km$, $\sigma \approx 10^{17}s^{-1}$ and so, 
+$\tau_{\sigma} \approx 10^{12}s$ which is of the order of tens of thousand of years.
 
 \ejer{
 Find the length for which both time scales coincide for the case of cooper.

@@ -40,9 +40,9 @@ Using the Lorentz force expression we can compute the total initial power transf
 
 \[
 P_{\textrm{To charges} }=  \int_{V} \rho (\veE + 
-\frac{\vev}{c} \wedge \veB) \cdot \vev \; d^3 \vex =  \int_{V}  \rho \veE \cdot \vev \; d^3 \vex. 
+\frac{\vev}{c} \wedge \veB) \cdot \vev \; d^3 \vex =  \int_{V}  \rho \veE \cdot \vev \; d^3 \vex, 
 \]
-Which includes the well known fact that the magnetic field does not exert
+which includes the well known fact that the magnetic field does not exert
 work upon charges.
 
 Using  $  \rho \vev =  \veJ $, the power released by the field would be,
@@ -57,7 +57,7 @@ Maxwell's evolution equation for $\veE$,
 \[
 \frac{\partial \veE}{\partial t} = c \grad \wedge \veB - 4 \pi \veJ,
 \]
-
+%
 \noindent
 to replace the $\veJ$ in the expression above we get, 
 
@@ -66,9 +66,9 @@ P_{\textrm{From fields}} = \frac{1}{4 \pi} \int_{V} (\frac{\partial \veE}{\parti
 \wedge \veB) \cdot \veE \;\; d^3 \vex 
 = 
 \frac{1}{8 \pi} \int_{V} \{ \frac{\partial }{\partial t}( \veE \cdot
-\veE) - 2 c (\grad \wedge \veB) \cdot \veE \} \; d^3 \vex 
+\veE) - 2 c (\grad \wedge \veB) \cdot \veE \} \; d^3 \vex,
 \]
-
+%
 \noindent to handle the second term we use the identity, 
 \((\grad \wedge \veW) \cdot \veV - (\grad \wedge \veV) \cdot \veW = -\grad \cdot (\veV \wedge
 \veW)\), 
@@ -94,7 +94,7 @@ P_{\textrm{From fields}} = \frac{1}{8 \pi} \int_{V} \{\frac{\partial}{\partial t
 \veB \cdot \veB) + 2 c \grad \cdot (\veE \wedge \veB)\} \; d^3 \vex.
 \]
 
-Finally we integrate by parts the last term using Gauss theorem and take
+Finally, we integrate by parts the last term using Gauss theorem and take
 out of the integral sign the time derivative to obtain:
 
 \begin{eqnarray*}
@@ -104,9 +104,9 @@ out of the integral sign the time derivative to obtain:
 P_{\textrm{From fields}} - \int_{\partial V} \veS
 \cdot \ven d^2 \ves.\\
 & = & - \int_{V} \veJ \cdot \veE d^3 \vex - \int_{\partial V} \veS \cdot
- d^2 \ves 
+ d^2 \ves,
 \end{eqnarray*} 
-
+%
 \noindent
 where, we have introduced,
 \[
@@ -127,26 +127,26 @@ done by unit of time was,
 \frac{W}{\delta t} = - \int_{V} \veJ \cdot \veE d^3 \vex.
 \]
 %
-In essence it is used to ``glue" the electromagnetic energy to other
+In essence, it is used to ``glue" the electromagnetic energy to other
 energies, like the mech\-a\-ni\-cal one, through the interaction of the
 systems. In particular this gives us the constant \(\frac{1}{8 \pi}\) in
 front of the definition. Once we have this expression for the energy we can even apply
 to the case where no sources are present, as we did in the previous chapter. 
 
 $\bullet$ The existence of surface term, the integral of the scalar product of
-the Poynting vector, $\veS$, with the unit normal to the boundary of the
+the Poynting vector $\veS$, with the unit normal to the boundary of the
 region, shows that in moving charges -or fields- around we also produce
 electromagnetic radiation which leaves the region. That is, after the
 redistribution of the fields in general there will be less or more energy
 stored in the region than the one remaining after taking into account the
 work strictly needed for doing the job.
 
-$\bullet$ Care has to be exercised in interpreting Poynting's vector as a
+$\bullet$ Care has to be exercised in interpreting Poynting vector as a
 radiation flux. This is not a very precise interpretation, for instance
 the Maxwell solution,
 
  \(\veE = (0, E, 0), E = cte, \veB = (0, 0, B), B =
-cte. \) in Cartesian coordinates has a non-zero Poynting vector, 
+cte. \), in Cartesian coordinates has a non-zero Poynting vector, 
 \(\veS = (\frac{c}{4 \pi} E B, 0, 0)\), 
 but, since the solution is static there is
 no energy  exchange and therefor no energy flux.
@@ -160,9 +160,9 @@ we see that the presence of any electric field in the region of that
 material would cause Joule dissipation, 
 \[
 \frac{d {\cal E}}{d t} = \int_{\re3} - \veJ \cdot \veE \; d^3\vex = -
-\int_{\re3} \sigma \veE \cdot \veE \;  d^3 \vex < 0.
+\int_{\re3} \sigma \veE \cdot \veE \;  d^3 \vex < 0,
 \]
-
+%
 \noindent 
 where we have integrated over the whole of $\re3$, (although the only
 regions which contribute to the integral are the ones where $\sigma \neq
@@ -172,7 +172,7 @@ The above argument tell us that in the presence of finite resistivity
 materials the stationary solutions have zero electric field in the
 regions occupied by the material. 
 
-$\bullet$ We have only use the evolution equations. We shall see latter what
+$\bullet$ We have only used the evolution equations. We shall see latter what
 is the role of the constraint equations. }
 
 $\bullet$ If we integrate the above expression along a time interval $[0,t]$ we get, 
@@ -192,10 +192,10 @@ See figure XXX, thus the change in field energy in a fixed in time region $V$ ha
 To find out what is the expression for the total momentum carried by
 the electromagnetic fields we shall use the same strategy as with the
 energy.  
-We shall look for an analog to the equation of motion of mechanics, 
+We shall look for an analog to the equation of motion of mechanics,
 \(\frac{d \vep}{d t} = \veF\).
 
-On the right hand side we shall write the total Lorentz force acting on the particles along a direction $\vek$, 
+On the right-hand side we shall write the total Lorentz force acting on the particles along a direction $\vek$, 
 
 \[
 \vek \cdot \veF_{V} = -\int_{V} (\rho \veE + \veJ/c \wedge \veB) \cdot \vek \; d^3\vex.
@@ -255,8 +255,8 @@ satisfies our desired equation:
 \end{eqnarray*}
 where we have used the identity \(\veU \wedge (\veV \wedge \veW) = \veV (\veU \cdot \veW) - \veW (\veU \cdot \veV)\),
 but keeping in mind that $\grad$ is a derivative and so must only on the terms where it is supposed to. 
-Using now the constrain equations to add to the above expression terms
-with the divergences  of $\veE$ and $\veB$ we get, 
+Using now the constraint equations to add to the above expression terms
+with the divergences  of $\veE$, and $\veB$ we get, 
 
 % \begin{eqnarray*}
 % \frac{\partial \veP}{\partial t} 
@@ -311,7 +311,7 @@ Thus we see that \(\veP =  \veS/c^{2}\) is the correct expression with
 \veT_{\vek} = \frac{1}{8 \pi}[\vek (\veE \cdot \veE + \veB \cdot \veB) - 2\veE (\veE \cdot \vek) - 2\veB (\veB \cdot \vek)].
 \]
 %
-Using again indices we see that 
+Using again indices we see that, 
 
 \[
 \label{eqn:Max_Stress_T}
@@ -319,7 +319,7 @@ Using again indices we see that
 \]
 %
 The object \(T^{ij}\), whose contraction with a vector gives another
-vector, is called a 2-tensor, and it is a genuinly geometrical, (i.e. physical),
+vector, is called a 2-tensor, and it is a genuinely geometrical, (i.e. physical),
 quantity.
 
 In an equilibrium situation, i.e. when there is no change in the momentum,
