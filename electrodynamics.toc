@@ -61,10 +61,10 @@
 \contentsline {section}{\numberline {9.1}The General Problem}{133}%
 \contentsline {subsection}{\numberline {9.1.1}Isolated systems of currents}{134}%
 \contentsline {section}{\numberline {9.2}Boundary Conditions - Super conductors}{137}%
-\contentsline {section}{\numberline {9.3}The magnetic potential}{140}%
-\contentsline {subsection}{\numberline {9.3.1}Wires}{143}%
+\contentsline {section}{\numberline {9.3}The magnetic potential}{141}%
+\contentsline {subsection}{\numberline {9.3.1}Wires}{144}%
 \contentsline {section}{\numberline {9.4}Non-Simply Connected Super-Conductors}{148}%
-\contentsline {section}{\numberline {9.5}Multipolar expansion of the magnetostatics field}{151}%
+\contentsline {section}{\numberline {9.5}Multipolar expansion of the magnetostatics field}{152}%
 \contentsline {chapter}{\numberline {10}The Energy of the Magnetostatic Field}{157}%
 \contentsline {section}{\numberline {10.1}The Energy of Current Line Distributions.}{159}%
 \contentsline {section}{\numberline {10.2}Inductances and Magnetic Fluxes.}{160}%

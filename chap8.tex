@@ -311,7 +311,7 @@ conductors play in electrostatics. For our purposes a superconductor
 can be defined as a body inside of which no magnetic field can be present.
 
 The same integral argument used for conductor boundaries in the
-electrostatic case says here that: 
+electrostatic case (\ref{sub:Matching conditions for dielectrics}) says here that: 
 
 \begin{enumerate}
  \item  From \(\grad \cdot \veB = 0\), the
@@ -323,7 +323,42 @@ tangential component is due to a superficial current density,
 \(\frac{4\pi \hat{k}}{c} = -\veB \wedge \hat{n} |_{\partial V}\).
 \end{enumerate}
 
-This problem can be solved using the vector potential equation with the
+Since the second condition now includes a vector source we deduce it again.
+Following the notation in figure \ref{fig:7_10} we integrate the magnetic field along the 
+curve $\gamma$, as in that case we call $\hat{n}$ the unit normal, $\hat{l}$ the unit vector along the outer part of the
+curve $\gamma$. It is understood that we are in the limit of a small curve so that their pieces along both sides of the interface are almost straight  lines and the pieces entering the interfaces are very small. Since these two vectors are perpendicular among each other, the vector $\hat{s} = \hat{n} \wedge \hat{l}$ is unitary, perpendicular to both, and normal to the surface enclosed by $\gamma$. In our figure it would be a vector entering the page.
+
+Using Stokes theorem we get:
+
+\begin{eqnarray*}
+\int_{l_0}^{l_1} \veB \cdot \hat{l} \; dl & = & \int_{\gamma} \veB \cdot d\vel  \\
+ &=& \int_{S(\gamma)} (\grad \wedge \veB) \cdot d\veS \\
+ &=& \frac{4\pi}{c}  \int_{S(\gamma)} \veJ \cdot d\veS \\
+ &=& \frac{4\pi}{c} \int_{l_0}^{l_1}  \int_{r_i}^{r_e} \veJ \cdot \hat{s}\; dl \;dr
+\end{eqnarray*}
+%
+where $r$ is a coordinate going perpendicular to the interfaces so that $\frac{\partial}{\partial r} = \hat{n} \cdot \grad$.
+
+In the limit $r_i r_0 \to 0$, $r_0 -r_e \to 0$, where $r_0$ is the coordinate value at the interface, the integral vanishes unless there is a distributional surface current, $\veJ = \delta(r - r_0) \vek$ with $\vek \cdot \ven = 0$. In the distributional case the result becomes, 
+
+\begin{equation*}
+\int_{l_0}^{l_1} \veB \cdot \hat{l} \; dl =  \frac{4\pi}{c} \int_{l_0}^{l_1} \vek \cdot \hat{s}\; dl 
+\end{equation*}
+%
+Since the integrals have arbitrary length we conclude that,
+
+\begin{eqnarray*}
+\frac{4\pi}{c}  \vek \cdot \hat{s} &=& \veB \cdot \hat{l} \\
+&=& \veB \cdot  (\hat{s} \wedge \hat{n}) \\
+&=&- \veB \wedge \hat{n} \cdot \hat{s},
+\end{eqnarray*}
+%
+from this, and the arbitrariness of $\hat{l}$, hence, $\hat{s}$, a the above interface matching condition follows.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+This type of problems can be solved using the vector potential equation with the
 following boundary conditions: 
 \begin{eqnarray*}
 \veA \wedge \hat{n} |_{\partial V} & = & 0  \\
@@ -337,8 +372,6 @@ The second implies, together with the first, that \(\grad \cdot \veA
 |_{\partial V} = 0\), a boundary condition sufficient to ensure that
 \(\grad \cdot \veA = 0\) everywhere outside the superconductor, and so
 that \(\veB = \grad \wedge \veA\) is the solution sought.
-
-
 
 %
 \begin{figure}[htbp]

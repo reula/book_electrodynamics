@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) (preloaded format=latex 2020.5.10)  16 JUL 2020 10:51
+This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) (preloaded format=latex 2020.5.10)  18 JUL 2020 13:32
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -325,9 +325,9 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 ] (./electrodynamics.lof [9]
 [10]
 LaTeX Font Info:    Font shape `U/lasy/b/n' in size <8> not available
-(Font)              Font shape `U/lasy/m/n' tried instead on input line 102.
+(Font)              Font shape `U/lasy/m/n' tried instead on input line 103.
 LaTeX Font Info:    Font shape `U/lasy/b/n' in size <6> not available
-(Font)              Font shape `U/lasy/m/n' tried instead on input line 102.
+(Font)              Font shape `U/lasy/m/n' tried instead on input line 103.
  [11])
 \tf@lof=\write5
 \openout5 = `electrodynamics.lof'.
@@ -523,7 +523,10 @@ File: Figure/fig7_10.pstex Graphic file (type eps)
 <Figure/fig7_10.pstex>) (./Figure/fig7_6.pstex_t
 File: Figure/fig7_6.pstex Graphic file (type eps)
  <Figure/fig7_6.pstex>)
-[128] [129] [130] [131]) (./chap8.tex [132]
+[128] [129] (./Figure/fig_7_7.pstex_t
+File: Figure/fig_7_7.pstex Graphic file (type eps)
+ <Figure/fig_7_7.pstex>) [130] [131])
+(./chap8.tex [132]
 Chapter 9.
 [133
 
@@ -543,45 +546,48 @@ LaTeX Warning: Reference `PA' on page 135 undefined on input line 167.
 
 (./Figure/fig8_1.pstex_t
 File: Figure/fig8_1.pstex Graphic file (type eps)
- <Figure/fig8_1.pstex>) [135] [136] [137]
+ <Figure/fig8_1.pstex>) [135] [136] [137] [138]
 (./Figure/fig8_4.pstex_t
 File: Figure/fig8_4.pstex Graphic file (type eps)
- <Figure/fig8_4.pstex>) [138] [139]
+ <Figure/fig8_4.pstex>) [139] [140]
 (./Figure/fig8_5.pstex_t
 File: Figure/fig8_5.pstex Graphic file (type eps)
- <Figure/fig8_5.pstex>) [140] (./Figure/fig8_6.pstex_t
+ <Figure/fig8_5.pstex>) (./Figure/fig8_6.pstex_t
 File: Figure/fig8_6.pstex Graphic file (type eps)
 
-<Figure/fig8_6.pstex>) [141] (./Figure/fig8_7.pstex_t
+<Figure/fig8_6.pstex>) [141] [142] (./Figure/fig8_7.pstex_t
 File: Figure/fig8_7.pstex Graphic file (type eps)
- <Figure/fig8_7.pstex>)
-(./Figure/fig8_8.pstex_t
+
+<Figure/fig8_7.pstex>) (./Figure/fig8_8.pstex_t
 File: Figure/fig8_8.pstex Graphic file (type eps)
- <Figure/fig8_8.pstex>) [142] (./Figure/fig8_8b.pstex_t
+ <Figure/fig8_8.pstex>) [143]
+(./Figure/fig8_8b.pstex_t
 File: Figure/fig8_8b.pstex Graphic file (type eps)
-<Figure/fig8_8b.pstex>) [143] (./Figure/fig8_8c.pstex_t
+ <Figure/fig8_8b.pstex>) [144]
+(./Figure/fig8_8c.pstex_t
 File: Figure/fig8_8c.pstex Graphic file (type eps)
- <Figure/fig8_8c.pstex>) [144] (./Figure/fig8_8e.pstex_t
+ <Figure/fig8_8c.pstex>) [145]
+(./Figure/fig8_8e.pstex_t
 File: Figure/fig8_8e.pstex Graphic file (type eps)
- <Figure/fig8_8e.pstex>)
+ <Figure/fig8_8e.pstex>) [146]
 (./Figure/fig8_8f.pstex_t
 File: Figure/fig8_8f.pstex Graphic file (type eps)
- <Figure/fig8_8f.pstex>) [145] [146] [147]
+ <Figure/fig8_8f.pstex>) [147] [148]
 (./Figure/fig8_8d.pstex_t
 File: Figure/fig8_8d.pstex Graphic file (type eps)
- <Figure/fig8_8d.pstex>) [148] [149]
+ <Figure/fig8_8d.pstex>) [149]
 (./Figure/fig8_9b.pstex_t
 File: Figure/fig8_9b.pstex Graphic file (type eps)
  <Figure/fig8_9b.pstex>) [150]
 (./Figure/fig9_3.pstex_t
 File: Figure/fig9_3.pstex Graphic file (type eps)
- <Figure/fig9_3.pstex>) [151] [152]
+ <Figure/fig9_3.pstex>) [151] [152] [153]
 (./Figure/fig_8_9.pstex_t
 File: Figure/fig_8_9.pstex Graphic file (type eps)
  <Figure/fig_8_9.pstex>) (./Figure/fig_8_10.pstex_t
 File: Figure/fig_8_10.pstex Graphic file (type eps)
 
-<Figure/fig_8_10.pstex>) [153] [154]) (./chap9.tex [155] [156
+<Figure/fig_8_10.pstex>) [154]) (./chap9.tex [155] [156
 
 ]
 Chapter 10.
@@ -1058,12 +1064,12 @@ LaTeX Warning: There were multiply-defined labels.
 
  ) 
 Here is how much of TeX's memory you used:
- 4974 strings out of 480682
- 73772 string characters out of 5904657
- 319469 words of memory out of 5000000
- 20329 multiletter control sequences out of 15000+600000
+ 4982 strings out of 480682
+ 73933 string characters out of 5904657
+ 319481 words of memory out of 5000000
+ 20334 multiletter control sequences out of 15000+600000
  679415 words of font info for 127 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  36i,14n,40p,1051b,512s stack positions out of 5000i,500n,10000p,200000b,80000s
 
-Output written on electrodynamics.dvi (347 pages, 1343876 bytes).
+Output written on electrodynamics.dvi (347 pages, 1348332 bytes).
