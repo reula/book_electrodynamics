@@ -373,23 +373,16 @@ The second implies, together with the first, that \(\grad \cdot \veA
 \(\grad \cdot \veA = 0\) everywhere outside the superconductor, and so
 that \(\veB = \grad \wedge \veA\) is the solution sought.
 
-%
-\begin{figure}[htbp]
-  \begin{center}
-%    \input{Figure/fig8_2.pstex_t}
-    \caption{Vector potential: dipole}
-    \label{fig:8_2}
-  \end{center}
-\end{figure}
+% NO PONEMOS NADA AQUÍ PUES ES MUY SIMPLE EL CAMPO Y DIFÍCIL DE HACER UN GRÁFICO LINDO
+%\begin{figure}[htbp]
+%  \begin{center}
+%%    \input{Figure/fig8_2.pstex_t}
+%    \caption{Vector potential: dipole}
+%    \label{fig:8_2}
+%  \end{center}
+%\end{figure}
 
-%
-\begin{figure}[htbp]
-  \begin{center}
-%    \input{Figure/fig8_3.pstex_t}
-    \caption{Magnetic field: dipole}
-    \label{fig:8_3}
-  \end{center}
-\end{figure}
+
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -491,6 +484,19 @@ and
 \hat{k}) \hat{n} - \hat{k}).
 \]
 
+Notice that $\veA$ has only component along $\hat{\phi}$, vanishes at $r=a$, and growth as $r \to \infty$. 
+This last property is not relevant, for it is only a property of the gauge. 
+
+%
+\begin{figure}[htbp]
+  \begin{center}
+    %\input{Figure/fig_8_3.png}
+    \includegraphics[width=0.4\linewidth]{Figure/fig_8_3.eps}
+    \caption{Magnetic field: dipole}
+    \label{fig:8_3}
+  \end{center}
+\end{figure}
+
 The induced surface current is:
 \[
 \vek = \frac{c}{4 \pi} (\veB \wedge \hat{n}) |_{r = a} = \frac{c}{4 \pi}
@@ -502,7 +508,7 @@ B_{0} (\hat{k} \wedge \hat{n} - \frac{3}{2} (\hat{n} \cdot \hat{k})(\hat{n} \wed
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\section{The magnetic potential}
+\section{The magnetic scalar potential}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 

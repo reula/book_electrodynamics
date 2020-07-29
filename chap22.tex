@@ -255,7 +255,7 @@ To get the expressions we first show that given a future-directed, unit time-lik
 F^{\mu\nu} = 2 E^{[\mu} t^{\nu ]} - \eps^{\mu\nu}{}_{\sigma\rho} B^{\sigma} t^{\rho}
 \end{equation}
 %
-Indeed, defining $E_{\mu} = F_{\mu\nu} t^{\nu}$ we see that $F^{\mu\nu}  + 2 E^{[\mu} t^{\nu]}$ is antisymmetric and perpendicular to $\fve{t}$, so it can be though to be an antisymmetric
+Indeed, defining $E_{\mu} = F_{\mu\nu} t^{\nu}$ we see that $F^{\mu\nu}  - 2 E^{[\mu} t^{\nu]}$ is antisymmetric and perpendicular to $\fve{t}$, so it can be though to be an antisymmetric
 tensor in a three-dimensional space. But then we know that it is equivalent to a vector, namely that in this three-dimensional space there exists a vector $B^{\mu}$ such that,
 
 \[
@@ -265,7 +265,7 @@ F^{\mu\nu}  + 2 E^{[\mu} t^{\nu ]} = \tilde{\eps}^{\mu\nu}{}_{\sigma} B^{\sigma}
 %
 from which the above expression follows. Notice that here we have used the fact that $\tilde{\eps}^{\mu\nu\sigma} = t_{\rho} \eps^{\rho\mu\nu\sigma}$ is the Levi-Civita tensor in the three-dimensional space perpendicular to $\fve{t}$.
 
-\ejer{Use the above expression of $\fve{F}$ to show that $B^{\mu} = {}^{\star}F^{\mu\nu}t_{\nu}$. For that prove first that 
+\ejer{Use the above expression of $\fve{F}$ to show that $B^{\mu} = -{}^{\star}F^{\mu\nu}t_{\nu}$. For that prove first that 
 \[
 \eps_{\mu\nu\sigma\rho}\eps^{\kappa\chi\sigma\rho} = -2(\delta_{\mu}{}^{\kappa} \delta_{\nu}{}^{\chi} -  \delta_{\nu}{}^{\kappa} \delta_{\mu}{}^{\chi}),
 \]
@@ -284,7 +284,7 @@ With the above expression, \ref{eqn:F}, we compute now,
 
 \begin{eqnarray}
 F_{\mu\nu}F^{\mu\nu} &=& 2 E_{\mu}E^{\mu} t_{\nu} t^{\nu} + \eps_{\mu\nu\sigma\rho}\eps^{\mu\nu}{}_{\kappa\chi} B^{\sigma} t^{\rho} B^{\kappa} t^{\chi} \nonumber \\
-                                    &=& - 2 E_{\mu}E^{\mu}  + 2 B_{\mu}B^{\mu}.
+                                    &=&  2 E_{\mu}E^{\mu}  - 2 B_{\mu}B^{\mu}.
 \end{eqnarray}                                    
 %
 
@@ -430,13 +430,13 @@ Indeed,
 where in the second line we have used one of Maxwell's equations, in the third and fourth the antisymmetry of $\fve{F}$ and in the fifth the other Maxwell equation.
 
 To see the relevance of the above formula take a constant unit time-like vector $\fve{t}$, (so in some Cartesian coordinate system it has components $t^{\mu}=(1,0,0,0)$,
-when writing coordinate components we shall refer to them), and define $p^{\mu}:= -T^{\mu\nu}t_{\nu}$, the 4-momentum that this observer assigns to the electromagnetic field. 
+when writing coordinate components we shall refer to them), and define $p^{\mu}:= T^{\mu\nu}t_{\nu}$, the 4-momentum that this observer assigns to the electromagnetic field. 
 We have,
 
 \begin{eqnarray}
- \partial_{\mu} p^{\mu} &=& -\partial_{\mu}(T^{\mu\nu}t_{\nu})  \nonumber \\
-                        &=& -(\partial_{\mu} T^{\mu\nu}) t_{\nu} - T^{\mu\nu} \partial_{\mu}t_{\nu}   \nonumber \\
-                        &=& j^{\sigma} F_{\sigma}{}^{\nu} t_{\nu} \nonumber \\
+ \partial_{\mu} p^{\mu} &=& \partial_{\mu}(T^{\mu\nu}t_{\nu})  \nonumber \\
+                        &=& (\partial_{\mu} T^{\mu\nu}) t_{\nu}  T^{\mu\nu} \partial_{\mu}t_{\nu}   \nonumber \\
+                        &=& -j^{\sigma} F_{\sigma}{}^{\nu} t_{\nu} \nonumber \\
                         &=&  \frac{\veJ}{c}\cdot \veE, 
 \end{eqnarray}
 %
@@ -461,33 +461,35 @@ Using the divergence theorem in four dimensions we have,
 \end{equation}
 %
 where the integral on the left is over a volume in space-time, and the others are over three-dimensional hypersurfaces as shown in the figure.
-The normal vectors point outwards to the hypersurfaces at $t=0$ and $t=T$ are respectively, $n^0_{\mu}=(-1,0,0,0)=t_{\mu}$, and $n^T_{\mu}=(1,0,0,0)=-t_{\mu}$.~\footnote{
+The normal vectors point outwards to the hypersurfaces at $t=0$ and $t=T$ are respectively, 
+$n^0_{\mu}=(-1,0,0,0)=-t_{\mu}$, and 
+$n^T_{\mu}=(1,0,0,0)= t_{\mu}$.~\footnote{
 To see that these are the correct signs for the integrals over the $t=0$ and $t=T$ hypersurfaces assume $p^{\mu}$ has only time component and perform the integral of
 $\partial_0 p^0$ along $x^0$.} 
 Using the above result we then have, 
 
 \begin{equation}
-\int_{\Sigma_T} -p^{\mu}t_{\mu} \; d^3 x = \int_{\Sigma_0} -p^{\mu} t_{\mu} \; d^3 x - \int_{\mathcal{T}} p^{\mu}N_{\mu} \; d^3x - \int_{V} \veJ \cdot \veE \; d^4x. 
+\int_{\Sigma_T} p^{\mu}t_{\mu} \; d^3 x = \int_{\Sigma_0} p^{\mu} t_{\mu} \; d^3 x + \int_{\mathcal{T}} p^{\mu}N_{\mu} \; d^3x - \int_{V} \veJ \cdot \veE \; d^4x. 
 \end{equation}
 %
 That is, 
 
 \begin{equation}
-\int_{\Sigma_T} p^0 \; d^3 x = \int_{\Sigma_0} p^0 \; d^3 x - \int_{\mathcal{T}} p^{\mu}N_{\mu} \; d^3x - \int_{V} \veJ \cdot \veE \; d^4x,
+\int_{\Sigma_T} p^0 \; d^3 x = \int_{\Sigma_0} p^0 \; d^3 x + \int_{\mathcal{T}} p^{\mu}N_{\mu} \; d^3x - \int_{V} \veJ \cdot \veE \; d^4x,
 \end{equation}
 %
 the energy at $\Sigma_T$ is the energy at $\Sigma_0$ minus the integral over the side-boundary and the work done by the field to the charges, if any is present.
 
-So we now examine the side-boundary term, taking any vector $\fve{n}$ perpendicular to $\fve{t}$, that is spatial, one sees that,
+So we now examine the side-boundary term, taking any vector $N$ perpendicular to $\fve{t}$, that is spatial, one sees that,
 
 \begin{eqnarray}
- p^{\mu}n_{\mu} &=& \frac{1}{4\pi}[F^{\mu\sigma} F_{\nu\sigma} t^{\nu} - \frac{1}{4}t^{\mu} F^{\sigma\rho} F_{\sigma\rho}]n_{\mu} \nonumber \\
-                &=& \frac{-1}{4\pi}E_{\sigma}F^{\mu\sigma}n_{\mu} \nonumber \\
-                &=& \frac{-1}{4\pi}E_{\nu}n_{\mu} (-2 E^{[\mu} t^{\nu ]} - \eps^{\mu\nu}{}_{\sigma\rho} B^{\sigma} t^{\rho}) \nonumber \\
-                &=& \frac{1}{4\pi}E_{\nu}n_{\mu} \eps^{\mu\nu}{}_{\sigma\rho} B^{\sigma} t^{\rho} \nonumber \\
-                &=& \frac{-1}{4\pi} t^{\rho}\eps_{\rho\mu\nu\sigma} n^{\mu} E^{\nu} B^{\sigma}  \nonumber \\
-                &=& \frac{-1}{4\pi} \vec{n}\cdot (\veE \wedge \veB),  \nonumber \\
-                &=& \frac{-1}{c} \vec{n}\cdot \veS
+ p^{\mu} N_{\mu} &=& \frac{1}{4\pi}[F^{\mu\sigma} F_{\nu\sigma} t^{\nu} - \frac{1}{4}t^{\mu} F^{\sigma\rho} F_{\sigma\rho}]N_{\mu} \nonumber \\
+                &=& \frac{-1}{4\pi}E_{\sigma}F^{\mu\sigma}N_{\mu} \nonumber \\
+                &=& \frac{-1}{4\pi}E_{\nu}N_{\mu} (-2 E^{[\mu} t^{\nu ]} - \eps^{\mu\nu}{}_{\sigma\rho} B^{\sigma} t^{\rho}) \nonumber \\
+                &=& \frac{1}{4\pi}E_{\nu}N_{\mu} \eps^{\mu\nu}{}_{\sigma\rho} B^{\sigma} t^{\rho} \nonumber \\
+                &=& \frac{-1}{4\pi} t^{\rho}\eps_{\rho\mu\nu\sigma} N^{\mu} E^{\nu} B^{\sigma}  \nonumber \\
+                &=& \frac{1}{4\pi} \vec{N}\cdot (\veE \wedge \veB),  \nonumber \\
+                &=& \frac{1}{c} \vec{N}\cdot \veS
 \end{eqnarray}
 is Poynting's vector,   $\veS = \frac{c}{4\pi} \veE \wedge \veB$~\footnote{The factor $\frac{1}{c}$ in the expression above is due to the fact that on the right-hand side we integrate power in units of $ct$.}
 Thus, we conclude that the change in energy form hypersurface $\Sigma_0$ to hypersurface $\Sigma_T$ due to volumetric work done upon the charges integrated over time and 
@@ -510,7 +512,7 @@ for this observer, the energy flux is just Poynting's vector.
 \end{figure}
 %
 
-\ejer{Show that $-p^{\mu}u_{\mu} = T^{\mu\nu} t_{\nu}u_{\mu} > 0$ if both $\fve{t}$, and $\fve{u}$ are time-like and future directed.}
+\ejer{Show that $p^{\mu}u_{\mu} = T^{\mu\nu} t_{\nu}u_{\mu} > 0$ if both $\fve{t}$, and $\fve{u}$ are time-like and future directed.}
 
 
 
@@ -520,7 +522,7 @@ This follows from the fact that $\fve{p}$ is time-like or null and future direct
 we have, 
 
 \begin{eqnarray}
- -p^{\mu}u_{\mu} &=& -\gamma(p^{\mu}t_{\mu} + p^{\mu}\beta_{\mu}) \nonumber \\
+ p^{\mu}u_{\mu} &=& \gamma(p^{\mu}t_{\mu} + p^{\mu}\beta_{\mu}) \nonumber \\
                  &=& \frac{\gamma}{8\pi}(E^2+B^2 - 2 \vec{\beta}\cdot (\veE \wedge \veB)) \nonumber \\
                  &\geq& \frac{\gamma}{8\pi}(E^2+B^2 - 2\beta EB) \nonumber \\
                  &\geq& \frac{\gamma}{8\pi}(E^2+B^2)(1-\beta) \nonumber \\
@@ -587,7 +589,7 @@ We first compute,
 So the momentum source becomes, 
 
 \[
- -j_{\mu} F^{\mu\nu} k_{\nu} = j_{\mu}t^{\mu} \veE \cdot \vek - \veJ \cdot (\veB \wedge \vek) = -\rho \veE \cdot \vek - (\veJ \wedge \veB)\cdot \vek = -(\rho \veE + (\veJ \wedge \veB))\cdot \vek
+ -j_{\mu} F^{\mu\nu} k_{\nu} = j_{\mu}t^{\mu} \veE \cdot \vek - \frac{\veJ}{c} \cdot (\veB \wedge \vek) = -\rho \veE \cdot \vek - (\frac{\veJ}{c} \wedge \veB)\cdot \vek = -(\rho \veE + \frac{1}{c} (\veJ \wedge \veB))\cdot \vek
 \]
 %
 So we see that the source of 3-momentum change is the Lorentz force.
