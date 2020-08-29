@@ -36,10 +36,10 @@ actually a restriction on the set of possible initial data sets, we are restrict
 So see what type of solutions we are getting we plug the terms of the ansatz on the equation and to the lowest order we get,
 
 \beqarr
-\partial_t \veE_0 &=& \grad \wedge \veB_0 - 4\pi \veJ \label{eqn:QSF_1}\\
-\partial_t \veB_0 &=& \frac{-1}{\eps^2} \grad \wedge \veE_0 + \grad \wedge \veE_2 \label{eqn:QSF_2}  \\
-\grad \cdot \veE_0 &=& 4\pi \rho - \eps^2\grad \cdot \veE_2  \label{eqn:QSF_3} \\
-\grad \cdot \veB_0 &=& 0 \label{eqn:QSF_4}
+\partial_t \veE_0 &=& \grad \wedge \veB_0 - 4\pi \veJ \label{eqn:QSF_1_1}\\
+\partial_t \veB_0 &=& \frac{-1}{\eps^2} \grad \wedge \veE_0 + \grad \wedge \veE_2 \label{eqn:QSF_1_2}  \\
+\grad \cdot \veE_0 &=& 4\pi \rho - \eps^2\grad \cdot \veE_2  \label{eqn:QSF_1_3} \\
+\grad \cdot \veB_0 &=& 0 \label{eqn:QSF_1_4}
 \eeqarr
 %
 The smoothness requirement on the time derivatives implies, 
@@ -55,10 +55,11 @@ imposing also that
  \grad \cdot \veE_0 = 4\pi \rho
 \]
 we are back to the electrostatic equations, which now have to be thought as valid at each instant of time. We are back to instantaneous influence.
-So, giving appropriate boundary conditions we have a unique $\veE_0$ and so equation \ref{eqn:QSF_1} have to be thought as an equation for $\veB_0$.
-But actually it does not need to be solved in the present form. Taking its curl, using \label{eqn:QSF-curlE0}, and \ref{eqn:QSF_4} we obtain,
+So, giving appropriate boundary conditions we have a unique $\veE_0$ and so equation \ref{eqn:QSF_1_1} have to be thought as an equation for $\veB_0$.
+But actually it does not need to be solved in the present form. Taking its curl, using \label{eqn:QSF-curlE0}, and \ref{eqn:QSF_1_4} we obtain,
 
 \beq 
+\label{eqn:B0}
 \Delta B_0 = -4\pi \grad \wedge \veJ.
 \eeq 
 %
@@ -96,7 +97,7 @@ Find the length for which both time scales coincide for the case of cooper.
 
 The relevant theorem for systems with different temporal scales, when applied to the case of electromagnetism, is that if one considers 
 smooth initial data satisfying the above equations, then the resulting solution will be smooth (both in space and time) and will satisfy
-the same equations for all times, in the sense that the error terms,   $\veE_R(\eps)$, and $\veE_B(\eps)$ are bounded.
+the same equations for all times, in the sense that the error terms,   $\veE_R(\eps)$, and $\veE_R(\eps)$ are bounded.
 
 \ejer{Find the equations the electromagnetic field would satisfy in a dielectric substance ($\eps \neq 1$) assuming the medium is homogeneous and isotropic.}
 
@@ -106,11 +107,132 @@ the same equations for all times, in the sense that the error terms,   $\veE_R(\
 
 \subsection{Example: The skin effect on a wire}
 
+\section{The emergence of radiation}
 
-\end{document}
+We consider now the sources $(\rho, \veJ)$ to be fixed in space-time. And we look at initial data which makes further time derivatives to be bounded in the limit $\eps \to 0$.
+
+We continue with the second:
+
+\beqarr
+\partial_{tt} \veE &=& \grad \wedge (\grad \wedge \veE ) -  4\pi \veJ_t \label{eqn:QSF_2_2}\\
+\partial_{tt} \veB &=& \frac{1}{\eps^2} \grad \wedge (\grad \wedge \veB  - 4\pi \veJ) \label{eqn:QSF_2_3} 
+\eeqarr
+%
+Using the first order calculations we get:
+
+\beqarr
+\partial_{tt} \veE &=& \grad \wedge (\grad \wedge \veE_2 )- 4\pi \veJ_t \label{eqn:QSF_2_4}\\
+\partial_{tt} \veB &=& \frac{1}{\eps^2} \grad \wedge (\grad \wedge \veB_0 - 4\pi \veJ) \label{eqn:QSF_2_5} 
+\eeqarr
+%
+
+Which tells us that,
+
+\begin{equation}
+\grad \wedge B_0 = 4\pi \veJ + \grad \phi_1,
+\end{equation}
+%
+for some $\phi_1$, and so, taking the curl we get again \ref{\label{eqn:B0}}.
+
+In the next order we get, 
+
+\beqarr
+\partial_{ttt} \veE &=& \grad \wedge (\grad \wedge (\grad \wedge \veB )- 4\pi \veJ_{tt} \label{eqn:QSF_3_6}\\
+\partial_{ttt} \veB &=& \frac{1}{\eps^2} \grad \wedge (\grad \wedge (\frac{-1}{\eps^2} (\grad \wedge \veE)  - 4\pi \veJ_t) \label{eqn:QSF_3_7} 
+\eeqarr
+%
+Which tells us that,
+
+\begin{equation}
+\Delta \veE_2 = 4\pi \veJ_t - \grad \phi_2,
+\end{equation}
+%
+for some $\phi_2$. Since $\grad \cdot \veE_2 = 0$, taking the divergence of the above expression we get, 
+
+\[
+\Delta \phi_2 = 4\pi \grad \cdot \veJ_t = -4\pi \rho_{tt}.
+\]
+%
+But this generates a problem: the source for $\veE_2$ is no longer of compact support and so we might get some solution with infinite energy. 
+
+We have the following general result, 
+
+\blem[Asymptotic decay]
+\label{teo:Adecay}
+The system,
+
+\beqarr
+\Delta \veE &=& 4\pi \veJ - \grad \phi \\
+\Delta \phi &=& 4\pi \grad \cdot \veJ,
+\eeqarr
+%
+with $\veJ$ of compact support, has a solution which asymptotically behaves like,
+
+\[
+\veE = \frac{1}{2r}(\ved + (\ved \cdot \ven) \ven) + O(\frac{1}{r^2})
+\]
+
+With,
+\[
+\ved = -\int (\grad \cdot \veJ ) \vex \; d^3\vex.
+\]
+
+\elem
+
+\proof
+
+We can solve the second equation right away. Since $\veJ$ is of compact support the solution has an expansion in multipoles, 
+
+\[
+\phi \approx \frac{-\ved \cdot \vex}{r^3}
+\]
+
+This is so because the monopole part is cero, 
+
+\[
+\int \grad \cdot \veJ \; d^3\vex = \oint \veJ \cdot \hat{n} \; dS = 0
+\]
+%
+while the dipole term is,
+
+\[
+\ved := -\int (\grad \cdot \veJ) \vex  \; d^3\vex 
+\]
 
 
+We consider $\veL = \veE + \frac{1}{2}\phi \vex$. It satisfies,
 
+\[
+\Delta \veL = \Delta \veE + \frac{1}{2} \Delta \phi \vex + \grad \phi = 4\pi(\veJ + \frac{1}{2} (\grad \cdot \veJ) \vex).
+\]
+%
+Thus, $\veL$ satisfies an equation with compactly supported sources, and so its decay is given by,
+
+\[
+\veL \approx \frac{\vel}{r} = \frac{1}{r} \int [\veJ + \frac{1}{2} (\grad \cdot \veJ) \vex]\; d^3\vex,
+\]
+%
+so, 
+\begin{eqnarray}
+\vel \cdot \vek &=& \int [\veJ + \frac{1}{2} (\grad \cdot \veJ) \vex]\cdot \vek \; d^3\vex \\
+                       &=& \int [\grad \cdot (\veJ (\vex \cdot \vek)) - (\grad \cdot \veJ) \vex \cdot \vek + \frac{1}{2} (\grad \cdot \veJ) \vex]\cdot \vek \; d^3\vex \\
+                       &=& \frac{1}{2}\ved \cdot \vek
+\end{eqnarray}                  
+%
+Therefore, 
+
+\[
+\veE \approx - \frac{1}{2}\phi \vex + \frac{1}{2r}\ved  =  \frac{1}{2r}(\ved + (\ved \cdot \ven)\ven)
+\]
+
+
+Applying the lemma to our problem we get that,
+
+\[
+\veE_2 \approx  \frac{1}{2r}(\vep_{tt} + (\vep_{tt} \cdot \ven)\ven).
+\]
+
+We conclude that our initial data does not have finite energy unless we can eliminate the dipolar acceleration contribution.
 
 
 
