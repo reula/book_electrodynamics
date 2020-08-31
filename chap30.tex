@@ -6,9 +6,9 @@
 
 \section{Introduction}
 
-In many situations in electromagnetism, in particular when we want to study fields near sources, we have to different time scales: 
+In many situations in electromagnetism, in particular when we want to study fields near sources, we have different time scales: 
 the time that takes a wave to transverse the sources, that is $\tau_c = L/c$, where $L$ is the source's length, and some other time scales coming from the sources.
-In particular there appears one which is related to the adjustment of the sources to the effect of electromagnetic fields through Ohmic effects. 
+In particular there appears one which is related to the adjustment of the sources to the effect of electromagnetic fields through Ohmic effects. There are also others, for instance, is we are considering a dynamo, namely the rotation period of its moving parts.
 If the first time scale is very short compared with the second, then we can consider the fields as
 statics at each instant of time. If they are comparable, then radiation effects must be taken into account.
 If we want to study the limit in which $\tau_c \to 0$, so as to get the effect of the other time scale, we can look at the equations in the limit of $c\to \infty$.
@@ -24,47 +24,86 @@ Defining $\eps = \frac{1}{c}$. We have,
 to study them we seek a solution of the form 
 
 \beqarr
-\veE &=& \veE_0 + \eps^2 \veE_1 + \eps^4 \veE_R(\eps) \nonumber \\
-\veB &=& \eps \veB_0 + \eps^3 \veB_1 + \eps^5 \veB_R(\eps) \nonumber 
+\veE &=& \veE_0 + \eps^1 \veE_1 + \eps^2 \veE_2 + \eps^3 \veE_3 +  \eps^4 \veE_R(\eps) \nonumber \\
+\veB &=& \veB_0 + \eps^1 \veB_1 + \eps^2 \veB_2 + \eps^3 \veB_3 +  \eps^4 \veB_R(\eps) \nonumber.
 \eeqarr
 %
-we have omitted some terms because by re-scaling one can see that the solutions should depend on even powers of $\eps$, starting at some arbitrary power.
-It can be seen that the omitted term are zero if appropriate boundary conditions are imposed.
+One might think that, by re-scaling one one of the fields,  that the solutions should depend on even powers of $\eps$, starting at some arbitrary power. And this is indeed the case for the first terms, but not for the other, because this
+dependence can not hold for long.
 An important theorem for systems with different time scales states that if the initial data is such that the time derivatives up to some order are 
 initially bounded then they remain so for subsequent times. So the requirement that there would be solutions which are regular in the time variable is
 actually a restriction on the set of possible initial data sets, we are restricting the solution not to have waves and so to be quasi-static or quasi-Coulombic.
+This can be seen as follows, define the pair $(\veE^{(1)}, \veB^{(1)}) : = (\veE_t, \veB_t)$, where  $(\veE, \veB)$ are solutions to Maxwell's equations with sources $(\rho, \veJ)$. 
+Then the new pair is also a solution, but with sources $(\rho_t, \veJ_t)$, thus, is the sources are, bounded, then the new solution would have a bounded energy, that is, the integral of $|\veE^{(1)}|^2 + |\veB^{(1)}|^2$ will be bounded by some function of time (depending on the sources), plus the initial data for this new pair of solutions, namely
+$(\veE^{(1)}, \veB^{(1)}) |_{t=0} = (\veE_t, \veB_t)|_{t=0}$, that is, the time derivatives of our initial solution will have bounded (in the $L^2$ norm) derivatives as long as their initial data are bounded. So we seek data for which their time derivatives at $t=0$ is bounded.
+
 So see what type of solutions we are getting we plug the terms of the ansatz on the equation and to the lowest order we get,
 
 \beqarr
-\partial_t \veE_0 &=& \grad \wedge \veB_0 - 4\pi \veJ \label{eqn:QSF_1_1}\\
-\partial_t \veB_0 &=& \frac{-1}{\eps^2} \grad \wedge \veE_0 + \grad \wedge \veE_2 \label{eqn:QSF_1_2}  \\
-\grad \cdot \veE_0 &=& 4\pi \rho - \eps^2\grad \cdot \veE_2  \label{eqn:QSF_1_3} \\
-\grad \cdot \veB_0 &=& 0 \label{eqn:QSF_1_4}
+\partial_t \veE &=& \frac{1}{\eps} \grad \wedge \veB_0 - 4\pi \veJ                         \label{eqn:INI_1_E}\\
+\partial_t \veB &=& \frac{-1}{\eps} \grad \wedge \veE_0   					 \label{eqn:INI_1_B}  \\
+\grad \cdot \veE_0 &=& 4\pi \rho                                                                            \label{eqn:Div_1_E} \\
+\grad \cdot \veB_0 &=& 0 											 \label{eqn:Div_1_B}
+\eeqarr
+
+Finitenes of the time derivatives then implies, that:
+
+\beqarr
+  \grad \wedge \veB_0            &=& 0                       \label{eqn:INI_R_1_E}\\
+  \grad \wedge \veE_0   	&=& 0,			\label{eqn:INI_R_1_B}  
 \eeqarr
 %
-The smoothness requirement on the time derivatives implies, 
+which together with the constraint equations and asymptotically trivial boundary conditions implies, 
 
-\beq
-\label{eqn:QSF-curlE0}
- \grad \wedge \veE_0 = 0
-\eeq
+\beqarr
+ \veB_0            &=& 0                                 \label{eqn:INI_R_1_E}\\
+ \veE_0   	&=& -\grad \phi_0			\label{eqn:INI_R_1_B}\\ 
+ \Delta \phi_0 &=& - 4\pi \rho
+\eeqarr
 %
-imposing also that 
+Thus, we recuperate electrostatics.
 
-\[
- \grad \cdot \veE_0 = 4\pi \rho
-\]
-we are back to the electrostatic equations, which now have to be thought as valid at each instant of time. We are back to instantaneous influence.
-So, giving appropriate boundary conditions we have a unique $\veE_0$ and so equation \ref{eqn:QSF_1_1} have to be thought as an equation for $\veB_0$.
-But actually it does not need to be solved in the present form. Taking its curl, using \label{eqn:QSF-curlE0}, and \ref{eqn:QSF_1_4} we obtain,
+We now look at the second time derivatives, 
+
+
+\beqarr
+\partial_{tt} \veE &=& \frac{1}{\eps}\grad \wedge (\grad \wedge \veE ) -  4\pi \veJ_t 	\label{eqn:INI_2_E}\\
+\partial_{tt} \veB &=& \frac{1}{\eps} \grad \wedge (\grad \wedge \veB  - 4\pi \veJ) 	\label{eqn:INI_2_B} 
+\eeqarr
+%
+Using the first order calculations we get:
+
+\beqarr
+\partial_{tt} \veE &=& \frac{1}{\eps}\grad \wedge (\grad \wedge \veE_1 ) + \mbox{regular terms}  \label{eqn:INI_R_2_E}\\
+\partial_{tt} \veB &=& \frac{1}{\eps}\grad \wedge (\grad \wedge \veB_1 - 4\pi \veJ)  + \mbox{regular terms}                       \label{eqn:INI_R_2_B} 
+\eeqarr
+%
+
+Which tells us that,
+
+\beqarr
+\grad \wedge (\grad \wedge \veE_1 ) &=& 0 						\label{eqn:INI_RR_2_E}\\
+\grad \wedge (\grad \wedge \veB_1 - 4\pi \veJ)     &=& 0.            	        \label{eqn:INI_RR_2_B} 
+\eeqarr
+%
+Using the constraints and asymptotic conditions we get, 
+
+
+\beqarr
+\veE_1 &=& 0 \\
+\grad \wedge \veB_1 &=& 4\pi \veJ + \grad \phi_1 \\
+\grad \cdot \veB_1 &=& 0
+\eeqarr
+%
+for some $\phi_1$, and so, taking the curl we get,
 
 \beq 
 \label{eqn:B0}
-\Delta B_0 = -4\pi \grad \wedge \veJ.
+\Delta \veB_1 = -4\pi \grad \wedge \veJ.
 \eeq 
 %
-So we can solve this elliptic equation with appropriate boundary conditions and have a solution at each time. We have recuperated the magneto-static
-equations. But since these equations are now valid at each instant of time, and we can allow for source variations their field of applications is much wider.
+So we recuperate magnetostatics.
+But note that we are getting a bit more:
 
 Consider for instance the case in which Ohm's law is valid. 
 Then,
@@ -76,19 +115,21 @@ Then,
 and we have, 
 
 \beqarr
-\Delta B_0 &=& -4\pi \grad \wedge \veJ \nonumber \\
+\Delta B_1 &=& -4\pi \grad \wedge \veJ \nonumber \\
            &=& -4\pi \sigma \grad \wedge \veE \nonumber \\
-           &=& -4\pi \eps^2 \sigma \grad \wedge \veE_2 \nonumber \\
-           &=& \frac{4\pi\sigma}{c^2} \partial_t B_0 \nonumber
+           &=& -4\pi \eps \sigma \grad \wedge \veE_2 \nonumber + \mbox{higher order terms} \\
+           &=& \frac{4\pi\sigma}{c^2} \partial_t B_1 + \mbox{higher order terms} \nonumber
 \eeqarr
 %
-and we get a parabolic equation for the magnetic field to this order. 
+and we get a parabolic equation for the magnetic field to this order. For this discussion we are assuming, as we shall see it is the case, the conductivity is so high that it makes sense to keep in the formula an order $\eps^2$ therm. 
 Thus, the magnetic field will diffuse itself in a time scale given by
 \[
  \tau_{\sigma} = \frac{4\pi \sigma L^2}{c^2}
 \]
 %
-where $L$ is the system size. This time scale is in general much larger than the radiation time scale, related to the time the light spend in transversing the object, $\tau_c=L/c$. For instance, if we consider the earth core, then $L\approx 10^3 Km$, $\sigma \approx 10^{17}s^{-1}$ and so, 
+where $L$ is the system size (the size of the lowest wave number to consider). 
+This time scale is in general much larger than the radiation time scale, related to the time the light spend in transversing the object, $\tau_c=L/c$, that is, $ \tau_{\sigma} = 4\pi \sigma \tau_c^2$. 
+For instance, if we consider the earth core, then $L\approx 10^3 Km$, $\sigma \approx 10^{17}s^{-1}$, the time scale we get is, 
 $\tau_{\sigma} \approx 10^{12}s$ which is of the order of tens of thousand of years.
 
 \ejer{
@@ -107,42 +148,30 @@ the same equations for all times, in the sense that the error terms,   $\veE_R(\
 
 \subsection{Example: The skin effect on a wire}
 
+
 \section{The emergence of radiation}
 
-We consider now the sources $(\rho, \veJ)$ to be fixed in space-time. And we look at initial data which makes further time derivatives to be bounded in the limit $\eps \to 0$.
-
-We continue with the second:
-
-\beqarr
-\partial_{tt} \veE &=& \grad \wedge (\grad \wedge \veE ) -  4\pi \veJ_t \label{eqn:QSF_2_2}\\
-\partial_{tt} \veB &=& \frac{1}{\eps^2} \grad \wedge (\grad \wedge \veB  - 4\pi \veJ) \label{eqn:QSF_2_3} 
-\eeqarr
-%
-Using the first order calculations we get:
-
-\beqarr
-\partial_{tt} \veE &=& \grad \wedge (\grad \wedge \veE_2 )- 4\pi \veJ_t \label{eqn:QSF_2_4}\\
-\partial_{tt} \veB &=& \frac{1}{\eps^2} \grad \wedge (\grad \wedge \veB_0 - 4\pi \veJ) \label{eqn:QSF_2_5} 
-\eeqarr
-%
-
-Which tells us that,
-
-\begin{equation}
-\grad \wedge B_0 = 4\pi \veJ + \grad \phi_1,
-\end{equation}
-%
-for some $\phi_1$, and so, taking the curl we get again \ref{\label{eqn:B0}}.
+We now return to considering the sources $(\rho, \veJ)$ to be fixed in space-time. And we look at initial data which makes further time derivatives to be bounded in the limit $\eps \to 0$.
 
 In the next order we get, 
 
 \beqarr
-\partial_{ttt} \veE &=& \grad \wedge (\grad \wedge (\grad \wedge \veB )- 4\pi \veJ_{tt} \label{eqn:QSF_3_6}\\
-\partial_{ttt} \veB &=& \frac{1}{\eps^2} \grad \wedge (\grad \wedge (\frac{-1}{\eps^2} (\grad \wedge \veE)  - 4\pi \veJ_t) \label{eqn:QSF_3_7} 
+\partial_{ttt} \veE &=& \frac{-1}{\eps^2}\grad \wedge (\grad \wedge (\frac{1}{\eps}\grad \wedge \veB  - 4\pi \veJ)) - 4\pi \veJ_{tt} \label{eqn:INI_3_E}\\
+\partial_{ttt} \veB &=& \frac{-1}{\eps} \grad \wedge (\grad \wedge (\frac{-1}{\eps^2} (\grad \wedge \veE)  - 4\pi \veJ_t)) \label{eqn:INI_3_B} 
 \eeqarr
 %
 Which tells us that,
 
+\[
+\Delta \grad \wedge \veB_2 = 0, \;\;\;\;\; \grad \cdot \veB_2 = 0 \;\; \rightarrow \; \veB_2 = 0,
+\]
+and,
+
+\[
+\grad \wedge (\Delta \veE)  - 4\pi \veJ_t) = 0.
+\]
+%
+Therefore, 
 \begin{equation}
 \Delta \veE_2 = 4\pi \veJ_t - \grad \phi_2,
 \end{equation}
