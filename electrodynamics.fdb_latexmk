@@ -1,6 +1,6 @@
 # Fdb version 3
-["pdflatex"] 1662760569 "/Users/reula/Docencia/Electro/Electro_git/electrodynamics.tex" "/Users/reula/Docencia/Electro/Electro_git/electrodynamics.pdf" "electrodynamics" 1662760569
-  "/Users/reula/Docencia/Electro/Electro_git/electrodynamics.aux" 1662760569 8 a94a2480d3289e625eea47cd1b285758 ""
+["pdflatex"] 1662760723 "/Users/reula/Docencia/Electro/Electro_git/electrodynamics.tex" "/Users/reula/Docencia/Electro/Electro_git/electrodynamics.pdf" "electrodynamics" 1662760723
+  "/Users/reula/Docencia/Electro/Electro_git/electrodynamics.aux" 1662760723 8 a94a2480d3289e625eea47cd1b285758 ""
   "/Users/reula/Docencia/Electro/Electro_git/electrodynamics.lof" 0 -1 0 ""
   "/Users/reula/Docencia/Electro/Electro_git/electrodynamics.tex" 1598845918 1941 0ce5809113b499cf3daabedbd233c499 ""
   "/Users/reula/Docencia/Electro/Electro_git/electrodynamics.toc" 0 -1 0 ""
@@ -354,9 +354,9 @@
   "prob_teo2.tex" 1589670782 7791 57fcd1bec003f158a6a8fabb1032076d ""
   "title.tex" 1522802192 173 437a9016146d9a5bbb693b6554e72701 ""
   (generated)
-  "/Users/reula/Docencia/Electro/Electro_git/electrodynamics.log"
-  "electrodynamics.lof"
-  "electrodynamics.toc"
-  "/Users/reula/Docencia/Electro/Electro_git/electrodynamics.pdf"
   "electrodynamics.log"
   "electrodynamics.aux"
+  "/Users/reula/Docencia/Electro/Electro_git/electrodynamics.pdf"
+  "electrodynamics.toc"
+  "/Users/reula/Docencia/Electro/Electro_git/electrodynamics.log"
+  "electrodynamics.lof"
