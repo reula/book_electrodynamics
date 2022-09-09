@@ -1,9 +1,9 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) (preloaded format=pdflatex 2020.5.10)  9 SEP 2022 19:01
+This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) (preloaded format=pdflatex 2020.5.10)  9 SEP 2022 19:12
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**/Users/reula/Docencia/Electro/Electro_git/electrodynamics.tex
+**/Users/reula/Docencia/Electro/Electro_git/electrodynamics
 (/Users/reula/Docencia/Electro/Electro_git/electrodynamics.tex
 LaTeX2e <2020-02-02> patch level 5
 L3 programming layer <2020-05-05> (/usr/local/texlive/2020/texmf-dist/tex/latex/base/book.cls
@@ -178,11 +178,12 @@ LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
 (Font)                  OT1/cmr/bx/it --> OT1/lmr/bx/it on input line 37.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
 (Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 38.
-) (/Users/reula/Docencia/Electro/Electro_git/format.tex) (/usr/local/texlive/2020/texmf-dist/tex/latex/l3backend/l3backend-pdfmode.def
+) (./format.tex) (/usr/local/texlive/2020/texmf-dist/tex/latex/l3backend/l3backend-pdfmode.def
 File: l3backend-pdfmode.def 2020-05-05 L3 backend support: PDF mode
 \l__kernel_color_stack_int=\count272
 \l__pdf_internal_box=\box53
-) (/Users/reula/Docencia/Electro/Electro_git/electrodynamics.aux)
+)
+No file electrodynamics.aux.
 \openout1 = `electrodynamics.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 49.
@@ -200,7 +201,7 @@ LaTeX Font Info:    ... okay on input line 49.
 LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 49.
 LaTeX Font Info:    ... okay on input line 49.
 LaTeX Font Info:    Trying to load font information for T1+lmr on input line 49.
- (/usr/local/texlive/2020/texmf-dist/tex/latex/lm/t1lmr.fd
+(/usr/local/texlive/2020/texmf-dist/tex/latex/lm/t1lmr.fd
 File: t1lmr.fd 2009/10/30 v1.6 Font defs for Latin Modern
 ) (/usr/local/texlive/2020/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
@@ -220,13 +221,13 @@ Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
  (/usr/local/texlive/2020/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
-)) (/Users/reula/Docencia/Electro/Electro_git/extdef.tex
+)) (./extdef.tex
 \c@theo=\count279
 \c@cor=\count280
 \c@lem=\count281
 \c@pro=\count282
 \c@problema=\count283
-) (/Users/reula/Docencia/Electro/Electro_git/title.tex
+) (./title.tex
 LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 11.
  (/usr/local/texlive/2020/texmf-dist/tex/latex/lm/ot1lmr.fd
 File: ot1lmr.fd 2009/10/30 v1.6 Font defs for Latin Modern
@@ -278,7 +279,7 @@ No file electrodynamics.lof.
 
 [5] [6
 
-] [7] [8] (/Users/reula/Docencia/Electro/Electro_git/chap1.tex
+] [7] [8] (./chap1.tex
 Chapter 1.
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <12> on input line 19.
@@ -325,9 +326,9 @@ LaTeX Warning: Reference `eq:Bdot' on page 12 undefined on input line 269.
 
 LaTeX Warning: Reference `eq:divE' on page 13 undefined on input line 312.
 
-[13] [14] [15] [16] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig1_1.pstex_t
+[13] [14] [15] [16] (./Figure/fig1_1.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig1_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig1_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -363,9 +364,9 @@ LaTeX Warning: Reference `eq:Edot' on page 22 undefined on input line 956.
 
 LaTeX Warning: Reference `eq:Bdot' on page 22 undefined on input line 956.
 
-[22] [23] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig1_2.pstex_t
+[22] [23] (./Figure/fig1_2.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig1_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig1_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -376,9 +377,9 @@ l.2 \includegraphics{Figure/fig1_2.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) (/Users/reula/Docencia/Electro/Electro_git/Figure/fig1_3.pstex_t
+) (./Figure/fig1_3.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig1_3.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig1_3.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -458,7 +459,7 @@ LaTeX Warning: Reference `eqn:Duhamel' on page 30 undefined on input line 1472.
 LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 1499.
  (/usr/local/texlive/2020/texmf-dist/tex/latex/lm/ts1lmr.fd
 File: ts1lmr.fd 2009/10/30 v1.6 Font defs for Latin Modern
-)) (/Users/reula/Docencia/Electro/Electro_git/chap2.tex [31] [32
+)) (./chap2.tex [31] [32
 
 ]
 Chapter 2.
@@ -467,13 +468,13 @@ Overfull \hbox (45.07391pt too wide) in alignment at lines 236--255
  [][][] []
  []
 
-[36]) (/Users/reula/Docencia/Electro/Electro_git/chap3.tex [37] [38
+[36]) (./chap3.tex [37] [38
 
 ]
 Chapter 3.
-[39] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig3_1.pstex_t
+[39] (./Figure/fig3_1.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig3_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig3_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -484,9 +485,9 @@ l.2 \includegraphics{Figure/fig3_1.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [40] [41] [42] [43] [44] [45] [46] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig3_2.pstex_t
+) [40] [41] [42] [43] [44] [45] [46] (./Figure/fig3_2.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig3_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig3_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -497,7 +498,7 @@ l.2 \includegraphics{Figure/fig3_2.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [47] [48]) (/Users/reula/Docencia/Electro/Electro_git/chap4.tex [49] [50
+) [47] [48]) (./chap4.tex [49] [50
 
 ]
 Chapter 4.
@@ -505,9 +506,9 @@ Chapter 4.
 
 LaTeX Warning: Reference `eqn:Poisson_delta' on page 54 undefined on input line 227.
 
-[54] [55] [56] [57] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig4_1.pstex_t
+[54] [55] [56] [57] (./Figure/fig4_1.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig4_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig4_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -518,9 +519,9 @@ l.2 \includegraphics{Figure/fig4_1.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [58] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig4_2.new.pstex_t
+) [58] (./Figure/fig4_2.new.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig4_2.new.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig4_2.new.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -531,9 +532,9 @@ l.2 \includegraphics{Figure/fig4_2.new.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [59] [60] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig4_4.pstex_t
+) [59] [60] (./Figure/fig4_4.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig4_4.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig4_4.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -548,9 +549,9 @@ If that doesn't work, type  X <return>  to quit.
 
 LaTeX Warning: Reference `teo:uniqueness_cond' on page 61 undefined on input line 601.
 
-[61] [62] [63] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig4_3.pstex_t
+[61] [62] [63] (./Figure/fig4_3.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig4_3.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig4_3.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -579,13 +580,13 @@ File: Figure/images_method_sphere-eps-converted-to.pdf Graphic file (type pdf)
 <use Figure/images_method_sphere-eps-converted-to.pdf>
 Package pdftex.def Info: Figure/images_method_sphere-eps-converted-to.pdf  used on input line 868.
 (pdftex.def)             Requested size: 190.1404pt x 190.13615pt.
-[65] [66 </Users/reula/Docencia/Electro/Electro_git/Figure/images_method_sphere-eps-converted-to.pdf>]
+[65] [66 <./Figure/images_method_sphere-eps-converted-to.pdf>]
 
 LaTeX Warning: Reference `fig:4_5' on page 67 undefined on input line 984.
 
-(/Users/reula/Docencia/Electro/Electro_git/Figure/fig4_5.pstex_t
+(./Figure/fig4_5.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig4_5.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig4_5.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -600,13 +601,13 @@ If that doesn't work, type  X <return>  to quit.
 
 LaTeX Warning: Reference `eq:charge_def' on page 68 undefined on input line 1017.
 
-[68]) (/Users/reula/Docencia/Electro/Electro_git/chap5.tex [69] [70
+[68]) (./chap5.tex [69] [70
 
 ]
 Chapter 5.
-(/Users/reula/Docencia/Electro/Electro_git/Figure/box_potential.pstex_t
+(./Figure/box_potential.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/box_potential.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/box_potential.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -674,7 +675,7 @@ File: Figure/cortey05n05_box_wide-eps-converted-to.pdf Graphic file (type pdf)
 <use Figure/cortey05n05_box_wide-eps-converted-to.pdf>
 Package pdftex.def Info: Figure/cortey05n05_box_wide-eps-converted-to.pdf  used on input line 233.
 (pdftex.def)             Requested size: 190.1404pt x 109.2827pt.
- [74 </Users/reula/Docencia/Electro/Electro_git/Figure/corte_z01n20_box-eps-converted-to.pdf>] [75 </Users/reula/Docencia/Electro/Electro_git/Figure/cortey05n20_box-eps-converted-to.pdf> </Users/reula/Docencia/Electro/Electro_git/Figure/cortey05n20_box_wide-eps-converted-to.pdf> </Users/reula/Docencia/Electro/Electro_git/Figure/cortey05n05_box_wide-eps-converted-to.pdf>] [76] [77] [78] [79]
+ [74 <./Figure/corte_z01n20_box-eps-converted-to.pdf>] [75 <./Figure/cortey05n20_box-eps-converted-to.pdf> <./Figure/cortey05n20_box_wide-eps-converted-to.pdf> <./Figure/cortey05n05_box_wide-eps-converted-to.pdf>] [76] [77] [78] [79]
 
 LaTeX Warning: Citation `Jackson' on page 80 undefined on input line 555.
 
@@ -706,7 +707,7 @@ File: Figure/Cascaras_dif_pot22-eps-converted-to.pdf Graphic file (type pdf)
 <use Figure/Cascaras_dif_pot22-eps-converted-to.pdf>
 Package pdftex.def Info: Figure/Cascaras_dif_pot22-eps-converted-to.pdf  used on input line 555.
 (pdftex.def)             Requested size: 190.1404pt x 190.14227pt.
-[80] [81 </Users/reula/Docencia/Electro/Electro_git/Figure/Cascaras_dif_pot13-eps-converted-to.pdf> </Users/reula/Docencia/Electro/Electro_git/Figure/Cascaras_dif_pot22-eps-converted-to.pdf>]
+[80] [81 <./Figure/Cascaras_dif_pot13-eps-converted-to.pdf> <./Figure/Cascaras_dif_pot22-eps-converted-to.pdf>]
 
 LaTeX Warning: Reference `sigma_l' on page 82 undefined on input line 649.
 
@@ -767,13 +768,13 @@ File: Figure/AbsReY31-eps-converted-to.pdf Graphic file (type pdf)
 <use Figure/AbsReY31-eps-converted-to.pdf>
 Package pdftex.def Info: Figure/AbsReY31-eps-converted-to.pdf  used on input line 761.
 (pdftex.def)             Requested size: 190.1404pt x 205.32059pt.
- [84] [85 </Users/reula/Docencia/Electro/Electro_git/Figure/AbsReY20-eps-converted-to.pdf> </Users/reula/Docencia/Electro/Electro_git/Figure/AbsReY21-eps-converted-to.pdf>] [86 </Users/reula/Docencia/Electro/Electro_git/Figure/AbsReY30-eps-converted-to.pdf> </Users/reula/Docencia/Electro/Electro_git/Figure/AbsReY31-eps-converted-to.pdf>] [87] [88] [89] [90]
+ [84] [85 <./Figure/AbsReY20-eps-converted-to.pdf> <./Figure/AbsReY21-eps-converted-to.pdf>] [86 <./Figure/AbsReY30-eps-converted-to.pdf> <./Figure/AbsReY31-eps-converted-to.pdf>] [87] [88] [89] [90]
 
 LaTeX Warning: Reference `eqn:mm_1' on page 91 undefined on input line 997.
 
-(/Users/reula/Docencia/Electro/Electro_git/Figure/fig5_1.pstex_t
+(./Figure/fig5_1.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig5_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig5_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -784,7 +785,7 @@ l.2 \includegraphics{Figure/fig5_1.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [91] [92] [93]) (/Users/reula/Docencia/Electro/Electro_git/chap6.tex [94]
+) [91] [92] [93]) (./chap6.tex [94]
 Chapter 6.
 [95
 
@@ -799,9 +800,9 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 
 LaTeX Warning: Reference `eqn:green_sphere' on page 102 undefined on input line 447.
 
-(/Users/reula/Docencia/Electro/Electro_git/Figure/fig6_1.pstex_t
+(./Figure/fig6_1.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig6_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig6_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -832,9 +833,9 @@ Overfull \hbox (114.24153pt too wide) has occurred while \output is active
 \T1/lmr/m/sl/12 7.1.  THE DIRICHLET GREEN FUNCTION WHEN $\OML/lmm/m/it/12 @V$ \T1/lmr/m/sl/12 IS THE UNION OF TWO CONCENTRIC SPHERES. \T1/lmr/m/n/12 105
  []
 
-[105] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig6_2.pstex_t
+[105] (./Figure/fig6_2.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig6_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig6_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -845,9 +846,9 @@ l.2 \includegraphics{Figure/fig6_2.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [106] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig6_3.pstex_t
+) [106] (./Figure/fig6_3.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig6_3.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig6_3.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -858,9 +859,9 @@ l.2 \includegraphics{Figure/fig6_3.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [107] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig6_4.pstex_t
+) [107] (./Figure/fig6_4.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig6_4.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig6_4.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -879,11 +880,11 @@ LaTeX Warning: Reference `eqn:integrability_condition' on page 111 undefined on 
 
 LaTeX Warning: Reference `eqn:integrability_condition' on page 112 undefined on input line 1028.
 
-) (/Users/reula/Docencia/Electro/Electro_git/chap7.tex [112]
+) (./chap7.tex [112]
 Chapter 8.
-(/Users/reula/Docencia/Electro/Electro_git/Figure/fig7_1.pstex_t
+(./Figure/fig7_1.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig7_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig7_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -896,9 +897,9 @@ If that doesn't work, type  X <return>  to quit.
 
 ) [113
 
-] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig7_2.pstex_t
+] (./Figure/fig7_2.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig7_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig7_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -913,9 +914,9 @@ If that doesn't work, type  X <return>  to quit.
 
 LaTeX Warning: Reference `eqn:chap7_div_deltaE' on page 116 undefined on input line 212.
 
-[116] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig7_4.pstex_t
+[116] (./Figure/fig7_4.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig7_4.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig7_4.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -926,9 +927,9 @@ l.2 \includegraphics{Figure/fig7_4.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) (/Users/reula/Docencia/Electro/Electro_git/Figure/fig7_3.pstex_t
+) (./Figure/fig7_3.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig7_3.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig7_3.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -942,9 +943,9 @@ If that doesn't work, type  X <return>  to quit.
 )
 Underfull \vbox (badness 1043) has occurred while \output is active []
 
- [117] [118] [119] [120] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig7_5.pstex_t
+ [117] [118] [119] [120] (./Figure/fig7_5.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig7_5.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig7_5.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -955,9 +956,9 @@ l.2 \includegraphics{Figure/fig7_5.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [121] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig7_11.pstex_t
+) [121] (./Figure/fig7_11.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig7_11.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig7_11.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -968,9 +969,9 @@ l.2 \includegraphics{Figure/fig7_11.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) (/Users/reula/Docencia/Electro/Electro_git/Figure/fig7_10.pstex_t
+) (./Figure/fig7_10.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig7_10.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig7_10.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -981,9 +982,9 @@ l.2 \includegraphics{Figure/fig7_10.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) (/Users/reula/Docencia/Electro/Electro_git/Figure/fig7_6.pstex_t
+) (./Figure/fig7_6.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig7_6.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig7_6.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -994,9 +995,9 @@ l.2 \includegraphics{Figure/fig7_6.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [122] [123] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_7_7.pstex_t
+) [122] [123] (./Figure/fig_7_7.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_7_7.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_7_7.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1007,7 +1008,7 @@ l.2 \includegraphics{Figure/fig_7_7.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [124] [125]) (/Users/reula/Docencia/Electro/Electro_git/chap8.tex [126]
+) [124] [125]) (./chap8.tex [126]
 Chapter 9.
 [127
 
@@ -1064,9 +1065,9 @@ LaTeX Warning: Reference `MS1' on page 129 undefined on input line 173.
 
 LaTeX Warning: Reference `MS2' on page 129 undefined on input line 173.
 
-(/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_1.pstex_t
+(./Figure/fig8_1.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig8_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1085,9 +1086,9 @@ LaTeX Warning: Reference `sub:Matching conditions for dielectrics' on page 131 u
 
 LaTeX Warning: Reference `fig:7_10' on page 132 undefined on input line 327.
 
-[132] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_4.pstex_t
+[132] (./Figure/fig8_4.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_4.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig8_4.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1113,9 +1114,9 @@ File: Figure/fig_8_3-eps-converted-to.pdf Graphic file (type pdf)
 <use Figure/fig_8_3-eps-converted-to.pdf>
 Package pdftex.def Info: Figure/fig_8_3-eps-converted-to.pdf  used on input line 507.
 (pdftex.def)             Requested size: 190.1404pt x 178.61986pt.
- [134] [135 </Users/reula/Docencia/Electro/Electro_git/Figure/fig_8_3-eps-converted-to.pdf>] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_5.pstex_t
+ [134] [135 <./Figure/fig_8_3-eps-converted-to.pdf>] (./Figure/fig8_5.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_5.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig8_5.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1126,9 +1127,9 @@ l.2 \includegraphics{Figure/fig8_5.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) (/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_6.pstex_t
+) (./Figure/fig8_6.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_6.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig8_6.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1139,9 +1140,9 @@ l.2 \includegraphics{Figure/fig8_6.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [136] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_7.pstex_t
+) [136] (./Figure/fig8_7.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_7.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig8_7.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1152,9 +1153,9 @@ l.2 \includegraphics{Figure/fig8_7.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) (/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_8.pstex_t
+) (./Figure/fig8_8.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_8.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig8_8.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1165,9 +1166,9 @@ l.2 \includegraphics{Figure/fig8_8.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [137] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_8b.pstex_t
+) [137] (./Figure/fig8_8b.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_8b.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig8_8b.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1178,9 +1179,9 @@ l.2 \includegraphics{Figure/fig8_8b.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [138] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_8c.pstex_t
+) [138] (./Figure/fig8_8c.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_8c.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig8_8c.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1191,9 +1192,9 @@ l.2 \includegraphics{Figure/fig8_8c.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [139] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_8e.pstex_t
+) [139] (./Figure/fig8_8e.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_8e.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig8_8e.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1204,9 +1205,9 @@ l.2 \includegraphics{Figure/fig8_8e.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) (/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_8f.pstex_t
+) (./Figure/fig8_8f.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_8f.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig8_8f.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1217,9 +1218,9 @@ l.2 \includegraphics{Figure/fig8_8f.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [140] [141] [142] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_8d.pstex_t
+) [140] [141] [142] (./Figure/fig8_8d.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_8d.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig8_8d.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1230,9 +1231,9 @@ l.2 \includegraphics{Figure/fig8_8d.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [143] [144] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_9b.pstex_t
+) [143] [144] (./Figure/fig8_9b.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig8_9b.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig8_9b.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1243,9 +1244,9 @@ l.2 \includegraphics{Figure/fig8_9b.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [145] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig9_3.pstex_t
+) [145] (./Figure/fig9_3.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig9_3.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig9_3.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1256,9 +1257,9 @@ l.2 \includegraphics{Figure/fig9_3.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [146] [147] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_8_9.pstex_t
+) [146] [147] (./Figure/fig_8_9.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_8_9.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_8_9.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1269,9 +1270,9 @@ l.2 \includegraphics{Figure/fig_8_9.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_8_10.pstex_t
+) (./Figure/fig_8_10.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_8_10.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_8_10.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1282,13 +1283,13 @@ l.2 \includegraphics{Figure/fig_8_10.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [148] [149]) (/Users/reula/Docencia/Electro/Electro_git/chap9.tex [150]
+) [148] [149]) (./chap9.tex [150]
 Chapter 10.
 [151
 
-] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig10_1.pstex_t
+] (./Figure/fig10_1.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig10_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig10_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1299,9 +1300,9 @@ l.2 \includegraphics{Figure/fig10_1.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [152] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig10_2.pstex_t
+) [152] (./Figure/fig10_2.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig10_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig10_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1312,9 +1313,9 @@ l.2 \includegraphics{Figure/fig10_2.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [153] [154] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig10_3.pstex_t
+) [153] [154] (./Figure/fig10_3.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig10_3.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig10_3.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1325,13 +1326,13 @@ l.2 \includegraphics{Figure/fig10_3.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [155]) (/Users/reula/Docencia/Electro/Electro_git/chap10.tex [156]
+) [155]) (./chap10.tex [156]
 Chapter 11.
 [157
 
-] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig11_1.pstex_t
+] (./Figure/fig11_1.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig11_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig11_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1363,9 +1364,9 @@ LaTeX Warning: Reference `eqn:delta_f' on page 160 undefined on input line 240.
 
 LaTeX Warning: Reference `phi_dist' on page 161 undefined on input line 259.
 
-[161] [162] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig11_2.pstex_t
+[161] [162] (./Figure/fig11_2.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig11_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig11_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1376,7 +1377,7 @@ l.2 \includegraphics{Figure/fig11_2.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [163] [164] [165] [166] [167] [168]) (/Users/reula/Docencia/Electro/Electro_git/prob_teo.tex [169] [170
+) [163] [164] [165] [166] [167] [168]) (./prob_teo.tex [169] [170
 
 ]
 Chapter 12.
@@ -1414,7 +1415,7 @@ LaTeX Warning: Reference `eq:magnetic_flux_potential' on page 173 undefined on i
 
 ) [173] [174
 
-] [175] [176] (/Users/reula/Docencia/Electro/Electro_git/chap20.tex
+] [175] [176] (./chap20.tex
 Chapter 13.
 
 LaTeX Warning: Reference `chap_SME' on page 177 undefined on input line 10.
@@ -1428,9 +1429,9 @@ LaTeX Warning: Reference `chap_SME' on page 177 undefined on input line 37.
 
 LaTeX Warning: Reference `chap_SME' on page 180 undefined on input line 174.
 
-(/Users/reula/Docencia/Electro/Electro_git/Figure/fig20_1.pstex_t
+(./Figure/fig20_1.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig20_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig20_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1441,9 +1442,9 @@ l.2 \includegraphics{Figure/fig20_1.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) (/Users/reula/Docencia/Electro/Electro_git/Figure/fig20_2.pstex_t
+) (./Figure/fig20_2.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig20_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig20_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1454,7 +1455,7 @@ l.2 \includegraphics{Figure/fig20_2.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [180] [181]) (/Users/reula/Docencia/Electro/Electro_git/chap21.tex [182]
+) [180] [181]) (./chap21.tex [182]
 Chapter 14.
 
 LaTeX Warning: Reference `fig:cita-1' on page 183 undefined on input line 33.
@@ -1464,9 +1465,9 @@ LaTeX Warning: Reference `fig:cita-2' on page 183 undefined on input line 39.
 
 [183
 
-] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig21_1.pstex_t
+] (./Figure/fig21_1.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig21_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig21_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1477,9 +1478,9 @@ l.2 \includegraphics{Figure/fig21_1.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) (/Users/reula/Docencia/Electro/Electro_git/Figure/fig21_2.pstex_t
+) (./Figure/fig21_2.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig21_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig21_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1494,9 +1495,9 @@ If that doesn't work, type  X <return>  to quit.
 
 LaTeX Warning: Reference `fig:size_0' on page 184 undefined on input line 59.
 
-[184] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_size_0.pstex_t
+[184] (./Figure/fig_21_size_0.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_size_0.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_21_size_0.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1514,9 +1515,9 @@ LaTeX Warning: Reference `fig:Ari_1' on page 185 undefined on input line 79.
 
 LaTeX Warning: Reference `fig:Ari_2' on page 185 undefined on input line 83.
 
-[185] (/Users/reula/Docencia/Electro/Electro_git/Figure/ari_1.pstex_t
+[185] (./Figure/ari_1.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/ari_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/ari_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1527,9 +1528,9 @@ l.2 \includegraphics{Figure/ari_1.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) (/Users/reula/Docencia/Electro/Electro_git/Figure/ari_2.pstex_t
+) (./Figure/ari_2.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/ari_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/ari_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1545,9 +1546,9 @@ LaTeX Font Info:    Font shape `U/lasy/b/n' in size <8> not available
 (Font)              Font shape `U/lasy/m/n' tried instead on input line 107.
 LaTeX Font Info:    Font shape `U/lasy/b/n' in size <6> not available
 (Font)              Font shape `U/lasy/m/n' tried instead on input line 107.
- [186] [187] (/Users/reula/Docencia/Electro/Electro_git/Figure/ari_3.pstex_t
+ [186] [187] (./Figure/ari_3.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/ari_3.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/ari_3.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1561,9 +1562,9 @@ If that doesn't work, type  X <return>  to quit.
 ) [188] [189]
 Underfull \vbox (badness 3098) has occurred while \output is active []
 
- [190] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_related.pstex_t
+ [190] (./Figure/fig_21_related.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_related.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_21_related.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1574,9 +1575,9 @@ l.2 \includegraphics{Figure/fig_21_related.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [191] [192] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_ligth_cone.pstex_t
+) [191] [192] (./Figure/fig_21_ligth_cone.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_ligth_cone.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_21_ligth_cone.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1587,9 +1588,9 @@ l.2 ...udegraphics{Figure/fig_21_ligth_cone.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [193] [194] [195] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_unit.pstex_t
+) [193] [194] [195] (./Figure/fig_21_unit.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_unit.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_21_unit.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1600,9 +1601,9 @@ l.2 \includegraphics{Figure/fig_21_unit.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) (/Users/reula/Docencia/Electro/Electro_git/Figure/fig21_sim_1.pstex_t
+) (./Figure/fig21_sim_1.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig21_sim_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig21_sim_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1619,9 +1620,9 @@ LaTeX Font Info:    Font shape `U/lasy/b/n' in size <5> not available
 
 LaTeX Warning: Reference `fig:max_princ' on page 200 undefined on input line 691.
 
-(/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_max.pstex_t
+(./Figure/fig_21_max.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_max.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_21_max.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1639,9 +1640,9 @@ LaTeX Warning: Reference `fig:size_0' on page 202 undefined on input line 776.
 
 LaTeX Warning: Reference `fig:size_1' on page 202 undefined on input line 784.
 
-[202] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_size_1.pstex_t
+[202] (./Figure/fig_21_size_1.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_size_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_21_size_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1656,9 +1657,9 @@ If that doesn't work, type  X <return>  to quit.
 
 LaTeX Warning: Reference `fig:size_2' on page 203 undefined on input line 839.
 
-[203] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_size_2.pstex_t
+[203] (./Figure/fig_21_size_2.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_size_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_21_size_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1680,9 +1681,9 @@ LaTeX Warning: Reference `Aberration' on page 206 undefined on input line 943.
 
 LaTeX Warning: Reference `fig:null_planes' on page 206 undefined on input line 956.
 
-(/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_null_planes.pstex_t
+(./Figure/fig_21_null_planes.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_null_planes.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_21_null_planes.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1693,9 +1694,9 @@ l.2 ...degraphics{Figure/fig_21_null_planes.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [206] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_Doppler_1.pstex_t
+) [206] (./Figure/fig_21_Doppler_1.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_Doppler_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_21_Doppler_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1708,9 +1709,9 @@ If that doesn't work, type  X <return>  to quit.
 
 LaTeX Font Info:    Font shape `U/lasy/b/n' in size <7> not available
 (Font)              Font shape `U/lasy/m/n' tried instead on input line 16.
-) (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_Doppler_2.pstex_t
+) (./Figure/fig_21_Doppler_2.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_Doppler_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_21_Doppler_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1721,9 +1722,9 @@ l.2 ...ludegraphics{Figure/fig_21_Doppler_2.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [207] [208] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_Aberration_cls.pstex_t
+) [207] [208] (./Figure/fig_21_Aberration_cls.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_Aberration_cls.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_21_Aberration_cls.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1741,9 +1742,9 @@ LaTeX Warning: Reference `fig:Aberration_cls' on page 209 undefined on input lin
 
 LaTeX Warning: Reference `fig:Aberration' on page 209 undefined on input line 1078.
 
-[209] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_Aberration.pstex_t
+[209] (./Figure/fig_21_Aberration.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_Aberration.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_21_Aberration.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1773,9 +1774,9 @@ LaTeX Warning: Reference `fig:21-TMC' on page 213 undefined on input line 1256.
 
 LaTeX Warning: Reference `fig:21-scattering' on page 213 undefined on input line 1261.
 
-(/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_TM.pstex_t
+(./Figure/fig_21_TM.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_TM.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_21_TM.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1786,9 +1787,9 @@ l.2 \includegraphics{Figure/fig_21_TM.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_scattering.pstex_t
+) (./Figure/fig_21_scattering.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_21_scattering.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_21_scattering.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1799,7 +1800,7 @@ l.2 ...udegraphics{Figure/fig_21_scattering.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-)) (/Users/reula/Docencia/Electro/Electro_git/chap22.tex [213] [214]
+)) (./chap22.tex [213] [214]
 Chapter 15.
 
 Package amsmath Warning: Foreign command \atopwithdelims;
@@ -1839,9 +1840,9 @@ LaTeX Warning: Reference `eqn:star-F' on page 220 undefined on input line 291.
 
 LaTeX Warning: Reference `fig:22_energy_1' on page 223 undefined on input line 446.
 
-(/Users/reula/Docencia/Electro/Electro_git/Figure/fig_22_energy_1.pstex_t
+(./Figure/fig_22_energy_1.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_22_energy_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_22_energy_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1856,9 +1857,9 @@ If that doesn't work, type  X <return>  to quit.
 
 LaTeX Warning: Reference `fig:22_energy_2' on page 224 undefined on input line 502.
 
-(/Users/reula/Docencia/Electro/Electro_git/Figure/fig_22_energy_2.pstex_t
+(./Figure/fig_22_energy_2.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_22_energy_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_22_energy_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1873,9 +1874,9 @@ If that doesn't work, type  X <return>  to quit.
 
 LaTeX Warning: Reference `fig:22_energy_3' on page 225 undefined on input line 536.
 
-(/Users/reula/Docencia/Electro/Electro_git/Figure/fig_22_energy_3.pstex_t
+(./Figure/fig_22_energy_3.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_22_energy_3.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_22_energy_3.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1902,7 +1903,7 @@ LaTeX Warning: Reference `eqn:Max_Stress_T' on page 226 undefined on input line 
 
 LaTeX Warning: Citation `Geroch-KD' on page 228 undefined on input line 686.
 
-[228] [229]) (/Users/reula/Docencia/Electro/Electro_git/chap23.tex [230]
+[228] [229]) (./chap23.tex [230]
 Chapter 16.
 
 LaTeX Warning: Reference `eqn:Max_sFree' on page 231 undefined on input line 46.
@@ -1927,7 +1928,7 @@ LaTeX Warning: Reference `eqn:Lorentz-gauge' on page 233 undefined on input line
 
 LaTeX Warning: Reference `eqn:gauge-Coulomb-init-cond' on page 235 undefined on input line 243.
 
-[235]) (/Users/reula/Docencia/Electro/Electro_git/chap24.tex [236]
+[235]) (./chap24.tex [236]
 Chapter 17.
 
 LaTeX Warning: Reference `eqn:time-interval' on page 237 undefined on input line 18.
@@ -1941,7 +1942,7 @@ Underfull \vbox (badness 2846) has occurred while \output is active []
 
 LaTeX Warning: Reference `eqn:charge-particle-action' on page 239 undefined on input line 97.
 
-[239] [240]) (/Users/reula/Docencia/Electro/Electro_git/chap25.tex [241] [242
+[239] [240]) (./chap25.tex [241] [242
 
 ]
 Chapter 18.
@@ -1949,9 +1950,9 @@ Chapter 18.
 
 LaTeX Warning: Reference `fig:Planes' on page 244 undefined on input line 70.
 
-(/Users/reula/Docencia/Electro/Electro_git/Figure/fig_25_plane.pstex_t
+(./Figure/fig_25_plane.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_25_plane.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_25_plane.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1962,9 +1963,9 @@ l.2 \includegraphics{Figure/fig_25_plane.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_25_null_plane.pstex_t
+) (./Figure/fig_25_null_plane.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_25_null_plane.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_25_null_plane.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1975,9 +1976,9 @@ l.2 ...udegraphics{Figure/fig_25_null_plane.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) [244] [245] [246] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_25_null_flag.pstex_t
+) [244] [245] [246] (./Figure/fig_25_null_flag.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_25_null_flag.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_25_null_flag.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -1993,9 +1994,9 @@ Overfull \hbox (6.63531pt too wide) in paragraph at lines 246--251
 \T1/lmr/m/n/12 the mag-netic field is per-pen-dic-u-lar to it and to $[]$, and of the same mag-ni-tude, $[]\OT1/lmr/m/n/12 ([]\OML/lmm/m/it/12 ; []\OT1/lmr/m/n/12 )[]$\T1/lmr/m/n/12 ,
  []
 
-(/Users/reula/Docencia/Electro/Electro_git/Figure/fig_25_space_view.pstex_t
+(./Figure/fig_25_space_view.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_25_space_view.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_25_space_view.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -2018,9 +2019,9 @@ Overfull \hbox (107.48529pt too wide) has occurred while \output is active
 \T1/lmr/m/sl/12 18.6.  COVARIANT BOUNDARY CONDITIONS FOR SUPERCONDUCTORS AND TOTAL REFLECTION \T1/lmr/m/n/12 249
  []
 
-[249] [250] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_25_reflexion.pstex_t
+[249] [250] (./Figure/fig_25_reflexion.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_25_reflexion.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_25_reflexion.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -2049,14 +2050,14 @@ Overfull \hbox (0.83849pt too wide) in paragraph at lines 442--442
 
 LaTeX Warning: Reference `eqn:FFourier' on page 253 undefined on input line 503.
 
-[253]) (/Users/reula/Docencia/Electro/Electro_git/chap26.tex [254]
+[253]) (./chap26.tex [254]
 Chapter 19.
 
 LaTeX Warning: Reference `fig:26_1' on page 255 undefined on input line 16.
 
-(/Users/reula/Docencia/Electro/Electro_git/Figure/fig_26_1.pstex_t
+(./Figure/fig_26_1.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_26_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_26_1.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -2110,9 +2111,9 @@ LaTeX Warning: Reference `eqn:disp_rel_RC_WG' on page 258 undefined on input lin
 
 LaTeX Warning: Reference `eqn:div-cond-RC-WG' on page 259 undefined on input line 300.
 
-[259] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_26_2.pstex_t
+[259] (./Figure/fig_26_2.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_26_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_26_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -2148,13 +2149,13 @@ LaTeX Warning: Reference `eqn:eigenvalue_CR-WG' on page 267 undefined on input l
 
 LaTeX Warning: Reference `eqn:eigenvalue_CR-WG-B' on page 268 undefined on input line 792.
 
-) (/Users/reula/Docencia/Electro/Electro_git/chap27.tex [268]
+) (./chap27.tex [268]
 Chapter 20.
 [269
 
-] [270] [271] [272] [273] [274] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_27_theta2.pstex_t
+] [270] [271] [272] [273] [274] (./Figure/fig_27_theta2.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_27_theta2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_27_theta2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -2188,9 +2189,9 @@ Overfull \hbox (69.9564pt too wide) has occurred while \output is active
 
 LaTeX Warning: Reference `fig:27_1' on page 278 undefined on input line 490.
 
-(/Users/reula/Docencia/Electro/Electro_git/Figure/fig_27_reflexion_3d.pstex_t
+(./Figure/fig_27_reflexion_3d.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_27_reflexion_3d.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_27_reflexion_3d.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -2201,9 +2202,9 @@ l.2 ...egraphics{Figure/fig_27_reflexion_3d.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_27_incidence_angle.pstex_t
+) (./Figure/fig_27_incidence_angle.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_27_incidence_angle.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_27_incidence_angle.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -2253,7 +2254,7 @@ File: Figure/large_n-eps-converted-to.pdf Graphic file (type pdf)
 <use Figure/large_n-eps-converted-to.pdf>
 Package pdftex.def Info: Figure/large_n-eps-converted-to.pdf  used on input line 621.
 (pdftex.def)             Requested size: 190.1404pt x 155.92897pt.
-[281 </Users/reula/Docencia/Electro/Electro_git/Figure/small_n-eps-converted-to.pdf>] [282 </Users/reula/Docencia/Electro/Electro_git/Figure/large_n-eps-converted-to.pdf>] [283]
+[281 <./Figure/small_n-eps-converted-to.pdf>] [282 <./Figure/large_n-eps-converted-to.pdf>] [283]
 
 LaTeX Warning: Reference `eqn:snell' on page 284 undefined on input line 748.
 
@@ -2294,7 +2295,7 @@ File: Figure/reflexion_coeff_01-eps-converted-to.pdf Graphic file (type pdf)
 <use Figure/reflexion_coeff_01-eps-converted-to.pdf>
 Package pdftex.def Info: Figure/reflexion_coeff_01-eps-converted-to.pdf  used on input line 790.
 (pdftex.def)             Requested size: 190.1404pt x 120.42654pt.
-[284] [285 </Users/reula/Docencia/Electro/Electro_git/Figure/reflexion_coeff-eps-converted-to.pdf> </Users/reula/Docencia/Electro/Electro_git/Figure/reflexion_coeff_01-eps-converted-to.pdf>]
+[284] [285 <./Figure/reflexion_coeff-eps-converted-to.pdf> <./Figure/reflexion_coeff_01-eps-converted-to.pdf>]
 Package epstopdf Info: Source file: <Figure/metal.eps>
 (epstopdf)                    date: 2012-12-14 11:08:17
 (epstopdf)                    size: 2179044 bytes
@@ -2326,7 +2327,7 @@ LaTeX Warning: Reference `eq:Edot-RC_WG' on page 287 undefined on input line 898
 
 LaTeX Warning: Reference `eq:Bdot-RC_WG' on page 287 undefined on input line 898.
 
-[287 </Users/reula/Docencia/Electro/Electro_git/Figure/metal-eps-converted-to.pdf>]) (/Users/reula/Docencia/Electro/Electro_git/chap28.tex [288]
+[287 <./Figure/metal-eps-converted-to.pdf>]) (./chap28.tex [288]
 Chapter 21.
 [289
 
@@ -2347,9 +2348,9 @@ LaTeX Warning: Reference `eqn:simple_model' on page 294 undefined on input line 
 
 LaTeX Warning: Reference `fig:28:sup_integral' on page 294 undefined on input line 254.
 
-(/Users/reula/Docencia/Electro/Electro_git/Figure/fig_28_intsup.pstex_t
+(./Figure/fig_28_intsup.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_28_intsup.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_28_intsup.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -2369,9 +2370,9 @@ Overfull \hbox (23.68346pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 294 \T1/lmr/m/sl/12 CHAPTER 21.  WAVE PACKETS, KRAMERS--KRONING RELATIONS AND CAUSALITY
  []
 
-[294] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_28_intinf.pstex_t
+[294] (./Figure/fig_28_intinf.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_28_intinf.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_28_intinf.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -2417,13 +2418,13 @@ Overfull \hbox (23.68346pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 298 \T1/lmr/m/sl/12 CHAPTER 21.  WAVE PACKETS, KRAMERS--KRONING RELATIONS AND CAUSALITY
  []
 
-[298 </Users/reula/Docencia/Electro/Electro_git/Figure/KK-eps-converted-to.pdf>] [299]
+[298 <./Figure/KK-eps-converted-to.pdf>] [299]
 
 LaTeX Warning: Reference `fig:28:intsupEC' on page 300 undefined on input line 545.
 
-(/Users/reula/Docencia/Electro/Electro_git/Figure/fig_28_intsup-EC.pstex_t
+(./Figure/fig_28_intsup-EC.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_28_intsup-EC.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_28_intsup-EC.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -2434,7 +2435,7 @@ l.2 ...ludegraphics{Figure/fig_28_intsup-EC.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-)) (/Users/reula/Docencia/Electro/Electro_git/chap29.tex
+)) (./chap29.tex
 Overfull \hbox (23.68346pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 300 \T1/lmr/m/sl/12 CHAPTER 21.  WAVE PACKETS, KRAMERS--KRONING RELATIONS AND CAUSALITY
  []
@@ -2452,9 +2453,9 @@ Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 302 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODUCED BY CHARGE CURRENTS.
  []
 
-[302] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_29_cone_cutted.pstex_t
+[302] (./Figure/fig_29_cone_cutted.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_29_cone_cutted.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_29_cone_cutted.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -2470,9 +2471,9 @@ Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 304 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODUCED BY CHARGE CURRENTS.
  []
 
-[304] [305] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_29_approx.pstex_t
+[304] [305] (./Figure/fig_29_approx.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_29_approx.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_29_approx.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -2483,9 +2484,9 @@ l.2 \includegraphics{Figure/fig_29_approx.pstex}
 Try typing  <return>  to proceed.
 If that doesn't work, type  X <return>  to quit.
 
-) (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_29_approx_2.pstex_t
+) (./Figure/fig_29_approx_2.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_29_approx_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_29_approx_2.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -2515,9 +2516,9 @@ Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 
 LaTeX Warning: Reference `fig:antenna' on page 312 undefined on input line 500.
 
-(/Users/reula/Docencia/Electro/Electro_git/Figure/fig_29_antena.pstex_t
+(./Figure/fig_29_antena.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_29_antena.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_29_antena.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -2576,14 +2577,14 @@ File: Figure/PowRadQm11-eps-converted-to.pdf Graphic file (type pdf)
 <use Figure/PowRadQm11-eps-converted-to.pdf>
 Package pdftex.def Info: Figure/PowRadQm11-eps-converted-to.pdf  used on input line 520.
 (pdftex.def)             Requested size: 190.1404pt x 210.62082pt.
- [313 </Users/reula/Docencia/Electro/Electro_git/Figure/Dipolar_radiation-eps-converted-to.pdf>]
+ [313 <./Figure/Dipolar_radiation-eps-converted-to.pdf>]
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 314 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODUCED BY CHARGE CURRENTS.
  []
 
-[314 </Users/reula/Docencia/Electro/Electro_git/Figure/PowRadQ11-eps-converted-to.pdf> </Users/reula/Docencia/Electro/Electro_git/Figure/PowRadQm11-eps-converted-to.pdf>] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_29_lienard.pstex_t
+[314 <./Figure/PowRadQ11-eps-converted-to.pdf> <./Figure/PowRadQm11-eps-converted-to.pdf>] (./Figure/fig_29_lienard.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_29_lienard.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_29_lienard.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -2628,9 +2629,9 @@ Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 320 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODUCED BY CHARGE CURRENTS.
  []
 
-[320] (/Users/reula/Docencia/Electro/Electro_git/Figure/fig_29_cuts.pstex_t
+[320] (./Figure/fig_29_cuts.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_29_cuts.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_29_cuts.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -2720,12 +2721,12 @@ File: Figure/Power_co_linear_bp9_polar-eps-converted-to.pdf Graphic file (type p
 <use Figure/Power_co_linear_bp9_polar-eps-converted-to.pdf>
 Package pdftex.def Info: Figure/Power_co_linear_bp9_polar-eps-converted-to.pdf  used on input line 1054.
 (pdftex.def)             Requested size: 190.1404pt x 186.48718pt.
-[325 </Users/reula/Docencia/Electro/Electro_git/Figure/P_gamma_2-eps-converted-to.pdf>]
+[325 <./Figure/P_gamma_2-eps-converted-to.pdf>]
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 326 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODUCED BY CHARGE CURRENTS.
  []
 
-[326 </Users/reula/Docencia/Electro/Electro_git/Figure/P_gamma_10-eps-converted-to.pdf> </Users/reula/Docencia/Electro/Electro_git/Figure/Power_co_linear_bp5_polar-eps-converted-to.pdf>]
+[326 <./Figure/P_gamma_10-eps-converted-to.pdf> <./Figure/Power_co_linear_bp5_polar-eps-converted-to.pdf>]
 Package epstopdf Info: Source file: <Figure/Power_solid_angle_bp4.eps>
 (epstopdf)                    date: 2012-12-14 11:08:16
 (epstopdf)                    size: 631722 bytes
@@ -2754,13 +2755,13 @@ File: Figure/Power_solid_angle_bp9-eps-converted-to.pdf Graphic file (type pdf)
 <use Figure/Power_solid_angle_bp9-eps-converted-to.pdf>
 Package pdftex.def Info: Figure/Power_solid_angle_bp9-eps-converted-to.pdf  used on input line 1074.
 (pdftex.def)             Requested size: 190.1404pt x 190.14622pt.
- [327 </Users/reula/Docencia/Electro/Electro_git/Figure/Power_co_linear_bp9_polar-eps-converted-to.pdf> </Users/reula/Docencia/Electro/Electro_git/Figure/Power_solid_angle_bp4-eps-converted-to.pdf>]
+ [327 <./Figure/Power_co_linear_bp9_polar-eps-converted-to.pdf> <./Figure/Power_solid_angle_bp4-eps-converted-to.pdf>]
 
 LaTeX Warning: Reference `fig:circ_motion' on page 328 undefined on input line 1096.
 
-(/Users/reula/Docencia/Electro/Electro_git/Figure/fig_29_circ_motion.pstex_t
+(./Figure/fig_29_circ_motion.pstex_t
 
-/Users/reula/Docencia/Electro/Electro_git/Figure/fig_29_circ_motion.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
+./Figure/fig_29_circ_motion.pstex_t:2: LaTeX Error: Unknown graphics extension: .pstex.
 
 See the LaTeX manual or LaTeX Companion for explanation.
 Type  H <return>  for immediate help.
@@ -2819,12 +2820,12 @@ Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 328 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODUCED BY CHARGE CURRENTS.
  []
 
-[328 </Users/reula/Docencia/Electro/Electro_git/Figure/Power_solid_angle_bp9-eps-converted-to.pdf>] [329 </Users/reula/Docencia/Electro/Electro_git/Figure/Power_solid_angle_perp_bp5-eps-converted-to.pdf>]
+[328 <./Figure/Power_solid_angle_bp9-eps-converted-to.pdf>] [329 <./Figure/Power_solid_angle_perp_bp5-eps-converted-to.pdf>]
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 330 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODUCED BY CHARGE CURRENTS.
  []
 
-[330 </Users/reula/Docencia/Electro/Electro_git/Figure/Power_solid_angle_perp_bp92-eps-converted-to.pdf> </Users/reula/Docencia/Electro/Electro_git/Figure/Power_solid_angle_perp_p92_cut-eps-converted-to.pdf>]
+[330 <./Figure/Power_solid_angle_perp_bp92-eps-converted-to.pdf> <./Figure/Power_solid_angle_perp_p92_cut-eps-converted-to.pdf>]
 
 LaTeX Warning: Reference `eqn:retarded-Green' on page 331 undefined on input line 1161.
 
@@ -2838,7 +2839,7 @@ LaTeX Warning: Reference `eqn:L--W-Potentials' on page 332 undefined on input li
 
 LaTeX Warning: Reference `eqn:L--W-1form' on page 332 undefined on input line 1205.
 
-) (/Users/reula/Docencia/Electro/Electro_git/chap30.tex
+) (./chap30.tex
 Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 \T1/lmr/m/n/12 332 \T1/lmr/m/sl/12 CHAPTER 22.  ELECTROMAGNETIC RADIATION PRODUCED BY CHARGE CURRENTS.
  []
@@ -2847,7 +2848,7 @@ Overfull \hbox (40.09862pt too wide) has occurred while \output is active
 Chapter 23.
 [333
 
-] [334] [335] [336] [337]) (/Users/reula/Docencia/Electro/Electro_git/prob_teo2.tex [338]
+] [334] [335] [336] [337]) (./prob_teo2.tex [338]
 Chapter 24.
 
 LaTeX Warning: Reference `eqn:lorentz_trans1' on page 339 undefined on input line 11.
@@ -2883,17 +2884,17 @@ My plan is to forget the whole thing and hope for the best.
 
 )
 ! Emergency stop.
-<*> ...cia/Electro/Electro_git/electrodynamics.tex
+<*> ...ocencia/Electro/Electro_git/electrodynamics
                                                   
 *** (job aborted, no legal \end found)
 
  
 Here is how much of TeX's memory you used:
- 5014 strings out of 480681
- 84579 string characters out of 5904631
+ 5011 strings out of 480681
+ 74812 string characters out of 5904631
  320386 words of memory out of 5000000
  20360 multiletter control sequences out of 15000+600000
  679415 words of font info for 127 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 36i,14n,40p,1093b,506s stack positions out of 5000i,500n,10000p,200000b,80000s
+ 36i,14n,40p,1089b,506s stack positions out of 5000i,500n,10000p,200000b,80000s
 !  ==> Fatal error occurred, no output PDF file produced!
