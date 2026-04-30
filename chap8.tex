@@ -1137,6 +1137,36 @@ geometrical configuration of the system.
 \end{figure}
 
 
+\subsection{Axis-symmetric, translation invariant superconductor}
+
+
+Here we shall use (and compare) the vector potential and the scalar potential description to solve the problem of an infinitely long, axis-symmetric and translational invariant superconductor. That is we have an infinitely long superconducting rod of radius $\rho_0$ carrying a total current $I$. Choosing polar coordinates $(\rho, \varphi, z)$ we see that the fields can only depend on the radial coordinate, $\rho$. Furthermore we know the exterior solution from the Biot-Savart's law, namely,
+
+$$
+\veB = \frac{2I}{c\rho} \hat{\varphi}.
+$$
+
+Thus, in terms of the magnetic potential, 
+
+$$
+B = - \grad{\phi_m}, \;\;\;\;\; \phi_m = \frac{2I}{c} \varphi
+$$
+
+So, again, we have a multivalued potential. Notice that this function satisfies the Laplacian equation away from the singularity. So in this unfolded torus the boundary conditions are $\hat{n} \cdot \grad \phi_m = 0$ along the rod, and the discontinuity at $\varphi = 0$.
+
+In terms of the  vector potential we have a solution given by:
+
+\begin{eqnarray}
+\veB &=& (\frac{1}{\rho}\partial_{\varphi} A_z - \partial_z A_{\varphi}, \partial_z A_{\rho} - \partial_{\rho}A_z, \frac{1}{\rho}(\partial_{\rho}( \rho A_{\varphi} - \partial_{\varphi} A_{\rho}) \nonumber \\
+        &=& (0, - \partial_{\rho} A_z, \frac{1}{\rho}\partial_{\rho}(\rho A_{\varphi})) \nonumber \\
+        &=& (0, \frac{2I}{c\rho}, 0)
+\end{eqnarray}
+%
+where in the second line we have used the symmetries to drop all derivatives with respect to $\rho$ and $z$, and in the last we have defined $A_z = - \frac{2I}{c}\log{\rho}$, which is in fact a solution to the Laplace equation in these coordinates. 
+We see that in this case the vector potential is along the current. So, in this case, we see that the boundary condition is the correct one also, namely $A_z = - \frac{2I}{c}\log{\rho_0}$, a constant, $A_{\varphi} = 0$, and $\grad\cdot [\hat{n}(\veA \cdot \hat{n}]|_{\rho = \rho_0} = 0$. But notice that there is still a gauge freedom in the problem, Consider a function $\Phi(\rho,\varphi,z) := az \log{\rho}$. Its gradient will change the vector potential as: $A_z = (a - \frac{2I}{c}\log{\rho})$, and $A_{\rho} = \frac{az}{\rho}$. Notice that still will satisfy the gauge fixing condition. So we see that in this case the boundary condition does not fixes uniquely the solution for the chosen gauge. 
+
+
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
